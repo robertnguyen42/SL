@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T03:03:45.237579+00:00",
+ "updated": "2026-11-29T12:00:11.163249+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -334,7 +334,7 @@
    "id": "nz-en",
    "name": "Google News – NZ Immigration",
    "ok": true,
-   "count": 38
+   "count": 33
   },
   {
    "id": "au-gov-immi",
@@ -376,13 +376,13 @@
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
    "ok": true,
-   "count": 20
+   "count": 18
   },
   {
    "id": "cb-gov",
    "name": "Đơn vị CBI chính phủ Caribe (Grenada, St Kitts, Antigua, St Lucia, Dominica)",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "id": "cb-en",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 16
+   "count": 20
   },
   {
    "id": "au-travel-vn",
@@ -406,13 +406,13 @@
    "id": "ca-travel-vn",
    "name": "Google News – Du lịch CA cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 26
+   "count": 24
   },
   {
    "id": "nz-travel-vn",
@@ -424,7 +424,7 @@
    "id": "ae-travel-vn",
    "name": "Google News – Du lịch AE cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "us-du-lich-vi",
@@ -472,13 +472,13 @@
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-skilled",
    "name": "Google News – Úc – 189 / 190 / 491 · Tay nghề độc lập & đề cử",
    "ok": true,
-   "count": 36
+   "count": 34
   },
   {
    "id": "au-student",
@@ -496,25 +496,25 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 12
+   "count": 14
   },
   {
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
    "ok": true,
-   "count": 10
+   "count": 11
   },
   {
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
    "ok": true,
-   "count": 17
+   "count": 18
   },
   {
    "id": "au-citizenship",
    "name": "Google News – Úc – Quốc tịch – Thường trú (PR)",
    "ok": true,
-   "count": 33
+   "count": 40
   },
   {
    "id": "au-sheet-chung-1",
@@ -526,7 +526,7 @@
    "id": "au-sheet-chung-2",
    "name": "Sheet – Úc – Chung các loại (2)",
    "ok": true,
-   "count": 28
+   "count": 40
   },
   {
    "id": "au-sheet-chung-3",
@@ -544,7 +544,7 @@
    "id": "au-sheet-tay-nghe-2",
    "name": "Sheet – Úc – Tay nghề (2)",
    "ok": true,
-   "count": 21
+   "count": 27
   },
   {
    "id": "au-sheet-tay-nghe-3",
@@ -562,7 +562,7 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 11
+   "count": 12
   },
   {
    "id": "au-sheet-khac-1",
@@ -592,7 +592,7 @@
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
    "ok": true,
-   "count": 8
+   "count": 10
   },
   {
    "id": "us-student",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 40
+   "count": 14
   },
   {
    "id": "us-visa-bulletin",
@@ -622,13 +622,13 @@
    "id": "us-citizenship",
    "name": "Google News – Mỹ – Nhập tịch – Quốc tịch",
    "ok": true,
-   "count": 31
+   "count": 30
   },
   {
    "id": "us-visitor",
    "name": "Google News – Mỹ – B1/B2 · Du lịch – Công tác",
    "ok": true,
-   "count": 26
+   "count": 40
   },
   {
    "id": "us-sheet-chung-1",
@@ -640,31 +640,31 @@
    "id": "us-sheet-tay-nghe-1",
    "name": "Sheet – Mỹ – Tay nghề (1)",
    "ok": true,
-   "count": 40
+   "count": 27
   },
   {
    "id": "us-sheet-dau-tu-1",
    "name": "Sheet – Mỹ – Đầu tư (1)",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
-   "ok": true,
-   "count": 6
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "us-sheet-khac-2",
    "name": "Sheet – Mỹ – Khác (2)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-express-entry",
@@ -676,19 +676,19 @@
    "id": "ca-pnp",
    "name": "Google News – Canada – PNP · Đề cử tỉnh bang",
    "ok": true,
-   "count": 39
+   "count": 38
   },
   {
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
-   "ok": true,
-   "count": 19
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-student",
    "name": "Google News – Canada – Study Permit · Du học",
    "ok": true,
-   "count": 36
+   "count": 39
   },
   {
    "id": "ca-work",
@@ -699,8 +699,8 @@
   {
    "id": "ca-family",
    "name": "Google News – Canada – Bảo lãnh gia đình",
-   "ok": true,
-   "count": 17
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-pr-citizenship",
@@ -718,7 +718,7 @@
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
    "ok": true,
-   "count": 40
+   "count": 30
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -730,7 +730,7 @@
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 23
+   "count": 10
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 23
+   "count": 33
   },
   {
    "id": "eu-golden-visa",
@@ -759,32 +759,32 @@
   {
    "id": "eu-citizenship-investment",
    "name": "Google News – Châu Âu – Quốc tịch đầu tư (Malta…)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
    "ok": true,
-   "count": 17
+   "count": 16
   },
   {
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 18
+   "count": 9
   },
   {
    "id": "eu-student",
    "name": "Google News – Châu Âu – Du học châu Âu",
    "ok": true,
-   "count": 40
+   "count": 26
   },
   {
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 19
+   "count": 15
   },
   {
    "id": "eu-family",
@@ -802,19 +802,19 @@
    "id": "eu-uk",
    "name": "Google News – Châu Âu – Anh (UK) · Skilled Worker, Du học, ILR",
    "ok": true,
-   "count": 40
+   "count": 30
   },
   {
    "id": "eu-sheet-chung-1",
    "name": "Sheet – Châu Âu – Chung các loại (1)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-sheet-chung-2",
    "name": "Sheet – Châu Âu – Chung các loại (2)",
    "ok": true,
-   "count": 33
+   "count": 29
   },
   {
    "id": "eu-sheet-dau-tu-1",
@@ -831,20 +831,20 @@
   {
    "id": "eu-sheet-khac-1",
    "name": "Sheet – Châu Âu – Khác (1)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
    "ok": true,
-   "count": 14
+   "count": 13
   },
   {
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
-   "ok": true,
-   "count": 29
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-smc",
@@ -856,7 +856,7 @@
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
    "ok": true,
-   "count": 12
+   "count": 14
   },
   {
    "id": "nz-investor",
@@ -886,13 +886,13 @@
    "id": "nz-family",
    "name": "Google News – New Zealand – Bảo lãnh gia đình · Parent Boost",
    "ok": true,
-   "count": 6
+   "count": 5
   },
   {
    "id": "nz-residence",
    "name": "Google News – New Zealand – Thường trú – Quốc tịch",
    "ok": true,
-   "count": 40
+   "count": 34
   },
   {
    "id": "nz-sheet-chung-1",
@@ -909,14 +909,14 @@
   {
    "id": "nz-sheet-dau-tu-1",
    "name": "Sheet – New Zealand – Đầu tư (1)",
-   "ok": true,
-   "count": 9
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 22
+   "count": 21
   },
   {
    "id": "ae-sheet-chung-2",
@@ -928,19 +928,19 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "id": "ae-sheet-dau-tu-2",
    "name": "Sheet – Dubai (UAE) – Đầu tư (2)",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-sheet-khac-1",
    "name": "Sheet – Dubai (UAE) – Khác (1)",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-sheet-khac-2",
@@ -952,40 +952,461 @@
    "id": "cb-grenada",
    "name": "Google News – Caribe – Grenada · CBI",
    "ok": true,
-   "count": 40
+   "count": 18
   },
   {
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "cb-antigua",
    "name": "Google News – Caribe – Antigua & Barbuda · CBI",
    "ok": true,
-   "count": 22
+   "count": 19
   },
   {
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
    "ok": true,
-   "count": 26
+   "count": 25
   },
   {
    "id": "cb-dominica",
    "name": "Google News – Caribe – Dominica · CBI",
-   "ok": true,
-   "count": 19
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "cb-regional",
    "name": "Google News – Caribe – Quy định chung CBI Caribe (ECCB, OECS, EU/Mỹ)",
-   "ok": true,
-   "count": 37
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   }
  ],
  "items": [
+  {
+   "id": "aad57efeaadb20cf",
+   "src_group": null,
+   "src_country": "US",
+   "title": "US Immigration Policies Pressure Children and Foreign Workers - Demokratis.co.id",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0wSUw0VVQ4Q1phazUzSFZKWGZ0YmxTOEZpRjlVTnpWTzNjU1QwWEhCUXVfcm1admt4TDJPM0lvR3BnSFFrZW1yUFJWOG5JMEpIeDZyTjF6b1d5SVhvWDVGbDhyMVVTYTlLT3p5RVdwUTdZYWw1ektNV1ZKTWE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Demokratis.co.id",
+   "country": "US",
+   "type": "news",
+   "source": "us-green-card",
+   "published": "2026-11-29T11:30:42+00:00",
+   "fetched": "2026-11-29T12:00:11.163249+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "0f74cb624bbb6fca",
+   "src_group": "chung",
+   "src_country": "CA",
+   "title": "Four common mistakes to avoid when filling out a Canadian citizenship by descent application - CIC News",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNLUFjandFbW5ncHhkV0lGeV9YMmZtMmxmREx4TFViR2JidWk1X2NvQmRzLWlhaHpWVXBPM3dXOWdaTzVZejFQb0dQSkRiYUotMkw0M2k1UkF1UXBXTlFETGxTcXdRcGJyb19EZjNzMkE3UFJkWEZqQ2s1RXZmZTQ0VXRPekVzSVEzaTNySnNxMWhKS2ZGZUNXZ1N3TmRDNktvSTB4ei1Wam9NbDBFX1JqRmtFYkRuTHUzd0hCZExBQlpDZjh5OFRPNnl1bDhxei0wa29N0gHYAUFVX3lxTE1GSmoxNENTR1lpemQxdlFTQVpFU3ZMMF9ISldVbFpJdjhvS1NYSU1QMmlJMVFBT3FQdE1PRk1sYWlMc2NCenphak1pMFB5Vnl6YXg4ZHBfVjUyRkxHR3hxcWNjaGV5ZE5UR3FENGhKekNrcVFTXzdhU0NBWmtMNWctcTJIazk2NHBpWmJUcFJXT0lDVENQbGpvOHZncmNiSExmNUtCdUVjSmxlM2RobGJOVUJSZmhFYV9NWGU4azJ3b18yYVNPNk5tM3FwanZTdkZiYi1Hby1hNg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "CIC News",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-chung-2",
+   "published": "2026-11-29T11:06:23+00:00",
+   "fetched": "2026-11-29T12:00:11.163249+00:00",
+   "visas": [
+    "pr-citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": -1.5
+  },
+  {
+   "id": "a252abcbce047c8b",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Green Card Update: Two Major Application Changes Coming in December - Newsweek",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQjJTOXlKdkJsNGlTcnBXalIwYkdTRk1aaFNFZ1hmbnZZXzlsdHFzQldRVEdTd1V3SkM4OXRFd0p6Y1FKaU10Slo2TXVqLXlTbHVpV09hUDItbG1pRVRVU2pKZlNSM0k0TnpDYUVyUEJfek4zUlpuZEg1Q0ZZTTBPSkpGeXE5bXBHTHJPbVpsY2NtdzJPS1czMHRtbUVhX2RuQUE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Newsweek",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-11-29T10:00:00+00:00",
+   "fetched": "2026-11-29T12:00:11.163249+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "5da531132e97591c",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "The great Vietnam visa debacle - The West Australian",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5aWjlNemZyUUpjUlpEMXRzek5NaS1zcW1NaEJybjMtOFZONjk5SlBkakJYN01xdmdjdFhSZkxJVHJNVE1rcjl6bWRya21ReEtscklXMmxsU0llNTBSWUIxdVozMm9Ic0RaZUxtM3pWeFJFemR4VUdnam9WQQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The West Australian",
+   "country": "AU",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-11-29T08:18:00+00:00",
+   "fetched": "2026-11-29T12:00:11.163249+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "9686b6ed721bb97a",
+   "src_group": "khac",
+   "src_country": "AE",
+   "title": "Palm Springs Nakheel vs Palm Central Private Residences – Which Dubai Property Offers the Better Lifestyle? - dailycurrenthub.co.uk",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTzVFdG5wY25qaS1VZXZMSVE3amxadzNna251UFJpQVpJMDIybU1KZ2FYWjdRVTRYdnRudFl3YURCSTktMzZ2YVF1d3pDekZZSDM4aGF1Y01wRTBFdDNUUDV2R2xfNWkwYXlpQmVkdjZDVHFUZDEwd1U1VGpyRVRRZGhLUXBLVEswbnZUbkxLWGZNTTJBY0JWcklBeVdCUjc0dmpfa2ZXVzF1aTBnM0Z4UkF5bmRuekdab2FReGVTOU9VbUg0MWhOQi15b2czSDNE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "dailycurrenthub.co.uk",
+   "country": "AE",
+   "type": "news",
+   "source": "ae-sheet-khac-2",
+   "published": "2026-11-29T06:51:54+00:00",
+   "fetched": "2026-11-29T12:00:11.163249+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "65535cc7242d9ebb",
+   "src_group": null,
+   "src_country": "US",
+   "title": "US EB-1A green card approval rate falls to 32%; what Indian applicants need to know - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOc3JDTGpvMVBuazZETXpYRW1KeXotM1BHUVVqYTN1UlZBQm5qaklaNHYzMHoxNktIUzVvN0NpeWlRM1VaSlQ4VHNiMGZfX1FZOS1DU0w0cXNrQzlXN1FTTEliNWJaenlESEJJWUVFcTVQTkhGZGxtQXVoZi11VDJtZVNrUGNxd19qNlQ2UENRRnhOcjRMRUE0NWtONW80dXQySHBkWVpTSWllMlJjMlprNEJtSkxseWlVenQ2OFBQSUt1bHVmNWExUUR1RFFXS0hSWWNvXzUxNDg5eWFqX0FUa1lwdlEtQXFkM0HSAe8BQVVfeXFMT2JiWkFlSlhMTzBld0t6eXRudmNqVW5reU1MaWZhbUFCZUhFRXFXYlBKdFpFYUVYXzRZS3ljYlltTEJlc2lUU2FqWTBUSTZQV0FIaUJ2bV83b2hNalltUzhYMk1nOGZjeHk3UEd6cXNXNVBQekdBLTJoUS1veUpqTUFaSUY0UmFnU2xXZEw3UzVGWlo4c0JjY3pRUkpoOEF5WVd4Z0dfRzZYWjB4eTlhLVEyaHpjdlJjUnY1Y1BqY1NRdWl5MUFmRm5pNlQ5RUstVVZsZTY0YnhoUlVmRjNDMWRJRlNpRVdXSld2ZTdyWTg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Economic Times",
+   "country": "US",
+   "type": "news",
+   "source": "us-green-card",
+   "published": "2026-11-29T06:40:15+00:00",
+   "fetched": "2026-11-29T12:00:11.163249+00:00",
+   "visas": [
+    "eb-work",
+    "green-card"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "33c81508989cd7d0",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia Raises Onshore Student Visa Charge - GK Today",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9wN0RFdDNscE5xb183ZTNXM3VqZkwxSFlkcUV4ZzF1RVZQVUVjamI5a0ZBSjJsZVFoUEI1VlpPaktfSjBBY1lpYl9ReXVQcE5nd2F1RWdSeDM3aUVoTENqUmZHOXhWMXhtbkJ0U3JrM3JibU53YWtJ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "GK Today",
+   "country": "AU",
+   "type": "news",
+   "source": "au-student",
+   "published": "2026-11-29T06:34:07+00:00",
+   "fetched": "2026-11-29T12:00:11.163249+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "2248adcd962beb6b",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Earthquake of 5.0 Magnitude Strikes Offshore Near Los Angeles - The New York Times",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQ0lzQ0c1S0VLeElLdkVKRHZHcmltX0RUc2FCczBmdUNOU213WU5xcWhSd1RlcnRZRldTYWVDNjhzQ1pmR2ZFdjZnRTVzcENnNGo5R002eDFIYi1ITENXYmUwWm1XcWNqaUlaSjVvS004ZTFkUDlVV0xOLThIOVdINkhR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The New York Times",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-1",
+   "published": "2026-11-29T05:52:00+00:00",
+   "fetched": "2026-11-29T12:00:11.163249+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "60d7931c10b273fd",
+   "src_group": "khac",
+   "src_country": "CA",
+   "title": "South Korea extends K-ETA exemption for 22 countries and territories - Nation Thailand",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB4RlNUc2RfRFhrVHBGLTRFalZqbURIVkoyTVNFYzNlMTFMeHA0UXlyMlgwYUQ2U0tsbWMxdGZHZmFicmQ4Q0kzeENKaVR2TnVPaEdyYWIwdmVoVjEwM1FsejR3?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Nation Thailand",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-khac-1",
+   "published": "2026-11-29T05:42:00+00:00",
+   "fetched": "2026-11-29T12:00:11.163249+00:00",
+   "visas": [
+    "visitor"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "6c509e74b59e4cfb",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Indian workers and students face tougher visa rules as UK migration falls 92%; work visas drop 63% - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPZVRienZhZnZiWTlvYXpvT2JvS2tQRHJHTXdFOUNYcXVYMlpGcFhFcFJNOHAzNzhBS1dlNUdOOG41MXNsTXFGZUxhTW5BRkpMeG80eVJhNklfRWdoUXBoT0ZMaEFkaTZXczliQXBTOW9KV0lNRWFUbjNKcnp5d2ZNRHZtR3F6QWVfRTdFQWNlT3pJcmEtQU5BQkZSeHF2SGhMRFJmTGV0VndtaGpBSWVQNGtNX1R4LXl6VGlOQW1DS3RRcXJhbnZLZUFKVTctRkpNU2xRZnhkcWMwcUR6NVlRaGJXMllkN3VydnFQVXdtUjQ5d1XSAfgBQVVfeXFMTlotSEVOT2VWV1U1VnB0bVh4YVR2UlFFU1NkLXhIRzdiN0x1STN6Y2tBNDBKTVcxU1FibHpWRHJPSlVZT3Jva3cxTm1NSG44NmxpZktEWDdTR1R4cU5mSTVmeURrQUFFVHlpXzQxaGlkZXR4RTA4dW5VWk04OWQ3WUM0NTNQRnJLLU81S3RCMVRkQTRKUU96UEhsbU50UXZ6V0ZaRjh2YVMtTTEyYjZoeUxJTGFaWU1objVQcFhjOFFjaHYwMEpaQU91N2V3YVJya1hFTjZubERyekEzZ2ZDUFE0YUtoU1JRUktpQ2J4Szl3VkdxSE5TZnU?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Economic Times",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-uk",
+   "published": "2026-11-29T05:05:17+00:00",
+   "fetched": "2026-11-29T12:00:11.163249+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "d58c531042c4efdd",
+   "src_group": null,
+   "src_country": "US",
+   "title": "US visa curbs strain hiring, business: Report - The Hans India",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPam42REpSZmhfWmRNVVo2XzNwQ3dzeHA3TjhyckVEUW05UWdzVnNpVTJXS3FKenFsdHZuWUFTS0VOQTNrSG5JZVFUSWIzT3Nwc21MMjJvNVBVUndGVEhrVnI1TGRLb0NBd3NDZnRlTU5nNDJQNUFvQTU3TmluYXViVmpMV0RrSkZrekxXTUhJRGNDUlZfZERTM3Vvbzgtay1GcjhmMVh30gGmAUFVX3lxTE9qbjZESlJmaF9aZE1VWjZfM3BDd3N4cDdOOHJyRURRbTlRZ3NWc2lVMldLcUp6cWx0dm5ZQVNLRU5BM2tIbkllUVRJYjNPc3BzbUwyMm81UFVSd0ZUSGtWcjVMZEtvQ0F3c0NmdGVNTmc0MlA1QW9BNTdOaW5hdWJWakxXRGtKRmt6TFdNSElEY0NSVl9kRFMzdW9vOC1rLUZyOGYxWHc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Hans India",
+   "country": "US",
+   "type": "news",
+   "source": "us-l1-e2",
+   "published": "2026-11-29T04:55:10+00:00",
+   "fetched": "2026-11-29T12:00:11.163249+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "b43a7bd6a4307c0d",
+   "src_group": "chung",
+   "src_country": "AE",
+   "title": "Lost your job in Dubai? How to get a UAE residence visa without employment - Khaleej Times",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVTlCSTF4Zm5YOWN3TWx3VVVid3UzdHV6ZUpQVmRROUdBR2tVSFNjTzdsbkN0bWFlRGpvMWJJRGtxQ05aRmJEZUZueHJwXzRoZ0xTTFZwcGZER2p4M1AyOFZQTDZ3NWk2Y3hyajI2MndCbE5yX3JkeFFPSkNMWmZ0bVFXU3ZwQjJCeUpz?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Khaleej Times",
+   "country": "AE",
+   "type": "news",
+   "source": "ae-sheet-chung-1",
+   "published": "2026-11-29T04:54:45+00:00",
+   "fetched": "2026-11-29T12:00:11.163249+00:00",
+   "visas": [
+    "residence"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "a413651b774af186",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Another blow for international students? Australia’s $1,500 onshore visa surcharge is ‘bad economic policy’, says Go8 - The Australia Today",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPYW41NURHb0U5RWtZMWlqangwd0I2VnJpNHV4bW8tRDlBM0Z6SWpENHB3Z0VXU1R2UjRFaFVlNWExV196YkdUUVloSUI1c1c5X1N4MU1yd1h0dEcxa29MX2tSZVJ3akZzd2ZZclppbkJiRW0xMkhjRG16dXI3aG15OGNNbmZWNnVxdkdWRHo5emJIbloxenprM0hGQklfdzdrRktKUmVjczQwOHJIaDN0SGxmOHA4d0VxXzdPYVRzdk9Ucy1POENMeTdBYlY1M2poNVF3V1VkSTBRQi0zUlhqOHNn?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Australia Today",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-2",
+   "published": "2026-11-29T04:36:55+00:00",
+   "fetched": "2026-11-29T12:00:11.163249+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
+  {
+   "id": "cc2d5e8cce972b84",
+   "src_group": null,
+   "src_country": "CB",
+   "title": "Nigerians are highest applicants for Grenada’s ₦328m citizenship - Premium Times Nigeria",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSFBBXzlkRFg0RFlLVGZhbTFXRVQtYW9uYTVYeE1QUG4zei0tNTJNbHV4OW1oRG9YVS1tdlpua3FoOERzRDBuM2VENS05bkdrRG02cEVqVVlkUFE0VXFGajBFVWd5MkRaWGQ2bkZBLVdQc1hRemRXU0s4QWdDbk9NWFBKV1RvYjJGUDVCaDFjcFpvbXJQb2xybHBpTUJNMnAyYmhQdEVOal9IRTJySm5TR3Q0Z2VEY0pjS1JTTmdQaUhVc3FDNV82c1JrUjY2YkUyeXc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Premium Times Nigeria",
+   "country": "CB",
+   "type": "news",
+   "source": "cb-en",
+   "published": "2026-11-29T04:34:33+00:00",
+   "fetched": "2026-11-29T12:00:11.163249+00:00",
+   "visas": [
+    "grenada"
+   ],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "ba4fc87a14f4f758",
+   "src_group": null,
+   "src_country": "CB",
+   "title": "Nigerians Lead Grenada Golden Passport Applicants Amid Financial Strain - Head Topics",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeDQ5MGtQLWRNQ0RyV2tBeEpYSnpKSW8zRDV2N0RWbXpacjVfMlhwN296NzhRaVNNTk9VMGtuNHFjVVhXMWRfNUhtUmFmaTdYMWQ4U19qTnpOX050bFljWVlhNjJEZVhzdDlxLWtFd3pFUzRwMDU1UjhsUC1EbnZzdjNxdURBQVQwLW1vMUtsQV9QNzR2THhneDNn?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Head Topics",
+   "country": "CB",
+   "type": "news",
+   "source": "cb-grenada",
+   "published": "2026-11-29T04:02:00+00:00",
+   "fetched": "2026-11-29T12:00:11.163249+00:00",
+   "visas": [
+    "grenada"
+   ],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "cb-cbi"
+   ],
+   "si": true,
+   "score": 3.5
+  },
   {
    "id": "62babe702c819115",
    "src_group": null,
@@ -1019,6 +1440,35 @@
    ],
    "si": true,
    "score": 4.5
+  },
+  {
+   "id": "2c7dce56dc7f31b3",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Nigerian spouse to the US in 2026: I-130 fee and the ban - TheRadar",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVUo4MmFHLTJYMmpIUzV3bS1oM05VZXJXM2VnY0NYNFNwR1pUVldhNmNOUTNDSG5kYm5LZEtFZHpSSGwwODQ3Q2dDTEtnU2ZCOXd4Q3ZxS0dvYm1wZ2puVXFWM3Q2UWRwby1SbHEtN1l5N184c2ZHT0d6MkZTSlJ3bnZfTm5DOWNBNG5uNHhKbzFFT3RTRklxNjlocEZEbVVsWGhoUXdaTFdUZXlqZjNuSFlVNFZHY1ZCSDJXOHNVX3o?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "TheRadar",
+   "country": "US",
+   "type": "news",
+   "source": "us-family",
+   "published": "2026-11-28T23:35:01+00:00",
+   "fetched": "2026-11-29T12:00:11.163249+00:00",
+   "visas": [
+    "family"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "2ef709c5716b6546",
@@ -1075,6 +1525,60 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "e1d02ca945305e00",
+   "src_group": "khac",
+   "src_country": "AU",
+   "title": "Visa Lottery: Australia Sets Age Limit For Foreigners From 2 Countries To Join - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONVNCdWhhUkVsUXo5UDB3Y3BUMHlHMEVVMXo4RS1CWnBQYjBuV21XdkdBcHRNQXRqUW1EVTNQVElCNFJyZldrU2t2OHNQWTJ4NVJJMjdXc0hCQ2hDMWRxdXFCemdEY21hUjdmUFBTV01XeWh3emh4cEp4UjZxYV9LYUtUQUltQVN1d3l3WVV3YWlUNDFzWWhVQ01FTXBRQWRzMG9J?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-khac-1",
+   "published": "2026-11-28T22:59:27+00:00",
+   "fetched": "2026-11-29T12:00:11.163249+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "affbc32b4ffd8e7e",
+   "src_group": "khac",
+   "src_country": "AU",
+   "title": "Visa Lottery: Australia Announces Registration Process For Eligible Foreigners To Join - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaW5paDlZeEk3YThkTkNFOC0xNTNyRTNDanhIX2ZXazNpYVNYb1hZVlAzM0J3TUtZOGw5RmU2bjN1N1lXaEFlM3NmNkg1NmVpYUZyQWpLay1GVFdHUk4zSERyQzZZVk5IcWN3b0s5LURKTmxDcENiX1pRN296clNfdXBQRTZxbERDTTJoTnBZaTJuSE5DVnZvLUdVNUFWWU5tTjFCMGZJcmJ3SXl1X0F0WXdycjU?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-khac-1",
+   "published": "2026-11-28T22:56:14+00:00",
+   "fetched": "2026-11-29T12:00:11.163249+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "3f676f7dbd7a5b36",
@@ -2533,6 +3037,35 @@
    "score": 0.0
   },
   {
+   "id": "e6d06515bf37a78f",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "Barnard College resumes CPT approvals for international students after US court blocks stricter work autho - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPVGNoa1cyWlV6Vm9VeU1ITGhvUVRZNEtQY2JuSzJvdHlmaWM0ZkJoQ2YyT3NiaFRnV043THVBYXNTb3ZEeUtYcHdqX2ZsZTZWTVBqWG1pQkExblIzVURJYkJWMmZGYk83LU9jTjFrNzRnY1VSV05LVTMxalg5ekdpamhBT0luMVhEVEFyYUFvWHJvR0tsbTVmV2R5eXg3UE5OOXljUHI0MFNvS0l5bEtXOXdRZkoyOU9OQ3plY3A1cENmMUVmQ2Q0bWdRX3NqR0ROTVI2TGQyRkFzY1VSSHRFbnN5N19sckNhTlY2Njg3OTdwSkc4YnZ2OHVuaC1NRFVGZjNmMFdpaGZUN1VMdXlHSFJB0gGXAkFVX3lxTE9IdFhkN3JBSUdBMHkwdE85QVhOd0JSdDZEbWRDOHRRcFlqZjNERzdSSnhNOGNEQWlYQkFEcTNxeXh2cDZrTGl2WEVnNV9WaUxHZS1VQWhIYjNsZVpvbGlDWnRCN0Y3WkZfeWRpMG5yaXZNalotbE1WMGtaaEYzOHE0SXFiSEtadnV2VUpYUzl3d09OTEd3cjY0b2dzUHZCN0c4dzNBQngwbDczcHlZQ294b0NzdVRHTXUyWFJEaGh5T0tYOWstd0JlcWh1YmkzaS14UEZhUE5vVE5xMFg0ZWladkdHdlRLNzlINlkxZHhPU05WTkg0YTgyLS1GQnpNTmxLY2VWWEU0Ukx5QkRjMGh2RmZDTUFvZw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Economic Times",
+   "country": "US",
+   "type": "news",
+   "source": "nz-student",
+   "published": "2026-11-28T06:31:12+00:00",
+   "fetched": "2026-11-29T12:00:11.163249+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
    "id": "9ca2ca197cb7fac0",
    "src_group": null,
    "src_country": "US",
@@ -2641,6 +3174,35 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "0911f94cc25aca61",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australian universities cut jobs as international student numbers decline - VnExpress International",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVS1WdnRWWEVLRU1wV1dTcjlvWFNsaEVSV29GdlgxcjR4QzNzRk1TZWdTcjctY2RQVDd0amxMa1R0YVh0bTk5b0JnMXlDQTl1UDFUTVpTZ05zT1Z3Vk9pb0RBWWZ5ZHFIM1FNUzN4MEdVd0J6Q1FfVU8xbFBLWmdqNTJUYVA3bXpGLV8tMEctZUhaZnhsOGZmdkNUdHdUdzExWjRidUMwZzhTQnUwa0Nja2VqbU9oNXNOcFo2cTZQRDNhOXVhc1hKNm53?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "VnExpress International",
+   "country": "AU",
+   "type": "news",
+   "source": "au-student",
+   "published": "2026-11-28T05:00:00+00:00",
+   "fetched": "2026-11-29T12:00:11.163249+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
   },
   {
    "id": "cadae559f18e0cc7",
@@ -3543,6 +4105,31 @@
    ],
    "si": true,
    "score": 3.5
+  },
+  {
+   "id": "61874fb42fa89fc2",
+   "src_group": null,
+   "src_country": "US",
+   "title": "US prosecutors give Ilhan Omar immigration fraud case to grand jury - The Post Millennial",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQmE2TkwxdjNwYXE1MmVFdFQ4UEYwN3hLbmhnU1lneXlOVG9KOHdGRnFMTHpQbldVcnFab2RJNDJramZJeFpWSlViaGRaQVI0VVFuNi14YjhTSXJUWk5vZ3JOWG5iTWJkd0lqdGZETTM1bVBzQVlMWld3dUR2NG05MHRVNzlZcVk5YlVOUEJ0WjFsbi1TU1J3SURaeHloNFhEQUpQbw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Post Millennial",
+   "country": "US",
+   "type": "news",
+   "source": "us-citizenship",
+   "published": "2026-11-27T18:53:46+00:00",
+   "fetched": "2026-11-29T12:00:11.163249+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "e193e0631e988c32",
@@ -4639,6 +5226,33 @@
    "score": 2.5
   },
   {
+   "id": "f1a15aac93efc983",
+   "src_group": "khac",
+   "src_country": "EU",
+   "title": "AMLA consults on draft guidelines on outsourcing, reliance on CDD performed by another obliged entity and other third-party arrangements - Global Regulation Tomorrow",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNOTl2WnBLVWxlTDN3cWkzcGFtUE50NGdWMkV1TFFNX0FjVnJfOU1lM0h2X1RBdUNpT1E4LVp5bWRkNHA2ckJqU3RRV3hxYnR4RUJlMWlPeF9RaHFPVVhORzVZdGNlUzN5NHhYQldDci1QejFQM1BuUVdDQ0V0STBSVFV5M3k3TnFBUGd0eUh6TE5oNzZhUXlNWG02M1JZVnRKNC1LbFNDQ2lsS1ZwOFp2WEVtakQwSzVUdEpIMExiYVhlSUhOTGlPeWZKX3Q5dTlqVjBYRE1rclFHRG9QODdqZ2Vpd2U5QkNMWWRZRWRUSTAzZnQtMV9ySEMxdXEwUHJ4dW5YeFBwSWZFY28?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Global Regulation Tomorrow",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-khac-2",
+   "published": "2026-11-27T11:30:43+00:00",
+   "fetched": "2026-11-29T12:00:11.163249+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
    "id": "0b6799b066efa34d",
    "src_group": null,
    "src_country": "CA",
@@ -5331,6 +5945,33 @@
    "programs": [],
    "si": false,
    "score": 1.5
+  },
+  {
+   "id": "517e918de137b90f",
+   "src_group": "chung",
+   "src_country": "CA",
+   "title": "Ebola disease: Temporary immigration measures - Canada.ca",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWGsxMWFtc2t3OWI0X1lFWWRQdElORFI1LTctYXhOQUEtbnJxT1NJNFBKQ2ota0lHYTFYclJHR2dPZU42RExmMVFUWVZGR1lKQnpTdGRaRDdSb2xuams1RHV2OW51UDR3N0RSWEs5dkk3M2FEcDFHTDJKZm5PTjlkdHV1VHJqV2Nsc3h4TGw1cHZzOUVxa3A0LXpsSmh5M0p4?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Canada.ca",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-chung-1",
+   "published": "2026-11-27T08:00:00+00:00",
+   "fetched": "2026-11-29T12:00:11.163249+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "gov",
+   "programs": [],
+   "si": false,
+   "score": 3.0
   },
   {
    "id": "294b05dcf9ef831b",
@@ -6512,6 +7153,31 @@
    ],
    "si": true,
    "score": 3.5
+  },
+  {
+   "id": "3d67e991844b218a",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Spain raises age limit for 1 category of foreigners seeking residency - Yen News",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeGpaa2lYZWZEYUFFd19sYWhBVFY3TTUyN0ZwYUt1NlV1NkJRZk4tcFZ5aXA5cnhmR1JYcjN5MmprQ2VVWlFwLUJIeGI4cUxjemw2TFdoNGJBR0hDS21VeEt6VEFCcmhTSkZaZ1RoNW5MZTE1WkQ4ellmZGl0dWw1a25POHRmMzE4dWxseEE0VldKSndCcmJJZ2tld2w5OXQ1dU11Z3B0LWNCZG5XUVZlQXVR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yen News",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-family",
+   "published": "2026-11-26T20:00:45+00:00",
+   "fetched": "2026-11-29T12:00:11.163249+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "5d0fcb48a74da143",
@@ -13766,6 +14432,31 @@
    "score": 0.0
   },
   {
+   "id": "916217b5db707b59",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "EU Border System Is Flagging Travelers as Overstayers After They Leave - IMI Daily",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1lcFlReG1pRzRzQWhWS1dBQWE2WmdacFl3aERVQl91Q3ZzY0tDQ2Z0R1pHRC1NLUMtbmc4dVpQMHRvUzZZY0lFRVJGeGRsalpTamhYUS1kOWFiT3NOb3hiUk5qOHZGQ29STE1tZ1U1WQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "IMI Daily",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-golden-visa",
+   "published": "2026-11-24T16:48:11+00:00",
+   "fetched": "2026-11-29T12:00:11.163249+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": -1.5
+  },
+  {
    "id": "11d465914f4dfc56",
    "src_group": null,
    "src_country": "AU",
@@ -13957,6 +14648,33 @@
    "score": 4.5
   },
   {
+   "id": "0f8ccf3aab2d8e52",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Stratum Holdings and Ocean Power Technologies Sign Agreement to Assess Offshore Renewable-Powered AI Data Centres - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVg0Z3hFS284azRLZi12YXk2WkFmUUJXZUZyWkdSSFNOZnFRUms0bDJzSVAzSTdRdDlDeVlwS0ppd1FPTHZ0REk5UHh1eVU1UnY2ajIyVnNBOTQxYUs5ajJqMFBFS0R2LTRxbHJGbGkzTEk2ZkVXSGJjNUFGbDVacTlBZE92YjgwMERpUXB5Wnh2aVgwUHVwOVJQM0oxM3VVWXNCbWFQaVk?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yahoo Finance",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-1",
+   "published": "2026-11-24T15:18:13+00:00",
+   "fetched": "2026-11-29T12:00:11.163249+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "8d268767497aeb44",
    "src_group": "khac",
    "src_country": "CA",
@@ -14125,6 +14843,33 @@
    "programs": [],
    "si": false,
    "score": 4.0
+  },
+  {
+   "id": "25139cf04c97310c",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "7 Cheapest Universities in New Zealand for International Students (2027): Tuition Fees, Scholarships and Admission Requirements - Global South Opportunities",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wMTliU2ptUldUUThsVVFUWEdIQVZYWTdEZzdVN2ktQzJFa1VTWi1MTWU0VF9zdDBFcjBsVHIyTi1SazJ6UE9tMUVERzcxaGQ1dERsZ1BUd0ZOQ0N3WUgwT1djLXNHOHRoZXc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Global South Opportunities",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-student",
+   "published": "2026-11-24T14:32:03+00:00",
+   "fetched": "2026-11-29T12:00:11.163249+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "493fa9cb506b7deb",
@@ -29645,6 +30390,35 @@
    "score": 2.5
   },
   {
+   "id": "533c558c43e53527",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Border system errors wrongly flag British travelers as overstayers - ETIAS.com",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcFlyRWU5MDg0T1lJcndVQUhINUxtRlBrUEx2bWdPU0RJU3hiNWVBdGwtWnc2QTAzRHRzLWNXVU12cUM4OVlZRjhFOHVveVdzODBRZjZZZThMUC1nSmdRUUxseTlYVjVYQzdXaThBanByMVVtR2F5YnBod0VVcXJ4YTR3WHh5eWZLcEx4SDZDT1g2ODRVV1A4Tg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "ETIAS.com",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-schengen",
+   "published": "2026-11-19T08:00:00+00:00",
+   "fetched": "2026-11-29T12:00:11.163249+00:00",
+   "visas": [
+    "schengen"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": -1.5
+  },
+  {
    "id": "828896b3f94a4051",
    "src_group": null,
    "src_country": "CA",
@@ -38992,6 +39766,31 @@
    "source": "eu-digital-nomad",
    "published": "2026-11-17T08:00:00+00:00",
    "fetched": "2026-11-29T03:03:45.237579+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "b956753fd3a1ea79",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "The biggest myth about American immigration policy - Slow Boring",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5jaTVwWUlqbk1zU3g2OFRjdjVlc2F1VEVwUUh1WmNKRzU5R0JyXzNSSmlCaE90S3lHaU15VmZmejlzM0t2ZGtVa2FIT3hlS2lFQTluRTFHWVJFYjQwWnFWRVY5NmFRa0F3dzkwS0MwSFZVMjctcUNneFRNckI?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Slow Boring",
+   "country": "US",
+   "type": "news",
+   "source": "eu-family",
+   "published": "2026-11-17T08:00:00+00:00",
+   "fetched": "2026-11-29T12:00:11.163249+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -62986,6 +63785,31 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "cb76e862e43b6bb7",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "UK Graduate Visa 2027: 18 Months or 2 Years? - Y-Axis Overseas Careers",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNX1U1YWpEQ1M1V08wemoyX0hGVDE5Z1hGVU94OHU3NUlqa1ZOWEllQlJxUUhtUEIxX09yT0FxaWdlem90R1Y3V1F4NkNfYThuSmJKdTlmN240Tm5mNGM5RWlYY0FjWXRuMzVTSGZHeFZHbC1nbFB4d3NhTEVBLVpSMnJqajl0ZTJ3b3A1LWRoYkJjelctVEZWXzBDRlpRQTJ2X0FBczZnOEZIeENNM2I1V1VEMmsyZ0swUTA4eFhzRFZSQ3dtaFZV?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Y-Axis Overseas Careers",
+   "country": "EU",
+   "type": "news",
+   "source": "nz-smc",
+   "published": "2026-11-10T08:00:00+00:00",
+   "fetched": "2026-11-29T12:00:11.163249+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": -1.5
   },
   {
    "id": "3aabb2fa9eb92803",
