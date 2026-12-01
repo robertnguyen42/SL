@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T02:14:56.586504+00:00",
+ "updated": "2026-12-01T19:31:20.371636+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -334,19 +334,19 @@
    "id": "nz-en",
    "name": "Google News – NZ Immigration",
    "ok": true,
-   "count": 40
+   "count": 36
   },
   {
    "id": "au-gov-immi",
    "name": "Home Affairs Úc – Tin di trú",
-   "ok": true,
-   "count": 8
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-gov-minister",
    "name": "Bộ trưởng Nội vụ / Di trú Úc",
    "ok": true,
-   "count": 7
+   "count": 6
   },
   {
    "id": "us-gov-uscis",
@@ -376,7 +376,7 @@
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
    "ok": true,
-   "count": 16
+   "count": 15
   },
   {
    "id": "cb-gov",
@@ -393,44 +393,44 @@
   {
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
-   "ok": true,
-   "count": 21
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-travel-vn",
    "name": "Google News – Du lịch AU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 7
+   "count": 6
   },
   {
    "id": "ca-travel-vn",
    "name": "Google News – Du lịch CA cho công dân Việt Nam / ĐNA",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 10
+   "count": 26
   },
   {
    "id": "nz-travel-vn",
    "name": "Google News – Du lịch NZ cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "ae-travel-vn",
    "name": "Google News – Du lịch AE cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 22
+   "count": 10
   },
   {
    "id": "au-du-lich-vi",
@@ -447,8 +447,8 @@
   {
    "id": "eu-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch EU",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-du-lich-vi",
@@ -472,13 +472,13 @@
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-skilled",
    "name": "Google News – Úc – 189 / 190 / 491 · Tay nghề độc lập & đề cử",
-   "ok": true,
-   "count": 11
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-student",
@@ -490,25 +490,25 @@
    "id": "au-graduate",
    "name": "Google News – Úc – 485 · Tốt nghiệp ở lại làm việc",
    "ok": true,
-   "count": 13
+   "count": 14
   },
   {
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 13
+   "count": 40
   },
   {
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
    "ok": true,
-   "count": 16
+   "count": 17
   },
   {
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
    "ok": true,
-   "count": 19
+   "count": 20
   },
   {
    "id": "au-citizenship",
@@ -526,13 +526,13 @@
    "id": "au-sheet-chung-2",
    "name": "Sheet – Úc – Chung các loại (2)",
    "ok": true,
-   "count": 40
+   "count": 38
   },
   {
    "id": "au-sheet-chung-3",
    "name": "Sheet – Úc – Chung các loại (3)",
    "ok": true,
-   "count": 0
+   "count": 2
   },
   {
    "id": "au-sheet-tay-nghe-1",
@@ -544,7 +544,7 @@
    "id": "au-sheet-tay-nghe-2",
    "name": "Sheet – Úc – Tay nghề (2)",
    "ok": true,
-   "count": 25
+   "count": 40
   },
   {
    "id": "au-sheet-tay-nghe-3",
@@ -556,13 +556,13 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 13
+   "count": 8
   },
   {
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "id": "au-sheet-khac-1",
@@ -574,7 +574,7 @@
    "id": "us-eb5",
    "name": "Google News – Mỹ – EB-5 · Đầu tư định cư",
    "ok": true,
-   "count": 39
+   "count": 40
   },
   {
    "id": "us-eb-work",
@@ -585,26 +585,26 @@
   {
    "id": "us-h1b",
    "name": "Google News – Mỹ – H-1B · Lao động chuyên môn",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "id": "us-student",
    "name": "Google News – Mỹ – F-1 / J-1 · Du học – Trao đổi",
    "ok": true,
-   "count": 40
+   "count": 33
   },
   {
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 40
+   "count": 14
   },
   {
    "id": "us-visa-bulletin",
@@ -622,7 +622,7 @@
    "id": "us-citizenship",
    "name": "Google News – Mỹ – Nhập tịch – Quốc tịch",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "id": "us-visitor",
@@ -640,7 +640,7 @@
    "id": "us-sheet-tay-nghe-1",
    "name": "Sheet – Mỹ – Tay nghề (1)",
    "ok": true,
-   "count": 40
+   "count": 27
   },
   {
    "id": "us-sheet-dau-tu-1",
@@ -652,25 +652,25 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 7
+   "count": 6
   },
   {
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 13
+   "count": 9
   },
   {
    "id": "us-sheet-khac-2",
    "name": "Sheet – Mỹ – Khác (2)",
    "ok": true,
-   "count": 36
+   "count": 40
   },
   {
    "id": "ca-express-entry",
    "name": "Google News – Canada – Express Entry · Tay nghề liên bang",
    "ok": true,
-   "count": 36
+   "count": 40
   },
   {
    "id": "ca-pnp",
@@ -682,7 +682,7 @@
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "ca-student",
@@ -694,19 +694,19 @@
    "id": "ca-work",
    "name": "Google News – Canada – Work Permit · Lao động",
    "ok": true,
-   "count": 34
+   "count": 40
   },
   {
    "id": "ca-family",
    "name": "Google News – Canada – Bảo lãnh gia đình",
    "ok": true,
-   "count": 20
+   "count": 40
   },
   {
    "id": "ca-pr-citizenship",
    "name": "Google News – Canada – Thường trú (PR) – Quốc tịch",
    "ok": true,
-   "count": 35
+   "count": 40
   },
   {
    "id": "ca-sheet-chung-1",
@@ -718,25 +718,25 @@
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
    "ok": true,
-   "count": 29
+   "count": 40
   },
   {
    "id": "ca-sheet-tay-nghe-1",
    "name": "Sheet – Canada – Tay nghề (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 10
+   "count": 14
   },
   {
    "id": "ca-sheet-dau-tu-1",
    "name": "Sheet – Canada – Đầu tư (1)",
    "ok": true,
-   "count": 3
+   "count": 0
   },
   {
    "id": "ca-sheet-dau-tu-2",
@@ -748,13 +748,13 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 32
+   "count": 31
   },
   {
    "id": "eu-golden-visa",
    "name": "Google News – Châu Âu – Golden Visa · Đầu tư cư trú",
    "ok": true,
-   "count": 24
+   "count": 40
   },
   {
    "id": "eu-citizenship-investment",
@@ -766,7 +766,7 @@
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
    "ok": true,
-   "count": 10
+   "count": 39
   },
   {
    "id": "eu-work",
@@ -778,7 +778,7 @@
    "id": "eu-student",
    "name": "Google News – Châu Âu – Du học châu Âu",
    "ok": true,
-   "count": 25
+   "count": 40
   },
   {
    "id": "eu-digital-nomad",
@@ -790,7 +790,7 @@
    "id": "eu-family",
    "name": "Google News – Châu Âu – Đoàn tụ gia đình",
    "ok": true,
-   "count": 12
+   "count": 40
   },
   {
    "id": "eu-schengen",
@@ -802,7 +802,7 @@
    "id": "eu-uk",
    "name": "Google News – Châu Âu – Anh (UK) · Skilled Worker, Du học, ILR",
    "ok": true,
-   "count": 30
+   "count": 40
   },
   {
    "id": "eu-sheet-chung-1",
@@ -826,37 +826,37 @@
    "id": "eu-sheet-dau-tu-2",
    "name": "Sheet – Châu Âu – Đầu tư (2)",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   {
    "id": "eu-sheet-khac-1",
    "name": "Sheet – Châu Âu – Khác (1)",
    "ok": true,
-   "count": 26
+   "count": 32
   },
   {
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
    "ok": true,
-   "count": 8
+   "count": 12
   },
   {
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 24
+   "count": 31
   },
   {
    "id": "nz-smc",
    "name": "Google News – New Zealand – Skilled Migrant · Định cư tay nghề",
    "ok": true,
-   "count": 29
+   "count": 40
   },
   {
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
    "ok": true,
-   "count": 10
+   "count": 16
   },
   {
    "id": "nz-investor",
@@ -874,7 +874,7 @@
    "id": "nz-student",
    "name": "Google News – New Zealand – Du học NZ",
    "ok": true,
-   "count": 28
+   "count": 30
   },
   {
    "id": "nz-post-study",
@@ -886,7 +886,7 @@
    "id": "nz-family",
    "name": "Google News – New Zealand – Bảo lãnh gia đình · Parent Boost",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "id": "nz-residence",
@@ -904,7 +904,7 @@
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
    "ok": true,
-   "count": 10
+   "count": 13
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -916,13 +916,13 @@
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 22
+   "count": 28
   },
   {
    "id": "ae-sheet-chung-2",
    "name": "Sheet – Dubai (UAE) – Chung các loại (2)",
    "ok": true,
-   "count": 0
+   "count": 3
   },
   {
    "id": "ae-sheet-dau-tu-1",
@@ -940,7 +940,7 @@
    "id": "ae-sheet-khac-1",
    "name": "Sheet – Dubai (UAE) – Khác (1)",
    "ok": true,
-   "count": 10
+   "count": 6
   },
   {
    "id": "ae-sheet-khac-2",
@@ -952,13 +952,13 @@
    "id": "cb-grenada",
    "name": "Google News – Caribe – Grenada · CBI",
    "ok": true,
-   "count": 40
+   "count": 18
   },
   {
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
    "ok": true,
-   "count": 40
+   "count": 37
   },
   {
    "id": "cb-antigua",
@@ -970,13 +970,13 @@
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
    "ok": true,
-   "count": 11
+   "count": 23
   },
   {
    "id": "cb-dominica",
    "name": "Google News – Caribe – Dominica · CBI",
    "ok": true,
-   "count": 18
+   "count": 19
   },
   {
    "id": "cb-regional",
@@ -986,6 +986,2833 @@
   }
  ],
  "items": [
+  {
+   "id": "c6ffcb591a43bb82",
+   "src_group": null,
+   "src_country": "US",
+   "title": "December 2026 Visa Bulletin: Dates Hold Steady as State Department Warns of Retrogression - Ogletree",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYnNpSXdSQ1ZXVE9LcWJsMDVIbW1nQVA4X3B4VzM3TWVzLUk3dUhBU3B4bE1kTDJWX0JNWVJjaGxscmVvZXBTTndoMUFnVXRleWpyX0xmWnlvSlNTd1VMRU9TdGxwVmhIWlZFU1BLWlJ4OGNJSmdxYkh6TlRxUTdhOHpPMGlMOHVkOFRFSS1KYWVJbE9VOWxabU9uZDVtV05SOU9MYS11ZExLUDRVcnA4Rk9kSVBBUVptTnV3U1VIa25oUkxvQ2lDVzZ2cWIxRi1lc3JMZXcyMA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Ogletree",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-01T18:52:48+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "visa-bulletin"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "us-visa-bulletin"
+   ],
+   "si": true,
+   "score": 6.0
+  },
+  {
+   "id": "5a89b4d637fe04a1",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Law Firm Tenant Denied Stay; EB-5 Investor Claims Dismissed: This Week in Scott Mollen’s Realty Law Digest - Law.com",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxON1ZHSUhsbnVTYlpjMm9xc2F1QVNHWEJWTE02WFhUbEMzZndtY002cFV1OVdXN1dENE1xR1BybjM0NXh3clZDTHUtWkJWbTR5NjRxM0JTcGpGZHVrSmtRV3hEczNtYkdvdjRXQzhnUndfQTFIb2IwZ0dUbExyRVl1ZXlhZ21wdXBEbDloRDNRME5peTZ5UDdneUdfYm9KMkgwbnB4TlRfdFRFakY0R1VSZTR1cG9ESGsybU9KWjRWWmlzTS1iTkxUZFgxOXBLQlZ5a2syTjBZX3BMTkZISmtPbk1jb2ktcHRs?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Law.com",
+   "country": "US",
+   "type": "news",
+   "source": "us-eb5",
+   "published": "2026-12-01T18:50:56+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "eb5"
+   ],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "us-eb5"
+   ],
+   "si": true,
+   "score": 6.0
+  },
+  {
+   "id": "7de1d486194d9478",
+   "src_group": "khac",
+   "src_country": "EU",
+   "title": "Bank of Greece governor signals possible ECB interest rate rise in December - ProtoThema English",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOX2g2b1RZMHA4dDNreWN3aHRLdDV3MHVDTDdVX204REVIU0FnWk1NbXFPSmdOdmIxOGJDLXhraXptOFk1ZXFVWHJiYjJZR185Q3ExYTVraTFVSEdJeENOSjUzUHdETzVTcmdrLS11X240bTdTYVJ1SDlrampUSGJDeGtvMkl1bXZpTXJrSWVCVnpCOFJjLUR0bnFJbHJodzZfd2dxRnVEQXZzWjU0VXF3VUdn?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "ProtoThema English",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-khac-1",
+   "published": "2026-12-01T18:45:00+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "062fef23e79b664b",
+   "src_group": "chung",
+   "src_country": "US",
+   "title": "Supreme Court to hear Immigration case on criminal conviction and green card status - KIRO 7 News Seattle",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSHVVUUlWdUNNVVJ4ZWFhWVJ2c0xMaGlsY0JMSzlvQXBkSzlvWW5RZV85bVR3cE4wVWRyM0lSSS1mckJmckdEWFYyeDlZdF9tR01iekFqa1BMM091OEZtM1Fvc2dmTWk2dUVWNVA3WkpTeFpOWHVmODFkaVBkbjRNTDFGb0tTbXRiQ3Z0d09ON3pQc2xjR1hEcTVlRTdndUZsdHUtS3lVVWNXWjBHVWRCN1FyTWI2bmdaQXd6Mm1mSEpMNjhjV0hiZE5KQnY1bEl0T2FaaWMtalFVai1u?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "KIRO 7 News Seattle",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-chung-1",
+   "published": "2026-12-01T18:39:47+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "917b9344b1109f06",
+   "src_group": null,
+   "src_country": "CB",
+   "title": "The end of Caribbean citizenship sales: A necessary price for global credibility - BLiTZ - Fears None But God",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYi03VU8wbHdTekpHN18tcTFsc0Izdmx2UWRUYkxCZHpsNVJPckJEUFU5ZDFsRjhJSURQaExDUm9lVjYwRVJXZ2pXUDFTcndSMFUzRkc3a3VzanFNREFKN0VyOWJOQ2g1QURlTDEtZ2FGdS1Wa3JyRS1BVFNtUjUwamo1VzhTc3RJX2diY2RtbnIxT0J2c1pUdzBmLUw1cmZFYUx1WXlvM0JfYWR4N1I2ODRCWFQ3Zw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "BLiTZ - Fears None But God",
+   "country": "CB",
+   "type": "news",
+   "source": "cb-regional",
+   "published": "2026-12-01T18:03:59+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "c932d2a601ab9845",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia Adds A$1,500 Onshore Surcharge Raising Student Visa Fee to A$4,000 for Applicants - CASRAI",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWFMxNlk2Y3d0NE1mZ2l0cHhjRW9ndl95WW1OUTBBQmdkbmVjWnZMQjNXNXZJQWRaNzc3TjdmclZsaWd0LUxnYjE5ejFzY2w1am4tU25kZXY2QTBHRXl0WXpSZkpXVjR1WDdadndVV01Mc3F2cjFYazZ6cjBwS3M1b1BLNFBhMjg5d2NsVzh2THFuQQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "CASRAI",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-01T17:58:58+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
+  {
+   "id": "1cdfbe25f9f79bfa",
+   "src_group": "khac",
+   "src_country": "EU",
+   "title": "AMLA Submits Anti-Money Laundering Reporting Standards - Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdm5GT0UyZDdIRWdLa1BEV1ZfdlhuTnhOaFNNR1FnRURvelA0NEN3ZVkxTUI4SU1zWW1JTF9URUExa3pSZktpUFVyOG9RZ0EzZ0l0QW5xTmhiUHU3WTNBeFloMjVveTlyU1YwdkhDT2Q3Mk93NTYtLVRkZlgtZW1sUnFRV3R5c25ubGY3WGY4TGdkcHMyWU5GRUpBUTY?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Wisevoter",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-khac-2",
+   "published": "2026-12-01T17:40:30+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "5dff2aaef22d42d4",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "More Nationals Eligible for Visa Exemption; Expanded Rights Under Exemption - Fragomen",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQ2Q4T1FCS0g2UjVQYXZVR0hFempLSHZudHc2T09XaXJqazk4eVhzdGVWRWhKdHExZFlqdUZFc3pNdmpRM1NMYl9lUUQ1a2duRXJVQldTOWVCT2tuNmZzb3pNT1hfeXB1bkRqRmJHc3ZlN05kQXZUSkhyckFkd1pRNHNlNEg1VmI4c2lJSzNvWUMtVXBNellCRHVSVmZIQXpER0ktTGRGeTV6b29iQ2NWcHBCYm5LdjlaaURXRzhKSGRyUU4tdWpr?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Fragomen",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-01T17:29:39+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 1.0
+  },
+  {
+   "id": "0e61fd3a7540e61a",
+   "src_group": "chung",
+   "src_country": "AE",
+   "title": "GDRFA Dubai Brings AI Assistant Salama To WhatsApp For Residency Renewals - Forbes Middle East",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOLXNSTzkxeURQYTU5RHh6Z2prd01vU2czRnlEWDg0OU0tOGtfdUZ5SmkxR2JkbXVyVENlS2djNlVQcDlnOTEzS04tdGxxVk12VGpOTmdyWFB2bFNhcDJUZE9SVXU4Mm54U2g0aGV2S1g5U2QxTU5DcEhFSlB1c2J3SFVrNVN6N3Y4cXlpWGhzcTBhd0M1VkhZenBlN09pNE1LQTFlclo5dmRZeHRSWjNrRXpsVXlLM2cyVGZ6NXhRVElIRWg1Q1VpOUt1MDZXQQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Forbes Middle East",
+   "country": "AE",
+   "type": "news",
+   "source": "ae-sheet-chung-1",
+   "published": "2026-12-01T17:23:42+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "9ed5072d5d9e9e68",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "Managed by CBP, the United States lets citizens of these 42 countries travel legally without a visa: Who can apply for ESTA authorization - El Cronista",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOV2FhcGlFTmdEZndKOHdrRkNVbng3LXRnUkZXNzF5LXdsdm9WOUpiZndfR3JncC1pUHNDUEtWT0I1aE9rVUlJdFJqTXdSNWZCUlRxZThiREk1eUdIUFRkYVdVN0NqdmR0cHFoazUzRzFVWEJadl9yLUtFQVpTU2dYdWVPWmM5WTFuc1hRN0R6Tm15Y3FDMXk2blBnWnNYR3ExSWEwYkxhNVRQNlg5eEl1bldCdDFpNDNVS2t5MmF3Y0wzRldoZW53MHVrc3dXZEZmRGxEQXpyUW83YnNpRUxLTUUwRnlBcHJxQ083ZUxzTmpjY2h0ZWpzNXByS1luRGM?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "El Cronista",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-01T17:07:57+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "visitor"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "2047a858c86ae609",
+   "src_group": "khac",
+   "src_country": "EU",
+   "title": "AMLA submits common EU format for suspicion reports to the Commission - The Paypers",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORlEzTVVmemJTdkpUekxFbTVZLVFGVm45bGpINDdhbU03TGFqVmpfYzdldXFGV3ZNLVEzNHNjaEU4Ty1JakpVMzhhRGZvbHNTUGhaMVRlYkV1RU9rbS1ZMGVHVlgzTHlraVNSN2FVMjg0SUZBU3I5bzlQOVF2UmdxSjRXUlJQTHU1b2RFNmU0U3hkWXlnUXA3am43WlZ3dDB2VGplZi1FQllGbkZMUGliYnhaMFpNNXc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Paypers",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-khac-2",
+   "published": "2026-12-01T16:57:42+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "f59ecdf4a54c2084",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Pramila Jayapal’s immigration agenda could bring major changes for immigrants in 2027 - The American Bazaar",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORTl2U2ptNHhiaGh4WUxOLWRzVVk0aXM2WWlvNEEzcXJGWmNZdXU4U0RwOTd3aVJPSGFZbHVTSTZrRlNZMzA5ZWw2N3lTTFZ3aEEweGpjemV2elN1MTdRYldtUzdQOW9USXVRbnhmYUgwOGRMZ2xZNG0wbzFnUFJGbU51MmE5OElabEl4akpHbGQtUDJLaEtaMEtscGFwekNKak9ic3p1VzdaQ2JVR1BZaHRNcnYzZXR2OVh3R242SldXVFQxcWxfUw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The American Bazaar",
+   "country": "US",
+   "type": "news",
+   "source": "us-citizenship",
+   "published": "2026-12-01T16:48:51+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "412b3e7d8187270f",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Spain Plans Major Change to Work Visas, Targets Migrant Deportations - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQUQzdVpMY0FISGZ6THVNQkEyaHNPZlFaRWV1bmY2T0VqdzRCQWlWZ2htSkprb2VhNzV5Q1NwVWhUM01LMF84NVkwUS02ekNicEptUkhDRkNNZW9DR3hjdDBOTHdsQXBmd3ZaUklfREJwY19BdnRWTUxKRWhmbUl2UDJFVmNQOXU3MWZhZ3ZMNmVJbVYtdTZ2VFk0aTQ3c3BKb0ZkVXJET20tVHM?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-work",
+   "published": "2026-12-01T16:37:17+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "work",
+    "asylum-policy"
+   ],
+   "groups": [
+    "chung",
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "0d747a778c4f44fa",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Higher Canadian immigration fees take effect - CIC News",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUF92MDFQR1FqUUJmSFhxWDFpSUk2eXZkNjg2NVpRaDRMYnhPN2xXNG5aaE56SVQ0RE50M0E0dlVuUU5wNnVNSUxTTkdEaVphRnVxNGhEaVI0QVJDVmNGUDF0bVdrbUx0Vm54aDRydE4wU2hEWkRsNWxqX1lNMU5KcjVlLXlwNXdPX25GUkRwUlVza1nSAZgBQVVfeXFMT09HdW9GanpQNkFQMXNGZjFxMGpmQVhqN2VSOUNsT3hVcGs1dm5OWTBLUjVEZV9GckFhaExoY09UM3dRc3lpVEZxV3VTNU81Wll0aWsyVTdVS29mSjZBTFRIUGtrTHFrMGVnRGY0R2FPWTFoSHNPeVVsTDdET2VzZ1JoamFGSE1mN0pManFJQ0ZXcFlaNk5hQjE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "CIC News",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-work",
+   "published": "2026-12-01T16:02:16+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 1.0
+  },
+  {
+   "id": "40d0d852178f2e2d",
+   "src_group": "khac",
+   "src_country": "AU",
+   "title": "Australia Introduces New Visa Restrictions Affecting Foreigners Visiting Family at Christmas - Yen News",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVGVYZGR5cGR3RDAxOTdIbDBNSTJvSnFENnNzcThId2NQYkZNb29iZ3NXV3pRblk0aGtVeFd2MDZtYi1fZ1o4T2pMd04zdy1hRWlpUzdKM25USG9mVmxhcWdyWFNYNEFwQVc1NlFIRU1fLUZpVFBHWnk0SG1hUHdqSFRva3hEbThIekNRaUxsWDJkQk11OFk2enY1UGZNOUdwTTJKdVIwNUkzVl9jWHhIM2FNWmRUMG9hMkE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yen News",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-khac-1",
+   "published": "2026-12-01T15:57:29+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "1cb02133a6c32d3c",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "New Spanish Government Proposes Tougher Work Visa Rules - Arbiterz",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcU85NmhnelNxMF9UUndINWg1ZEk4Mm01NzdCb3FTaUVtekJmMmFKbXdCcUc4SVFlZ0tZd3U3bnk3MFdKRHdqU0lGZHhMZkVoNjVoTjFuSWJHZVBqNGxGTEt1VGxOUXYwNWwwdWEweXFhbl9SdFh5U3BUSGV1YzE0RDBQQQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Arbiterz",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-work",
+   "published": "2026-12-01T15:51:37+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "8ee1290b729d75ec",
+   "src_group": "chung",
+   "src_country": "CA",
+   "title": "Canada Plans To Extend Foreign Home Buyer Ban Until 2029 – What It Means For Immigrants And New Citizens - Immigration.ca",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQc1ZqVlVSRFRNdVdMRGk0RWN6VWNqQU1fY2t2VzIyaXNBeElpVlRpSWplNkx5SU91VTJlVkx3U2hsOVUxSU0wMzRkUVh5aFkzQ2xGLU5hR3dOZTJxNXZ1SFRTcHFtWS1NZVpVcmk3aWk4R2J5cV92RGc4SDNCQkp1TUNvWlVVREJNLTdxOFA1dHlRbElsaXBSX1piM2lmY0hhYnItbDlGMVpzMmJBWGRxdFpKXzRLc3cyMHJCNERmTGxxeU15?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Immigration.ca",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-chung-2",
+   "published": "2026-12-01T15:38:41+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 1.0
+  },
+  {
+   "id": "e05ccabcf6ed2d9a",
+   "src_group": null,
+   "src_country": "US",
+   "title": "December 2026 Visa Bulletin: Green Card Backlogs, Notable Advances, and What Lies Ahead in 2027 - Chugh, LLP - Attorneys & CPAs",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRlk2WXRPb0RvT3NhY1BjVUNqVnNzbkFycTBwZTZEeFBqNHdDX1pCT0ROd1R4Z2ZWMXVlNDM1RHRmdUtHNE9ZSVA3V0NsckFVLWh6WENrRW9KOFVoTTFxQUFhc0plVEJqQ2F4Q3UySFhCaUlsN01fUnBKeVdwa1dJbFAwcmxCd21zR2RYSjlrSXFlYkxJUlExdzRRMUR6QkkwOUU4RjdCWDBjQ2FRb181SUFBSERpbHNFaGxF?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Chugh, LLP - Attorneys & CPAs",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-01T15:36:17+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "visa-bulletin",
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [
+    "us-visa-bulletin"
+   ],
+   "si": true,
+   "score": 4.5
+  },
+  {
+   "id": "271c94c26467d91c",
+   "src_group": "chung",
+   "src_country": "CA",
+   "title": "IRCC Stops New Referrals Under BVOR Refugee Program - ImmigCanada Immigration Consulting Services",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbTQxd0xYdFh1ZHZQUnBHSnl2WGlVdlNjeTZncFE4V1V6eXJYNVRxY3ZGaGFqSmVNTkRMYjJXMjdkQVdvWE9GeGdvMllMRlB3NG8xNWtHcmJaX2tXMjNORmpMVVloOFU0QjFvOHd5WkYwYlZ0Z0xsbk5ZR2tJVEkzYW1jTWpHTUROOWxN?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "ImmigCanada Immigration Consulting Services",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-chung-1",
+   "published": "2026-12-01T15:34:15+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 1.0
+  },
+  {
+   "id": "4f53143caaf4461b",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Official: USCIS will reject green card applications from those who do not submit the immigration medical exam and vaccination record - El Cronista",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQYlRULTY3bzV1MHNrblFlUmVHbHprU0tkV2Z1OHB2YnVITzJsLU5jOGdYV0VwUS1IY0J0dnBkU01SUDZWR0g0S2RaWlhHQTRMbkxFMGVUOEFoVXNhbHFMTTc4VDFGMDhKVGdhYzZINFBxYTFpRmRzc2h5WmpaTTM3RGR1TmdXaUMyb3dTb2VKN0t1VEdsOXRqdDQ2YjNOSXI3U095NVptRWhnblRPRi1JbHFMSGJHSDBqXzJ1am5RQVUxRnVBWHdGNlA0ZlpHMU50TVdIaHpkMkEtb21LNWZCX0VYeDZMaVFsSENfSTlWekZPUDNMYTVnRzY0NWJUdmlNZUE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "El Cronista",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-01T15:13:45+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "4403540a02efb729",
+   "src_group": null,
+   "src_country": "US",
+   "title": "USCIS Tightens Review of Special Immigrant Juvinile (I-360) Petitions and Green Card Applications - Chugh, LLP - Attorneys & CPAs",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOURCQ2lpaktPc05SSXZZOTdOX0w3UlRUMlhDclN4NjBZSC1EeGYyOFVnbkFxOHZiNEZtX2s0alFkUWp2WE9iSEtULVVLb3lhcTRBeXVpSjB4SVJPX1JlRDEwT0hXS3pndWlXNGN2eXlOSml4MFBVcjA1SHNqVW84TjBvYzlhR3d2VmRwR05mam1xVWhOajBPLTR0UkphR1FyTV8tQm5NZWpZLTIwMGlSeDhlcHRZRk1iTG9Pamd3RQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Chugh, LLP - Attorneys & CPAs",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-01T15:12:12+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": true,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "749e8d1faf78e133",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Shell completes sale of European onshore renewables portfolio to TotalEnergies - Energy Global",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQ2dGTEVYUFFma0RwQWZnYW5HZG1CX2FmcUk5WUl5Nl84aW1ITGJiSDFCNkdpM0x5YWowamtOQnZvMXpXY1J6c2czemxmazhhb19jUlpTVjFBQ1l5ckdSTkRROEV5N2szYndWZWFTbTRPZE9LeUpBakxlenp3OTZMeEhPa2x4dVRwT1VlMzc4by1jcEk3aU5wZlBzd3dfeWtqNHRLSldoOEJUbmdZcUlPOGI0YkpCcElhSjExN3IwQ0Y?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Energy Global",
+   "country": "EU",
+   "type": "news",
+   "source": "au-sheet-chung-1",
+   "published": "2026-12-01T15:10:07+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "c84f185a5cf1e4d5",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia tightens visa rules for foreigners planning Christmas family visits - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcmFWMEN1M3FZM1pLeE5JdnZCWi1PeTd0UjZaQlpCWHdYN2ZlREMzR044WTFyakRjbzlXYS1aZnNBV2ZJS1dpNlF1OVI1Wms2NmZiR29ObU9mc05VbXlRaHd2b1VCRGRGcGtoNkVXcWpNZTVuUWNvMUpoVUxYNGNqYzQxMmJaLUpwVzlYckdzX1dzSlNIbXRuOEZHX2xOZk1tQzlheU5nSWoyQ091WFB2eW5UQURGMEdlR1BVMFJJbDVnSlpwbWY0?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "AU",
+   "type": "news",
+   "source": "au-travel-vn",
+   "published": "2026-12-01T14:38:13+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "eb88f7c123f177e1",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Visa-free transit scheme proposed to boost Hanoi tourism - Tuoi Tre News | The News Gateway to Vietnam",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQkVyMER4bkEyYXkyczhIOUhZQjJrbUZ6ZzZLUG9NRVNNa2FLSFpuQnRQRERSZW84QTBoVlQzMFFYcE53cFFLVVFqUnhGRVBreXpGa1FrdHVLTjZCUEdTdi1LeEZvUHRQSS12dGxRWk5JYnQtM2tNdE1mZGJzVms5VlFxY2t6cGJiUFFlRnhxeFl6SU9CbmRzbTlGUGVaZnhOMzdScHd3?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Tuoi Tre News | The News Gateway to Vietnam",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-travel-vn",
+   "published": "2026-12-01T14:32:00+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "57103948d520e229",
+   "src_group": "khac",
+   "src_country": "CA",
+   "title": "New Amazon Partnership Unlocks Visas and Travel Documents for Online Shoppers - TravelPulse Canada",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcnVXMmNsYlR5S05nLVlfYzUtSTZVdjM5WkJaQzRsa25VT25vbm5aemFrU01fQ18yaUYxZ0xzbDRacDVmclpVMF9pYUtkaFpQQ3Jsd2hNdmhmYTRWYm0xanBUYTQ3NVB6ZnlRa19tQnJNeFJnTE1sQmtnZGZWajlWZHAwU2xQOWJBekxYYzQyMkdfYmhab0o3eVB4UFZvaUpsRG5lT0p5WTJBQUt1X3lRa0NhMDlRbUFVakZHaG1DcklYbXZP?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "TravelPulse Canada",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-khac-1",
+   "published": "2026-12-01T14:30:00+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "9655e2b7b0cad1ac",
+   "src_group": "chung",
+   "src_country": "AE",
+   "title": "Dubai introduces one-minute visa renewal through WhatsApp - Daily Ausaf",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMHZ4Nmo3NUhCc1hOM3g3MWl2bWNvdUlnbkdMOVNYUnhtY0NhV01BUjFlMVF4U3BNQ1ItUDVpQUVIVnhoRUJpbGwxWExHemxyOFVQRDB2UmI2dmtpNGJ6RFJGMjFvX2dYak1RSXRCV0w0VzR6cmtQbW5aRXFKbG8xRnlQVW4tRk5YVHpOb1VTS1N2aTQt0gGaAUFVX3lxTFB5SXAxNjZsM0dsMjctRmNGREhtM2FrVko5QjI5dnV6bjB2aXZ3dVpLSW92OUZ0TnhDQWpJZFVjTDRBMWJGM3VqbG16S1lRV0ZabmRfM3JHZUpQM3JMbG5YTXd1Qllkd0t1QVV5LWI2d1p6TE1TdzVvOURIRXBfM21fcFFFcnBMWG16a1BoZkgyTDdhVXJKdU9Zb2c?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Daily Ausaf",
+   "country": "AE",
+   "type": "news",
+   "source": "ae-sheet-chung-1",
+   "published": "2026-12-01T14:25:58+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "residence"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "587d642838a89182",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Migrants in Spain fear losing work permits after right wins election - WTAQ",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPakowdzlwS1E2UkV4RFpyWHF6UEhKQ0Q2MV9WZ0RHMkFpbVJYNFZRWGE3NExEa1JLMHBvWnNTTzJnZWlCT2RjbnFsbHpCYklHY1BXQzM1X2k0YzdDOEhtdzNuajNHVGZzNlZNd1N5QmlaSDZmQml5ajA4VTNVc21JR0NJUVJCN0VJUlY2dmxtNFdnWXh4QXNIWGVvdERjZw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "WTAQ",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-work",
+   "published": "2026-12-01T14:22:59+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "d9bb5718aa0e1013",
+   "src_group": "chung",
+   "src_country": "AE",
+   "title": "Good news for Dubai residents: Renew your visa in just one minute - Pakistan Connect",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE83N3ZKRXRWVnVxRk1pNnVwUVlWWWRVVm85U1pFbmdEQ0NqcnJFRWM0QlgzTV93TVNaX2RrcVlKN056TlN1SGs4Tnl6czRhai1uWWs5bWF6cWdMb3QyUzdWVmd0QTVneEpYOWc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Pakistan Connect",
+   "country": "AE",
+   "type": "news",
+   "source": "ae-sheet-chung-1",
+   "published": "2026-12-01T14:21:42+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "11722f7a54c9618a",
+   "src_group": "tay-nghe",
+   "src_country": "AU",
+   "title": "Australia lists required work experience for foreigners to get skilled visa - Yen News",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT2J2OWZlUTkwMTBmcWp2aHlEaDFyRVZKN2s3M011SkROYXBzSEpOTzU1RDQ1X21ta3JkU2pFOFh4RHpmRUszWVNtX2VRcWloZHBjS2ZPN0gxcjdWeGpfWWF1d2NPTWh2alB1R1B4Q0gtUlEtenFMNC1sUmE2Nzk2UkUwdGJTanVXaFNBN2xJYWg1RXJEWTI0MU9pa0dhSy04MXNzc1dMQWE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yen News",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-tay-nghe-2",
+   "published": "2026-12-01T14:14:19+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "au-migration-program"
+   ],
+   "si": true,
+   "score": 3.5
+  },
+  {
+   "id": "2a904e098995149a",
+   "src_group": "chung",
+   "src_country": "AE",
+   "title": "WhatsApp visa renewals, 10-second procedures: Dubai authority expands AI-powered services - Khaleej Times",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTVdQZHZEcUF2Sk5xQ2dQUWlwa0h5ME5OZ05QdFVIbUhackl6ZUJpMHRyaG9ISk4xdW5IQTBPU3MwZXJwWmkyWWNqZ2pNYzlZMDRDQ0dZcVlXalBJNXJkOWs0MmRKNnRpNFZxTTRMX2NsYWk2ZlFzVm9UaDJyQ0prVVFjb3V5MnpZNkhvUHctNzFMSXNfQXY0U0Z3QWXSAZwBQVVfeXFMT01XUGR2RHFBdkpOcUNnUFFpcGtIeTBOTmdOUHRVSG1IWnJJemVCaTB0cmhvSEpOMXVuSEEwT1NzMGVycFppMlljamdqTWM5WTA0Q0NHWXFZV2pQSTVyZDlrNDJkSjZ0aTRWcU00TF9jbGFpNmZRc1ZvVGgyckNKa1VRY291eTJ6WTZIb1B3LTcxTElzX0F2NFNGd0Fl?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Khaleej Times",
+   "country": "AE",
+   "type": "news",
+   "source": "ae-sheet-chung-1",
+   "published": "2026-12-01T14:04:38+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "residence"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "3b6230543a406b67",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Painless immigration but no easy way out: landing at Western Sydney International after a long-haul flight - The Guardian",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPc2QyMmNHX25VREJJZHIxNl81bkgtOUh6VjB4Q2RVQVVfbjlOLUl6ZzlyRmNYLXRPUTA5QlQtY200c2dYeGJWUHNidV9LN3pPNHNRUmRtTjQ1MkQtN3JMN0QyUjNETzQyQlFNbE5YWmdKTnBCUVRPNTlmYWJiZkpBcEhJaDlTczQwWVozRzFVLXcyQzFFWUhqRHdISFVGVHdST0tKRXdoZHpBbndzcmJPMS1INDF2bVg4RHd5bUljMExIeTBoZ1czOA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Guardian",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-01T14:02:00+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "27cfd3fe914e9016",
+   "src_group": "khac",
+   "src_country": "AU",
+   "title": "Australia changes working holiday visa rules, turns it into visa lottery - Yen News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSXdGR2hZMXp1NHpFTzdMMzh2RTgyQzJDRVhhanVRWHltOHZ3YnRhTENZZjdydkdHTkpzUmluV2o5dE5WNXRLT3prTWQzUExCdVdkYkwyQm5sUXZ4anlsWGJ1MFVOUW5FYXY0VXBia1djUjhQWU8wRW1KQXUxbnZtX04wWEc2eWpyUzZQNXI4Y1RWSDA0S1VWVjUtTGV5WGM?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yen News",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-khac-1",
+   "published": "2026-12-01T13:52:08+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "491da2aecaeb57b7",
+   "src_group": "tay-nghe",
+   "src_country": "AU",
+   "title": "Australia Explains Language Requirements for Foreign Workers Seeking Skilled Visa Invite - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSlk4WUl5UmVvMVV3Mmt2VlVNYlhPbzBoeXgxMzVBVFl4S1NYMUpqRnFaUUN6TWRIY0FCOEZmMDNvaUZLc2FkZTBCcFR1MW9uX2Jvc0U1dmlXMXZnTFFaUmVjR0lEVFNfR0x2dVhXZXh3aWFtcEplNFRtaTdzTmFCc3pqTDYtX18wTHpNN2w5ZEhvU0h6endrWVZhVkhNNWt5MUJGakJJaTE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-tay-nghe-2",
+   "published": "2026-12-01T13:49:48+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "au-migration-program"
+   ],
+   "si": true,
+   "score": 3.5
+  },
+  {
+   "id": "a102fc93b5433a08",
+   "src_group": null,
+   "src_country": "US",
+   "title": "At State Department direction, the US will require deposits of up to $20,000 to issue visas to citizens of these countries - El Cronista",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPS203WUVYdXVRbXV6SVl6R3d3V1dadGJpemJFYjY4d0p3S2hLZTlCZHZFTDE1aWdCX0NISGptVGdKbFlXNklHTXFFQ3diSUFvMjJqazEybDg5Y3lsTzU2cndRN2tNbEtiWmNLUjlWZXh3bUxvT0hvOHE0WWV4cnloUHY0S1dyTjdpeThMZlZZTllzcUVINk1vejJoSy1xNXhySGNKRkFlN0p1cE1hdDkxVGlqOTUzMUwtMDg4Z0J2UGdPTHh1amtXVTQzTnBYNVN4SzFGNFFmTG15ZGF1aW1ETnFJMW13bUxSQlRJcTRObzB4Zw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "El Cronista",
+   "country": "US",
+   "type": "news",
+   "source": "us-visitor",
+   "published": "2026-12-01T13:49:46+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "7e2ee040927ae200",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Australia Introduces Additional A$1,500 Visa Fee for Applicants Already in the Country - Rus Tourism News",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSjBXTkF2Skd3YnZMQTZLbTNmTktDOTBsWmF1WGhBWDhiTElEbkQ5YjF0UzhNVlZad0VBc0VRVDFaQUdqQUdnT1RqalNpMzI1T3FxSnlWRnRKVDJjcXpseWZJbUdxdXZOVV9GN1A3RGE0VXhIOGZvNjhGLWhFcks2NWJfeVBUYkVpZVJnemZ2ajVlbVZUZjFWVkJYbW9HakYtbGxWa1I0SU1IeldTdGtDNDN5SUhVeXh0TGlNQnRIQXpoM1RBdmc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Rus Tourism News",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-2",
+   "published": "2026-12-01T13:36:53+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe",
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
+  {
+   "id": "3b7ebae8511f60a5",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Ghanaian carpenters and plumbers can qualify for Canada's 25-job residency fast track - 3News",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONWhtMndrT1F5RE5SMXpUQ3RzYWdYc3BlZW9YQW1VUFpiMUpFSFplQzFiTmNiRzlRVVZ5WkY3cjB3UmxPSk9KSkZxNHJCcnl2Q3ByVEpGS1hsUWNfYm04bWNiU3hPUHp2VFFyOFBZWWR3WjhZV25ZNU1FUDhRd3V3Z25lWDlpQQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "3News",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-express-entry",
+   "published": "2026-12-01T13:15:27+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "3935716722cfd767",
+   "src_group": null,
+   "src_country": "US",
+   "title": "December 2026 Visa Bulletin: Flat EB Dates & Filing Rules - IndianEagle",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOM3VISWpoelRGUW9hV212T1Y0OWhVak1RaDRJYTFHeWd4R2FrZklUVkVGa3o2SHZRcGxRNjZKUW5rVlVnR1NQX1BnNVVIUWRfOXRlMWYtT29pWjZGYTdsaFpBV1BKRjlGSWlHMjlCQkRxNVQtczk2ZmxvWWV6ZW1uNkY1RWI?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "IndianEagle",
+   "country": "US",
+   "type": "news",
+   "source": "us-visa-bulletin",
+   "published": "2026-12-01T13:13:08+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "visa-bulletin"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "us-visa-bulletin"
+   ],
+   "si": true,
+   "score": 6.0
+  },
+  {
+   "id": "eae07bd43f6255cd",
+   "src_group": "chung",
+   "src_country": "CA",
+   "title": "Canada increases application fees for six immigration categories effective today - Peoples Gazette Nigeria",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQT002QVNaS1ZNWFVva2tHbTJJNjdTTkpuSFZlVThPdkhsTzhGUkc3ZmFiR29uLU1yTEtMTUhzRWdSdmFOZ1Y2VVBvN0FUSGZVNjhxQUlhNExSU0NROGNGZWdYZk5HZDcwM2xCZVRzNVVfMXFpQnhCUDBBRDUyY3V6aW1LSWR3OWZyMVJXMlRsZlpIaTRReEtHYUxPT09tbVdJM2s0TmF1bw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Peoples Gazette Nigeria",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-chung-1",
+   "published": "2026-12-01T13:02:43+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "1d87c41bd3245773",
+   "src_group": "chung",
+   "src_country": "AE",
+   "title": "Salama WhatsApp Visa Service: Renew Dubai Visas in One Minute - IndianEagle",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTUthaVJEclJ3QTEzX2tpZVVsRFpwVEllWHNTdk5LanJIQUd6cmpWekRMUHBodVhqZ2o2MXJLLTZ4U1RYaWlXUS1WWk10NDduZnhEaXNaNDZRcXFmUUFnTmE3TFhIbDNicEFRcnVvazZNdHIzazU2M0RLQWUwVWhBNw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "IndianEagle",
+   "country": "AE",
+   "type": "news",
+   "source": "ae-sheet-chung-2",
+   "published": "2026-12-01T13:01:16+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "cf65fc9087c1418d",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "New Zealand SMC Resident visa: Minimum points foreigners need to qualify - Yen News",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYXZvWE9uanI4eGVsR19DWTZkOGo3WTZzNFhCVzhKQ0dseXlyLTBJWVBjeXdQT05hc2Z0TEtfOFdOX2pWUk02WmI5R083cTNDRnROY2Z3amlMTm03SVJQMmhTNTBJbnBiTVVyUFc2SjNkdXkwR1B0WmgzV2N6eXNic09Da2YwbjF4bFU1amd3OWVhM1pBUXRUZmJRc1JJekFWS3FJb0RObU1XbmZxYklZWUpoR3llZnpqQzktUWlDRnM?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yen News",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-01T12:56:26+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "smc",
+    "residence"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "d5a11d5de1afd080",
+   "src_group": "chung",
+   "src_country": "AE",
+   "title": "5 surprising Emirates ID benefits every UAE resident should know - Time Out Dubai",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9JdmFRNDJSNnFlWGNQMGhUMTBMNHhhYzVfWjQtZjBEVV9YY1lTbnphQjltOWwwYzRDMnNPSENWS1RPTGdMdkI1NnZpQ28yaVBTX1ZNQS1GTHljN2ppZGRZUlMwYi1aZ2FRTmxTYmpXUWc3OGlxM0o1S0xR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Time Out Dubai",
+   "country": "AE",
+   "type": "news",
+   "source": "ae-sheet-chung-1",
+   "published": "2026-12-01T12:55:34+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "residence"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "7ee0cf39e5fe4976",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "New Zealand expands post-study work visas: What Indian graduates must know - Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaktLVEhHUFo3NlhicHdFVHFUVVR4SFlMb3UzaUpIdF84OHB6V09rYW5DVDYzZHBCQ1paSWZhMXNsZkhnSWc3SUlnUnBOYkEzUjQyMXJRN1JCX215X3NEVkNnOEhzajdnQ2owS21zWk5pYUtac0RMaTFoLXlUajNKYkNQT0lEV3RzT1I1Q1A2d1Q4bl9EMGlFczc2NEJqYWgzSzZwSTJINXRtdVoxNXJvc3hsNEhnUXZEUzJvQlYwVDA0UHc2UVVlNkVDbDFfd29zd2x3QlFR0gHbAUFVX3lxTE1paXZqUERFUUFPME9sVTh5UWlMVkhEMU9vVEl2WExBUHduSzBtUGhYQ2E2QTlwOFVFWV9jZzBuMHV0dzVDOWh5SEJ3ZzhxUjl6UVIwRXRmMG5WNWI4Rk14aFdzcFU0eXdqN2M0M3UwT0t2ZDNnQy1PMmdQXzVBV1lfemZIU0xlZk85ckZtYnhpUDItU1FGU2lMVnZldWlscmxpWTlkQUZXMU9iazRwVzNNNlFVUDBFN1M0bGtxQ193ekw2RXNjLU9VcGdCVWtEWGhNVzhzZmZCci1HYw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Business Standard",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-01T12:50:00+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "aewv",
+    "post-study"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
+  {
+   "id": "8118c18cc6d87aca",
+   "src_group": "tay-nghe",
+   "src_country": "AU",
+   "title": "Australia raises student visa fees, onshore Indians face almost ₹1 lakh extra - FlipItMoney",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZzBTcmRIVVBkWGs2SExTNDhhLXVkNHJRSGN6RjNKaS1TNUxsSk9XRHlLc2xrclVFdERXQWI3dEtXdGNURDNyRktvS1MySWlYb08tOXpjVW4tZ05MS1JONmhXSU1mU3N4NE9HV25pM0RMa2F1NzFpUmRzR2daNktOb0llZDNuYzhoNElUUTJJUmsyQnFHX1puZW1YR2J2bWZzZGtXaE5Zcw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "FlipItMoney",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-tay-nghe-2",
+   "published": "2026-12-01T12:49:23+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
+  {
+   "id": "a23fdf291ce234c5",
+   "src_group": "khac",
+   "src_country": "EU",
+   "title": "Euro exchange rate against the Armenian dram rises, while dollar and ruble rates decline: Central Bank of Armenia data - ArmBanks.am",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1HaEV1bEN5YzBLN25mdEtHUV9TVGRpd2VzUGR4UFhRWTdPQ0oweXg5bm96Ymphc0ZROFBQZzlocmRNN2lhWVNDR3N2c0w0VktoY2Rn?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "ArmBanks.am",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-khac-1",
+   "published": "2026-12-01T12:49:22+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "4a2015064be3f351",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Australia increases student visa fee to A$4,000, Indian students applying within country face extra Rs 92,000 - India Today",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNSGZyemVsZWRhRFY5NFRNQTRHUVJfVGN0OEdRM3RaME1YV05MWmxWd1ZxRmFwT0k5aXVTVzd0ZkdGd2F1a2xldkpVSGxnYVhZbVJIcUJLcXdxQjJlSXFrdDFrbnhPVkJNdmhVbzQta1dxdEx4M1hsU0Q4MFk1NFhEZ0s0YjJ4LWtONFEzLU13R3JvUnd0R1Ria1RjWDU1QUJqR3l4bC1fSFlwVktEckFpN2NxOFo0ZVJNUmRxOHYxS25GcEl4YWlaSUhaY2xWY2ZQQTM4emtocXlPeUYzZmhiMlFFb2I5Uy1HT3BSU1dHc1A?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "India Today",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-2",
+   "published": "2026-12-01T12:26:08+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
+  {
+   "id": "64a8e49014c11663",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Visa news: Australia introduces additional US$1,000 fee for candidates who are already in the country; In - The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMiqANBVV95cUxQM1I3QnR5SUVkcWVMSzN2SlNuYUY0aUVuQUwwYUZHZU52X0hQUTR1c21mWU10MXBIbkVOUl9nTTFEZzBDRTdxVS13aFpfVG1OZGxoeXFHb285TGtUN1l6LVpZd0NIRGRNRkxvcmtzZXhId1BpWGtsWTJfUWhqSS1zMkdkSExzMVV2UTZKQ2tyRmZPeW43M2xjX25aMkRqb1Y4QTlyN0xwUjVTb1otcndMZHBpa3dBU1d1S19JTDUySjFJRG8tS2NEaXhSRmlzSzZScVNtZlRoUElsNS1FamhQNTU0akV1b3BUZ1FyYVZYeFFYRkFvekttbllxMnJMMktaOVoxSS1HUHdQazlwQ001TS0yWENJMDdhTWNLdFRkdEtvWWYxYVlsLURfTVctUndUNzdERnR6S3hVa19zS2plX3VINW9PVVVOVGFnQmNxUmJVZ2hXZGZLSXF0SXI4SGc2SVRoakRaQVA4RWllOHNvbHkwbFpZd2xDVE5VMFBwSTlZUms0RGJFLVZPbVphcmNkb1B4OXJEendDMFluOGpHWWJseXRZakVV0gHeAkFVX3lxTE41OWV4T1h5OVZlNWZSNTBqMUV4Mmh4NzhjWU5wS0wzaXZXTmptaFZLSVVuX0drS0dSYkxJT3FUejNwTmMwQVp3aklDOTN0UzZfVExJNW5JMWZONlBtaTR6MVBLYzkybTdQTU1jeU9XVEhnR0NjbFFkZGU2QTVWcUNQQmlOd0wxUWViajBQT1JzSmw4VjhRaUJDQVppaE11U3Nic2RUZUdkOFlZNFJIdllOci1CWEpxd3VYY216eVZ4OXB3MThUenl1Z2R4RDRYTTc4WDNReGZrWFotY2VvNlZLUXYxdVJVbGMwOTBkQUs1Z2YtZWJzcC13bVRuYWFUZy10N2dPbEhOVWtWak9sa2ppVTZSSEdCdXhYMEVPY3dRQnQxTlQ3Y25yN2N2TnA3RUc0dUFLTmd4VXRIVWdIdkRFbVhTOWFTWmdydDUxT05RX1RERG9BdGU1dXJyS2pR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Times of India",
+   "country": "AU",
+   "type": "news",
+   "source": "au-student",
+   "published": "2026-12-01T12:26:00+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "feb34a38300b71f2",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Australia Announces Major Increase in Visa Fee for International Students - Bloom Pakistan",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUmI5V3FzaFBhcGpyaXo1SEh4MnE0RUIwNXhzLWtoRlV0WWlMYnh2MVlJSXo1cTN5S1F1VllIcjV1LWZuX2xPdC1ManJGMFNtOUhyV1RpbVVQMF9fcjA3ZmVNblFybjhGak1mMmdUZHRSbkFOaGdKWDE4ejNhaGk1STRNc3czYVg0RDR1dW9kcTBCbE5IeFBGaXpHRkhjRTRGSFE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Bloom Pakistan",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-2",
+   "published": "2026-12-01T12:18:52+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
+  {
+   "id": "6e3072763e2e1be4",
+   "src_group": "chung",
+   "src_country": "CA",
+   "title": "Best Canadian Immigration Consultants 2027: RCIC Guide - ImmigCanada Immigration Consulting Services",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPS2R2Q2tZc3hBbEdybTlTbGo4dllhSjUtdWJjOW9DWnVHS1kyd2xFYXZmbktYeXRpVnNra0pUVXhnUnJFc2NqNGZOQlp0YzBYOHFSem5uX2FHMnRlSjdicXdEVGJOU2JvZEFXVWZKZi16RVk2RlBzLUJiTk4tOWhJWGZWOHZTc1V1eDZ5bnJSc04?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "ImmigCanada Immigration Consulting Services",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-chung-1",
+   "published": "2026-12-01T12:13:50+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": -1.5
+  },
+  {
+   "id": "323e3bc8721dc6da",
+   "src_group": "tay-nghe",
+   "src_country": "AU",
+   "title": "Australia Publishes Required Work Experience for Foreigners to Get Skilled Visa Invite - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNFdZUndrUHBfRTJKbGh6MHZNZ3V3Rm1VeHJvbUZHMHdfcl9NeExxLTBQazRaVnZ2X2UxMENmYWZRX2ZvbUNiQlZnb0RVU2hnYzZMN3VUWktZTWl5eEVGekoxSG5FWkF1LVBjNUMzcGJqZ0Etb29LWmlrVm5SX2xxbmJDQUZOZFlYUEtwSkRlOFpYdmdEVkFhMjRibng1V01FMFltdEdBZU9SQXRG?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-tay-nghe-2",
+   "published": "2026-12-01T11:57:15+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "au-migration-program"
+   ],
+   "si": true,
+   "score": 3.5
+  },
+  {
+   "id": "1e32be42c3a83259",
+   "src_group": "tay-nghe",
+   "src_country": "AU",
+   "title": "Australia Announces 5 Steps Foreign Workers Must Follow to Get Skilled Visa Invite - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNLXFjY2JXVWx3VWh2ajNSWVF4S3Z0YlRvQXozZDlNYWRyaXNKU0hrNnVYeXR4R0NwNDkxODdkNUViNm9ZNHFodlFxRUlxTVFWWU5mR29GLUhQRkhhNWdlZGwxbVlOZEpjNGN4bkpZY0ZpMlJicHl0Q3pOYUtDT015QVZEaklyaE56NGNodGMta0JSVU1tbmt1b1htbWNjTHNtckpkeA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-tay-nghe-1",
+   "published": "2026-12-01T11:56:15+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "au-migration-program"
+   ],
+   "si": true,
+   "score": 6.0
+  },
+  {
+   "id": "846cd9bf04944ebc",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia hikes student visa fee; Indians applying onshore face nearly Rs 1 lakh in added charges - The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQaFdQSXZLNl9neEpmUzlwZ20zdGZlMmpDOFNlOVVRa2JzWXJPdmpPSG5EengyVk5wb0pTbFJuRGdsc1k2b1BrTjNrSHF1WFFJeXhSak1na05ic2JKSGh3U1M5Qmh0Z3ZORUZVVTdBeFhnSndyeWxSN3NhUGxBNTlMaTA1NlRWR2Y3ejA1c2g1M3hYQ0ZRSkVtaWJITkphZDQyeVhtbUF4cnRIbm84NmRmNDZxMDY3cXc1UEdZZmU5am5qb2dKdU5iOE5xeVlaaS1aZG5Vc3JmaDVBSzN4d3BrRy1VNGpMY0hjbmM5R2NR0gH0AUFVX3lxTE43X1FGVFZzT2lpeEU5MUlKb0Vaa1J6MXZrejZlYlhuMWxLYU5LS0Y4a293OE5paldPeDhaX2ppQjRKdjlmVzkyem4yeHA5STlXeW0xZl9pZzZ6Y2Vodkh5QU9qbVgybEF5SGhBMFk0OUJ1QlpzbjUxU3k2VHZHdGFoQmFPQ3plWlA4ZTZfbUJLSFlWNEZfSW4wVmtxTWt1aVNRc1Nzc1A2eEF6eVB4Uy1XLXg0MHFPYmlWaF9rTk5idWRJV1FZRzc3Z0w1TkVlU0lwZWx5T2kwRmZGNmY2dXNBQ053UHg3WTBrNUFrdnJkUlFBRmI?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Indian Express",
+   "country": "AU",
+   "type": "news",
+   "source": "au-student",
+   "published": "2026-12-01T11:54:50+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
+  {
+   "id": "ee31d5d098c4478e",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Germany offers nurses and teachers its EU Blue Card at €45,934 a year - 3News",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBUcE0xZk1LMEoybVdBOVNVaEp3SnZ3NUNrY0IxLWZZRUwxQjUzZnBadFBuZHBiZG9hVm4zYkZyOWdtalBwSk5fbjVtb2hIbGF1N3VrMk01NzU3cGtCYWhDOWRkYjRUMi05MXV5SmZTT01ZaHJxeXgw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "3News",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-blue-card",
+   "published": "2026-12-01T11:46:27+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "blue-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "1c8cbcbb5c300dbe",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "Australia keeps visa fees unchanged but adds new onshore charge for students and families - The Financial Express",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUEFxa0JPUEpBaFJBWHVRblRRS0d0VG1kVlRpZjVDRmJkOGJBMVl1QUhpNi14LXNldGI3RE5yaTliSjVveVpHaWtZbUJyMF9VcVo0bFBGUjNzUE82X1B4UG9kLVpmQVJVc3VWRkpiRHl1V3QxRVhzWFJjWFE4SWZGNjZGbnhNTzdwc09uYWF5b1lhYV9TaEY5Mzljc1hzVk91STNfb1pwMndhYl9pQTU1X0FnTkV2SUIxbTNPckFYRktuY05meHpsMlhqRTFsUdIB1AFBVV95cUxQOXRlTjZubzBHZmZpN3o5NXFaWGRjMG1pMlFWNjAxQUNYbmV5ZjltbExOTlRLVmhsWFY1R3ZXLU9YRFlNZjVYWWowUjFvWGFfQ2pxMUFzUEEzUlJpR3E5c3VTM3FPcTJEVW8xQXdKbThCajhIMmpVOUtuNzJteU1LcUJwcFpSQXVrLWJIVUpvYUpZQmxJaVFuMzhqRjJnRWh2TVVQb1hPNnhsVkt3UDR1a244U2NTc3h0VFRmX2VPWnlKbUk0WHhKdVdjRFVrLURHR2pnZQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Financial Express",
+   "country": "AU",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-01T11:46:12+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "0465b2a018a3e0b9",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Next Alberta PNP Draw 2027: AAIP Predictions & Schedule - ImmigCanada Immigration Consulting Services",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBDb0ZudG83UGcwbC13ZTlZVGx3QW1rbDFJd0IyN3Q4cVJxc0FWRmdzV1lZUW8xenBMcVIxZGxFajdIWW10YmY0MHNMQ29xVy1ETUw4eDRLNEtTRjBnSmZzeGl1czVzY3AxelhnNlBuOE5MUEg5X255d19JemdyQQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "ImmigCanada Immigration Consulting Services",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-pnp",
+   "published": "2026-12-01T11:41:32+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "express-entry",
+    "pnp"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [
+    "ca-pnp"
+   ],
+   "si": true,
+   "score": 4.5
+  },
+  {
+   "id": "5c346a762f4afe75",
+   "src_group": "chung",
+   "src_country": "AE",
+   "title": "Dubai visa renewal via WhatsApp: residence permits in 1 minute from Dec 7 - Beinsure",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSDdieHZ4YjdPZDFsWDVFYzlPT2VwMk1COUQ3QUxTaUlFUDUybWZabFV2RFEwd0lSRm1hMTFHa1VZOFFsTHU2clYtQ283M2dLVHVuNjR3UTNNR19pVGFRU3k4Q25XWENKQ1lBNWJ2ZlRLY0pSYk5HaVdDY2o3ajlPczZB?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Beinsure",
+   "country": "AE",
+   "type": "news",
+   "source": "ae-sheet-chung-1",
+   "published": "2026-12-01T11:35:58+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "residence"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "9d74d86ee9710aad",
+   "src_group": null,
+   "src_country": "US",
+   "title": "US Visa Bulletin December 2026: Latest Green Card priority dates for India, EB-1, EB-2, EB-3 and Family based Visas - Education Times",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPaVBQNGNzaTFzV05QOEVndjh2Q2VaN0ZLWFJLb09XSXhMcDVWSUsxdENmUGs5Z3o2LUVSRC10ZUdCcjNJa3kteXVjLVVJNFpCYXNtVmlYXzJkTTcwUmJRZ1c1Yi1Xei1rWVltTkhIdWVSTUZZQWN4SHZtckVWRXdUaWF1M0hxczhlTkN2OEstU3RMWGhYVW9IV2lHbGN0d0FYM1haMVk2OVRPOURSbDlYSUdVWm1sWWdOMmFiTVFtOGhfX3lNWVF1c2o1OERidEtrampqZF95bU9WWUhwSzkxR1EzVUduVXVDZUl0aVdhWXQ0TExGcEt5Tm5CMEF2cjlKa1JZMWZCNU9wRTRZemc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Education Times",
+   "country": "US",
+   "type": "news",
+   "source": "us-family",
+   "published": "2026-12-01T11:25:00+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "eb-work",
+    "visa-bulletin",
+    "green-card"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "us-eb3",
+    "us-visa-bulletin"
+   ],
+   "si": true,
+   "score": 6.0
+  },
+  {
+   "id": "bd970b595b02ec96",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Lawyers, accountants, pension managers: the jobs being given to temporary foreign workers - Yahoo News Canada",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWFdVdW9taVBBTG5VTDlkZllsQ180SEUwQldPN1JQLUhxMm03NFhFTTJka3loNExOdDFhdkUydVZsdURTYnZFWmhsRDh2a0dkMm5zOHl1UE40RUR0MERMa3BmWDVTVnZranVBUEdGRE1QUVZqaUpHLVUydVVoRjhySDFSeDFFSTBSM3c?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yahoo News Canada",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-work",
+   "published": "2026-12-01T11:17:53+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "b9b505a0d1c6225d",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "International Mobility Program (IMP) Work Permit Guide 2027 - ImmigCanada Immigration Consulting Services",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLXJtX3RHc3J2MGFCdmVtUk1UVUx4dmZxSC1YT3FXOGFBSEtRMXZhN3pYVV9KLTEwZkpsaHZEbXRhNHhIX3dRMGFXODBLMzk5anVjN0dmWHRhbUVwanozdmdHWVZJamRtZGFnaE9JREIyOGRZektOZ3Q4N0syVHJyMVBDU3IzVnYzejRyMWlR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "ImmigCanada Immigration Consulting Services",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-work",
+   "published": "2026-12-01T11:11:18+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "dddb5a5cef1a4687",
+   "src_group": "chung",
+   "src_country": "CA",
+   "title": "Here’s what IRCC checks to ensure a Canadian citizenship by descent application is complete - CIC News",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOS2JwNFVKa3owc1JIWUhBQll5SEJkSXhiS0oyUDhfc1ZseG5tWThMem5hSktkeU9VQkstRGpObjAtU29rcmJrWHFaandlUy1PQnoyM2dXNjhwWU5HcUNNY204SnJFMFlmOGZFZmpnVzNXVkw2RHJTYWZpbmNxRThxcl9GZVlVaC1mUWx6S3Y4R2xrU3RTZHota25lNVR6NW1SRFM3czFSd1F3Sjk3cWZibFlpdkpFOUhqQWVIZFFIT2pXRHJDTEVrZ2FXUll0YmNO0gHWAUFVX3lxTFBHQU9CclBOcDZYRHBGOHVrdHJwSVFoQkRveEpnNjFPZ2cyMkZTTTNPNVNrcmpWeS1SSzZId0t4ckJ5RDNkNEF3SDJ6WGh2SHpvM3R4bVc2a3hHZFpLbzl5WVdPak4zWVdwdDZTNUowVkhjQmVPamNDb0JmWVNRc2Z1VUNnRDZEX21NX0tGM1NYWTQ1U0ZFaUNESzg5eEh5MG5IVHJBOFQ5TXZyem9ic2dwSGUwMWpnU3hYT1R4T3AyTmhKS2NhWkhhZC1ENDQ4NGhHcF9JSlE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "CIC News",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-chung-1",
+   "published": "2026-12-01T11:03:16+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "pr-citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": -1.5
+  },
+  {
+   "id": "b5c3302f922e2f50",
+   "src_group": null,
+   "src_country": "CB",
+   "title": "Saint Lucia seeks EU support to wind down citizenship by investment - Antigua News",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMHZPQW9oejhaYWY1MlpEVV90REF6aktnZExJMFU0N2JBZ0Z5ZU9GckhLRjAwWHFOdktHb01aNVF6SmRkZlhucUtKWThlQVJ1dTRlTVh3QW9DSmtld2huTllCZms3YWNJelhmMlVQdDZwU1FxTEVUTXBsbU9JeENUeDMtWkYwcUdKaEdNVXlmWQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Antigua News",
+   "country": "CB",
+   "type": "news",
+   "source": "cb-st-lucia",
+   "published": "2026-12-01T11:00:00+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "antigua",
+    "st-lucia"
+   ],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "cb-cbi"
+   ],
+   "si": true,
+   "score": 3.5
+  },
+  {
+   "id": "dbcbc640b7206e9b",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "New Zealand Names Minimum Points Foreigners Need to Qualify Skilled Migrant Category Resident Visa - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUEUwYnpWOV9FWGQ1eDI5LVh1RVkxWUFhVTE3Y0FfenVxN2ZyVkdIdlEyeGI5NEpvNWRJcmpBMkJ5NW1XN2RpTTNLajExVUpVajNZVVlkUHhpNmVCZXZSRU04SHZHelZlT0xBRUtGNUwyd3pSOHpxUFBqZzN3eklwdWlLajZFZ1BvRE5ZQmhsdmp6b1BnWE9YNVJqZGplLTUyWVhRVmxhanlPdnMtOU02TjdmWGhqWXEyVmJrWGgtd3JCeDlB?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-01T10:54:04+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "smc",
+    "residence"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "88587549aa1f0eaf",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Sector angered as Australia imposes additional $1,500 fee for onshore student and graduate visas - StudyTravel Network",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNajJoU3NJbTYyRURBTF9sRTBvdUNINkR1RGZuRXk1OFhDMmNEME1zSVBKdzM3YTItUDNyLWFYWnNVd3NPVUZNQkRXOVBXZ1pXN011Sm01RkwyZTB4YWZCNXhXTlF0Z1hwaHltRXZhb0tCNm1mX1JHbmVXd0NLQUtCWnkwU21YM2tUS0tObW5HRGpERm1nSkhSMkg2NVhwb2EtdUduaVk0d1p2VWduakd5YkI1a3E3b1o4UmVLdS1udHRmUGsyNFh6clhGbmJJRnhpRTMtSjdLczZVUDJsUzduTzZialJyaWJjN3Nr?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "StudyTravel Network",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-01T10:30:49+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "graduate"
+   ],
+   "groups": [
+    "chung",
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "281658b48a2f9db0",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Top US Court Weighs Residency For Migrants Who Lose Asylum Status - Cambodianess",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbUZJaFRzaDFrdU5FWTJtNll4OU1kdi0zTW1ZZ0tseGc2VHFRNzliLXJETHpZaTZnYmF3V2NveXlxYzRTQmNXMG9NVU9ta1dfNHZRNGVUVkFJVm0zNUpRdU1hdGl3YmZQN3NIYktoSklaQlFsRXZIb2RpTlFqRUhKY1lJMnkxRkZxVnY3ZmJ4Y21rV09TQTYzRGNiSEliSXM?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Cambodianess",
+   "country": "US",
+   "type": "news",
+   "source": "au-citizenship",
+   "published": "2026-12-01T10:15:30+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "asylum"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "41fea5629e687f39",
+   "src_group": null,
+   "src_country": "CB",
+   "title": "Grenada Attracts More Nigerians Seeking Visa-Free Global Access - Brand Icon Image",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOT05Oay05UGJCYnNCX3ktc2tOZFJPb0txUzhTaDBXdzdmMVpnMGNReU5uY2J2RzVvRER0NEdJVzAtSXRSWTdKRGR0Qm92cUFRTlV1UFo3ZTJyX1BpbWo3eGNGSEtOeGVyYUUzMjFYVnhiQldkSGNBOW9FdnJQUjZ5MDE3THJxOWRDeXlr?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Brand Icon Image",
+   "country": "CB",
+   "type": "news",
+   "source": "cb-grenada",
+   "published": "2026-12-01T10:04:00+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "grenada"
+   ],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "15a214b4300d757d",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Ottawa's 20-year wait for GIS benefits leaves sponsored immigrant seniors facing poverty - Toronto Star",
+   "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQVlhYNFhtVnNVYTVrUWVldXFRblJNQXNQelZaSTJqUVJKZVJWOXRuTTNiWEV2NzlFa3RZMGRGcExOQjRxNC1paGVqVE03eVFneUFuelVUeWtVVko2a2NTdG04UXl2QWdFTlVoSTVtNzBDZlBmcUNXbG1sV3hhUUFQaHhieWJTMkg0cl9PSHJNV0VhNjN6ZmM1VHB1M1RPbnl2U2hVNWVrSzBiZjFwZUZJeWlBTE9yYXRiUWR3OEFhRnBJZDNzTzJkNFZrMzZDMmNsNlFOSTNLbEQ4UEF3dkhqZE9aNWg1c2ZnWm10ZlV3OUljb2RQb1E0V1RYbENITzF1a3JUWXY5eDZvNlJzUDAtc2VmWXdnTXBVN2hnMWhULVpQVzM1NUhKZTByWFVlUHRaeGc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Toronto Star",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-family",
+   "published": "2026-12-01T10:00:00+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "85adf93907eda6d9",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "China extends visa-free travel for NZ and 48 other countries - NZ Herald",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTnhPd3dxekJEZkRQNm9BOGlQcWtydm83QlJ0MFRBN0JPSThHNDNZa3hoMFpzejNxV25ubEIza3ZXYmF3TV9FNmY2VWhvOTZvTVZCTGJtWEpwM3ZzS1dOTDhKZUFNa1Q4RTYxUVBOVU5vajlsNnN2WThQWEZvNlJTVS1NSjIycXF1dkQzNU04WnZkOTl5VENQS3YxRDJXMk5xTldBY1h5TDQ3eEd2THZEMGZRbnVZRWs1emFrM2dCSE1TNTE3enFKalp6UEFHdmNReVdDRWJwbFFjck85R1hORA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "NZ Herald",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-01T09:58:38+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "f60a74c778c3ca32",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Germany Opens EU Blue Card to Nurses, Teachers and Dentists With Low Salary Threshold - Yen News",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQb1R1d21wbFV2ZkJma3J1Q0k3al9yVkhQaTdnbzk0cUlYaEl5alJORmJpSmlNVHJaTUt4ZHBjaV9NNzhaZllnVWd0azlocUtRNU9UdHF0cTVaWTNNWjFtWGxlZUMtQnQ1alZQY1dlcU5hQ1pnb1RyaXhmSG9PeFppZ0xJc3JDQ0MwNk5qTHV6ZHpnNUxyY1dtaDBYXzJ2WG9SR043U09tbmQwa2o4?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yen News",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-blue-card",
+   "published": "2026-12-01T09:48:58+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "blue-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
+  {
+   "id": "f3bb43af34306a1f",
+   "src_group": "dau-tu",
+   "src_country": "AU",
+   "title": "Australia Opens Permanent Visa for Remaining Relatives - Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObVAzNVp1UDBOX0VSaDRPZkRhSEF3QXJVZ0FSM0NWbEJGOXZwaGRHYmhqeF9zY1NnVVFzY2dJSUIzbmo1RGcxMXRseFAyc0VBNV9hZzZWenhScGMwYm16YjdObUNrY3hLX1JnWlY1WVV6SUh4cWJObFVzZjZsSTVkVmxzSzdMX3FMSE4zNUhXTQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Wisevoter",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-dau-tu-1",
+   "published": "2026-12-01T09:39:50+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "98f137dc7c1f3f92",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia adds AUD $1,500 onshore charge for student visa applicants - The PIE News",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRml6UDd6QXk4ZmNlbloyNDRiOG1nMk9jNWNCMGRyZ01CNzQ2amp3dWk0b2g2R0dCSjk3NWVUeVpFa29ZVmRwOWtVdDJ1dThIOVNzQUYzUmIxY3A3UHhsOFFNdV90VVhnOWZVZGg5R1ZxZHFDak1KYXZyaFJyci1HcEh6dGJXdmlmMTRQYkxuSzlRd2RM?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The PIE News",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-01T09:32:26+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "3b21598d1718a47d",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Australia imposes new $1,000 onshore visa fee - Daily Observer",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9EWGtwVE8xRXdaVXNMSTYyaVlldXFfeV9QNGJuNkhfU2NLNzh4b3JWWTQxMXJqQXMtRGZPQVBaTkY3YkFHd1plN1l3?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Daily Observer",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-2",
+   "published": "2026-12-01T09:29:01+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "358f567aa121a839",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "SINP Points Calculator 2027: Saskatchewan PNP Grid - ImmigCanada Immigration Consulting Services",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5va0RDV1BWaVZSek5lQVhnVHRZOTlqZGhQVkd0dWtuZFVvaHNuYjJQT2g2VzJvMVc3SWphNy1kRHBVdVB1VDY4MDZEdnQ5bF9nVjNuOFJiQmJEbnVBTUUyb0xndG14ZTdzdWU5dkRYSXJOWEhObUxDMTdfeXF6U0E?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "ImmigCanada Immigration Consulting Services",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-pnp",
+   "published": "2026-12-01T09:18:25+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "pnp"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [
+    "ca-pnp"
+   ],
+   "si": true,
+   "score": 2.0
+  },
+  {
+   "id": "74baec54153f7435",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Golden visa options in Europe in 2027: which countries still offer them? - A Place in the Sun",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSDhocW5uVzNRUmZyTWRKRFgtQ0lmd3NiSEREN2tfeXR4Z3h6UkNQN3l5SDBhNkwxdXROVThObDIzd3BmaEx4UHROQ0xzd1EydkRIU1A4RWRRcTNfTHYyMUNlVC1KVVdzY012cHhQUFhrYjN6SHRkemYtTUxjaGNvbnB5aGt0dnZqQXQyZmJYMU85bzltNER2WEt1QW5qNjh6amNvWmNzYmZPd0twOGdpZnVOUDQ4UmtGRkE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "A Place in the Sun",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-golden-visa",
+   "published": "2026-12-01T09:11:11+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "golden-visa"
+   ],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "eu-golden-visa"
+   ],
+   "si": true,
+   "score": 3.5
+  },
+  {
+   "id": "3dbf9cbcda931e04",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "China extends visa-free entry for 49 countries through December 31, 2028 - VisasNews",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOT2tqV1lWNElWUmlFdEJhVmVKMkxYVE1XRmhYanc4RVZZWl9ucEZwOVU5SnpxUzlwanJtNjZ6LTJWZU1FeTlXMVByWWVlMm5CY0lheDFELVRtcXRrVzhLY09PaFBLeUVTUlA4WUphX1dydjVPcEYtajFIWTNsWDFSMENmaWN1ZzBjV1cxNkJOLXZKZGctVlRNN1ZmZkRBQQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "VisasNews",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-01T08:58:32+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": -1.5
+  },
+  {
+   "id": "c40d2075792209f9",
+   "src_group": "chung",
+   "src_country": "AE",
+   "title": "You Can Now Renew Visas In Dubai With WhatsApp’s New Service In Just 1 Minute Starting Dec. 7 - Curly Tales",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSmZCYVU5ZEFLV3plbFRPN3lfejl1TnZIN0hnUHZ5UWdjcHR0TFFiV3RjQzY3STFhdHpucjFudXFFdGVrdE90SVo0LURPWkNQdFFYR095NXM4MjNEMXlSYXBPbTFzMHEwQ1RGTWw1eUdzXzB6ZGxQd3BwZkRydHo1d0IxQ1hMZm8yV0VpMm1STHNWbXNHekNlYXRGWDNmNmZBOXBPMk5DVTFsUFl3OG9TSDgtejRCVHhXNklVVDdrWkRwUlc4UXRzc0RB0gHPAUFVX3lxTFBkWmFtaEJzRG0xczlfcmY4WkFGVWo4VDYweUR1c2pKaFBLWHY3cUhabFRDbWx6VklzTDhWWDdMQzZjVndGZUIyRDNBTG5TV1RCbFdOMWI0NV9yRTJ5MHB3NnhjTVhGdWY3aG9xQTFSVWlXT3BwZWNfakFxSFVCb1pyaXJNQk5OLTR5U3RfZnlGSDM2UkRfdHdfUjJWRXQyaUdXYTRtaEJNNjRxSDltTnJNYWkzRTFNT3AwVGprMlBVdFdzaWt2S05weHF0UC1BRQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Curly Tales",
+   "country": "AE",
+   "type": "news",
+   "source": "ae-sheet-chung-1",
+   "published": "2026-12-01T08:45:13+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "4388dacfa7bd7d7d",
+   "src_group": "chung",
+   "src_country": "AE",
+   "title": "Kenyans, Dubai Residents to Update Residence Permits in 1 Minute, Key Steps - Tuko News",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeWlCc3FCX29BTmhvRTQ0OUxsVDhzTzRpWTl6R0V3Ukc1eTJDeFV6UnI1eHBMajNNbTJDaW9RNVZBYTg5YnpWVTJtVHVKNXM0eTU5RmU1YUNuQ25sdmdaUlc4QXd1V0tGTGlPN0tqUEhST2lfNzIwQjFkX21oeGgzUGxOSTdZTTNxWDN1d0I1cjdRR3REM1loWWIwZ0NMRHdsSzI4UXpQUGQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Tuko News",
+   "country": "AE",
+   "type": "news",
+   "source": "ae-sheet-chung-1",
+   "published": "2026-12-01T08:36:39+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "cc49cb1f7f0349b1",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "How will Australia's suddenly changed visa fee system affect Sri Lankans? - Gossip Lanka News",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUXg2akdYYkhIUkFRTnNZUnJOUEFKdG1NTTUzbXFDMkdiQldVSTh3aTdCSmVNMk9mbHd0bFU1cVIyejlYRHNwbzZ3V0FqelNYS2tLZTd3OVhabURmOVhrQ3M5SldJcDE3b212VUYxUklacTJuMC1xUzhCWWlEVy1ERVVRZjk4bEVsUWdseXNn?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Gossip Lanka News",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-2",
+   "published": "2026-12-01T08:35:00+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "71664792427463aa",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Germany Grants EU Blue Card to Nurses, Teachers, Dentists, Sets Low Salary Requirement to Get Kt - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOekZFRzFDQ1VsWmhaQ3duUU5zYXB4eGxHeGdSMkpuZ2lxTEhIamJ6MktJWm1iQmI2STEwYmZ2TDg0R0hsYTEtTnVYWGQ0cTJ2YU5TcTVkRkFiVzZOd0dWLVoxcWl2bTM5amN3V1dHOU1wdGVYMUtzRldoOHQ2LWwtOEdFVmp4eEUtZ2tQSzBZUFduUF9hOTJKUmllUUNCN25OWDNoQjJzRXMxUEplQkl0TGcyS2gyUQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-blue-card",
+   "published": "2026-12-01T08:34:55+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "blue-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "d763249bc652acf5",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "China extends visa-free policy for 49 countries - DW.com",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ3V4dTRsU2dXcFF1TlpQajZjc3ZVTVFkcU9zXzdJQnhfOEZkUEtzSEp1X2tlQkFoYm9oQ0Y0SVlDb2E4RWJUdmgxRW10TVA5OTZhd2c0TFduSjFuYVlaZk42bGdHanF6eVRMMFdtV0U1OW5lYzhRTGFaQXRLNGFVOW9xSDY0NjdxMzVfUVcyR0tTLVBTQnhkal9EUjFXU1HSAZ8BQVVfeXFMTjJRaEJSWDF6SFM4ajB6TXBuaUhTcnlQd1ZTX0Y2UVlTdmN2b2puVFNQSFNZRlpEdGVUZ1BVd1U3MGpuaE8yQVkxQWxVU2wxR1dmWUFPUnd1ZTVhNkdYUGxRWWhpeG5VT3k3aWk1M3VqTWRWejV6TU50a01MbWFKcEZTRVA5Z0ZfTk5iN1REeTZnVXo5TDlrdnFHX1ZaYzNF?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "DW.com",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-01T08:32:54+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "1014e4c79ac2259e",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Australia Adds A$1,500 Onshore Visa Fee In Migration Crackdown - Yahoo",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORndXTm5RUGJPVkI0dzVWTW40TmlyU3F0UmxUSVJGU0FCWmZJMXJhamd5WkpfM0I3a2cycExkTTJQUmNtSThEVGk4MTBBclM1UGhPZ2pRa1pOSWNWRFIwU0hjSmJZcjMtM1JmU3p6ekRiSXJNUnBiN29ieks4Qk9FVXkzcw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yahoo",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-2",
+   "published": "2026-12-01T08:15:00+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "dcd471ca6fbdd715",
+   "src_group": "tay-nghe",
+   "src_country": "AU",
+   "title": "Australia Raises Onshore Student Visa Fee To AUD 4,000 - Yahoo News UK",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mS00xMG1IV2I4OGFaV1EwU0RvdWpweVV2OU9mZGVyOTVVTmJadVBqRGZrWURGVGlrS01Xbm1qSHNsSTZlMU9IdkNYcUlZLTU2R1ZBNUJXMWRRc2ExX0xaZkZhRzlxMXlTWHpHY2M1VGxEbWcwQmdiTQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yahoo News UK",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-tay-nghe-2",
+   "published": "2026-12-01T08:15:00+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
+  {
+   "id": "1f5863351d7fa49a",
+   "src_group": "chung",
+   "src_country": "AE",
+   "title": "Dubai Introduces One-Minute Residency Renewal via WhatsApp with AI Assistant ‘Salama’ - Aviamost",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOY0w5YmYyQ0phZVpUYzdaVkpoTGV6R2x3VW1ySUpybU5ZWUphUHd3US1mQzJVcmJxVlNwVmpONHBpQWIxTFNSSHFJbUY0LTAycUpkTllqWmhzUUhIdFhYZTFMN2o2ZUhUSEZDdjBzMUVvbmxCWlNaUVpRS1BNR1psM1VoM2NxTjB4dGVqVzFxcTNIekx5T3Nrc1ViSnR4dml6cU5BVzlScw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Aviamost",
+   "country": "AE",
+   "type": "news",
+   "source": "ae-sheet-chung-1",
+   "published": "2026-12-01T08:05:44+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "31659c946adfef6e",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "'People will think much more carefully': How Australia's new $1,500 visa fee will work - SBS",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZGtpVG12dEJ1MWxsekJRcThrbmM1ZDlKc29WcmNXbWxTQy1QQnMtR01BWHJjRF9UN1dFaExaN19RemFNZWNDQlJ0dVgzckszRmp3XzNaZjg2Z3RQQ19TWGhhZmtkbkp3TDRNLVJsaFFyRHRCcEg5Q0N2MWpITlNHR2UxWXlmMEJjaFBNamlza3ZLZFBqSnNXNU0tUUNYNjFTTzFvalFhamROMVVISlBRUGdtVWY2QVl5ZVR4azhLQjlRaUZGWXc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "SBS",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-01T07:39:04+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe",
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
+  {
+   "id": "cf07fe3b89c234cd",
+   "src_group": null,
+   "src_country": "US",
+   "title": "US visa wait times fall in Mumbai, Delhi and Chennai: What Indian applicants should know - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdU5OR2RNdFJYdjA0djF4MnJvdjJZdGpOT0RSXzkzTE9ncWdFa3BKRkxHREtnaTd5Tm0yN0Z6ZDR3T1BPLWt2emtIb2pBdkRJTEdTR3NsQzg0M2VjQUpfUlFLT0xXaUo1UkhlMUtaU0YxcDlhTmd4RFdRaTRsMkFrV3hkM0FZaEZSazYzLS01TW12OTRCREwzMDFuZV8tT29JelNZQ1NJRHptYXhQb3RJaEpzSkYybXc0ODdmaVhfaWpCM0hzSnRSdnZTLU9NUjd4YVRZSkZMZzNpZ1RURGhzYVExNTlKSmpRc2Q4dzk2dUfSAfYBQVVfeXFMTnlUUUFHTmhjSWhZVjhFZ1BVQ25JYzctRE1zQ0xvRm5NeUN1OWRiNk5MTnIwVUExVWJXUHMwckwyMS1wN0E3dkxyaFpjWFA5WlVmRFBsX1pRVmN3YlpKV3B4THRPbmpRZldfVUY5bVAwX0dNTVkwVE4xeDVxeHJNTC1mQ2swQ3BYbW13T2ZIanlBQ0VzaWV0RjRtb2phbHBidFZSTm5uaC12VEoxVWdDWDN5ellHYjZOcmF6eUNuWG9zWkR2MnZBZng1X3FQWFRMMjhVZ0Fxb2lJM2NpQ3NxZWt4RXh3T2xiRjcya3JiRGxpWFp0d1p3?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Economic Times",
+   "country": "US",
+   "type": "news",
+   "source": "us-visitor",
+   "published": "2026-12-01T07:06:18+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "1ab396ce07ca7b88",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "No confirmed timeline for NZTC student visa freeze affecting 47 Indian students - https://awaaz.co.nz/",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYmZUOEtycmF2cnJhUmVTeUhuenRydHMxalhpSEppOFdFa0djMkk4X0hvTDVjVHAwUVVxb1JhUk1tVjM0VXhOYkgxaTc0Uzh5SVk0Zk5La1NzUm02V01wdXc2S3BpaEFkWER2VHRmM1puc0M1YmRIaTg2TjJHeFRCSHJPcG9oQWJrNUdEcmp0bjZHWDNTaFp1bEpfYTVpbHZ4c3lSdXl3SWxYNG5tNnlLX1dqWkFDbDl1QVJZZXZucmk?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "https://awaaz.co.nz/",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-01T07:00:22+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "b1f4e9aa6056eb9c",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Australia raises onshore student visa fee to A$4,000, Indian students among those affected - EdexLive",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRXhxWEpGZUd1Umc1QlpZeEdHRFZiS2xYODZKU1lESFhDYktpbXh0REdxbGVKNDc5ZksyWWhsMHVKSnFIdE80d2Zndmk1ZER0bVk1Q3hWYUtleVBXaGdJTmwteHptRU1OUTRzclZOUFFYeUhqYXlFdDg3elBvNTIxWlpjOG9fOFpsdlk1VzEtRDJkR2pSYU0wM25uZExyTFQwSEEzQWNEeWZPaThya2R1YTF0WFhIVEFS0gHGAUFVX3lxTE42cW9pM3daWXFabUdBUENrUzBUc2p4Z3FpREJ6YWZwNzJVaFc0dmg4NnZOZlhhalZUdDhWUkhIekZaRkFoSTJZRDBJakh0QmMyZnQ5MlVhbHQ3V2IyZVFoSXFqQWl4aklyUjBoTV9UbUZKVDRDSHNDd0RNdFkzdWlKLVE2TlU4SmFmay1VOGtndUlUV1NpdVE4N3o5TEM3ZnEzdC1yTkhybEpFc1BDOGI0NWZVQ1ZxRVBSRHNYdWRqWXlHVVI0QQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "EdexLive",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-2",
+   "published": "2026-12-01T07:00:00+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
+  {
+   "id": "388fc8a48bc5d895",
+   "src_group": null,
+   "src_country": "US",
+   "title": "EB-5 Fees Take Effect as USCIS Posts Updated G-1055 Fee Schedule - immigration-analytics.com",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9SN2RncjM5S3NPalNRWkExb09rTHROcnZacGlTb2M2aFNjVWY2RkVlREw3ZjZxTkZESm1XaXJLTHpIT3BwQ2JSMkJCQTFCaFhjOHJWUjZNMnRqbkZSckJGTGw0YlJST1ZCN3hkdnR2RkR5bDlaWVRBLWh4TUFhYzQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "immigration-analytics.com",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-01T06:48:02+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "eb5"
+   ],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "us-eb5"
+   ],
+   "si": true,
+   "score": 6.0
+  },
+  {
+   "id": "5b12205ea50e588d",
+   "src_group": "chung",
+   "src_country": "AE",
+   "title": "Dubai residents can renew visas in one minute via WhatsApp - Gulf News",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNVNoeFRjSW1qeHpyM3VBVUpEaU5BTHBpS3dBMFJ1ejdxYlFfWVNoeWJBdE5GUGJzdDhSODRDRlNfVmRJeS1BTEI3REZzWm9memR2LTVqYllfb1Zqd0VMWlp4S2ZwSXpBT29nQ0lnRjAtd1ZvTmlObkFKUnJDUzlTZnRSZjBLMFdwNzNmZDFmaGJHMTl1OWZlY2o5Smw1aE5UT2Fj0gG2AUFVX3lxTE44SHk3Vmd6QVdra3h0cUlwd01vZGZDUG9HRHZMakR2YnpjN2k4dWVYSl9NaE9BQmtFOUdGRXR5YmloOVdjbFpvaVRPTHFFTWhrSzJpNmM0Snd1bkZxNkxQNHhKZGM3b3JrZzNWNlFLVElDM3J3YTljUXVES3ZqdHFUQlF2NWUzR2VNUk5weGZoOU9OTjdfTl9JZFJPcjFlVTU0Vm13ek1yV3hvRXpkUmxjZjhZekN3?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Gulf News",
+   "country": "AE",
+   "type": "news",
+   "source": "ae-sheet-chung-1",
+   "published": "2026-12-01T06:32:30+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "c1763f8be868c14c",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Studying in Australia? Here’s what the new visa fee hike means for you - Newswire",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ1pCM1Q4OTlxN3Y1dG9HeHV4Q2Q0WGUzVWx5Z2dPZFVTWVlZdS1DY29nb3JuVl8tNUYzZFVkVDNIWmhTOU9qSGdzclFIZl9EVjJLN2VjRGN5WjVyQ3Rza19KcFJiYW82VUZkcHZfWDFXdTI0eDVObUVia3ZCX19ydGNEaXp0MGhURjhuWUhCT3ppam1aZGhzaTMtQ3NLYUlDMVZzWi1HNA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Newswire",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-2",
+   "published": "2026-12-01T06:24:27+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "3062c39d23f9e064",
+   "src_group": null,
+   "src_country": "US",
+   "title": "USCIS Office Closures: 7 SoCal Field Offices Shut Dec. 1 for Storm - immigration-analytics.com",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcTJ1VHl3TjIwRGl4M0h1X0ZUN1pnYjh1Y1F0WFI2UFBiYXZwN1R6bjg5RHF6dkR4NGw0Tk1rUWxDMUphb0diUVlvRzJKLXFVYjl3YTVBZXFDV3hxdkZmSDFraHZlSC14WkRrek9QUGpLT1U4UnNoSm12U1dGVDJzdFZ4RXBBdw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "immigration-analytics.com",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-01T06:07:58+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "a1b45a45ae0d748d",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia imposes surcharge on several visa categories, raising student visa fee to A$4,000 - 联合早报",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMk13cHRuMHNIN3NXVTkwMGc0MERfZGlzRzVFektqb3lVVy1uWDV5TWZYR0FOMmVhSHU0X3htUGZmTnZBTjRianIxeWVGM2xJTnNqdDZQTlZUUHpFT1U4UnMwZnc0d0ZielMtby03eU90UFJMWl9aQ3R5VHlFV3pmeXI3VER5bDd6ekMzZDFDSE9CRXpIaFNwVXNHRVJSa2Myd3hSQkRyY1hrUG9qLWRUNTVvd2h0ZFZjd3FGLUVn?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "联合早报",
+   "country": "AU",
+   "type": "news",
+   "source": "au-student",
+   "published": "2026-12-01T05:32:41+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
+  {
+   "id": "1ca76ab97e9d6101",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia visa shock for international students: Education permit costs rise to A$4,000 - ET Education",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNbkNXQTZsVXVYTTN0d0pVMFpveHFibExfNVF4OVpTT2pBeGYyaE8xTlF4MVlqUEg1UGN0bl9mTDZGazFhYk4tTE9VaDVieTZFMGUta0kzOUdsMWZmNXBoTHdJZUNvYV95cXZOVzh1UTZOQms0NkVhMjNESUVXN1N4RW42UWR0WGtKSG9lN0N3d1VGLThaWEZHRW85NXBDa2RVVk5GS1FaQ3NrdHN5RUNrNXdjRndsU21lU0JfbnVCYWZBNEtmd3BNT0VWenVqb3poYTNZdkNjaW0xXzNVeVA2N1NkdzBUSzFFS29oNjVDODh1UdIB9wFBVV95cUxQbVhwMFM2Z0NRQVFDYlZrenQtU1ExNEJWZU9CbC11VVNCNzc2Wk5fUFlfeW42M3JYZzQta1EwZzFVNDJWdU0yTDQ5QUJqQnhEWlJUTnJYV1BUVElHODNUVDEtT3VVNVAwUl9xMmp0cDlyMXdzZW9UbzJSYm5fX1F4aUtMaUlLTDlGclN6ZTdmVDVGZFNHVGNZVHJrU0VxYmVrdHFscnB6UHJQNFVxcHFoTzl3VUFRcDBQOFJ0cVdWQ1pyRHNZWTRPQ2JRVHJ0ZUpTb0NYdUdKRFpCS0drSmJvd2VuZ2JqUm5pRmNpU215UFJrSkhuTHVN?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "ET Education",
+   "country": "AU",
+   "type": "news",
+   "source": "au-student",
+   "published": "2026-12-01T05:16:08+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "39b93f0a29e53881",
+   "src_group": null,
+   "src_country": "CB",
+   "title": "Nevis, Alexander Hamilton’s Birth Island, May Let a Crypto Tycoon Develop 12% of It - CEOWORLD magazine",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaFRha0t0YTJheENqWk5CT0dobDloeEliRVJ3c2xKLVRYZzZGd2Q0RkF1aFhjX3kzZXNQRmRqZzBWazlRVmVkSktJekdVZ0N6Rms2UHVwV3Z2M2syTUF0djFzVHZSODBRZzBrODlQRjhmOW1FZnJneGNfbE8xNnVTdThuNjNqSzFQbTFFRXllbW9Fd2U5T2EyTGMtTHdkWHptQkNVNXlJeEk3WDNZbzdBQ0xn?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "CEOWORLD magazine",
+   "country": "CB",
+   "type": "news",
+   "source": "cb-st-kitts",
+   "published": "2026-12-01T04:54:38+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "st-kitts"
+   ],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "3b75997de9aef1f9",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Australia targets visa overstays with additional application fee - Latest news from Azerbaijan",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa0dOLTUzYWEwTF9maHZZLUR6SWVQc01LaHI1OHpRODZtbnVLU3NHakpqeE5xYlU0aHBnUDNFcURYTlJDUENrSTd2MjNZV0tQdHlodElNWmRLbktuOUZHdzJ0c01xNUxsV253YjZERjlZYXZTNW5mdVFzTXFHZXNJd3pTb2RGdTYzOGpxcHJn?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Latest news from Azerbaijan",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-2",
+   "published": "2026-12-01T04:50:41+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "2e5ceede29d5005b",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia Imposes AUS$1,000 Visa Application Fees To Curb Migration, Overstay - BusinessToday Malaysia",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMkFZVGhpZkFjeEw0WEFVWVo5VEQ5bG43bzIwVzYwaDdTbEVVOUFTeDR6ZlJnTGdOS201Tm5qTEV3c2pzbGk3cHFqM210RFBMUUxQNk9ZVUJPRWJpT19WLUpPazd2UWFUbnZDVjZ3N3FyS1l3WTNEb21sd3lXdWhJdnVqb1NaVGdxc2t5Z1B1V3NYMXU3RG82a0gzMGNUUXhFdWpnY0tVLXZlV1ZxaWVBaGlMQ3FQVDAyNmlN?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "BusinessToday Malaysia",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-01T04:38:10+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "10196350c7800152",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "Visa eyes next phase of Pacific digital payments - Islands Business",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcEMwUFNmdklWcXA0UnhoXzRxUWUxcnFjYnhHZ1FybmNjOTE1U0lYYUdtckYzM2hoRlJpRTZnUUtJQTNzZ3NBSko3T3piY3JwVmlyUnVZYVBrZy1wbVRpaGVpa0JDOTNyRFdTR0FiY1g4enhYc3R4LV9rVE9JcmlsR1p1OWcxLWFMV1UwOUZqZURrdw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Islands Business",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-01T04:28:59+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "303f92bba8ae6d9e",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia imposes US$1,000 onshore visa fee to curb migration, visa overstays - CNA",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSGlYTDNva3cyb3pZaXRFTHNRQUxBRUk4cjJjaVFpcEIzQVZyTEpPTDZnbG5scmJvTHA2VmFZeHRxU29pRGV3VC1LZnRMdl92NnJweFBMdUJXQ0V4N1NEVWVSUXBqcXdrdXNrQ3dZTWxNVGxnMloyYXpnc2UxeC1HbV80VHRTOHpPYjRIQzYtVjhtVXRpQV9IbEJhVmNDZw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "CNA",
+   "country": "AU",
+   "type": "news",
+   "source": "au-student",
+   "published": "2026-12-01T04:17:13+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "5ec84f0ab096b184",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia adds A$1,500 onshore visa fee to curb migration and overstays - Mezha.net",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTFBEWEgwYWpXWks5TVBybFlxRVF6eWo0YjZWMDF3LUtnSThJckVnVmRMZ2kyTXJhOC1ORnhUN1hzaVE1TzVJbFdUT25EUnFxYm9yZHNWM3NLeldfSUVfYkRhRHVTXzVRVE5DMy1SOGItcGNqNjZ3bXQ0ekVWSkp6M3oxRGJHSFp0?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Mezha.net",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-01T03:39:42+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "c43f01134edf7863",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "Pro-Palestinian Scholar Badar Khan Suri Loses Immigration Court Bid Against Deportation - Outlook India",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNanI3ZnkwQlpNajE3cFVGdV8tVWxnbnZDbGhlbTA1WjVnQS1qOVFsY2lkUDRIdmlSeXJ1R0UtSWtMZlBkVjEzUzRzc0tVVGRyRTJaTmdJWHFjSjdCSUtSUHFPczZRS3Yya0xyVjViUHIzRm84OWo2WS0xc3dCWk9QMkxHOFFyT0t5cGE4SFJ3RFlpWC1yY0xEekVvbmEwYXZVY0RVZUdQdkRwQdIBtwFBVV95cUxNaWlUcEdDekhVdngtM09IUlp3eXY4NUotbFlJNFozMDF3RDQtMlJoNFJRYzVFVzNuMVVCakcxRExkZ012NzdXU0kyMGY3NFlpa25aWGdRTmRRMVUtcUlva3B0aVR6c0duaWMzRlRLb0t6Z0k5YTU4RGlTdzFuQU1kMzZmOF9TRXZZQUZ1NXpVR1NUcGhSZEROckkxOG1qOUN5V0QwY2NudWRHeUJiM2FjcXpsRUd4aTQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Outlook India",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-01T02:55:53+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "86a769a332892e09",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Government hikes fee for student, family visas - Information Age | ACS",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPODlkSjFDdnlaZkdfeUp5TmZkcjVQTXNIc2F0d3Vpcm1tanMyaFc3dDBnRVpGeTN2ZnBJT29idlIwNkpGcE9DY045MzBxR0ZiOUw2SGZsbmlQQ3hPRnlKbVFCTXJvUEo4YTg4ck5xUW9McnRCUXcwbXBKcl95YXc2Rl80Nlczc1p6UUZ6UXVHNA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Information Age | ACS",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-01T02:29:40+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "3e4ad8bfb14a28c9",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "Indian man fakes asylum claim to secure work visa and repay mounting debts, tribunal dismisses appeal as ‘manifestly unfounded’ - The Australia Today",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOMUpjX1FOQjAxWlNwZk1wakZvWk1VdHpsdm5PSVdNVDJuaGQtb3hiQUtwMEN4YjdFWlZ4cGNpbHJMVk9iOG0tTzNsbkJGZWVLdkJSeVpJMzJrbmZ6WDNxdjgwQUt0aUdydzhrVVhXbkM0N21VUm9vWk8tRDZPRzh6enpBMllrNG5WT3lMOGppU0hISXNuWXNZRE9nTkVKWTN0WGU3ZHB2Q01JN0JPbFZBMzRIR1dRbEFZT2dycWVRM1dCYk5ZRTZXWEVDckVvQlQteExXY1p4WkJCWm5wNUlXWUw3emduOWlSamhHM0dsVFR3bmly?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Australia Today",
+   "country": "AU",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-01T02:20:27+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "add1b9c90a38395a",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Australia imposes $1,200 onshore visa fee to curb migration, visa overstays - The Straits Times",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNN0NmZW1QNXhIaTR3bmJmSW5PNlhVMDlldWVvNTVZcGRaQ1JIZ3EtdVcxa3BlSVhlVGZLdk5YTGc5azBLZlJ2UkVmM3Y3NWtoOGZubGtKY2dFbnFOOURpY25wMVltLUNUMnROTHI1SWpVUEFUS21ZWGI0UXhTeTk2VGVSNWZObTBYRnZLN1FGUFZjZjBxV3RrWUdReGhBb0FyTzdtUmVRVW53TzJJYUZJeG82TVA5cnA3S1E?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Straits Times",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-2",
+   "published": "2026-12-01T02:12:00+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
   {
    "id": "0871f1c4e8ce7336",
    "src_group": null,
@@ -1027,6 +3854,37 @@
    "source": "us-sheet-chung-1",
    "published": "2026-12-01T01:06:35+00:00",
    "fetched": "2026-12-01T02:14:56.586504+00:00",
+   "visas": [
+    "green-card",
+    "asylum"
+   ],
+   "groups": [
+    "chung",
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "29acab1dbe405224",
+   "src_group": "chung",
+   "src_country": "US",
+   "title": "Justices Doubt Green Card Access Stays After Asylum Ends - Law360",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBuUlZuV0RiMDhOMEp3ZFFlMXlBaFhhM3FucWhyVWotYVVXVDE2U0thT3FGRzEyY1QtdVJMeEdvazU5UHlWU3Bjemp3NlpJRkIzZVNSeDBB0gFWQVVfeXFMUG5SVm5XRGIwOE4wSndkUWUxeUFoWGEzcW5xaHJVai1hVVdUMTZTS2FPcUZHMTJjVC11Ukx4R29rNTlQeVZTcGN6anc2WklGQjNlU1J4MEE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Law360",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-chung-1",
+   "published": "2026-12-01T01:06:00+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
    "visas": [
     "green-card",
     "asylum"
@@ -1122,6 +3980,35 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "b7a1b7e0cf8ae40e",
+   "src_group": "chung",
+   "src_country": "US",
+   "title": "DV 2027 Lawsuit: Can a Court Still Force the Green Card Lottery to Open, and Who Can Sue - Hassan KOHEN",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTEFpOTYzcENvYWpPTFVWT3pUR2JiLWU4NlAwb3E2SXBOSE5NaDZETGJOMmpZaGZvQnJvLXNOX1pXcW10d0RnYUpWZEZueWpZcVFvalFVN2d3bVJ2QjM2UldGUGs2OVg0T0VrLVBWSjBMNXR1b3UxWFFLNEhab2xyalFoZDJxZ2NZeC1CV3BrWWx4cFlSTnJSVGhIbFM?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Hassan KOHEN",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-chung-1",
+   "published": "2026-12-01T01:01:03+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
   },
   {
    "id": "ae7fc9688289efd3",
@@ -1379,6 +4266,31 @@
    "score": 1.5
   },
   {
+   "id": "3a02f94e2f355ab0",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "ESTA261218P00082500 Interactive Stock Chart | ESTA Dec 2026 82.500 put Stock - Yahoo Finance - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyWHlVMF9QQkZqaEZNVmlHU3IwWlFwRk52VFlXLUc0ZDJ0ZGJJMzhLMU53LUxMM205YTYyYzl6aEtlQm5LellfODF6enZXc1BkQkg5V3U3WGMxV2dhTURrX2tlSHQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yahoo! Finance Canada",
+   "country": "CA",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-11-30T22:50:38+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "3b3a8139a30d780c",
    "src_group": "chung",
    "src_country": "US",
@@ -1408,6 +4320,62 @@
    "programs": [],
    "si": false,
    "score": 4.0
+  },
+  {
+   "id": "25a938cab9c7b218",
+   "src_group": "chung",
+   "src_country": "US",
+   "title": "Supreme Court weighs green card eligibility after loss of asylum - KHOU",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOb25VckV5THlZdDJmZjF5Q1FXWExOU2s1VHY4QTN2ekQwbkF0bEpYSGpnczcxT3FCTy1IZGhqTDY4Z0sxeUg0V2Y1cllsVk1TSHBzRlJ4YlZNM2Y2LXdtbGpEeWFodk5WWGpnaTlXbUNqWms0YlU2ZmF6MTlTTmQ2V2FIOVIwd0xvSzA0VVJTQW1UTVFHWHIwV1Izb2M4UkR2clYwb1plWGF2bDRrMmlPSVRGVkZoMkV0aDZDSzhOMnQ4OU9Jc1I2VlFzNXhNR0k5WGhPeU1mX2pGZTROa3Z3?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "KHOU",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-chung-1",
+   "published": "2026-11-30T22:26:01+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "green-card",
+    "asylum"
+   ],
+   "groups": [
+    "chung",
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "8eed8ef19206d289",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia's immigration debate is repeating an old pattern of blaming new migrants, says economist-author Mark Cully - Connected to India",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOYkRlUkhLa2NRLXNCRXVzZ1RfYk5qYTJFUXdLd3RvMVI3amNrRFp4eTNEZTI4cTAwd3RPOEduaEtJMm1HSGJ4U0tZZzJCdzd0bDFjVDhZRFJJLWo1YUhSYVZfbVZvbUd3UHVKQVZRVkQ2bm9HclBwMW0ybHJfQnFjYnJ6bmRGMkJzRVQ1bWNKcktwVXdCZ2tEcUZTUi01RlFCd18zT2NQZXF1SFRKWDBBTDNTd2U2S1EwSmpLQm13N2V1LWlDM0w0OERyYldOQXRubGJ0OFA5MjBlVktDb0pENmVn?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Connected to India",
+   "country": "AU",
+   "type": "news",
+   "source": "au-citizenship",
+   "published": "2026-11-30T22:09:00+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "2943956eb86dbb31",
@@ -1470,6 +4438,35 @@
    ],
    "si": true,
    "score": 6.0
+  },
+  {
+   "id": "00844e77e0615ff0",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "UK Work Visa Grants Fall 16% in 2026: Latest Data - Y-Axis Overseas Careers",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPYmZtbERvbktBSmtjanFVM1lXdV9JejNDMnVaeEE0X2NIM1dYWi1hbUI3Y2RUSzlXZXY4M2QwM2lsN2JlU2NBYTFKZDZqWmZvMThvTWh0YlZSTnowUXVIUnE0bFVvWXZTSTE5TmNFZkhTdW1QX1NZeklwSUhyYjhWY21yYlhhNWpMQVBmaU9BckF4RU1Ga1RBZEJHYnNPWkNmaDg1Q1hBTlFlczZXOXBUX0ljTjN1RWVGa3YzWjlxTTlWYWgtVlZ5WXV2RVZhWndZVVZabHZHVFE4bGZ5T3Z3STVMZ1JYYlk?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Y-Axis Overseas Careers",
+   "country": "EU",
+   "type": "news",
+   "source": "nz-smc",
+   "published": "2026-11-30T21:41:21+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": -1.5
   },
   {
    "id": "125b8f50b58df947",
@@ -1673,6 +4670,31 @@
    "score": 1.0
   },
   {
+   "id": "f0d97979857d97ae",
+   "src_group": null,
+   "src_country": "CB",
+   "title": "Tiny Caribbean island turns to Belgian Bitcoin tycoon to help save its economy as citizenship program ends - PBS",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVTBuOXZqYjl4clhvcjJxQ1A2OTI1MEx6WlNSVFNpWVM3LUk2M1lhZk41cUNUWUtQVl9xLWVvV2UycmJ5RmdtQWtBLURXeGpLaXN6T3BKVzRhdmItbHhiN2VVanQ5NHo2YmtYVjZpeFQ4NEp1M214MWZKSkZYNjdVemNmeVRJZlhsTTJYT3FEeE9yaW1ITkt5VWJDV3EwZXVndnE5dTFsQXlCLWdScFZuX1c0NXZNUWhtNUNwTHFMZDdwdi1KVjBlMWVPQTJOc1RpSTNvb0lJUGfSAd4BQVVfeXFMUFBnVHVha0tXakQzSmhfYl9USGZzZkdLSkFxalAxRkFXTlJ4QjlpU2h5cHBkLTNvdmJTV0MzLWttMEQ5ZU9tLWRTbm1JcDJUTlpXRENvUWlVMU1hUkRoVWp6WFdoR0V6N2tLbDl0b1YtNHhTLUdicW1QODhpTjhfLTNSWC1qdm04dUVNRnJUZEtkNVFqUEpHWkRDbFdxYkhCWTJmb0p6Z01tWmNleWlCNHVJWE5FQjNWbDVDM0xST0FDUE1ZUTVndkZFLVplT1ZHcTA3RWR1dWVQVjFWYm9B?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "PBS",
+   "country": "CB",
+   "type": "news",
+   "source": "cb-st-kitts",
+   "published": "2026-11-30T20:10:20+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
    "id": "2120795d49a914b3",
    "src_group": null,
    "src_country": "US",
@@ -1688,6 +4710,33 @@
    "fetched": "2026-12-01T02:14:56.586504+00:00",
    "visas": [],
    "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "4a951074d43191b7",
+   "src_group": "khac",
+   "src_country": "EU",
+   "title": "Fulfilling Colombia’s Stricter Requirements in Mandatory Health Policy for Visas: Resolution 5477 Explained - Finance Colombia",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUnk0dkMxNVZHOTZrV0xtSmQ2Zl94SWxMRVFzSERNZ0ctTlpFaDdyOFBFa21hem9xQ1RxdFNrYWF5amtTbDJnZkdIOVNjOTc4ZEhFSURiWTlUNkRuVlpid3NjXzZCYVRyMVlZT2lvNmktY3N2dEFRcnB0WnAxYXBMTjUzUnllSmlKSG9zeU5YREZxdE9SQS13ZzFaSXdyeEpJTzdKZm9HN2VWU05fVWJoMU9obnBMWGtndGVJbkcweUtYZ1VaLWRKaTRKdjZzLUhTTjhQag?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Finance Colombia",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-khac-3",
+   "published": "2026-11-30T19:41:54+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
    "lang": "en",
    "policy": true,
    "direction": "siet",
@@ -1844,6 +4893,31 @@
    "programs": [],
    "si": false,
    "score": 4.0
+  },
+  {
+   "id": "4efdce9a4452404d",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Faegre Drinker Expands Immigration Capabilities in New York With Addition of Counsel Tao Li | News | About - Faegre Drinker Biddle & Reath LLP",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMS1ZRmRmRlhNR2lPSXVCcUNnT0NIX3VRYlZSVEdOY1RtUzNjQVlZSUgtczBQZlh4b0k5TmFhN05uLTUwek1CTVpxbm5veDhDaTB6ODZXUTRSUFRQT0tfbC1JVWpTM29oaHpUT2hKY0ZTYlY0NnpsVEl5U1NNaUpzRXRURWNsTFR0SjZXaXpERXdDcE9UTEpiZllwSnptTF9WdUp2YlR3c29Lc2NyU3Q0YTdkSmpneDcwUzZQNUxlaTFIcTNZSnBCQVlSTUdEUXNDa2ZHeFFPZzBDbjQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Faegre Drinker Biddle & Reath LLP",
+   "country": "US",
+   "type": "news",
+   "source": "us-family",
+   "published": "2026-11-30T18:52:03+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 1.0
   },
   {
    "id": "bd0406bcc941b657",
@@ -2176,6 +5250,37 @@
    "score": 4.0
   },
   {
+   "id": "b6e9e8fa2c7ef193",
+   "src_group": "tay-nghe",
+   "src_country": "CA",
+   "title": "Express Entry changes could help address automotive technician shortages - AutoServiceWorld.com",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRzFlNmJkaTVwT2pHT0NqelRnNmFiel9zZzEzYktHdUxoT1U4LWJSc1NzLWdmRlRxZkhUcHhLX003RS1vaFMxdy1fbkNVeWRlLTVGN2VISjk3ZXpVUVZGNnJIMTczTTFhRV9pelhTYy0zUDhSYmtjZmVMcnJfcktKT0FiZ2RvX1V2QTNJbFVadHNWTG52cmRNRGNZTFR6UUF0UzFabkIydGhrUQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "AutoServiceWorld.com",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-tay-nghe-1",
+   "published": "2026-11-30T17:12:44+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "express-entry"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "ca-express-entry"
+   ],
+   "si": true,
+   "score": 3.5
+  },
+  {
    "id": "c95fdfbe71219751",
    "src_group": null,
    "src_country": "US",
@@ -2274,6 +5379,31 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "9535735223edd839",
+   "src_group": "khac",
+   "src_country": "EU",
+   "title": "US names 63 professions eligible for TN work visa with 3-year stay - Briefly News",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ2NXTVN1Y3l4NTVxaUFKS3dHQ2tCV09yS2dvYXMxOVU4ajZrbndtVzBuUUwzZFRYQzRFdHF4c29JYkFZczNLemFaSUVrUmtTTmh1X3ZRQ3ZORGVOYXlCOEFhNGVTTEU4d3JFV01LQ3g5Z3h5T0hXZ01yTUhSUEhrTHI0ZnNmRkMxRmlR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Briefly News",
+   "country": "US",
+   "type": "news",
+   "source": "eu-sheet-khac-3",
+   "published": "2026-11-30T15:50:48+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "4e648cac3f5fb438",
@@ -2608,6 +5738,37 @@
    "score": 2.5
   },
   {
+   "id": "9faadb52756de239",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Hungary Is Abolishing Its “Golden Visa” Program for Investors: What Will Change Starting in 2027 - www.unian.info",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORE5MRmx1Z0RBQXpGNXlBVW9qWExJbUJUQjlpbGZmNE5RRFRnejcwdmZTU01YYTdHNzFKYm9BdnZXYlVTU1hLSndlRm9XN1J4Wkh6dV9DM0dQVWRUbUtQYm9DRG1DU2E4T2hGZzJOa2xhQm5leEpOdjh6MV9fSUR3STZHYkJaS0kycmNTeWJBeGFsUVhCTkNsNUQyZDYzZw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "www.unian.info",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-golden-visa",
+   "published": "2026-11-30T14:13:00+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "golden-visa"
+   ],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "eu-golden-visa"
+   ],
+   "si": true,
+   "score": 6.0
+  },
+  {
    "id": "d347f604e49dd26b",
    "src_group": null,
    "src_country": "AU",
@@ -2751,6 +5912,35 @@
    "programs": [],
    "si": false,
    "score": 4.0
+  },
+  {
+   "id": "416b263763c11437",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "ESTA Dec 2026 47.500 put (ESTA261218P00047500) interactive stock chart – Yahoo Finance - Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBTOWlrbHBvNFdnQ0gyMThzLUxrOE9IbWlLdzROWXU2YzFSUFROQlM4cXdYREdYVDVYRmZNTkxkclBoLWI0MGpVa1dQQ3NVWVl3SUdJRGN1ZFp6OG9NR0lfTmstUnN4VExkNlEzYmhn?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yahoo Finance Singapore",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-11-30T13:38:50+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "visitor"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "f0a01772c46cecf3",
@@ -3146,6 +6336,35 @@
    ],
    "si": true,
    "score": 6.0
+  },
+  {
+   "id": "e876a6200f540523",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Amitus World Publishes Guide to Europe Job Seeker and Work Visa Options for Indian Professionals - openPR.com",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRjZVVHQ2TV9RVlZKM2J1a0N2YkNpTlJSaWVjWHllSFlCRjNaanRlTTZOSHBwLU8zUWk2b091ejZjMGVRc2FtamIyS2hNdmZVU05QSjNyMXI3eExnMTlZZjhqVVQ4bzc1VG9SOUZKLVhqZTBPU0l6OWpTUnFvLXhhN0lrZ1VmbHhHM095b3VrdkVKWk01R1pwTUk3V2Ffa09O?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "openPR.com",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-blue-card",
+   "published": "2026-11-30T11:25:46+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "409d8b5937964625",
@@ -3595,6 +6814,31 @@
    "score": 1.5
   },
   {
+   "id": "c4fb007c75b3401f",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada Publishes 8 Conditions African Students Must Meet to Qualify for Special Study Visa - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMnlneGcwN1BlUkdHQmZYdzBHSXpwX0FCOXVveVp0ZHR2dzB5VUFaRXlVTnVRVWZqcEo5YU5xc3Y4T0hhWWF1NHBhLUQ2VHFMUlQ2VVVxbWgtNjRiOGYtR2tyRWNYRGxLVS1oMnNhaFctMkYwVmFxN2s1S3dYMWdNRDhFTHIzNV94OVphZGNmbjZFU1F0dmJVX3FSWkhETEJ0dFdaNlQ0ZEhRNmVkMVVjZmRIRDJoVThvd3QtZ3hB?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-student",
+   "published": "2026-11-30T09:05:57+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "7e56bb5172b3d396",
    "src_group": null,
    "src_country": "AU",
@@ -3666,6 +6910,83 @@
    "fetched": "2026-11-30T11:47:39.368407+00:00",
    "visas": [],
    "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "de379dc2d4576b9a",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "Can A Criminal Complaint Lead To A Travel Ban In The UAE? - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWHRHc0xJT2tsaDRlSUNxNVZUbDhVYzlzaV85c0RKOG9oYkt5VEpEZVdLTXlweE15ZnNiVHFsNnBtYVRsMlZ5MTVqdExZT3BDTzNfdkI0LVVQZjVfQkg3cE1Oam9hbHRCRDQycnU5VXhkbi1CblFkdjdDV0tOY3hGNEZQalVtc3hHUEZkd0VFZWpZdWdmYy02bzhiSV92RDc0VFJncThkcEdkNGphTGdBdURWanVERG9qUXBFaXZUNWcwU0hHMnA0?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal 500",
+   "country": "AE",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-11-30T08:00:00+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "601b573fad0f211a",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Visa Hike Prompts Dismay - Future Campus",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9mc3oxc2hWXy1sVVpzZjQtVnp0RXl6ek9GXzlLWHViZ3JjT0V3VXBIZGtwc3BfMW9pUzlqR0JWR0pxQk5XYW94Mk1iZG53REZNbEkzYjB4ajVISVFlWVZtVWFJbnRuR3o5TkpROHo2VkVVZw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Future Campus",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-11-30T07:57:57+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "64901829b7de77c1",
+   "src_group": "khac",
+   "src_country": "AU",
+   "title": "Australia Opens Work Visa Lottery for Nationals of 5 Countries with Tight December Deadline - Tuko News",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaUt1MGNKdWRPaDIxZ2o1bEtucGlXY0V0aDFTeW95QlRJNElkckNJUlFJblgtUTZkX1lGNVlPZTBlelVNZ2NPZTAxMWhnbUZ5OVNfaGNISHd5NV9MUlh0UnFCV0RJR2lXNnFYY2c4blUySUgzb1NicTc3VTd5djZWMWRLaFdaOFZQMm9ydjV2QTNtdzBhLUVhN3hFMzJ2VWs2MWY2NmRjQlJSNTllSUxlTg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Tuko News",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-khac-1",
+   "published": "2026-11-30T07:49:26+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
    "lang": "en",
    "policy": false,
    "direction": null,
@@ -3945,6 +7266,31 @@
    "programs": [],
    "si": false,
    "score": 4.0
+  },
+  {
+   "id": "8074f8cfbb1fc259",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "ESTA Dec 2026 85.000 put (ESTA261218P00085000) interactive stock chart - Yahoo Finance Australia",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1NdGFLaEt0blh0Rjl6cDV0YmhpM2dRWEZQTlNCS1JjeU5QanMwSzE4eFlEQndSVkVLYk9ucVkzcUo1Wm5fTXZBY0I1dXdSb1dFNWRVSGtrN0VtaDFsejc5WVN0Y29NdGJzMWNua3Zn?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yahoo Finance Australia",
+   "country": "AU",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-11-30T05:59:49+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "485cd4d6a40247f2",
@@ -4352,6 +7698,31 @@
    "programs": [],
    "si": false,
    "score": 1.5
+  },
+  {
+   "id": "9c717a8f99259551",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "ESTA Dec 2026 65.000 put (ESTA261218P00065000) interactive stock chart - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE42TEc3REN4LTJYY3BhUmpBdHdTa0lkNHY5bXJHSVZZbzhIUW1qMWhsYjdOY19md0ppdWhBWW1OSTJabTFja2VBV2dQV1JsSEpGN0J4VzdWcnNGQXNBR01XWUYybldtTldwYkhqZG93?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yahoo Finance UK",
+   "country": "EU",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-11-30T00:52:28+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "6715ed34dadbcccb",
@@ -5286,6 +8657,31 @@
    "score": 1.5
   },
   {
+   "id": "337925033873d0e8",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "New Zealand Names 2 Permanent Residency Routes That Will Be Suspended - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbjlXWHY4c3BUMEVBQXBqS0lzVWcyUkxkSm5hOHh3T01ucXdlY0VmTHdLNzczUWxydGs2T2JYVzJ5MkRWeDRPQUNFMnhMYWdXWTRJSzlzOVJveXlTZGlObzJjSXl0QmJ3YmhPMzhSNW9fejFTaFpRdjlzdGItVkljQWlBejNqNmZiR2NFcnRjWnQzWE5ocEE4?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-11-29T14:12:08+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
    "id": "df76199d69689be2",
    "src_group": null,
    "src_country": "AU",
@@ -6124,6 +9520,31 @@
    "score": 2.5
   },
   {
+   "id": "34021ee579face50",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "ESTA Dec 2026 60.000 put (ESTA261218P00060000) stock price, news, quote and history - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBmZmZ3SDlyR2JhRDRpbnZTX2xDeUlYYXF6UnlERHU1U1dlTzE2WmlkS0VmSnc1Q0dOZWtLNjMzdGdzVGYyQU4xeVdzVUpqS1NFTkswbV9DMm1SWUV0WGdWb1duNVFGUQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yahoo Finance UK",
+   "country": "EU",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-11-29T04:59:21+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "d58c531042c4efdd",
    "src_group": null,
    "src_country": "US",
@@ -6879,6 +10300,35 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "104ec2ba5e67691b",
+   "src_group": null,
+   "src_country": "US",
+   "title": "For the first time, USCIS denied more EB-1A Einstein Visa petitions than it approved - Latin Times",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPU2FYUU53Smd4ZzEwVzdGcC1EZ0NNS3llc2J5dG4zUTBzZThGM2FaZDNsQ0tVRzZxaFpTMzI1V1BnSXNtMHNveHQ4czFLOWVYb29vVkV0dmJkQzB4X0JoMjNBaDZNY0JBblcxVmR5cnhZcE4tZjQ2c2Q1M3JkYUcxVlFUb1RyV1JzeGZKcDhobw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Latin Times",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-11-28T18:13:25+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "eb-work"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
   },
   {
    "id": "e41e71a7a1624905",
@@ -8006,6 +11456,37 @@
    ],
    "si": true,
    "score": 4.5
+  },
+  {
+   "id": "b30312360113a1c1",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada Express Entry: Latest Draws, CRS Score Calculator, Eligibility & PR Process - Y-Axis Overseas Careers",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1fMWZZNl9zOFp5ejljalRJWlUtbWpPa0stS3VhdXlVbzJ5aTZaUGpGNkNjMzJwREEyUi1IYUM4TnlPZl9SUFk1NENGN1pjcktDemZ6eTRoUFB3b29YZDBTaVhB?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Y-Axis Overseas Careers",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-express-entry",
+   "published": "2026-11-28T08:00:00+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "express-entry"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [
+    "ca-express-entry"
+   ],
+   "si": true,
+   "score": 2.0
   },
   {
    "id": "c66b4f7a1d395e6c",
@@ -13241,6 +16722,31 @@
    "score": 0.0
   },
   {
+   "id": "bfaaeb58fd5e4850",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "How the government has gripped the migration system in 6 charts - GOV.UK",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMjM3a3AybFdSYU53bnUyTURJWk93LUtCbWRpekN2UzU2YjM2OVR4bWVQSmFEVnY1ZEVxbW5fSGQ0NWo5S3QxMXFVWmFGWFgyYXpYdXNuOHgwaTZqUGJRTTBQV2NiUXN2MExzOHZtcm1YMnFoZFFveGxMenR1UUtRMkxzSExKWTA4TDRrR3hvXzE2WTVZYU1CUjM3ZE05SUk?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "GOV.UK",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-uk",
+   "published": "2026-11-26T15:13:28+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "gov",
+   "programs": [],
+   "si": false,
+   "score": 3.0
+  },
+  {
    "id": "7c57f43d1c513573",
    "src_group": null,
    "src_country": "CB",
@@ -16082,6 +19588,33 @@
    "fetched": "2026-11-26T04:27:13.141898+00:00",
    "visas": [],
    "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "29269fa36168279a",
+   "src_group": "chung",
+   "src_country": "CA",
+   "title": "Only about a third of university-educated immigrants arriving in 2027 will work in jobs that need their degrees, even after 20 years, report projects - ThinkPol",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPN1hxUjJzLVZ6RllTOFk3blpaS25xdXVKNDJHM21VQUl2RjRtOUVpRjR6Q3VHakZNSDdjZE1ZVUxyeTM5dEk5WThDc2NLd2tSOGhPT3RueS00OUl5aHF1a1hWRC1HeV9UYlJWZTQ3M1ZkR1BPZmt5NHA4SlJjbm1sbkZDSzBUZms3X05FOC15c1JJSG5DNVNxX0RIUDJwR2pSdFFVUTVUaFNhVmkyM1pDNmJpY010amZjYXI4Tm9rc3B1UEU1N2JNZ3FaRGFSdzdhMElFX3JHdkpHVmRGNk9RWFhDSnRwYWRhdDhIX2hsdmZTVjh3b3ppdmo0eGJOb0FpeURSb2s2NjExeEU?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "ThinkPol",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-chung-2",
+   "published": "2026-11-25T22:24:13+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
    "lang": "en",
    "policy": false,
    "direction": null,
@@ -25143,6 +28676,31 @@
    ],
    "si": true,
    "score": 4.5
+  },
+  {
+   "id": "739427f78d65827c",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Austria Immigration Changes 2026: Employer and Sponsor Action Guide - Global Advisory Experts",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeUZGb0FJSGtsT1EzNklvb0g4S0hEa0c0Q3gyMGNiMnE5cHZOR1lEeHJuMEQ0UzhMakRlX1ZxWjJwc1NhMjFzNXZnQ3k3Sk1qYnp5UXNhd1ljLUlxN3NKNGlkUFBFUV9hSTl3UkJvU1VKaEVpN2NTWEZ3dVFxaEFDMzVRSmpCcUNxdURMc3k5NA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Global Advisory Experts",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-family",
+   "published": "2026-11-23T10:06:34+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "b9a8e2ed0c8f5481",
@@ -40486,6 +44044,35 @@
    "score": 0.0
   },
   {
+   "id": "c5aab0ecdfae2c8f",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Armenia Citizenship by Descent: Who Qualifies and How to Apply - IMI Daily",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5SU3Etc216MWhxT1ladFAtTkxTZVI4UExRYzhzR1RhX1pZaTdKSHMzNFVuOHdud3ItalRYY3VDTlFzRW9XemsyaXFEdGlWNTZNUHdNS3JHX0FtcXNOWFAyckdLM0tIaEE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "IMI Daily",
+   "country": "AU",
+   "type": "news",
+   "source": "au-citizenship",
+   "published": "2026-11-18T08:00:00+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": -1.5
+  },
+  {
    "id": "db13f6a697297f3a",
    "src_group": null,
    "src_country": "CA",
@@ -45974,6 +49561,35 @@
    "direction": null,
    "prio": false,
    "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "098b2fc5a8a43b51",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Newfoundland and Labrador Issues 54 Invitations in November 16 Draw - Immigration.ca",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWGlPMXlYb0MyTlZOZzlocktmdmdxamRKZGR2cXBzRTVjWkprU2RtYlpfQVRtdDUyNEJHSjAwWTZyUTdkZ0hsYjZuUmozaFROckl3U216Vmc1ODhPSUY3U3RGdi1RR0ptM0Z6Mk01THk3Tzc4dFRNSjdTSUFDNkVZOXlBanFyeTNfYVctTGRidnAtUQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Immigration.ca",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-express-entry",
+   "published": "2026-11-17T08:00:00+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "express-entry"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
    "programs": [],
    "si": false,
    "score": 2.5
@@ -53846,6 +57462,35 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "87b60f374a5d5b8f",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Germany introduces online student visa applications, scraps previous waiting list - The Bangladesh Monitor",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQW9BTmhGbHJ4RVdOc05OUVBFVjBwSy1LT2pYQXRNZ0d1WE8xdDJEQ19renJ2S2xqM2h5V041ODZBWGRzV2s0UVROaEhfcEFvZjc5R1VGSlJVMVdQcG12cGQzVHNqbmRzZTJqX201SUdzRkYwYlZrRGNsb3VxVFV4Yl9UTzNLdzFNckcxMUQ1YjMxZUFLTlR0bENJUHNPc3Jaa2w2eDBhQUZnM2JTbUJMS3pRNXg3QQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Bangladesh Monitor",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-student",
+   "published": "2026-11-15T08:00:00+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "ef2adaf827480b34",
@@ -70013,6 +73658,31 @@
    "score": -1.5
   },
   {
+   "id": "611c9cdcd4672556",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Irregular Border Crossings Into the EU: Statistics by Route and Nationality (2009–2026) - SchengenVisaInfo",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBEczYyclRKeDI2Z1l0SzJ1UFhWNUtjN2dCSjJvSlFWMTdiQXRRa3JBX2h0TkxCckRhVnJJQmI3bkEweDVfWnJxZ1hWd2l0clF5MU5UUjA1ZUF6MEFUUFhhX09ENTVkYlhBcGJYTXVKc2lVeTZ3SXc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "SchengenVisaInfo",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-blue-card",
+   "published": "2026-11-10T08:00:00+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": -1.5
+  },
+  {
    "id": "3aabb2fa9eb92803",
    "src_group": null,
    "src_country": "NZ",
@@ -83408,6 +87078,31 @@
    "programs": [],
    "si": false,
    "score": -1.5
+  },
+  {
+   "id": "5bbf666127c9f199",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "UK plan to use LFR for immigration control tests limit of proportionality - Biometric Update",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSHc3RTc4NUJLUVloTWN5YURZeFV5ZGpsQnFKbFdCb3pfM0IzenlUdFJLcFhOZldnRTB0LWxfTjVJX281b295R3h4QnA0Z0tGU0Z6Rkc3V2lJSmg0eFpPXzJ2VW9pamUtRXBhaVhZSndHTXZ5YkF2VTN3R2puMVJQZVVKb3phQktFVDE5NktjUVFtQXlhWE8yeHhfS1kzNzBuTjFTWXRiTjZBSy1LNnNQNDRn?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Biometric Update",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-uk",
+   "published": "2026-11-05T08:00:00+00:00",
+   "fetched": "2026-12-01T19:31:20.371636+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "b29cbf4cf172e8ed",
