@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T09:00:18.966914+00:00",
+ "updated": "2026-12-07T22:55:44.440814+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -376,7 +376,7 @@
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
    "ok": true,
-   "count": 13
+   "count": 12
   },
   {
    "id": "cb-gov",
@@ -394,37 +394,37 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 25
+   "count": 33
   },
   {
    "id": "au-travel-vn",
    "name": "Google News – Du lịch AU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "id": "ca-travel-vn",
    "name": "Google News – Du lịch CA cho công dân Việt Nam / ĐNA",
-   "ok": true,
-   "count": 3
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 24
+   "count": 26
   },
   {
    "id": "nz-travel-vn",
    "name": "Google News – Du lịch NZ cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 5
+   "count": 6
   },
   {
    "id": "ae-travel-vn",
    "name": "Google News – Du lịch AE cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 10
+   "count": 13
   },
   {
    "id": "us-du-lich-vi",
@@ -478,7 +478,7 @@
    "id": "au-skilled",
    "name": "Google News – Úc – 189 / 190 / 491 · Tay nghề độc lập & đề cử",
    "ok": true,
-   "count": 24
+   "count": 23
   },
   {
    "id": "au-student",
@@ -490,7 +490,7 @@
    "id": "au-graduate",
    "name": "Google News – Úc – 485 · Tốt nghiệp ở lại làm việc",
    "ok": true,
-   "count": 22
+   "count": 21
   },
   {
    "id": "au-investor",
@@ -502,7 +502,7 @@
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
    "ok": true,
-   "count": 18
+   "count": 15
   },
   {
    "id": "au-parent",
@@ -556,19 +556,19 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 9
+   "count": 11
   },
   {
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 32
+   "count": 31
   },
   {
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 26
+   "count": 23
   },
   {
    "id": "us-eb5",
@@ -639,14 +639,14 @@
   {
    "id": "us-sheet-tay-nghe-1",
    "name": "Sheet – Mỹ – Tay nghề (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 20
   },
   {
    "id": "us-sheet-dau-tu-1",
    "name": "Sheet – Mỹ – Đầu tư (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 1
   },
   {
    "id": "us-sheet-dau-tu-2",
@@ -657,8 +657,8 @@
   {
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 10
   },
   {
    "id": "us-sheet-khac-2",
@@ -681,8 +681,8 @@
   {
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 18
   },
   {
    "id": "ca-student",
@@ -723,8 +723,8 @@
   {
    "id": "ca-sheet-tay-nghe-1",
    "name": "Sheet – Canada – Tay nghề (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-sheet-tay-nghe-2",
@@ -741,14 +741,14 @@
   {
    "id": "ca-sheet-dau-tu-2",
    "name": "Sheet – Canada – Đầu tư (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 39
+   "count": 40
   },
   {
    "id": "eu-golden-visa",
@@ -772,25 +772,25 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 19
+   "count": 23
   },
   {
    "id": "eu-student",
    "name": "Google News – Châu Âu – Du học châu Âu",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 11
+   "count": 12
   },
   {
    "id": "eu-family",
    "name": "Google News – Châu Âu – Đoàn tụ gia đình",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-schengen",
@@ -807,14 +807,14 @@
   {
    "id": "eu-sheet-chung-1",
    "name": "Sheet – Châu Âu – Chung các loại (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-sheet-chung-2",
    "name": "Sheet – Châu Âu – Chung các loại (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-sheet-dau-tu-1",
@@ -832,7 +832,7 @@
    "id": "eu-sheet-khac-1",
    "name": "Sheet – Châu Âu – Khác (1)",
    "ok": true,
-   "count": 31
+   "count": 40
   },
   {
    "id": "eu-sheet-khac-2",
@@ -843,14 +843,14 @@
   {
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 29
   },
   {
    "id": "nz-smc",
    "name": "Google News – New Zealand – Skilled Migrant · Định cư tay nghề",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "nz-aewv",
@@ -862,13 +862,13 @@
    "id": "nz-investor",
    "name": "Google News – New Zealand – Active Investor Plus · Đầu tư",
    "ok": true,
-   "count": 28
+   "count": 26
   },
   {
    "id": "nz-business",
    "name": "Google News – New Zealand – Doanh nhân · Business Investor",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "nz-student",
@@ -879,14 +879,14 @@
   {
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "nz-family",
    "name": "Google News – New Zealand – Bảo lãnh gia đình · Parent Boost",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 4
   },
   {
    "id": "nz-residence",
@@ -909,8 +909,8 @@
   {
    "id": "nz-sheet-dau-tu-1",
    "name": "Sheet – New Zealand – Đầu tư (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 13
   },
   {
    "id": "ae-sheet-chung-1",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -945,32 +945,32 @@
   {
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 8
   },
   {
    "id": "cb-grenada",
    "name": "Google News – Caribe – Grenada · CBI",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "cb-antigua",
    "name": "Google News – Caribe – Antigua & Barbuda · CBI",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
    "ok": true,
-   "count": 21
+   "count": 20
   },
   {
    "id": "cb-dominica",
@@ -981,11 +981,1577 @@
   {
    "id": "cb-regional",
    "name": "Google News – Caribe – Quy định chung CBI Caribe (ECCB, OECS, EU/Mỹ)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   }
  ],
  "items": [
+  {
+   "id": "0d0884345cd6c5be",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Skilled Migration updates: ACT, Tasmania and South Australia - Absolute Immigration",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNakRLclpuZUxLVmhjLTBzRTJ4OW5HU05pcjRFY3M5ZDRER0JHWHZETDV3eHBzeGxELXkwMlhFNFpNQ2JlMDVDNVpURlJHdzk3cS03RmZIR3hYRld6aDM1Zk9IMVk2OThSajBkZWZvZG9XVnhFNlgwSy1yUExLUWRNT1EwSFFqay1XNk9NV0dnRDU3U2tZWUt4UFlZWQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Absolute Immigration",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-07T22:52:46+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [
+    "skilled"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "au-migration-program"
+   ],
+   "si": true,
+   "score": 3.5,
+   "title_vi": "Cập nhật Skilled Migration: ACT, Tasmania và Nam Úc",
+   "ai": true
+  },
+  {
+   "id": "59e9b85023d98337",
+   "src_group": null,
+   "src_country": "CB",
+   "title": "Saint Lucia open to 2030 CIP closure, still wants revenue safeguards - St. Lucia Times",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQa2E0MTA5Rm1VUHpGYml0WTV3TkdwejlwYTVqdHhBV1c5ZHJKMHoyeGNzZEhQWmhzbVlDNklEUHlIVzRLUEZhanlwWk5Qd25SRnl6VTJCd2U5dWJ0d05Hby10MTFZX1FMVHBUSTFsRVZWX1VlbDlWcjVsbEs4MUh5RTROX0ZnaTdHM0tzNFZPZHBrOFh1UzJLRmtDT0RlTHF0eTFKUzltOEJ2TnZY?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "St. Lucia Times",
+   "country": "CB",
+   "type": "news",
+   "source": "cb-st-lucia",
+   "published": "2026-12-07T22:31:30+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [
+    "st-lucia"
+   ],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "cb-cbi"
+   ],
+   "si": true,
+   "score": 6.0,
+   "title_vi": "Saint Lucia sẵn sàng đóng CIP vào năm 2030, vẫn muốn có biện pháp bảo vệ nguồn thu",
+   "ai": true
+  },
+  {
+   "id": "9f1aa05aa002ebd6",
+   "src_group": null,
+   "src_country": "US",
+   "title": "US Department of State Releases December 2026 Visa Bulletin - Morgan Lewis",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQ0c0emJ6bDRhUXFXdkRqTkVPRC0xTjJYQy1fbDJKR3pzRm9PRFNzMFlZTkwzbmN2QXVERWFIQ0xhZTktTkdaWHNESUJFQU02UHZTOEJseFNiQ0p3TjhlbmE4aHFXVlB3V0FpcWcxZHItYWRhZm1CbE1BNEdUbGpLTEVBYlY5OHFsZHhWZnhTV0s0dkhnNURBbzFDY2s4SHRkMlE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Morgan Lewis",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-07T21:20:22+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [
+    "visa-bulletin"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "us-visa-bulletin"
+   ],
+   "si": true,
+   "score": 6.0,
+   "title_vi": "Bộ Ngoại giao Mỹ công bố Visa Bulletin tháng 12/2026",
+   "ai": true
+  },
+  {
+   "id": "e0ad7c9a9337124a",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Kitchen helper from India with $4,700 in bank loses work permit challenge for Winnipeg restaurant - HR Law Canada",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSlFFZXpWN29BaVNYUjl0azc1WlFBUzRJaXh4b1pxaWxtbm1uR0FxLUt4UnNTdk8wb1dCYlRvM0VCZjU4ZC1qbG5SX29FOVYwWm5US1ZELUlOeWRqaWNtekFCakluZmJkeUlMd1YxeFlVSEZlLVZwN01wMy10LXhWSWVzakRybTBZYXVYTU9Bb2VqVlF4VXJyWkZwY0M1QmJmem1zSU5GRFMtMGhxVTctbGI3WVFOQUo0aC1BU2tJTGt0dGZnYTJR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "HR Law Canada",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-work",
+   "published": "2026-12-07T21:04:45+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
+  {
+   "id": "c1a96e74da95921c",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "NZ international students worth $5.1b as enrolments rise 9% - B2B News",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPU3gxbzRFVC10TEpqZnZjdEhnSEU0QTRySVJ2dzhkdmhIQWpiM09BbGxQc3dNQV90SVdrbW5vMmlpV2t6cG1mMkx3WjQyTkQ0dUJCY2MtMG9GckZyZElXMFpER3d0ckU0ZGR3WS1kcGc5aWtFaG9OOGRvdXZuNmYtcUY2Z3JxX0tQcUhDRGdfbUtvd2FZVmR2b1M1R2RzWkV6?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "B2B News",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-student",
+   "published": "2026-12-07T20:39:06+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "1d53d59cefdbb8dd",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Third-Country Removal to Cameroon: Pennsylvania Judge Orders Return - immigration-analytics.com",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYy1td3BOSTBmSGtWVnVqUzdRMl9VV3JPTzhwc0MxNE9WbGZqUFFuVlRPd2twQllhSUxIU0JUOEhFUkdONWJueVBsRjY2YXpRX2RRUkRmNUIwQzI2M3BsNDBPOFo4dnlzbDlGZm9ucEtzZi1ualVCenZ1NzQ4WUgtUGlzT3IzRTZpaUdxeWVYcDdaSm5QbTdVRGhtU3hqcUFNVGRoODF6VXBUOVQwUkNqU0RB?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "immigration-analytics.com",
+   "country": "US",
+   "type": "news",
+   "source": "us-family",
+   "published": "2026-12-07T20:06:30+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "057fe55a16963ad0",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Alberta advances 917 workers on provincial immigration track - CIC News",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYURBZDdJcU5OTER0RHhXYy1lX2hjd0ZQdjJiZUw3ZlFQUlZkSXB1UXBCbkNnU2N1ZGdtTjRsVVFyaF9XMUI4LW9ZR3RzZXIxcTd3NXRkM095czUtQ254dXFFQUs0WW1zcjdudXhQQmRPQVlmMGNQbUhZelFLZi11TExfTGYyc3dnakFOc1JsZXZ4WThsUXhJME03WmxFb0NMYUQzUGVOOErSAa4BQVVfeXFMT01Rd3VOZmhQWHB5MTZtMkMtX19ZN0JFajdJRDN6M0x4Z0JwYklNYmRpWTFvaVFMU1NkUlVhOGJSTTBzYVVaWXFRU2JJdTNPUmhrM1ZjdW9nWlJKbkpGS2VadzI0LTRhaHhJRTlJeC1DVWhxdV9JVGdXUkpGMmgtUmpsVWs1UHFVSTYwNTBRcm8xTkswR0JNTGdpZmkwbGVoeTdmVS02OUNlMFJ6ejN3?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "CIC News",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-express-entry",
+   "published": "2026-12-07T19:58:54+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": -1.5
+  },
+  {
+   "id": "e423e728795970aa",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "EFCC Arraigns Suspected Fraudster Over Alleged N6.3m Visa Scam In Enugu - TVC News",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNzlyaG5fQ1NmNGhUbG1ySnRpck1CMy1pY0xWOG1iZUsyNm9Nc2lLRFRVcW5YVW1RVWluYXFJWkN5VW1DZnZSbm1GTGFaU2JBbFhNcHNjMEp3V3JHR3I4RTktS1hfT2ZWX0Jia25hOUZZLUdMQkprc1hfcVpRY2k1MU1ZSnV1azJhendId1podEduVTZNQUVnSlF6WQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "TVC News",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-07T19:47:00+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "951f2b0e9992abff",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada keeps 2027 study permit allocations for provinces at 2026 levels - 3News",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMDdySUd5Z2c4emFocTNkTTFOREFTYzB5ZnhBR0xjdjExbXN6TVlOVkx2NUw4cURxRXRvMHJrVUhydVRYNTBDSGJnRDVlTEVmcHVkdzZCMkV1NlY0WHB0cWd0Q1ZobnpOZFdWa2J3eW1aT3RGWGVXdUJ5dEh4RlFGRVpYSTc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "3News",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-student",
+   "published": "2026-12-07T19:40:21+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "71209c023b0fa540",
+   "src_group": null,
+   "src_country": "US",
+   "title": "US: Immigration News Update – December 7, 2026 - Corporate Immigration Partners, PC",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbmNGd004TDhqbVBTNGRscFBocGRHS0o1dlkxTzA4aWZDUFkxRENaczBGMEpPOS1RQnhYVXVmV215VGdWMk5fV0J6cG1aZkFzOFpLMk8zSldtcHBZN29iaU5EWFFFNFJtUHNBbUNsNFFYZmFoNnlSWHRXSkhQb21DSHdPVkFITU1jdXpvcA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Corporate Immigration Partners, PC",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-07T19:31:35+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "372e0933f0ae8fec",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "EFCC Drags Man To Court Over Alleged New Zealand Visa Scam - The Whistler Newspaper",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQM1cxN3JfUkZ5dUlRNU94V2JKRFpheGhhYzRJSmRwUDU5cXRBTWxWUkdtaGlHUXFMZEdqRlVqa3VrdUZnQXlramdUUmM0QnJHSUVaQjFhNDcxTnAyOXctOVRHRnAybExyU1lfZVJRM1I4emRTWk9vQWo2LTVtaVdOME8tUDdVLTR6M1E?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Whistler Newspaper",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-07T18:53:35+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "d4243eaa77991acf",
+   "src_group": "tay-nghe",
+   "src_country": "US",
+   "title": "EB-2 NIW Approval After an RFE: How a Consulting Practice Showed Impact Beyond its Own Clients - The National Law Review",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc0pSRXZzZUdlME9RRnNPMTBfejF4ZFJYWFJtY3ZNdlphRFRTOVh3VERxb1B5eDZrMm5Bek1mQzJ6bEUwbEVFMGh4NnR1TzZaRFloeDk5Q1pfT3dwYWpLaWFEZlgyV1Jrdkk2X0ctTmo3cW1XSnJLdGNDd09NUUI4bUpVYVZfYmVEblRFLVdhenp1LW9NREhybmswTnVQNmdnYTlhQm5MbUdFNHpGRHhFbkFCTdIBuAFBVV95cUxQOXlEd1hwM0JHTzZuR2NaazhVZGREdHZwU1BTanhTWlUwQ1N1aXcyaFpWRjVpZkJEMmtleTBQbG5iWE14XzdiRkNfYmZZR2ZJcmNNMWl5QkZoTFZYYUtxaFphTURyajBNUC01WEs0em5sN0YwNFRTWFR5QTRHME85cGtFd1JSQV9ETGZMVkpTYmRXR0Z6Zl9heGU4LVVtZkVCWFluTk9Rd3QxaW9ESmhxTjVMcVdnNEJI?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The National Law Review",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-tay-nghe-1",
+   "published": "2026-12-07T18:25:21+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [
+    "eb-work"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
+  {
+   "id": "a5c6c5cd96851002",
+   "src_group": "chung",
+   "src_country": "US",
+   "title": "US judge strikes down Trump policy of detaining refugees while awaiting Green Card - Middle East Eye",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWVpqSzFtck1zYmpyS3JuWk5CVi1vak5menRxNEVoZVlhSkpVUVFuTkM2bWtsdFQ3NUVWa0d6WnJiS1k2SVpUa2ExLTBhSllXZG1sMTFCTFVvZDhFblB4ZXlJNFpZOXl0MjQtdHBpTVFOcmlZRTM1X1BqbFZydHhiY3p2SDZVVjZUXzhaZHZibUNCLTZhV3ROSkZfQlR4YXVoSUxzME16U2s?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Middle East Eye",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-chung-1",
+   "published": "2026-12-07T18:23:00+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [
+    "green-card",
+    "asylum"
+   ],
+   "groups": [
+    "chung",
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
+  {
+   "id": "16ec121a7408029f",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Italy closes employer pre-filing for 165,850 work permits - Daily Voice Of Asia",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdmRLcV9TMzJqU2lCQmUyaDMwa3Q5TERycVZJS014X2luM1I3N2t0U0V6WW91Q2pOUEtQc21JS0NiZGtSb0ZWRkFaaWRLNTJDMFo2WFZka3M1M2dwVERRTXB6NVN5QW5XOXBuNF9DQ2YwdW1CZVl5bjdBLWlHT0VzeFpaZU01RjhSWmVjNHRZb0pXZw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Daily Voice Of Asia",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-work",
+   "published": "2026-12-07T17:51:33+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "c5905f089869bac5",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "EFCC arraigns Enugu man over alleged N6.3m New Zealand visa fraud - Vanguard News",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUk5wVlUzZGZXVEFLT1g1WkNlZUt6anY2ZkpxZWs5aGF0cDVxd0tWSHZIY0llLTJKeDZYSlZKV09ncnFtTVIwZE44bjNyMnlFQ3R1cVotNmFxV0k5bENzSkVUT2dWRk03bGtCVDFmTzlKRHBwbmFJazdFcVI4b0dMZHNKTVFWUVNHVXBsVmVBTkhVa19LcXZ6bDc5Y01xd3F5eUhibdIBqgFBVV95cUxNc0lfNm9DUXlaQU55VjNiRVlRWnZLVzdzckowckJXOEkwMGhBem5KN20xSW52R01OOHZDVERHMW1QS01TX3hDRXB0Z09xOG5lbExzZDAzdmRUdkZlNUFlWVhlNG0waTFuNEdXWE5ESHhRT2tGZTJrYlVrYjJBQTRxNV9Mb0JTMHptUjR1d0c5S2VyNDBrLXppY0pkM0phSWlVVnFlUmNHTmZBQQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Vanguard News",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-07T17:36:13+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "8c54103008a49a30",
+   "src_group": "tay-nghe",
+   "src_country": "US",
+   "title": "EB-2 NIW for Environmental Compliance Consultants: Showing Impact Beyond a Client List - Lexology",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcTd4VzFWTlliRlNOODZMRDNjN3RqNk5kRVgyOU1BQmRCUmM3WkRKb2xhbEtaS3Z5TXhmMVFZdkE5ZmxsS1dBQ3dFUkZNRkxiR28yRlJ1X0dxVG5DT1RhYi1sWVdlb3NscmdUMG9QWmFvLU04c0FLckNWTW5hVlhoS1pUaHU4Nmx5WHFR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Lexology",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-tay-nghe-1",
+   "published": "2026-12-07T17:06:55+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [
+    "eb-work"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "aebd47854b05b272",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Siam Legal International Issues Guidance on Financial Sponsorship for US Visitor Visa Applications - Milwaukee Journal Sentinel",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNUNsdHN5ZnhBUnVJVGNTSHduU3ZPUFRkSzFmZEFGSjhwaWtyTDVlY1hFeXJUY2dXc0JLWVV6cFhqTlMwdE16R0VEZy0zTEgzemtKdVFoc3otaUJVNmRhd09RLVRySU9QOEZXV3dBaGU2eGg4NHkyNzEyVEZHQlp4aVBuNHE3N1I2RllxSHIxVVJlejd1eDVfZnNhMTVkTlU0UUFUNEVMZEpZWlN4ZmtZRzAyTXhJNGxnN1htQTY2Z0F1alJiMHM4ZkF3MGN2cVh4ZTBGbkh5TURiZlgwSlNjWU12UXZnQQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Milwaukee Journal Sentinel",
+   "country": "US",
+   "type": "news",
+   "source": "us-visitor",
+   "published": "2026-12-07T16:51:49+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [
+    "visitor"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "dbd06730da80215c",
+   "src_group": "chung",
+   "src_country": "US",
+   "title": "Crystal Lake Army vet says wife detained by ICE after Green Card interview - Shaw Local",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNWo5a3lXTmpBNG5wUXdwU1o5X0RxODYwZTZEczFqMHVEWmZCTDFMdFZ0bXg5LXNIZWpUcTdveHdjT25qNFpkdHlpWm50U3ZVT1dUR21NVmtJU2tKQl9TSGJ3TWtSa19taFBlWTExd3EtU1Q3a0ZucUEwRjZzVldZUjgwc2NZaFcxQzFwS3pZbUZCZ1hHcVJkMWhNY2RsbXpCc3lkcTN3Vm5qTGFoYlJXMXN6R0NyZERYWjQwUVBrNmJPN3kxTWkzXw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Shaw Local",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-chung-1",
+   "published": "2026-12-07T16:48:35+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "557fe2a2a0adfabf",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "IRCC invites 717 provincial nominees to apply for Canadian permanent residence - CIC News",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMndFenZUR2lfSVVnNG9qeFVkM18tZENDdEdtWnFaNnh2VmtiR3o4XzdjT3ZJT29uLTNseFEyY3d3OGRTVVdxaUhzWWpPcDBuZnIxMmRDMVItVm1PVzNQU0dnZDc3TnhwNkpUelJwTEtySEI3WFJ6aTF2SExHZ0VyREZ4Vkc3ZDM1cnI4dGR6RGhGaDFjWGdJMXpyVldIZjhvYzJoMGMyTTdTcmpobmNuaWFIM3BfamE3ZkdaVnhEUzfSAcYBQVVfeXFMTkgyMHRTb3dPWGVBc0IyaHM0Z3oxSENIZ0FSdlVxU1lua0ZpRi1DSkVleXJ5ZGRibm5mbG5vZ0FRbHk1ODdCWVJwMTFWY2FwdzZZemJhLUFXSEF0ZDVhTUdSUVVIS0xLaDFFakJ4MnRTdVRUTjI5WXdfNEdpYjlKQTBhblZQR3lIMFhCaTh3XzVvbUxFRXRzWFlPYTNHcS1qTW82b0dfeWlFSVBhWTNyZkhsbDUyTExYSnhMWnNOT3ZjVVN1Yjd3?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "CIC News",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-express-entry",
+   "published": "2026-12-07T16:36:55+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [
+    "pnp",
+    "pr-citizenship"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "2c3bc012ff1736d3",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "First Express Entry Draw Of December Sent 717 PR Invitations - INC News",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9JRDJBSXZDbDczNUpLRWhROTJzZWJKbjFjNXJfSERKUUNQbW0wZWFGRVloaHJTTHZOVloyZzlpUlByNUlmNTFUYmgwSUtONnhFSlhxUUhObU1BbV9OQmlxWW9uUk52elhNUkJhT0dRek9taV9tM0FB?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "INC News",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-express-entry",
+   "published": "2026-12-07T16:11:42+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [
+    "express-entry"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "ca-express-entry"
+   ],
+   "si": true,
+   "score": 6.0,
+   "title_vi": "Đợt rút thăm Express Entry đầu tiên của tháng 12 gửi 717 thư mời PR",
+   "ai": true
+  },
+  {
+   "id": "69d701146e920692",
+   "src_group": null,
+   "src_country": "US",
+   "title": "New rule: Kenyans in US face Green Card risk if sponsors are denaturalised - Tuko News",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWWtsSDE0T3FVVXM3TUFRR1ZYbC1rWWRlb3d2YUtETHNqWWkycDhUVTRmOU53UjJ1SFUtdGs0dzJrRk91NUJESkliU2RNdk9JTzdkNEkzSnd0MDEzdzZuUWFpSDB0cjA3cDVQb1AzdjJ2aDFBZ0RJTHpFamNqYkIxYmpGWXd4ajIxcDZNMTVXWTcxaGlaOUpGYlBSWFp3MnpOcG4wY0FxbDI3b1pSYWlTRDM2NFNmLU96OXJHR1BYUG5RcEV2?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Tuko News",
+   "country": "US",
+   "type": "news",
+   "source": "us-family",
+   "published": "2026-12-07T16:10:58+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
+  {
+   "id": "2c9fde374511123e",
+   "src_group": null,
+   "src_country": "US",
+   "title": "India e-Visa Now Costs $0 for Vietnam, Singapore and 4 More - deeparrival.com",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdzVhSGRnRlkwbTdNNzBiVElqcU9qUWN5MS0tU3pKRHBqeUFwbVZHQTlqeVlydy1LUExNd1JfaHpkS0NoQUNneUYxaW9QR0JBSFBOTk1LQnJBWGo1c3h1U0YwZDFkOUhyVlZoc0o0ZWZwVjBlb3I4bjFEdWtFSmlRd1BEd2JRdjZUZG8tVllXbTlYc3k3M3ZYV0pGbW9Edw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "deeparrival.com",
+   "country": "US",
+   "type": "news",
+   "source": "us-travel-vn",
+   "published": "2026-12-07T16:09:42+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "dc06671f5fed4b5d",
+   "src_group": null,
+   "src_country": "AE",
+   "title": "UAE Offers South Africans 14-Day and 60-Day Visas on Arrival Under Specific Conditions - Briefly News",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZDJ4ZlFsX2RiYWxQTEVRSVFBdUZENUxaZ1Z0YkNvSTBMWVYxX0kzNjhzTkdyVkdRckRQOTN4c2I0a1VUd3RGUzZlSGkxa1pkYmtYUzVQb3E5NFI4TjhyUnMwSHVVaVZfUDNkd19ueHJ4U2h4R05QM3lGMy1RQTFJUnlaOFBSNENaeVl6WlM1aXJEUFhDQ2NlS05wbVhCS3lOaXRHcTFmdW55a2dDRnFR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Briefly News",
+   "country": "AE",
+   "type": "news",
+   "source": "ae-travel-vn",
+   "published": "2026-12-07T16:07:03+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "077225bd5bf45588",
+   "src_group": null,
+   "src_country": "US",
+   "title": "27 U.S. Immigration Issues to Watch in 2027 - The National Law Review",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTLXBxVmJ4aXhQLWgxWnNPVEpZMzlDN0hMNHRuYVpfRk1TNWtUdGc4bzVzcHpfU0c2T3NqMlRfemlsVDdIVVg2cVBVckdEemFNSmowcG40a0FzMGdOaGxwNXpFa2dQRjhhNXFWZDZkeGw3U3JSR2lV0gF8QVVfeXFMUGFXb21IeEZoSk1wYkVFNkt4MC1NNWctZC1INjRET0VhX2JQTFpEMGtRNUlKaDkwWVdhMlNjYVcwOXRSSVpqZmFRQmVLR0ozWUsxVDE3SzFQeGx3OVdKXzlJS3F3MG10UGlxYlhyVG1SN05fZDZhV2dpX3hfRw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The National Law Review",
+   "country": "US",
+   "type": "news",
+   "source": "us-eb5",
+   "published": "2026-12-07T16:06:50+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "58289e8d0ce888a0",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "Iranian Filmmaker Pouyan Sholevar Faces Travel Ban After Security Raid - IranWire",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNalhxMU5EWTBQbnNueXR6NGZqZVVkczRqaXRpLTkxNTdlcEV2eEEzQ2dLc3FDSGItdzE0ZGd2cjRmZVpZT0g2MlpxUVlkdDNhc3RMOXJPYjhZM1NYeFBUTTV4R0s3SE5ySWpjWlRqcVlKbFAwdXkteUZjUk5sSUFLNDliM19tN0N2MW51Ui1XU1ZaWU1WQmZ0STN1cU1yM2Y2VWRhVHVqT2twVkE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "IranWire",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-07T16:06:14+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "1272569a5c506903",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada Work Permit Deadline Approaches Under TR-To-PR Pathway - Immigration.ca",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcU9vR012VDIzaGtOalZ2aE91dEItQ1E4U0pNcWFrdjJZSGMtV0J0OGVNUmdza3Bub2xCa2xDOWpsc1A3TVp5eGUtWUZSNjk2bVRLYTFXaWJONlhTT3N3REpQbW80bFVDb1IwalQyQW5VUUFMVVBiV0hOSVR1b3MxdEJOLTZJeDlKSzNqVDZR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Immigration.ca",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-work",
+   "published": "2026-12-07T15:59:34+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "8d6f917f9d1badbe",
+   "src_group": "chung",
+   "src_country": "US",
+   "title": "DOL Launches Sweeping Audit of Green Card Sponsorship Programs - Bloomberg Law News",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdHdQcjFDbklxdWx5dWVZTTFjMGV4R1F3TnBjUjZxN251cGhJZGxiNE5RbFplRlJwd3VudERiYUVwVk5hVjI2aUk5YUFBMHpSdVR4dldaS1ZhRG1SbHRZaXp4dHYtUVJyU3BzNDNfaVgtREoxYV9OU2lEa0ZmdUYtelRodWVuMTRGQ0FNSmdONnBVSktDWmtnUElGRHg3QW8tdHQ0Qk1adW9JWEpZNFg0cQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Bloomberg Law News",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-chung-1",
+   "published": "2026-12-07T15:39:00+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
+  {
+   "id": "ce9571fc1891f517",
+   "src_group": "chung",
+   "src_country": "EU",
+   "title": "Senegalese March in Dakar Demanding Easier EU Visa Procedures After Deadly Migrant Boat Disaster - SchengenVisaInfo",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRmQ2YkFXcVRzU2IyWkNQZ3FFblFNMFd3aVJEOVItc0FnNlFaUURkN29nUGtIa3JMNjJiaF8wWDhWYUpaQko3NUk1X1dXU0RKZ2FxY2d1dWhOanphQVJTTUxmOWNTYmh0OUhNQWNBZTBpUXRhcjlHc19KakNydHM3dXNKM2ZPS0lkUC1pWmJ4M1Y2RnY1b2UwNGFlbEFDSGNlUWFtVGJIN0tBOU85TXdheE85ZHVFTVNYQ1lKYWhhZFkxbkUyZTNfMWJaZw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "SchengenVisaInfo",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-chung-1",
+   "published": "2026-12-07T15:38:27+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": -1.5
+  },
+  {
+   "id": "7451a2ce8659f082",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Amplitude’s Nestor-1 well intersects gas in offshore Otway Basin - Drilling Contractor",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMUZZNjc3cWJMOTFfaW54RnhiRDQxbGJzRGlLQnFzR2MtckdiMkhFRk5lbGVXQ29nYmF4TlVsMVFSTG9jcVA4NHV5aXdVcXhWdGdsM1NUTFhuUFREOFV0eGFGU0FrakN2Y3A3ZEMxOGU0YjlPMF9oQnN0OU5hSEZIMEx5eGVlWmpKNS10SDRMaTJhTXNITVp0QmxQZXU3YWlESmc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Drilling Contractor",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-1",
+   "published": "2026-12-07T15:12:25+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "e9e44040201a2dcf",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada Study Permit Cap 2027: 309,670 Applications - Techloy",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE16RndfSUZKYlluNnA5bU5reDhhU256UTJXUllQMUcwYWNDU0ZidWJabFh5V0xZUUNtVkNXLWpibnU3ZHpxMmVyRmRDMFlCZ1kzZWx3YlFoaExZY2lGdmdDZ19zWQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Techloy",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-student",
+   "published": "2026-12-07T14:36:41+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "79cc611a5f94b9df",
+   "src_group": null,
+   "src_country": "US",
+   "title": "USCIS Form I-131 deadline: Older editions rejected after Dec. 20, while re-parole work permits require a separate filing - Latin Times",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdnVRSG56QXVfdUJyaXZDSDFwX3VGTUgzcUNpTW1fS3owZE56b0xVNy1fMEtLU05sNFZueVZiX2oySlphNVpMbW9FZkktYVhialluMmxIa0lLRzlROVY0aHZ6bVFQTk1qc3dnV2Q5czcwdlh5aUVGQmcyYURGNXFtejIySDB5NFVubjYzY3AxSnB0UXkyeFVHVWloLUQ2OFB1WkRoTzF6SQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Latin Times",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-07T14:22:57+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [
+    "asylum"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "93b194768e2bab41",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "New Zealand introduces Build to Rent route for investor visa applicants - The Financial Express",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZjl5b2psZFhEaG5NUk9jMlAyVjgxNXBMVGdPSndfUkJTQ0g5cU9HaWswMU5QNDNwSWJUWTNEcnNiZUVFYnI3X3YyWXVYdmVGckVxU1BsNk5xOC1aTnJSUDFCbnJmYnZZQXdUM2NQT1A4Y0tzYURyZlBUUmxvb3JBRml2ZEc0dldDSDFzd3JibUZsc1F6U0ZvQXZsU3lIZmVtUXR3Ml9JMnFvUkJURVhjVHdJNFRKd0RTazRvaNIBwwFBVV95cUxOVHFUck5hUzRzMDdmUnZoR2xJYmVRUXYzUlNHX3o3NWhUTXJUVzZGTHFyOHhMLXFRNnNnYWJRNUZKdFVMTlZVSkxoUVoyMGhaTVB5UG9mckN6ZkxpSjB1eU5xRzM5cWxjQ1VVUTdNMDVqUGdnMTM2SEE5N0w1T21xZlRtSGlUcEZSanRkR2JKaVBBREJUc21haUZFUmtla1loY2NOWEM1Z1pBcFJ2OEt3dmR5eFlDSVFIelItLUE0RjhJSHc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Financial Express",
+   "country": "NZ",
+   "type": "news",
+   "source": "au-investor",
+   "published": "2026-12-07T14:21:43+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [
+    "investor"
+   ],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "nz-aip"
+   ],
+   "si": true,
+   "score": 3.5,
+   "title_vi": "New Zealand ra mắt lộ trình Build to Rent cho người xin visa nhà đầu tư",
+   "ai": true
+  },
+  {
+   "id": "22436d290977dc5c",
+   "src_group": "chung",
+   "src_country": "EU",
+   "title": "Hundreds march in Dakar for easier EU visas after Senegal boat disaster - 3News",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Ed19vbHJ4cVdxbDJtVU4wdVVScTFlLTVwRVoycEdycmc2bjMtOUd6cC0ySjBhY1FId25mUER0bVNaV1RVLUFwTEVCTHZVV0RSNHVDSTFYTnpLZm5vd19La1dUNTNOLWFF?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "3News",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-chung-1",
+   "published": "2026-12-07T13:07:17+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "fee3a6a59f3e7770",
+   "src_group": null,
+   "src_country": "CB",
+   "title": "Investment Migration Index 2027: All Programs Ranked - CEOWORLD magazine",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMTRuU1ZyRG1PR0tydUhjZFZnTEhqTWdiZTYxci11RWF5VHVnc1dJdHhQUFNNelJfRzhwNEQzX2U4eE10aGpGSE1lSXlBX3JycXZPUldIVER4bm55QVRrTmdCTEVhWVJoQTZieTVRVUpzczNiR2YxN0xuNHZsZjMxZnhpdlBHSDVmRnJNeg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "CEOWORLD magazine",
+   "country": "CB",
+   "type": "news",
+   "source": "cb-en",
+   "published": "2026-12-07T12:24:38+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "8caa1acc204c5ebc",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "Sandiganbayan issues travel ban on Legarda, Leviste, Cusi over plunder raps - Philstar.com",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTHJuRjFjZ2J0Ri1rYTNOZVZVekptOHk0ajl3d1Z3Wl9Gc19PTWxhdWdTREhOTzRaV1VveGNPM3NkcTZablhlREdXMjkxQVlsc3RkZ29RWlJEdXNhRFpkLWhGeFluNUhTZnFNRzllaEc5THd2MXl2cHIxTGdub0UzMUhDcUlHUUpONjJXUmJLMWdDN1Vqd0EteEQ3aG5JT3lZdDJCVndBY0MxWUlTQ09kU19yQlBlY0tZRWI3cHdQMUx1d9IByAFBVV95cUxQV3ROanVMTzNCNmJ5NWFCRU9ZeXpWakl2dU1IN0cwSUluNVRyX3g1TUx2RmJnbDVIM01yek9kQ0JLSGxxR1dTZU9HM1FfYndLcGpKLXhpV0c5RklTRmdRNkNtNUFMMVlmcXhKREtGN2ZNWjVjaHNUMFFjM1Nfa0xBaTdOMVN4MHVvaXVHMGEyemppNFQ3d29OLWFYT3AwR1luSEd2YzA0UUp6YS16OFdQVUJQbFo0aXBabXBNRmNHa3FYWndLLTNsZA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Philstar.com",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-07T12:23:00+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "cb6676a5d93a5ba2",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Amplitude Energy Hits Gas-Bearing Reservoir Offshore Australia - Offshore Engineer Magazine",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNM282NmxvRHFMUVg0b3c1MGF2dDR3aXhlQnFHamx2eTNZT0U4MF9GWmVIMHhWNVh5QkdYNzFqdDJzQ2NBNmcxRHZrMWFYSTBjNmdVU0dIbkxJRVpKZWlScW03ckd3aXlvYVEtRU1MRUZfWEczM2VYcGpRdGw4cjFiWU5IXzh1enVoS3E2ekhZSHJlN0h1eW9lYk9URjdfUUowQnc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Offshore Engineer Magazine",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-1",
+   "published": "2026-12-07T12:20:32+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "521e00ab6342297f",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Ivanor Law Firm Expands Bilingual Deportation Defense and Asylum Help in Orlando - EIN Presswire",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSUxxa3RLN1RkamNkVFVvTmtOVnNNZHZQMjg3X2x6TG5RUTV6dlExTmpwVV9wak9KVk1aeFZvNUZRcmF0UVVMQzRPbXBEZ2RwUk1yQ1BwQ3pHanYtRUlZc0g2Sk93VGFWckFkT1NaaERISERmU3EzSkhWQUVOd3ZIdnRMNlhTeDZXOWl3bDd3bHNMMlUwLXJnbGhEUlctVTdFWS1Ta1EzUGZiRkVKdjF4V3pnM2FFZVZYcU83N1ZYX1JfS2dQcEE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "EIN Presswire",
+   "country": "US",
+   "type": "news",
+   "source": "us-family",
+   "published": "2026-12-07T12:20:00+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [
+    "asylum"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "536fe0c4a4c7ba07",
+   "src_group": null,
+   "src_country": "US",
+   "title": "India Expands Free 30-Day E-Tourist Visa Fee Waiver to Six More Southeast Asian Countries - IndianEagle",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOU0pRQzJhUnZtNEIwM0Q1aU9ZU1otbHFGTlBDMkxNcmlHdldfYUg0dENVWU54czVJNnVwSzROc2RJN3BDYXEybHM0UnRsRlRnb3FMcDFwdWNnUVhrZU9Vc1BFTTJmM0RnYlVwb2VVUHI3QW5yaXhpZjlNQ08wWE5peG56ODl4Vzg1ZkRDQjZ0WDhXSjlaMTREbC1jR2pTREEx?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "IndianEagle",
+   "country": "US",
+   "type": "news",
+   "source": "us-travel-vn",
+   "published": "2026-12-07T12:12:22+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [
+    "visitor"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
+   "prio": false,
+   "tier": "press",
+   "programs": [
+    "travel-us"
+   ],
+   "si": true,
+   "score": 4.5,
+   "title_vi": "Ấn Độ mở rộng miễn phí E-Tourist Visa 30 ngày cho thêm sáu nước Đông Nam Á",
+   "ai": true
+  },
+  {
+   "id": "8d57b029d2a2c312",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Marsha Blackburn will ban H-1B visas from job metrics - Nashville Banner",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYXgybXdsVEJZVWhoSHpuZTNMOEpZQzMzNXIweEhCTTd0b0ZCSUFnR19SVVpnTURqSjh4ZEVNa29feV9VRWhmTkxfd2d6ZzgwUGtKZHVsdGFrbEZkank4RjRabEY4Vm9xVksyRnBFSTJWb192QXRySFlTeWNMRlJIeERlSW5GZzdDUVl1T3RPNA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Nashville Banner",
+   "country": "US",
+   "type": "news",
+   "source": "us-h1b",
+   "published": "2026-12-07T12:05:00+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [
+    "h1b"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "999ebafbee041f33",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "State Sponsored Work Visas In 2026-27: What Employers Need To Know - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWnFjMFhVNm5VT0F4MHZ5UEh2elJNMEdKZXVuX1RqTWpsZi1yZmZBRnNRZFA3TG45SDRvNEJGRFpaR0tLejkyazNJZVFkMUZqeHFPR09Nc0lsaUVzMklmRGgtMTA4YXZhWWxMRW9mS1FNZHBaVkpQWVBfYnpycTZFdjU1V1ZYdzIyRUVrelRwVWgycEp1ZmFFQzhnQ3RRdUd3d0F1S3lpbDAyY3FFeWhBcWI2dy13RWNEenk0dEZtRDVvNWc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal 500",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-07T12:01:09+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "8d6f91b8070be0eb",
+   "src_group": "khac",
+   "src_country": "EU",
+   "title": "Eurozone economy grew 0.4% in Q3, driven by Ireland - RTE.ie",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9HV0JLSDZobjNucnNJWjBPVGlPWTJUZm56UXp6Z3VqdjUzbU9adUloLU5pZHRiSE1zU28zeGlzdDNqZzJObXdLODVqUUNTUDd5N0RTUXEwWEt5bnYwY2ZFVmdBVFdBSmRvUzV1aTJDU3BXLXVIeXJfMmlKOFFldw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "RTE.ie",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-khac-1",
+   "published": "2026-12-07T11:53:07+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "12e9f371e15474a8",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Under USCIS rules, citizenship applications will be denied for those who fail the English or civics test a second time - El Cronista",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdEFYMjdyM3djMlpPWkdoU3htSXhNQ1hVWVVZdnA3UFNqQzl5clBXb2YxZE1ydHRJV2lFLVhJSGdUMDhNR3BCNnRJaEEycXRtZ21kMW9xalZTTEdSN0lqSWQxenFJS1J3a2U3Y3pVNXAwX2VQRkVMai1uMVJEMnhjSktqWUxoU3ZXXzQ3MlotVjdvMlpOeFR5VXNNcFRGazRYN05aNG5RMU1MZEJZLVVSQjZXZTRDTXlDcjl2SVZVdGRMNko1amhUOVhKRjJWYnphTDMtRjlTT1hhdmxndWhMQWt4SkFKeTFBX2NoanRBaw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "El Cronista",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-07T11:49:28+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "ab1c416bb5db95cc",
+   "src_group": null,
+   "src_country": "US",
+   "title": "India opens 30-day multiple-entry free e-visas to all 11 ASEAN markets - Trav Talk",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQb3hjR1A0MUhsQmY1QVRjWk54QjgzMm4xcERtaXBGVHR4TThXM1MyQ1gwQl9XTUMwcjZESmpPMWRrWk0tWDhxaUJBWFNPY0hwY1djcjhseTBmWFZaUXF6LW1TS3VlWTRlbWtSUDBkaWZVUjN2cHpTbUVaYy1Td25kVWs4NHRfTGdTT3RnVFlLMktZQ2lzY1ZCSm5IT2hXUQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Trav Talk",
+   "country": "US",
+   "type": "news",
+   "source": "us-travel-vn",
+   "published": "2026-12-07T11:44:41+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "150f8e4cfd7f349a",
+   "src_group": "khac",
+   "src_country": "EU",
+   "title": "Eurozone Economy Continues Resilient Streak Despite Headwinds From Iran War - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSG5XNGFaX0Z2SHdiT2Z5MW0wLVZMR282NTFFSW1JVmFfSzMteE9pdXFOaFF1aktnczhJTHpIQ3ZEZ0J3WjZObVBrSGhETGw4WUFERF9xWm5tZ1g3clNPc1hlWDByTUw3UDBEa0pVUkotOS0ySWZlcWhMWUQ1QUd3X2NubXlIU1J1Y292YXFQOGpXZUlnNTkxdy04UWFzdGR6cFY1WC15YWxlUkNHRDZnYTV3?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "WSJ",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-khac-1",
+   "published": "2026-12-07T11:38:00+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "f2dab6309fac2b71",
+   "src_group": null,
+   "src_country": "US",
+   "title": "India extends free 30-day tourist e-visas to all 11 ASEAN countries - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcy1ZR0ItLW1raWtTUUUxUnNERmEwRDhzb2kzdXViUERiR3dDcVpDUUhCbjZTaHpmSFpmLWJWOFg1QVRiTkZ3dGZrc1l0QUVIdzVuZ2t3eTVUVk9TUDBJVER5S1gyWTNyMjFMQ3NhQ2RReThwNV9hcXlaenR2c2tqQmY5bkgwMWlLU0RCb2x6SER5SG05T3A0aks5MEgwaUFGaXpwTFhfMHJtbEQ2WW9TNm0yMkNzTHhOU2xoLUpwNGoxVEF1N2hkUHRSNNIB0AFBVV95cUxOcnlmZDRuR3B6cnd2QW93ZGNsWEhlR2R0dEZxZ1MwT3BJTmlVS291TlVsNHpEMm5Gc1hWRHptVlExZnpPZ0lsWUY2ZktzSUxaSHRrLTdJMFNMZEQ2RU4zdldwX2RIQ3FQbzhiaFBYX0NQdGlJTWpqZFVOR2tNUlFmZ0ZjTkdZVndUSU9nYkVzNXVzU1BkeVRNMDZSczVqVzBfN1RvSERKR19RLU91dlZ3UDB1QlN6N043emZiZGhWaTZldzVIdllJNVFSNlgxaUhn?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Economic Times",
+   "country": "US",
+   "type": "news",
+   "source": "us-travel-vn",
+   "published": "2026-12-07T11:22:24+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "221a6bc397f99b2c",
+   "src_group": null,
+   "src_country": "US",
+   "title": "India Extends Free 30-Day Tourist E-Visas to Six ASEAN Nations - https://safariindia.com/",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5tb1JZc2d1Z3l5SzZKMnhQYkp2am4xT212bEg1UXY2aWxHM2t4dDFObmgyTmVTRU56bFl2RXRpWFlLS1JVTUwyWERtbHFhVVU2RE9LcVQ1SVQ4RDRsUE9YZnNwTFg1VWJDQTM4Z2pKQjd3OGxYWFBzRGlzeWc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "https://safariindia.com/",
+   "country": "US",
+   "type": "news",
+   "source": "us-travel-vn",
+   "published": "2026-12-07T11:10:22+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "49d7a37b5be9ecd7",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "ESTA261218C00067500 interactive stock chart | ESTA Dec 2026 67.500 call stock - Yahoo Finance - Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5CQjZUZC1ySUcxZUFzbXBvazdpQnJ1cmw1NjJfc21xMWZOV0xVMW5nb0FFbEt2MFFHQkpQMndHdE9tSjFoLW41dUZoNzlVVWVxQnhhRlZSOVZzdWFjMFpRU2x2RUw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yahoo Finance Singapore",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-07T11:02:08+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [
+    "visitor"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "08d6751515d6b107",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "Judge who dropped out of case against head of Armenian Apostolic Church fired, travel ban on clergy lifted - OC Media",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbWh1WElLX21SN1I4dlRFcDktQ1I0RnVhU2hEQ2NTRFdmQ2JjbEZUUllUZEZxLXdPMW9PR1V1SUlvVVRMb1hWNU8zdFRvMy1oWndKM0ppdEYwR3JCWXVQU3Yzc2FqdmJNSEFFaXc3V1dpVGNHWjZ3RmpIQWhZN2tzN18zZ08tZnZFOG12dFNnLXVFVjY5NkNOUEZMU2xkYjN0R2psdThQNjA4UWRmQXphSkJPTXdnem4ycmUxeWV4aEFpeVZBOVE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "OC Media",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-07T10:54:36+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "e28c8c61e9e17a2d",
+   "src_group": "khac",
+   "src_country": "EU",
+   "title": "Eurozone economy expands in line with forecasts - London South East",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeXR3bG0zUVZDdk5wU0oxQmxXWmw5UXVyNzExRFUtajUySG5QcjlESE9IbGxYSGktaVVJU1R5MUloT0tuQXZhb0ZBX0YzaUswMjc5NS1PLWNJaXNnUmZZYmFFdDlIeDRaSXZIYjBzR2tKM24xX0tIVUtld0hjdy1Ec2F4QkFvOS02WGVUdFdDekNBajZFODA1aV9aNA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "London South East",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-khac-1",
+   "published": "2026-12-07T10:36:00+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "fddd8f079e2486f8",
+   "src_group": null,
+   "src_country": "US",
+   "title": "India Extends Free Tourist e-Visas to All 11 ASEAN Countries - Rus Tourism News",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZEJjZlJjRFFEOGV3ZjJOamFULWRubDczMlJWLWtNUHFzdGVZWEZRU1RPUl9UajkzYVdORER6RjNWTDhySW9oa2M5U3ByRGdsUGVlQWtOd0ZzSlNpNjNyVC0xNVNLR3FMM1FaZ2VzazJrdm1aYndXV2lwODNxSHdURWRJdFE0cjNjTWhIam5zT0hDQy1WMkRiRERoUzhZbTFUd2E5MFFB?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Rus Tourism News",
+   "country": "US",
+   "type": "news",
+   "source": "us-travel-vn",
+   "published": "2026-12-07T10:34:45+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "9e6d18d4719347bc",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "ESTA confirms draft documents in public review - LSi Online",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUlBkajRZSjdJWHdscVVRNGZlajJyendSMFZJcHYyZkhKMEJkWktZZ1g0Q3hOOHJCUzdjcUZ5TVhJbFZDN0RKeTZUQURiQkduUEprTElMNHRSVlNNekx3LS1xbzJPRDFIR09WYXBqNlg1WVliUlNIVmI5Y195b3FaY2tuZG4?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "LSi Online",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-07T10:34:02+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [
+    "visitor"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "f26b20613daf8844",
+   "src_group": null,
+   "src_country": "US",
+   "title": "America Has India Fatigue: How the Body Shops Turned H-1B Into a Migration Pipeline - Fair Observer",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPU1hodUZJZVAtTGRzU0dCdWVzYmdLSl9QR2d5ZkRvSnhnZTRFV1A1VlJFaHlDWGVqWl84ckNSOWVzRTg4TVMzcE45a1gxb1dUZm90UmpzdUpsT3d5U1NUVFFiMkVLVFBDenNMY0R3LUNqdDhxanZPSnEyQzlQSS1EWkhpVWNzOWN4ckxzRDlWZjlJM09Xbmt2XzlWRjBFWjVFSVVWUHM4RGxYa3FvcHI1Z2VZOEJHOE54RlZRcTV3SlIwVlB1?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Fair Observer",
+   "country": "US",
+   "type": "news",
+   "source": "us-h1b",
+   "published": "2026-12-07T10:28:00+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [
+    "h1b"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "359dbbd31470f8cc",
+   "src_group": "chung",
+   "src_country": "EU",
+   "title": "Senegal protesters demand easier EU visa access after boat tragedy - Saudi Gazette",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMkxQRnIzRjVTWnhVRUc2aWkwUENzeTh6UmNNWVF6ZldHb0w5R24yRnpLNXdWSlZKcnVuU1psQWxiQnljc1p2Q1NERV9XM19aTmNoeU1RR2YycUwxYWVuQU5XOFJFR05aTkRzTGhIWktydGV1NFBzMERtbUZNaXBMeXB6Uk02TnlKbTN4TEZQak55eTViSXZHQ0Z5TzI4bkVTX0RUczFsc0x0V3VHSWw3Qm51YzVGNnBDQ3NESFBobWxCVTc5bWc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Saudi Gazette",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-chung-1",
+   "published": "2026-12-07T10:19:00+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "b749f89c874db349",
+   "src_group": "tay-nghe",
+   "src_country": "AU",
+   "title": "Australia Bans Student Visa Holders From Bringing Family Members Into the Country - Yen News",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWkVfRjdiNnZEbzh2M3JxZGdpSXJVeGtZQVlpRUs4OHFVVE1OYy1xYzNWaERPNENXRGVPdWVMWnkyYzBHYVRJWVgyRDZBNUlYZ1I0NkpERlg0dFdCblFGUVNkMERJZWNmRUVEbzZfOWljVzJ3SGFaX21vN2had1p3bjh4MnlLQTVSZHBhZGhRekdMWkwtTmVuUzFLRzFWeVcxM1E?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yen News",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-tay-nghe-2",
+   "published": "2026-12-07T10:02:56+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "6580d7e4022353cb",
+   "src_group": "chung",
+   "src_country": "CA",
+   "title": "Internal government manual reveals how parents are screened in Canadian citizenship by descent applications - CIC News",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNME51T1VBMVBOYmI5czhqRjNhWmNfS3p0eWVMdFhDN0h5bHcxOVVESmVMM3U0YkpwcGZNZTVTamRiMjJGUzh4NWNROFY3RU5hOVhib0d4eExueXp5T2diTTFaWXlDSXJCUERESHI4UTdCMWVWMVJhdnBuNS1abnAteW9TN1BCZ2lwX1BTdmdfVTRieEVUelcwdVNvQ2I0V3E3dXIwcksxbUJ1M2RJQ2hQa0RhY1FRQmg0WGdJMy1wd1dDMlo2T2ViZFdOajRHN3JzU0QwSFl5Z2s3QzBtZU9rRXJTalV0ck3SAewBQVVfeXFMTmdfQ3hGWkRodEVxM3ZjRm53UHNCRmpXWGxoS1ZqTWlJNG1qelhDWGU2YzBXaThwMjVLS043cWRTM0huYzk0OVpabTNrT0JZWXZ2eHRkM0xkbDdwT0dpWUxpdDlKSGlFbHdsWmsxX1VMazBLVXlOaXZiaU9kckNCbG1CYk1BZVRnUUpHeGhHWWY4VXE2cFJLbUFtaDdaSW1hWGx0YkpQblgxd1FIaGM0Y2hGOXloeDFZVDFZUkd6Y1FSSDktM0JuRFFFdGVRVThVd094UHBvZlhQQS1IM3AxelgxR3VxZmNHVnM4aUQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "CIC News",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-chung-1",
+   "published": "2026-12-07T09:07:41+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [
+    "pr-citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": -1.5
+  },
+  {
+   "id": "986f74c2c4f398f7",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Green Card Holder Voting Charges Follow USCIS Fraud Referrals - immigration-analytics.com",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaWFDcmZvX2lvdlpHT1Z0QVZDbWkwMXQ5WFRJWnJrclpBM191VjNQcTZYSE9GcXB2dk5oWDNzQzNqN01aRzFjQ2lEYXQ4dlVndGtRcTdfeUpOeFNKMmVsRl9nWXVmWDRUbGF0SWhNd2I1V0RudHZncWd3b0xyRkg4T2R5M2xGb0RMUGJYU0otTlJWZGZ4c0RlWEt3?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "immigration-analytics.com",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-07T09:01:30+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
   {
    "id": "61530f5ee27b0c8f",
    "src_group": "chung",
@@ -1036,7 +2602,7 @@
     "dau-tu"
    ],
    "lang": "en",
-   "policy": true,
+   "policy": false,
    "direction": null,
    "prio": true,
    "tier": "press",
@@ -1044,7 +2610,9 @@
     "eu-golden-visa"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Thường trú nhân Síp theo diện đầu tư: Quy định năm 2026",
+   "ai": true
   },
   {
    "id": "84d49ef242080568",
@@ -1099,6 +2667,35 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "7d8f681e03ebc647",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Parliament Rejects Motion on 2027 Immigration Levels - ImmigCanada Immigration Consulting Services",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNT1hkc3VmLWp3SkZsWHpRdngySEJsV2tyel9UR2o5Si1kamhYc0RDMGp2M1lObTM0WFFPV1NUZzRQYVZPcWNxQ1Y5Zl9xMjgyTXJZRHhvaTVGcGVmRC15cXhvOFhNNE5RdWtiWHhiN1MzQUE4ZER3SW9rOU43MXRtdWI0X2VnM0JIWmZmbTVVSjY?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "ImmigCanada Immigration Consulting Services",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-pr-citizenship",
+   "published": "2026-12-07T07:25:04+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [
+    "ca-levels-plan"
+   ],
+   "si": true,
+   "score": 0.5,
+   "title_vi": "Quốc hội bác kiến nghị về mức nhập cư năm 2027",
+   "ai": true
   },
   {
    "id": "398fb9c0b9a56e93",
@@ -1285,15 +2882,17 @@
     "dau-tu"
    ],
    "lang": "en",
-   "policy": false,
-   "direction": null,
+   "policy": true,
+   "direction": "noi",
    "prio": true,
    "tier": "press",
    "programs": [
     "nz-aip"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Thay đổi visa nhà đầu tư 5 triệu USD của New Zealand: Ý nghĩa gì với nhà ở và nhập cư?",
+   "ai": true
   },
   {
    "id": "de0d04b47c2ef074",
@@ -1373,6 +2972,35 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "598baf8193f70138",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "US visitor visa from Nigeria: Lagos interviews and $185 fee - Financial Watch",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQjR6T05XVlNfV3pkV0todWhwSHEwbjdvZDFFYkFtTDZfWEJrRF8wNmV3eEJ4cmlTbnFGWWlERzZIVDVSRVhoVkxfTExWbHc1NldQaEU0ajNpMTJZd2dMcFlVVTF3QV9jVFRRb3NIRlljazVMWXpGME96eGtKSDVhNlpYeUVaRWlrY0p6c3RVa9IBlwFBVV95cUxORWlseW9oR3BnNl92WHBlbXByRFFjMXNKZXFwUmY2RVo1ZWJDcUR0dG5NLTRSUmJJZjF5SE1nNU5UUHB5bHpQVlR4NVI3Nk1NWlBsZUZJemdnelFGcXZ4Z180YlV2V0JrYkNOVHN5TWxyTU1OM0NmbmIzNTNZc0NYeWp5bVNIdGtQVjloTkY4bENTSjM3dXNr?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Financial Watch",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-khac-1",
+   "published": "2026-12-07T03:14:57+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [
+    "visitor"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "ccbfd43a72023f61",
@@ -1535,7 +3163,9 @@
     "ca-pnp"
    ],
    "si": true,
-   "score": 4.5
+   "score": 4.5,
+   "title_vi": "BC PNP cấp 784 ITA trong đợt rút thăm diện tác động kinh tế cao",
+   "ai": true
   },
   {
    "id": "30c955bcf67bb26e",
@@ -1566,7 +3196,9 @@
     "us-eb3"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Việc làm thức ăn nhanh diện EB-3: 4.200 hồ sơ được chứng nhận nhưng hàng chờ visa vẫn ở năm 2022",
+   "ai": true
   },
   {
    "id": "5fc4db54ada49c95",
@@ -1644,7 +3276,7 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": true,
+   "policy": false,
    "direction": null,
    "prio": true,
    "tier": "agency",
@@ -1652,7 +3284,9 @@
     "ca-pnp"
    ],
    "si": true,
-   "score": 4.5
+   "score": 4.5,
+   "title_vi": "Hướng dẫn dự đoán và lịch rút thăm Ontario OINP năm 2027",
+   "ai": true
   },
   {
    "id": "26d9cda7095549fd",
@@ -1874,7 +3508,36 @@
     "ca-express-entry"
    ],
    "si": true,
-   "score": 2.0
+   "score": 2.0,
+   "title_vi": "Cách tạo hồ sơ Express Entry năm 2027",
+   "ai": true
+  },
+  {
+   "id": "0d07f8d95b77f960",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Australia Visa Changes Hit Students Hard And Labor Might Be Going Too Far - ИФЗ РАН",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWkxyM0dmSzZHZWx4dVYyNjQtMjFtMk9FRjRBdnhPY3Jja3U4N3M0TVJkYjRVVmNBR2ZQRU5fZk9naDlsOXZIWVZBYlBMSzlmOHl6ck8taEFvRFRlMnpOV3MzUXNiT2hrZV9YRDIzS2VfcTlBakdBOF83R3pPRXVRcS1WdXpBeUtO?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "ИФЗ РАН",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-2",
+   "published": "2026-12-06T17:10:16+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "c3a756f73a8dfdaa",
@@ -1989,6 +3652,41 @@
    "score": 4.0
   },
   {
+   "id": "a0eb6c805d7455e1",
+   "src_group": null,
+   "src_country": "US",
+   "title": "DOL data shows fast-food franchises used EB-3 green cards; BDQ in Boise filed 142 PERM applications - Tippah News",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTWVneFFsQldVeUNXSWt4eFB1dXV5R0kxT09xQ1pReTR0cGJSdXVBMzhSTGRXaUlFb1VxMnhVZTQ0Nzh6dEIxQ1NMOVo4SG9GRUppem5fcE1JWFlXMmZOeTBzLUkzUXJaRU5QcjJ6OGIxcVoxVUJWUGNwMTZDbFhBVU00ZHF2Qi1jRlRadkhoRXhTaE1ZdXlTYy1OX29pWkVCY01mV2tGLVliQlFkOThzVXVXc2NkWnowSEZERk9tak5JSXd0czZWSUdVaVB0QmtRV3c?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Tippah News",
+   "country": "US",
+   "type": "news",
+   "source": "us-eb-work",
+   "published": "2026-12-06T14:39:48+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [
+    "eb-work",
+    "green-card"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "us-eb3"
+   ],
+   "si": true,
+   "score": 3.5,
+   "title_vi": "Dữ liệu DOL cho thấy chuỗi thức ăn nhanh sử dụng Green Card EB-3; BDQ tại Boise nộp 142 hồ sơ PERM",
+   "ai": true
+  },
+  {
    "id": "ebaa151cd29b570f",
    "src_group": null,
    "src_country": "AU",
@@ -2032,7 +3730,7 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": true,
+   "policy": false,
    "direction": null,
    "prio": true,
    "tier": "press",
@@ -2040,7 +3738,9 @@
     "ca-pnp"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Chương trình Atlantic Immigration Program của Canada: ưu tiên có thư mời làm việc",
+   "ai": true
   },
   {
    "id": "1f172cd5b1c49436",
@@ -2122,14 +3822,16 @@
    ],
    "lang": "en",
    "policy": true,
-   "direction": null,
+   "direction": "noi",
    "prio": true,
    "tier": "press",
    "programs": [
     "nz-aip"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Quy định visa nhà đầu tư New Zealand thay đổi từ 7/12: Điều nhà đầu tư cần biết",
+   "ai": true
   },
   {
    "id": "3be3516db7aa2de3",
@@ -2220,7 +3922,9 @@
     "nz-business-investor"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "New Zealand nới lỏng quy định visa nhà đầu tư kinh doanh cho người nước ngoài",
+   "ai": true
   },
   {
    "id": "8fe1700976190ce5",
@@ -2306,6 +4010,31 @@
    "score": 2.5
   },
   {
+   "id": "bb292d54711e5e84",
+   "src_group": null,
+   "src_country": "US",
+   "title": "EB-4 Religious Workers Face Dec. 10 Cutoff, a Day Before Stopgap Ends - immigration-analytics.com",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSURfd3ItMm5uemFUUnJGc216MGxNRm8tRnRIcmRFNmNtU1Y0YVBORmRVYzNYTktDSmcwNWpGN1N6aFB6U0VoRnlWTnJiVm10Ml9uWmo3TUpjUWhmOHJKTWlrelg5SXdvZGh2WlBaaXFPV09CRXJ1ZG40ZUV4WGhiWTF6YmZTSmdUTmc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "immigration-analytics.com",
+   "country": "US",
+   "type": "news",
+   "source": "us-visa-bulletin",
+   "published": "2026-12-06T08:00:00+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "74f288d41428780c",
    "src_group": null,
    "src_country": "EU",
@@ -2331,6 +4060,60 @@
    "score": 0.0
   },
   {
+   "id": "8fd30884d0b82f5e",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada cuts foreign student study permits to 150,000 for 2027 - Punch Newspapers",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPU0s5ZHhBWlNFMUw3OFZtNE9qWnB3TG1Bb0FWWkJIVVZoV1Z5RXFMSk44OUVmX3llSERYbmZnVUlwd19Eejl5eldtSUhLdWJ0N2t3Tm5YeXNvTkh2MU9uUVZzQ21yLWF6X3FCdld1ZzRsTXRSUk9fNzNkX1VMLXM2MlN5Y1ZoOVdr?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Punch Newspapers",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-student",
+   "published": "2026-12-06T07:22:09+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "3288d283a3ae0e97",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "Aryna Sabalenka, Mirra Andreeva, & Others Face Potential Europe Travel Ban Amid Visa Row - EssentiallySports",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYTBITUtYaXRhaWhrTTUyNm5ueTE3Rm12XzdZUnAzcDJWOHFCdFl5VktqS1BZelB5cWhIOGNYZnpEbVpCMEdnSE5UNFVJWFVXMjh2WTViYVhqZXlOX3l3MXg2TlI5NXpScUQtZ3dLbVJSemV5UVR6TjFDc0xFYk9VXzlGQmVsUWNoYUtJWHpfeFc0SUFmZlJ2amV5N2ZqLTBmbjlHX2tkUXAyWHB2SnFvOWFHRFZyVTBkcFFkY1FWb2M2ZXhydm5DaTZ2RQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "EssentiallySports",
+   "country": "EU",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-06T07:12:00+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
    "id": "68ae6d8b8061f422",
    "src_group": null,
    "src_country": "US",
@@ -2349,6 +4132,35 @@
    ],
    "groups": [
     "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "8b4676f02b57e20e",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "Paypal Mafia member Peter Thiel quietly took New Zealand Citizenship in 2011, fifteen years later he has - The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQUDE3RW9nWnBtRFRHa1BiSEVaTnFSR2RNcjNuNEs1V2FjZjN4dGRrZnczYWFaVjcxMHJqZGZ6SDFZQUR0cTBqQUxFZ19DTTd1Z3VqY2hQNTA5UDlBU3Bmcy1rZ0JCYTE4RmhEd2owMWctNlFsWEF5LXNabnlZeXJJcUcyNHJHME9QQTNXZGJWczhhRGpBaGd3bG5tRlBKaVE2VFlaV3RQSi1oUUw0Zi0ycnJBcWJJN0ZadFItWGQ2NXN6UnhPbVBKUHdpN3dnQ20tdDhkTmlxOUI5eWEzazQtT0lMRndQdGRFTENQOTYtUzNxeHBkS0tYMFNPLTkxRC1IQkR1eGRjNGNpMFU2SlVqV3VCWTE2aEg0RWRoOXhsYTVqaFU3c3Y1SW1BUXNSS1JjRFM1WDlQbGhTZnJR0gHCAkFVX3lxTE90TTJxQ2x0dF9mYUpsQjhtT2cxRnRmRDRZWWlCU2dfaVBPT1BOWmphOTVSRldFMmlvV25qcWd3eEEwYnEtM2E0UDZIcXVfN1c2dDZDUDBHSV9nSy0wTWpIbng2ZWVtRFBMVVBHeDdxTVNtSXJiSWJ5UnluNHI3c3pFUXhEWkFmSk1OaU53cUpDRjFKVi01Ri1hRDU0RlN1UHdrMEhTSk1XRmJGS2N2dzlHQko5bXVwMW5JNm1ZX0F4NjRObnlZc1RyZXR6cThBSVhNZlZ2TUEzRmZtSEFQZDJSMjVQYUZJNWRRT29EZ2tvMnNMc1RDOHU4Z3E4ZjZ0Xy1zM1RiSEtCckxOT3FFbFczdzV1bnhiYVh4MWJENW5mV3FMR19jY1VGcEhWZ0RuY3A4bVZ0bTRVN1g5X0RORXVEVFE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Times of India",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-residence",
+   "published": "2026-12-06T07:02:00+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [
+    "residence"
+   ],
+   "groups": [
+    "chung"
    ],
    "lang": "en",
    "policy": false,
@@ -2470,15 +4282,17 @@
     "dau-tu"
    ],
    "lang": "en",
-   "policy": false,
-   "direction": null,
+   "policy": true,
+   "direction": "noi",
    "prio": true,
    "tier": "press",
    "programs": [
     "nz-business-investor"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Business Investor Work Visa của New Zealand nay cho phép đầu tư nhượng quyền",
+   "ai": true
   },
   {
    "id": "5c9df21d196eb4ff",
@@ -2511,7 +4325,9 @@
     "nz-business-investor"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "New Zealand nới lỏng quy định visa nhà đầu tư kinh doanh cho công dân nước ngoài",
+   "ai": true
   },
   {
    "id": "13dd887ccb9aec35",
@@ -2559,15 +4375,17 @@
     "chung"
    ],
    "lang": "en",
-   "policy": false,
-   "direction": null,
+   "policy": true,
+   "direction": "siet",
    "prio": false,
    "tier": "press",
    "programs": [
     "eu-cbi"
    ],
    "si": true,
-   "score": 2.0
+   "score": 2.0,
+   "title_vi": "Chương trình quốc tịch theo diện đầu tư của Argentina có thể yêu cầu điều kiện tiếp cận visa Schengen: Các cố vấn",
+   "ai": true
   },
   {
    "id": "c223e18d95af90bb",
@@ -2709,14 +4527,16 @@
    ],
    "lang": "en",
    "policy": true,
-   "direction": "noi",
+   "direction": "siet",
    "prio": true,
    "tier": "press",
    "programs": [
     "us-eb3"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Mỹ tiến hành kiểm tra chương trình H-1B và PERM nhằm loại bỏ gian lận",
+   "ai": true
   },
   {
    "id": "a9571107ccbdb223",
@@ -2944,7 +4764,9 @@
     "ae-golden-visa"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "UAE Golden Visa 2026: Hướng dẫn đơn giản cho người nộp đơn lần đầu",
+   "ai": true
   },
   {
    "id": "1bae8fdac974cd8c",
@@ -3082,14 +4904,16 @@
    ],
    "lang": "en",
    "policy": true,
-   "direction": null,
+   "direction": "noi",
    "prio": true,
    "tier": "press",
    "programs": [
     "us-eb5"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Dự luật gia hạn EB-5 được đệ trình, bản dự thảo bỏ quy định việc làm hồi tố",
+   "ai": true
   },
   {
    "id": "0676e9717d324c2b",
@@ -3168,15 +4992,17 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": true,
-   "direction": "noi",
+   "policy": false,
+   "direction": null,
    "prio": true,
    "tier": "press",
    "programs": [
     "us-eb3"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Thống đốc Shapiro ký luật mở rộng yêu cầu mức lương hiện hành cho nhiều dự án hơn",
+   "ai": true
   },
   {
    "id": "f944e5b5571e32fd",
@@ -3232,7 +5058,9 @@
     "ae-golden-visa"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "[Video] UAE Golden Visa: Biswarupa gốc Odisha chia sẻ về bước ngoặt trong thế giới nghệ thuật",
+   "ai": true
   },
   {
    "id": "605a68d546586e4c",
@@ -3631,7 +5459,9 @@
     "cb-cbi"
    ],
    "si": true,
-   "score": 2.0
+   "score": 2.0,
+   "title_vi": "Hồ sơ CBI Grenada tăng 69% trong quý 2/2026",
+   "ai": true
   },
   {
    "id": "438ca9a596e48fee",
@@ -3733,15 +5563,17 @@
     "khac"
    ],
    "lang": "en",
-   "policy": false,
-   "direction": null,
+   "policy": true,
+   "direction": "siet",
    "prio": false,
    "tier": "press",
    "programs": [
     "travel-us"
    ],
    "si": true,
-   "score": 2.0
+   "score": 2.0,
+   "title_vi": "Lao động nước ngoài lạm dụng visa du lịch có thể bị phạt tới 957 USD tại Việt Nam",
+   "ai": true
   },
   {
    "id": "08c88b6d4bfc234f",
@@ -3791,15 +5623,17 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": true,
-   "direction": "noi",
+   "policy": false,
+   "direction": null,
    "prio": true,
    "tier": "press",
    "programs": [
     "us-eb3"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Luật lương hiện hành của Pennsylvania mở rộng bảo vệ người lao động",
+   "ai": true
   },
   {
    "id": "8243973fcef1ec65",
@@ -3820,15 +5654,17 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": true,
-   "direction": "noi",
+   "policy": false,
+   "direction": null,
    "prio": true,
    "tier": "press",
    "programs": [
     "us-eb3"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Luật lương hiện hành mở rộng của Pennsylvania có tác dụng gì",
+   "ai": true
   },
   {
    "id": "45bad04d225089a1",
@@ -3992,15 +5828,17 @@
     "dau-tu"
    ],
    "lang": "en",
-   "policy": false,
-   "direction": null,
+   "policy": true,
+   "direction": "siet",
    "prio": true,
    "tier": "press",
    "programs": [
     "eu-cbi"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Kế hoạch hộ chiếu vàng 350.000 USD của Argentina chịu sức ép về quyền miễn thị thực EU",
+   "ai": true
   },
   {
    "id": "8a286c01ee1b2ea8",
@@ -4060,7 +5898,9 @@
     "eu-golden-visa"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Greece Golden Visa: Các lộ trình đầu tư 250.000 EUR, 400.000 EUR và 800.000 EUR",
+   "ai": true
   },
   {
    "id": "4a72959f2072be07",
@@ -4410,7 +6250,7 @@
     "khac"
    ],
    "lang": "en",
-   "policy": false,
+   "policy": true,
    "direction": null,
    "prio": false,
    "tier": "press",
@@ -4418,7 +6258,9 @@
     "us-l1"
    ],
    "si": true,
-   "score": 2.0
+   "score": 2.0,
+   "title_vi": "Mỹ đề xuất thay đổi thời gian premium processing cho người xin visa H-1B, L-1",
+   "ai": true
   },
   {
    "id": "cc8802dc442c6cf4",
@@ -4478,7 +6320,34 @@
     "us-eb5"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Điểm tin bất động sản: Thất bại của United Fidelity, REIT y tế, EB-5",
+   "ai": true
+  },
+  {
+   "id": "b938c5968365cb1c",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "US immigration agent critically injures man in Texas shooting - NZ Herald",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc3Z4R25MY3R0MWhXNjE2N2xyUEpRdzhGM05kRlRHaGIzVzFIZkpXNHJVTjUxMWRvY0R6MHJuUGFITzFlc1BPZGhmdXNVQ0lvaFZ6VEl0eHpoSVBQSGJxdlZTcmtyT0hVMU9oSGhTV2wyUVgwNmdoNi1oaWppdl9heVpmVkhremRKeEthNDFBQldUczBDNkNJb1J6VDc2NGJ3ZGh6U190dDJjUTQ4NVRqajY0am81LXg0M3lUeFNzcw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "NZ Herald",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-05T02:34:00+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "0fe2bec33a58e72c",
@@ -4509,7 +6378,9 @@
     "us-visa-bulletin"
    ],
    "si": true,
-   "score": 4.5
+   "score": 4.5,
+   "title_vi": "Trò chuyện cùng Charlie | Phản hồi về Visa Bulletin tháng 12/2026",
+   "ai": true
   },
   {
    "id": "f4910dd8bb6749c8",
@@ -5062,6 +6933,31 @@
    "score": 0.0
   },
   {
+   "id": "c83019f317de221c",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "How many immigrants live in France? What the data say - Le Monde.fr",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcGs0TjVPanYySl9qVHlJeEF6c1A0UU04ektSU1pKYm92eVd5U1dNMVg5cG9SUFE3dVBEVTRmUG5vQ3RvQWlKSGVvemVlS2xKWVNNTU5mdHhETWxMLW5ZaWNuaUJ2TTBoa1JmMXFNYi1yaVRKdThUbjNBdXVRVHd1dktmd3ZDUzNLazhGeG1ZQkZyTEg2VUFFSGFyX2cxbkF1cF9nRTk5LUsyQ2haR2g0WU5pOEU2ZmNXVEpwMDBUWVBDZV9x?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Le Monde.fr",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-family",
+   "published": "2026-12-04T19:00:07+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "8206247e76fef1a9",
    "src_group": null,
    "src_country": "CA",
@@ -5090,7 +6986,9 @@
     "ca-suv"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Canada tạm dừng nhận hồ sơ Start-Up Visa của doanh nhân nước ngoài",
+   "ai": true
   },
   {
    "id": "a15ed44df6c09930",
@@ -5196,7 +7094,7 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": false,
+   "policy": true,
    "direction": null,
    "prio": true,
    "tier": "press",
@@ -5204,7 +7102,9 @@
     "ca-express-entry"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Canada công nhận nghiên cứu được tài trợ trong Express Entry, loại trợ lý khỏi nhóm nhà nghiên cứu",
+   "ai": true
   },
   {
    "id": "19448adda4cf94ef",
@@ -5351,7 +7251,9 @@
     "us-visa-bulletin"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Visa Bulletin tháng 12: Bảng Dates for Filing và kế hoạch hành động di trú cho nhà tuyển dụng",
+   "ai": true
   },
   {
    "id": "855f54c23ec2e48c",
@@ -5659,7 +7561,9 @@
     "cb-cbi"
    ],
    "si": true,
-   "score": 2.0
+   "score": 2.0,
+   "title_vi": "Tương lai đầy rủi ro của các chương trình quốc tịch theo diện đầu tư vùng Caribbean",
+   "ai": true
   },
   {
    "id": "726c64f8ecbae5f9",
@@ -6208,7 +8112,9 @@
     "us-eb3"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Hạ viện thông qua biện pháp lương hiện hành nhằm hỗ trợ thợ lành nghề trong bang",
+   "ai": true
   },
   {
    "id": "a2585391104f707c",
@@ -6230,14 +8136,16 @@
    "groups": [],
    "lang": "en",
    "policy": true,
-   "direction": null,
+   "direction": "siet",
    "prio": true,
    "tier": "press",
    "programs": [
     "cb-cbi"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "St Kitts chấm dứt chương trình quốc tịch theo diện đầu tư",
+   "ai": true
   },
   {
    "id": "5522a376f0e2d2ba",
@@ -6335,7 +8243,7 @@
    ],
    "groups": [],
    "lang": "en",
-   "policy": true,
+   "policy": false,
    "direction": null,
    "prio": true,
    "tier": "press",
@@ -6343,7 +8251,9 @@
     "cb-cbi"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Vì sao ngày càng nhiều người Nigeria chọn chương trình quốc tịch theo diện đầu tư 235.000 USD của Grenada",
+   "ai": true
   },
   {
    "id": "ab8f387f890af436",
@@ -6424,7 +8334,7 @@
     "dau-tu"
    ],
    "lang": "en",
-   "policy": false,
+   "policy": true,
    "direction": null,
    "prio": true,
    "tier": "agency",
@@ -6432,7 +8342,9 @@
     "eu-golden-visa"
    ],
    "si": true,
-   "score": 2.0
+   "score": 2.0,
+   "title_vi": "Bồ Đào Nha muốn vốn Golden Visa dùng để xây dựng doanh nghiệp. Nhà đầu tư nên hoan nghênh câu hỏi này",
+   "ai": true
   },
   {
    "id": "6a0715c8a1532188",
@@ -6517,7 +8429,9 @@
     "ca-express-entry"
    ],
    "si": true,
-   "score": 2.0
+   "score": 2.0,
+   "title_vi": "Các ngành nghề STEM cho Express Entry 2027: Danh sách NOC đủ điều kiện",
+   "ai": true
   },
   {
    "id": "33fa26c0af821861",
@@ -6577,7 +8491,9 @@
     "ca-suv"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Canada tạm dừng tiếp nhận hồ sơ chương trình Start-Up Visa",
+   "ai": true
   },
   {
    "id": "9199331f4f96b74e",
@@ -6600,7 +8516,7 @@
     "dau-tu"
    ],
    "lang": "en",
-   "policy": true,
+   "policy": false,
    "direction": null,
    "prio": true,
    "tier": "press",
@@ -6608,7 +8524,9 @@
     "us-eb5"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Chương trình nhà đầu tư định cư EB-5 của Mỹ: Tuân thủ chứng minh nguồn gốc và lộ trình dòng tiền",
+   "ai": true
   },
   {
    "id": "50ea57ad2097c7e5",
@@ -7077,7 +8995,9 @@
     "ca-pnp"
    ],
    "si": true,
-   "score": 2.0
+   "score": 2.0,
+   "title_vi": "PNP ở Canada là gì? Tên đầy đủ, các diện và hướng dẫn năm 2027",
+   "ai": true
   },
   {
    "id": "e5e8dcfefea52495",
@@ -7239,7 +9159,9 @@
     "us-visa-bulletin"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Visa Bulletin: Những thay đổi tháng này (bao gồm F2A)",
+   "ai": true
   },
   {
    "id": "cd0f7bfb298222cf",
@@ -7289,6 +9211,33 @@
    ],
    "groups": [
     "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "067ed4f6b3b66fac",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "VFS Global engages 40 travel trade representatives at Guwahati visa centre - ET TravelWorld",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOc3FVWVJpSnV3VUZnd0IwZnBRY1VkaXhMb0kxWjFmRVI5bFdNSFRtb3o2VVo4MUI0dVVnNmZaNUdJX1JCLXhfNk96Xy1PclVHSC0tUTY0RHAzS1g5WmJJQWhNek5CWXhSVk1OLUxpcUJDMHFBX3liTkxzaUJya0lhRi1IYWJNX05PT2tFemtZWTR6Y0U2aEZTZTJPN0xKV1d5NFR5SDQ1RXNWOTUzVmpkcFdCVGlFSk9kdGU0SFl5cEd3ZzdxeXNub1NwYmFYUGIxQWJpb2JvWVpSZ0pXMFA2Mk1xbHE1VlBf0gHuAUFVX3lxTFAxSkRmbUYtblAwRXFheWtlUVUwd0lxa2ZJejQ3N05IdXA2ZlA3cTl1c255Q0Q4cy1xM0plTVNUTTFHbFZGT1BXVld6RGswXzJLQnlVeWIxNExUaWJkTzR0MWY2dmRVcXQ1Y3FwSVpWQ21vb1JDMWV5REVNTTV6VElvanoyQkxJZDhYNmFCMlgxSUx6a3NRZFJYQkJabHpSWGNObnlzdnRJajRGV2NleVc1V1k5NXJsdXp3SEIyN2RyVFYwVXRUVEpVNGFocTNhOXpzOGZmYjZhNG84SG1SRldMU1RiT3ExaVE5cWEwakE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "ET TravelWorld",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-2",
+   "published": "2026-12-04T08:00:00+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
    ],
    "lang": "en",
    "policy": false,
@@ -7628,7 +9577,9 @@
     "us-visa-bulletin"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Visa Bulletin tháng 12/2026: Tiếp tục áp dụng Dates for Filing cho diện gia đình và việc làm",
+   "ai": true
   },
   {
    "id": "648e6ef219399a95",
@@ -7869,7 +9820,7 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": false,
+   "policy": true,
    "direction": null,
    "prio": true,
    "tier": "agency",
@@ -7877,7 +9828,9 @@
     "ca-pnp"
    ],
    "si": true,
-   "score": 2.0
+   "score": 2.0,
+   "title_vi": "BC PNP cấp 362 đề cử tỉnh bang theo diện Skill Immigration",
+   "ai": true
   },
   {
    "id": "e03b57ab556e43aa",
@@ -8381,14 +10334,16 @@
    ],
    "lang": "en",
    "policy": true,
-   "direction": null,
+   "direction": "siet",
    "prio": true,
    "tier": "press",
    "programs": [
     "us-visa-bulletin"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "DOS gây thiệt hại cho hàng nghìn người khi điều chỉnh Visa Bulletin tháng 10",
+   "ai": true
   },
   {
    "id": "a0e7f403bb1a831a",
@@ -8411,7 +10366,7 @@
     "dau-tu"
    ],
    "lang": "en",
-   "policy": false,
+   "policy": true,
    "direction": null,
    "prio": true,
    "tier": "press",
@@ -8419,7 +10374,9 @@
     "us-eb5"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "EB-5 năm 2027: Tái ủy quyền, tài trợ bắc cầu và mức đầu tư tối thiểu mới",
+   "ai": true
   },
   {
    "id": "eee8a14d002687b5",
@@ -8529,7 +10486,7 @@
     "dau-tu"
    ],
    "lang": "en",
-   "policy": true,
+   "policy": false,
    "direction": null,
    "prio": true,
    "tier": "press",
@@ -8537,7 +10494,9 @@
     "eu-golden-visa"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Greece Golden Visa: Đầu tư bất động sản nước ngoài và quyền cư trú hợp pháp",
+   "ai": true
   },
   {
    "id": "b7c3b18656659918",
@@ -8832,7 +10791,9 @@
     "us-eb3"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Pennsylvania đưa hoạt động gia công theo yêu cầu ngoài công trường vào phạm vi Prevailing Wage Act",
+   "ai": true
   },
   {
    "id": "8b44805c5a89745f",
@@ -8971,7 +10932,7 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": false,
+   "policy": true,
    "direction": null,
    "prio": true,
    "tier": "press",
@@ -8979,7 +10940,9 @@
     "au-migration-program"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "SkillSelect chuyển sang ImmiAccount từ ngày 28/11",
+   "ai": true
   },
   {
    "id": "d41b606b6f756df6",
@@ -9032,14 +10995,16 @@
    ],
    "lang": "en",
    "policy": true,
-   "direction": null,
+   "direction": "noi",
    "prio": true,
    "tier": "press",
    "programs": [
     "nz-aip"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "New Zealand ban hành quy định tài trợ cho lộ trình visa nhà đầu tư BTR",
+   "ai": true
   },
   {
    "id": "b6e1818fe4043b9a",
@@ -9198,7 +11163,7 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": false,
+   "policy": true,
    "direction": null,
    "prio": true,
    "tier": "press",
@@ -9206,7 +11171,9 @@
     "au-migration-program"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Úc ban hành hướng dẫn mới cho người nước ngoài có hồ sơ visa tay nghề đang chờ xử lý",
+   "ai": true
   },
   {
    "id": "3f873794632ab731",
@@ -9237,7 +11204,9 @@
     "eu-cbi"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Các cố vấn đề xuất giới hạn kế hoạch hộ chiếu vàng của Argentina chỉ cho người đủ điều kiện Schengen",
+   "ai": true
   },
   {
    "id": "cd9ebdb98d386617",
@@ -9295,7 +11264,9 @@
     "us-eb3"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Dự luật về mức lương hiện hành của Hastings được Hạ viện thông qua",
+   "ai": true
   },
   {
    "id": "88900265720004be",
@@ -10251,7 +12222,7 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": true,
+   "policy": false,
    "direction": null,
    "prio": true,
    "tier": "press",
@@ -10259,7 +12230,9 @@
     "ca-express-entry"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Express Entry Canada: Luật di trú và thường trú cho lao động tay nghề",
+   "ai": true
   },
   {
    "id": "f972c404d62194ee",
@@ -10708,7 +12681,9 @@
     "eu-cbi"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Lo ngại EU, các cố vấn hộ chiếu vàng Argentina đề xuất giới hạn đối tượng nộp đơn",
+   "ai": true
   },
   {
    "id": "5f5712711bd66bc2",
@@ -10816,7 +12791,9 @@
     "cb-cbi"
    ],
    "si": true,
-   "score": 2.0
+   "score": 2.0,
+   "title_vi": "5 công ty tư vấn quốc tịch đầu tư đáng chú ý khi thị trường bước vào giai đoạn cuối",
+   "ai": true
   },
   {
    "id": "36b2960c0e4547d7",
@@ -10869,15 +12846,17 @@
     "dau-tu"
    ],
    "lang": "en",
-   "policy": false,
-   "direction": null,
+   "policy": true,
+   "direction": "noi",
    "prio": true,
    "tier": "press",
    "programs": [
     "nz-aip"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Dự án Build to Rent được bổ sung vào visa nhà đầu tư New Zealand",
+   "ai": true
   },
   {
    "id": "a942b11beb7a12e6",
@@ -11152,15 +13131,17 @@
     "dau-tu"
    ],
    "lang": "en",
-   "policy": false,
-   "direction": null,
+   "policy": true,
+   "direction": "noi",
    "prio": true,
    "tier": "press",
    "programs": [
     "nz-aip"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "New Zealand bổ sung lựa chọn 'Build to Rent' vào visa Active Investor Plus từ ngày 7/12",
+   "ai": true
   },
   {
    "id": "55da42e9612523d3",
@@ -11437,7 +13418,7 @@
     "dau-tu"
    ],
    "lang": "en",
-   "policy": false,
+   "policy": true,
    "direction": null,
    "prio": true,
    "tier": "press",
@@ -11445,7 +13426,9 @@
     "us-eb5"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Ngành EB-5 có thêm cứu cánh mới, cùng những câu hỏi mới",
+   "ai": true
   },
   {
    "id": "f26f3cb6ce1460b4",
@@ -11563,7 +13546,9 @@
     "us-visa-bulletin"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Visa Bulletin tháng 12/2026 của Mỹ giữ nguyên ngày chốt EB-1 và EB-2, cảnh báo khả năng lùi ngày",
+   "ai": true
   },
   {
    "id": "906b90ede538c178",
@@ -11785,7 +13770,9 @@
     "us-eb5"
    ],
    "si": true,
-   "score": 2.0
+   "score": 2.0,
+   "title_vi": "WR Immigration: Các lựa chọn cho nhà đầu tư EB-5 bị từ chối I-829 và đối mặt trục xuất",
+   "ai": true
   },
   {
    "id": "5eb283b4cfa47b59",
@@ -11842,6 +13829,35 @@
    "score": 0.0
   },
   {
+   "id": "8caf1efa1c1548bb",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Travelling to India this summer? Home Affairs warns permanent residents to check visas - The Indian Sun",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbTRmVlFWRC1WN1p1b0dTZ2liejZGU1FmOTdCamZweXQ1cTZhRXdrQU1SbmFXREFEbkEtZE5TVW9pUk00Rm02RVgxTWtpOXZvQVVZSTR5d3NtOTVKWVl5eUVNN0J6V1FCc3Y2elcyYXVTanJQTDNsOTZERllia2xhVWd3YTkzQXNJQjA4RTVYam9DN292TExLdElPZHl6SUhTZ3FQeVVLZEdvcDlJU1NENjJvLXd3WDVIU21rd3dPbnRPTzF4TExRMw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Indian Sun",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-02T21:34:39+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [
+    "citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "cd67e88f3ff1aef6",
    "src_group": null,
    "src_country": "NZ",
@@ -11863,14 +13879,16 @@
    ],
    "lang": "en",
    "policy": true,
-   "direction": null,
+   "direction": "noi",
    "prio": true,
    "tier": "gov",
    "programs": [
     "nz-aip"
    ],
    "si": true,
-   "score": 9.0
+   "score": 9.0,
+   "title_vi": "Thay đổi visa nhà đầu tư có hiệu lực từ ngày 7/12",
+   "ai": true
   },
   {
    "id": "8891ed9411f57a44",
@@ -12004,14 +14022,16 @@
    ],
    "lang": "en",
    "policy": true,
-   "direction": null,
+   "direction": "siet",
    "prio": true,
    "tier": "press",
    "programs": [
     "us-eb5"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Thay đổi về Green Card: yêu cầu mẫu khai đi lại mới, phí EB-5 tăng",
+   "ai": true
   },
   {
    "id": "906b668177f5f59d",
@@ -12072,7 +14092,9 @@
     "us-visa-bulletin"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Visa Bulletin tháng 12/2026 của Mỹ: Điều chuyên gia Ấn Độ chờ Green Card cần biết",
+   "ai": true
   },
   {
    "id": "19fea0e803a00563",
@@ -12103,7 +14125,9 @@
     "us-eb3"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Đề xuất quy định PERM: Ý nghĩa đối với các nhà tuyển dụng ngành y tế",
+   "ai": true
   },
   {
    "id": "271f82177da4381f",
@@ -12212,6 +14236,35 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "7837bd029edfb220",
+   "src_group": "tay-nghe",
+   "src_country": "AU",
+   "title": "Australia lists 8 exemptions to student visa restrictions for foreigners - Yen News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeFI0RVFkZk9PRV9ZbFVGVVJyQU1tSEZIRS1TVFdLOU9jaHZLWVQ5b25qWU5KUDk2czA1ZnczbG1OTmg4a3VycUlFYXhmcllaZFdIQko0RFlHQWhFb2l4T0plQTdRR3N2QXNjbW9KYzVxY0t3RWRPdDZHSmdPRXAzcDRMeUJpeDBFZnlia0pjaXE3SWhOVG12Q0lzMWlXdVU?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yen News",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-tay-nghe-2",
+   "published": "2026-12-02T18:08:18+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
   },
   {
    "id": "7b04876192e80c13",
@@ -13253,14 +15306,16 @@
    ],
    "lang": "en",
    "policy": true,
-   "direction": null,
+   "direction": "noi",
    "prio": true,
    "tier": "press",
    "programs": [
     "us-visa-bulletin"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Visa Bulletin tháng 12/2026: Tin vui lớn cho người Ấn Độ trong một số hàng chờ Green Card, xem lịch và quy định visa lao động, gia đình",
+   "ai": true
   },
   {
    "id": "0f259b7a93dad92e",
@@ -13541,7 +15596,9 @@
     "cb-cbi"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "EU đề xuất chấm dứt chương trình quốc tịch đầu tư của Grenada vào tháng 1/2030",
+   "ai": true
   },
   {
    "id": "12898e0788433561",
@@ -13641,14 +15698,16 @@
    ],
    "lang": "en",
    "policy": true,
-   "direction": "siet",
+   "direction": null,
    "prio": true,
    "tier": "press",
    "programs": [
     "us-visa-bulletin"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Tồn đọng Green Card của người Ấn Độ tiếp diễn khi Visa Bulletin tháng 12/2026 tiến triển hạn chế",
+   "ai": true
   },
   {
    "id": "3f0a1801649475e2",
@@ -14030,7 +16089,9 @@
     "eu-golden-visa"
    ],
    "si": true,
-   "score": 2.0
+   "score": 2.0,
+   "title_vi": "Thống kê Golden Visa Bồ Đào Nha 2026",
+   "ai": true
   },
   {
    "id": "90795d815d38fff5",
@@ -14082,7 +16143,7 @@
     "dau-tu"
    ],
    "lang": "en",
-   "policy": false,
+   "policy": true,
    "direction": null,
    "prio": true,
    "tier": "agency",
@@ -14090,7 +16151,9 @@
     "eu-golden-visa"
    ],
    "si": true,
-   "score": 2.0
+   "score": 2.0,
+   "title_vi": "Thay đổi Golden Visa Bồ Đào Nha: Tin tức và cập nhật mới nhất năm 2026",
+   "ai": true
   },
   {
    "id": "1381e09721d65fcd",
@@ -14194,6 +16257,125 @@
    ],
    "groups": [
     "dau-tu"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "888cee23bc65f223",
+   "src_group": null,
+   "src_country": "CB",
+   "title": "Caribbean Citizenship by Investment 2026 : 5 Programs Compared - Get Golden Visa",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9mZ0VsUy1JbXktb0V4X3A1RjJNbHdMUktmd1NBVXhlZjJ5aVFQVTV0Mm5OUENKSGtvUm1wTUxBVHhMbnJHc2dsMnlwT0xTR0VFczJhYkx5VTNJSktRS1VsbUdsa3ZVbVhjejg1aXlR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Get Golden Visa",
+   "country": "CB",
+   "type": "news",
+   "source": "cb-en",
+   "published": "2026-12-02T08:00:00+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [
+    "cb-cbi"
+   ],
+   "si": true,
+   "score": 3.0,
+   "title_vi": "Quốc tịch đầu tư Caribbean 2026: So sánh 5 chương trình",
+   "ai": true
+  },
+  {
+   "id": "b9dbb3626568a49d",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Spain Golden Visa 2026 Updated: Residency by Investment - Get Golden Visa",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMZFRoSUNBV01TbGE1ZmQ4ek5PMmtPd3BSRDFHSU9OdGhxZEk3dWdlY0ttT1ZYNjFGZEZ0ZmlnaWNOeENPdUowd2todVdLdHBMVFctZWdUUFEyVWtOVUJvY25HeHZ4VGU2NF9qTlVtWllXaDg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Get Golden Visa",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-golden-visa",
+   "published": "2026-12-02T08:00:00+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [
+    "golden-visa"
+   ],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [
+    "eu-golden-visa"
+   ],
+   "si": true,
+   "score": 2.0,
+   "title_vi": "Cập nhật Golden Visa Tây Ban Nha 2026: Cư trú qua đầu tư",
+   "ai": true
+  },
+  {
+   "id": "ccbfd6c41eb65537",
+   "src_group": "chung",
+   "src_country": "EU",
+   "title": "Air Travel Across Schengen’s External Border: Statistics 2010–2026 - SchengenVisaInfo",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ1FSaFlUUVhiMmVqMmdOMXVMcUFyMjdNNDNhcXEta0t5d1k2X3h2UUk4bFhrV1BCRmRRMTNBOXM1anNiTVgxX2V3akJLUFA2amRpY201N2lRTURURFJSUlpSOUVKYTZWVUhfRmIwVEM3cmtVb2lBOERnakI5OE5EbkZCRQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "SchengenVisaInfo",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-chung-1",
+   "published": "2026-12-02T08:00:00+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": -1.5
+  },
+  {
+   "id": "9844aeac9b1cd40f",
+   "src_group": "khac",
+   "src_country": "EU",
+   "title": "Moving to Portugal From the US : 2026 Costs, Visas & Checklist - Get Golden Visa",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5uZXpHNjJHaUNLZVcyWXp1SEU1UlptajViNUpwQUU2b2Fna193ZmY0S1VaU3FYbkNJcEF1SEJnR2ZoOFhBZVNMRF9hYlZsMGVfSldONXFQakZ4SWhtNHExWjZPanI?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Get Golden Visa",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-khac-3",
+   "published": "2026-12-02T08:00:00+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [
+    "golden-visa"
+   ],
+   "groups": [
+    "dau-tu",
+    "khac"
    ],
    "lang": "en",
    "policy": false,
@@ -14338,7 +16520,9 @@
     "cb-cbi"
    ],
    "si": true,
-   "score": 4.5
+   "score": 4.5,
+   "title_vi": "Thời hạn chấm dứt CBI Grenada: EU đề xuất đóng cửa vào tháng 1/2030",
+   "ai": true
   },
   {
    "id": "f37bab68d5c67294",
@@ -14397,7 +16581,9 @@
     "cb-cbi"
    ],
    "si": true,
-   "score": 4.5
+   "score": 4.5,
+   "title_vi": "Saint Lucia đề nghị EU cho chấm dứt chương trình CBI vào năm 2032 và yêu cầu bồi thường",
+   "ai": true
   },
   {
    "id": "0624ef0ea234c860",
@@ -14507,7 +16693,9 @@
     "ca-levels-plan"
    ],
    "si": true,
-   "score": 4.5
+   "score": 4.5,
+   "title_vi": "'Đồng sàng dị mộng': Đảng Bảo thủ và NDP cùng chỉ trích kế hoạch mức nhập cư của Đảng Tự do",
+   "ai": true
   },
   {
    "id": "d7063bf7217dc5bc",
@@ -14694,7 +16882,7 @@
     "dau-tu"
    ],
    "lang": "en",
-   "policy": false,
+   "policy": true,
    "direction": null,
    "prio": true,
    "tier": "press",
@@ -14702,7 +16890,9 @@
     "us-eb5"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "EB-5 của Mỹ đối mặt điều chỉnh mức đầu tư năm 2027 và quyết định gia hạn Regional Center",
+   "ai": true
   },
   {
    "id": "8ed0d14232cd91cf",
@@ -14777,7 +16967,7 @@
     "dau-tu"
    ],
    "lang": "en",
-   "policy": false,
+   "policy": true,
    "direction": null,
    "prio": true,
    "tier": "press",
@@ -14785,7 +16975,9 @@
     "eu-golden-visa"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Golden Visa Bồ Đào Nha xử lý lâu hơn thời hạn luật định, trong khi Ý đúng hạn",
+   "ai": true
   },
   {
    "id": "98fdf6eb27dc9ed6",
@@ -15273,7 +17465,9 @@
     "ca-express-entry"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Canada công bố hướng dẫn 8 bước về lựa chọn theo ngành nghề của Express Entry",
+   "ai": true
   },
   {
    "id": "a57866b3ac9f4574",
@@ -15359,7 +17553,9 @@
     "au-migration-program"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Úc liệt kê 5 bước lao động nước ngoài phải thực hiện để nhận thư mời visa tay nghề",
+   "ai": true
   },
   {
    "id": "a5872ad3e21df8d1",
@@ -15497,14 +17693,16 @@
    ],
    "lang": "en",
    "policy": true,
-   "direction": null,
+   "direction": "siet",
    "prio": true,
    "tier": "press",
    "programs": [
     "us-visa-bulletin"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Visa Bulletin tháng 12/2026: Các mốc ngày giữ nguyên, Bộ Ngoại giao cảnh báo khả năng lùi ngày",
+   "ai": true
   },
   {
    "id": "5a89b4d637fe04a1",
@@ -15527,7 +17725,7 @@
     "dau-tu"
    ],
    "lang": "en",
-   "policy": true,
+   "policy": false,
    "direction": null,
    "prio": true,
    "tier": "press",
@@ -15535,7 +17733,9 @@
     "us-eb5"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Khách thuê là công ty luật bị bác yêu cầu tạm hoãn; đơn kiện của nhà đầu tư EB-5 bị bác bỏ: Bản tin luật bất động sản tuần này của Scott Mollen",
+   "ai": true
   },
   {
    "id": "fd1130b904fcea52",
@@ -15652,7 +17852,9 @@
     "ca-express-entry"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Express Entry: Canada công bố hướng dẫn quy trình lựa chọn theo ngành nghề",
+   "ai": true
   },
   {
    "id": "88e63434d2a840db",
@@ -16037,7 +18239,9 @@
     "eu-golden-visa"
    ],
    "si": true,
-   "score": 2.0
+   "score": 2.0,
+   "title_vi": "Golden Visa Bồ Đào Nha 2026: Lợi ích, điều kiện và quy trình nộp hồ sơ",
+   "ai": true
   },
   {
    "id": "e63bdbb33c00452d",
@@ -16231,7 +18435,34 @@
     "us-visa-bulletin"
    ],
    "si": true,
-   "score": 4.5
+   "score": 4.5,
+   "title_vi": "Visa Bulletin tháng 12/2026: Tồn đọng Green Card, các bước tiến đáng chú ý và triển vọng năm 2027",
+   "ai": true
+  },
+  {
+   "id": "9148b736c76c5d79",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "‘They’re going to take away everything’: Migrants in Spain fear the worst as far-right coalition likely - The Independent",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTmZwVWZXRWpSWkJCZjBoNHhUMnZIY3gzb0VoN2hzZWFhRFFxRVFtNDk0aFl4cGJVVkRlSTlPdENSZmNDVU1pdVp3Z1VSRUtFSzNCV2ZoWTRLaFBFUWVzNWJvUVBNTWVwdXJJcTNmTHpjNm5Bd3kyTFlUUV9UNXJ5RGk5dkpBYlRFQWdwUE52dFlwYjdUaDVfRVNwaWtXZ1ZHREE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Independent",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-work",
+   "published": "2026-12-01T15:36:00+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "271c94c26467d91c",
@@ -16451,7 +18682,9 @@
     "au-migration-program"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Úc yêu cầu lịch sử làm việc 10 năm đối với visa tay nghề",
+   "ai": true
   },
   {
    "id": "d34bb8ef70d66815",
@@ -16473,14 +18706,16 @@
    "groups": [],
    "lang": "en",
    "policy": true,
-   "direction": null,
+   "direction": "siet",
    "prio": true,
    "tier": "press",
    "programs": [
     "cb-cbi"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "EU đồng ý gia hạn lộ trình chấm dứt chương trình CBI của Dominica",
+   "ai": true
   },
   {
    "id": "c84f185a5cf1e4d5",
@@ -16775,7 +19010,9 @@
     "au-migration-program"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Úc liệt kê kinh nghiệm làm việc bắt buộc để người nước ngoài nhận visa tay nghề",
+   "ai": true
   },
   {
    "id": "2a904e098995149a",
@@ -16939,7 +19176,9 @@
     "au-migration-program"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Úc giải thích yêu cầu ngôn ngữ đối với lao động nước ngoài muốn nhận thư mời visa tay nghề",
+   "ai": true
   },
   {
    "id": "a102fc93b5433a08",
@@ -17051,7 +19290,36 @@
     "us-visa-bulletin"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Visa Bulletin tháng 12/2026: Các mốc EB không đổi và quy định nộp hồ sơ",
+   "ai": true
+  },
+  {
+   "id": "ee6e7c6f99b49bc4",
+   "src_group": "chung",
+   "src_country": "AE",
+   "title": "Dubai residents can renew, cancel visas through WhatsApp - The Siasat Daily",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdW16bVlZck9tRWkwY1pmbnQzSEExQnJsb0tRTnFLYzhrQkNTNkgtWXR3WFkyenZVdkVyXzNUZFNZOG9QQ3JDWG80cm5oLWEyZE04cW94anptUV8zX0ZjMmhZSzBuZlRPbWdkYy1VUkNEM3o1SGNwVG1BbHdGbS1tRzRzYmVnWHdyMFhyZUd1anPSAZYBQVVfeXFMTnc2RjdLVWxIWXVGMmRLN251UU1uSDZxaGZxZGQzOWJPUUx4cmR5T2traDJZR2NfRGg5WGtiT1N0R1c5LWREeUdtR3Vxbk5tQjhyYUdFT0FVelVndGx4ZzBIS01oRGZyU1BEeFN4cHJzUUpaSFRjZ3ZMblNJRDNnVk9Vdnk3elVMX1RydjB4dHh5S1RxZkt3?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Siasat Daily",
+   "country": "AE",
+   "type": "news",
+   "source": "ae-sheet-chung-1",
+   "published": "2026-12-01T13:09:46+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "eae07bd43f6255cd",
@@ -17276,15 +19544,17 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": false,
-   "direction": null,
+   "policy": true,
+   "direction": "noi",
    "prio": true,
    "tier": "press",
    "programs": [
     "ca-express-entry"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Lời mời làm việc được cộng điểm CRS trở lại và không cần LMIA: Ý nghĩa thay đổi Express Entry tháng 11/2026 với nhà tuyển dụng và người mới đến Ontario",
+   "ai": true
   },
   {
    "id": "4a2015064be3f351",
@@ -17454,7 +19724,9 @@
     "au-migration-program"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Úc công bố kinh nghiệm làm việc bắt buộc để người nước ngoài nhận thư mời visa tay nghề",
+   "ai": true
   },
   {
    "id": "1e32be42c3a83259",
@@ -17475,7 +19747,7 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": true,
+   "policy": false,
    "direction": null,
    "prio": true,
    "tier": "press",
@@ -17483,7 +19755,9 @@
     "au-migration-program"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Úc công bố 5 bước lao động nước ngoài phải thực hiện để nhận thư mời visa tay nghề",
+   "ai": true
   },
   {
    "id": "846cd9bf04944ebc",
@@ -17647,7 +19921,7 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": true,
+   "policy": false,
    "direction": null,
    "prio": true,
    "tier": "agency",
@@ -17655,7 +19929,9 @@
     "ca-pnp"
    ],
    "si": true,
-   "score": 4.5
+   "score": 4.5,
+   "title_vi": "Đợt rút thăm Alberta PNP tiếp theo năm 2027: Dự đoán và lịch AAIP",
+   "ai": true
   },
   {
    "id": "8cc6dd4313ebab5b",
@@ -17746,7 +20022,9 @@
     "us-visa-bulletin"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Visa Bulletin tháng 12/2026: Ngày ưu tiên Green Card mới nhất cho Ấn Độ, EB-1, EB-2, EB-3 và diện gia đình",
+   "ai": true
   },
   {
    "id": "bd970b595b02ec96",
@@ -17880,15 +20158,17 @@
    ],
    "groups": [],
    "lang": "en",
-   "policy": false,
-   "direction": null,
+   "policy": true,
+   "direction": "siet",
    "prio": true,
    "tier": "press",
    "programs": [
     "cb-cbi"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Saint Lucia tìm kiếm sự hỗ trợ của EU để dần chấm dứt chương trình quốc tịch đầu tư",
+   "ai": true
   },
   {
    "id": "dbcbc640b7206e9b",
@@ -18282,7 +20562,9 @@
     "ca-pnp"
    ],
    "si": true,
-   "score": 2.0
+   "score": 2.0,
+   "title_vi": "Công cụ tính điểm SINP 2027: Bảng điểm Saskatchewan PNP",
+   "ai": true
   },
   {
    "id": "9a43429d4f81e678",
@@ -18342,7 +20624,9 @@
     "eu-golden-visa"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Các lựa chọn Golden Visa tại châu Âu năm 2027: Quốc gia nào vẫn còn cấp?",
+   "ai": true
   },
   {
    "id": "77caf364dbb09610",
@@ -18828,6 +21112,35 @@
    "score": 1.0
   },
   {
+   "id": "de85c6c8af3e1ccf",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Skilled Worker Visa Salary Requirements: Tier 2 Transitional Arrangements Ended On 1 December 2026 - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQWVZlVzR0eXlyWDNIOUFPQktuSEY1M3JUOFFRQ0c5a2N1dG9rNDFhNEcwSWs5aXNOMmhFSHJuZ1oxOC1QeG9ncGtia3hSVi1xc3JVMVl1d29HQURvNXdlczhSQXZtN1BWOEhqSk95SWxENjU5dkNxZDU3NWQxWE92T25CMkZVLU5BWWtUd3AxY3hMVzJVNHQ3NXNxaURTczNHNXFqNGdQVDNoSVVCZzBDMWE4RWRrSzdKZkExWU1uZ1dzcVNvaThnQmt0QXJoQlFIMGQzMUhaenRZLUM3ZkYyeE10bmwtZkJkMkVjSjI3bkUwYXFa?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal 500",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-uk",
+   "published": "2026-12-01T08:00:00+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [
+    "uk"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "31659c946adfef6e",
    "src_group": null,
    "src_country": "AU",
@@ -19045,14 +21358,16 @@
    ],
    "lang": "en",
    "policy": true,
-   "direction": null,
+   "direction": "siet",
    "prio": true,
    "tier": "press",
    "programs": [
     "us-eb5"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Phí EB-5 có hiệu lực khi USCIS đăng biểu phí G-1055 cập nhật",
+   "ai": true
   },
   {
    "id": "5b12205ea50e588d",
@@ -19805,15 +22120,17 @@
    ],
    "groups": [],
    "lang": "en",
-   "policy": false,
-   "direction": null,
+   "policy": true,
+   "direction": "siet",
    "prio": true,
    "tier": "agency",
    "programs": [
     "cb-cbi"
    ],
    "si": true,
-   "score": 2.0
+   "score": 2.0,
+   "title_vi": "Xây dựng Dominica thời hậu CBI",
+   "ai": true
   },
   {
    "id": "4cd1bc2f9339a436",
@@ -20345,7 +22662,9 @@
     "us-visa-bulletin"
    ],
    "si": true,
-   "score": 4.5
+   "score": 4.5,
+   "title_vi": "Mỹ | Visa Bulletin tháng 12/2026: Dates for Filing không thay đổi ở các diện EB",
+   "ai": true
   },
   {
    "id": "54568222f4be784d",
@@ -20376,7 +22695,9 @@
     "us-visa-bulletin"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Visa Bulletin tháng 12/2026 – Lặp lại như cũ",
+   "ai": true
   },
   {
    "id": "00844e77e0615ff0",
@@ -20434,7 +22755,9 @@
     "cb-cbi"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Saint Lucia sẵn sàng chấm dứt CIP nhưng phải có thỏa thuận",
+   "ai": true
   },
   {
    "id": "3df4fbf43fbff687",
@@ -20519,7 +22842,9 @@
     "cb-cbi"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Người Nigeria dẫn đầu số hồ sơ chương trình quốc tịch đầu tư 235.000 USD của Grenada",
+   "ai": true
   },
   {
    "id": "9c575adf64d220aa",
@@ -20630,14 +22955,16 @@
    ],
    "lang": "en",
    "policy": true,
-   "direction": null,
+   "direction": "noi",
    "prio": true,
    "tier": "agency",
    "programs": [
     "us-eb5"
    ],
    "si": true,
-   "score": 4.5
+   "score": 4.5,
+   "title_vi": "Tòa án liên bang hủy bỏ quy định chấm dứt \"Duration of Status\" đối với diện không định cư F, J và I",
+   "ai": true
   },
   {
    "id": "f0d97979857d97ae",
@@ -20775,7 +23102,9 @@
     "us-visa-bulletin"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Visa Bulletin tháng 12 giữ diện F2A ở trạng thái 'current' cho nộp hồ sơ Green Card",
+   "ai": true
   },
   {
    "id": "b4211362fd24a906",
@@ -20804,7 +23133,9 @@
     "cb-cbi"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "St. Kitts and Nevis sẽ chấm dứt chương trình hộ chiếu vàng",
+   "ai": true
   },
   {
    "id": "793fbfad6aef2d25",
@@ -21003,7 +23334,9 @@
     "cb-cbi"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Luật sư Steve Corbin làm rõ tương lai chương trình quốc tịch đầu tư St Kitts and Nevis",
+   "ai": true
   },
   {
    "id": "adc69c32f42cc1f0",
@@ -21028,14 +23361,16 @@
    ],
    "lang": "en",
    "policy": true,
-   "direction": null,
+   "direction": "noi",
    "prio": true,
    "tier": "press",
    "programs": [
     "us-visa-bulletin"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Visa Bulletin tháng 12 tiến ngày Green Card diện gia đình",
+   "ai": true
   },
   {
    "id": "aa9c076a4c2627a4",
@@ -21060,14 +23395,16 @@
    ],
    "lang": "en",
    "policy": true,
-   "direction": null,
+   "direction": "noi",
    "prio": true,
    "tier": "press",
    "programs": [
     "us-visa-bulletin"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Visa Bulletin tháng 12 của Mỹ tiến ngày Green Card diện gia đình",
+   "ai": true
   },
   {
    "id": "a7276d76d5f31ca1",
@@ -21122,14 +23459,16 @@
    ],
    "lang": "en",
    "policy": true,
-   "direction": null,
+   "direction": "noi",
    "prio": true,
    "tier": "press",
    "programs": [
     "us-visa-bulletin"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Visa Bulletin Mỹ tiến ngày diện F2A, F4",
+   "ai": true
   },
   {
    "id": "f9b045009b4d5c0e",
@@ -21192,7 +23531,9 @@
     "us-visa-bulletin"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Visa Bulletin tháng 12 tiếp tục mở nộp hồ sơ Green Card cho vợ/chồng và con của thường trú nhân",
+   "ai": true
   },
   {
    "id": "62519cb87ae05a6a",
@@ -21271,15 +23612,17 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": false,
-   "direction": null,
+   "policy": true,
+   "direction": "noi",
    "prio": true,
    "tier": "press",
    "programs": [
     "ca-express-entry"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Thay đổi Express Entry có thể giúp giải quyết tình trạng thiếu kỹ thuật viên ô tô",
+   "ai": true
   },
   {
    "id": "c95fdfbe71219751",
@@ -21410,7 +23753,9 @@
     "nz-aip"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Dòng vốn Active Investor Plus đang phát huy tác dụng",
+   "ai": true
   },
   {
    "id": "9535735223edd839",
@@ -21456,7 +23801,7 @@
    ],
    "groups": [],
    "lang": "en",
-   "policy": true,
+   "policy": false,
    "direction": null,
    "prio": true,
    "tier": "press",
@@ -21464,7 +23809,9 @@
     "cb-cbi"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Người Nigeria dẫn đầu số đơn xin chương trình quốc tịch đầu tư 235.000 USD của Grenada",
+   "ai": true
   },
   {
    "id": "d7bf5939fa442855",
@@ -21519,14 +23866,16 @@
    ],
    "lang": "en",
    "policy": true,
-   "direction": "siet",
+   "direction": null,
    "prio": true,
    "tier": "agency",
    "programs": [
     "us-visa-bulletin"
    ],
    "si": true,
-   "score": 4.5
+   "score": 4.5,
+   "title_vi": "Mỹ: Visa Bulletin tháng 12/2026 – Ngày ưu tiên không đổi với hầu hết quốc gia; USCIS chấp nhận Dates for Filing cho các diện ưu tiên theo việc làm",
+   "ai": true
   },
   {
    "id": "0b329b2fd18fd7d1",
@@ -21679,14 +24028,16 @@
    "groups": [],
    "lang": "en",
    "policy": true,
-   "direction": null,
+   "direction": "siet",
    "prio": false,
    "tier": "agency",
    "programs": [
     "cb-cbi"
    ],
    "si": true,
-   "score": 3.0
+   "score": 3.0,
+   "title_vi": "Caribe: Các chương trình quốc tịch đầu tư bắt đầu lộ trình thu hẹp",
+   "ai": true
   },
   {
    "id": "e9176976f8ea3fec",
@@ -21823,7 +24174,9 @@
     "eu-golden-visa"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Hungary bãi bỏ chương trình Golden Visa cho nhà đầu tư: Những thay đổi từ năm 2027",
+   "ai": true
   },
   {
    "id": "d347f604e49dd26b",
@@ -21938,7 +24291,9 @@
     "eu-cbi"
    ],
    "si": true,
-   "score": 2.0
+   "score": 2.0,
+   "title_vi": "Globevisa nhấn mạnh thẩm định trong thị trường quốc tịch đầu tư Thổ Nhĩ Kỳ",
+   "ai": true
   },
   {
    "id": "703b1dd7627ef4db",
@@ -22226,7 +24581,9 @@
     "eu-cbi"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "DOMINICA: Skerrit tuyên bố chấm dứt chương trình quốc tịch đầu tư vào năm 2030 sau đàm phán với EU",
+   "ai": true
   },
   {
    "id": "0383a0546df74949",
@@ -22278,7 +24635,9 @@
     "cb-cbi"
    ],
    "si": true,
-   "score": 0.5
+   "score": 0.5,
+   "title_vi": "So sánh quốc tịch đầu tư Vanuatu, Nauru và São Tomé",
+   "ai": true
   },
   {
    "id": "7db97c8b1515eb0f",
@@ -22392,7 +24751,9 @@
     "us-visa-bulletin"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Visa Bulletin tháng 12/2026: Hàng chờ Green Card diện anh chị em của người Ấn Độ tiến 6 tháng nhưng không có tin vui cho…",
+   "ai": true
   },
   {
    "id": "e876a6200f540523",
@@ -22771,14 +25132,16 @@
    ],
    "lang": "en",
    "policy": true,
-   "direction": null,
+   "direction": "noi",
    "prio": true,
    "tier": "press",
    "programs": [
     "us-visa-bulletin"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Visa Bulletin tháng 12/2026: Tin vui cho người Ấn Độ trong hàng chờ Green Card",
+   "ai": true
   },
   {
    "id": "910ab4a760349c65",
@@ -22810,7 +25173,9 @@
     "us-visa-bulletin"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Vị trí của Ghana trong hàng chờ Green Card Mỹ theo Visa Bulletin tháng 12",
+   "ai": true
   },
   {
    "id": "97ab1eae16bd95de",
@@ -22862,7 +25227,7 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": true,
+   "policy": false,
    "direction": null,
    "prio": true,
    "tier": "press",
@@ -22870,7 +25235,9 @@
     "au-482"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Từ visa 482 lên PR: Những điểm cần kiểm tra quan trọng với lộ trình 186",
+   "ai": true
   },
   {
    "id": "0f4bb53cead6c0da",
@@ -22978,7 +25345,9 @@
     "eu-golden-visa"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Chưa tròn ba tuổi đã khai tử: Hungary tiến tới bãi bỏ Golden Visa từ ngày 1/1",
+   "ai": true
   },
   {
    "id": "41742486b12adc27",
@@ -23141,14 +25510,16 @@
    ],
    "lang": "en",
    "policy": true,
-   "direction": null,
+   "direction": "siet",
    "prio": true,
    "tier": "press",
    "programs": [
     "us-eb5"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Phí nộp hồ sơ EB-5 tăng gần gấp đôi: Điều nhà đầu tư cần biết trước ngày 30/11/2026",
+   "ai": true
   },
   {
    "id": "d3e2215ef25b0fd8",
@@ -23275,15 +25646,17 @@
    "visas": [],
    "groups": [],
    "lang": "en",
-   "policy": false,
-   "direction": null,
+   "policy": true,
+   "direction": "siet",
    "prio": false,
    "tier": "press",
    "programs": [
     "cb-cbi"
    ],
    "si": true,
-   "score": 2.0
+   "score": 2.0,
+   "title_vi": "Hộ chiếu vàng đầu tiên có ngày hết hạn: Bản đồ di trú đầu tư năm 2027",
+   "ai": true
   },
   {
    "id": "0f3b7fbc56e1cd11",
@@ -23643,7 +26016,9 @@
     "us-visa-bulletin"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Visa Bulletin của Mỹ liệt kê 4 quốc gia vượt hạn mức Green Card",
+   "ai": true
   },
   {
    "id": "a94b662b60e058e1",
@@ -23735,7 +26110,9 @@
     "ca-express-entry"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Express Entry Canada: Điều kiện và quy trình nộp hồ sơ",
+   "ai": true
   },
   {
    "id": "57d69cd003f9b8fe",
@@ -23811,14 +26188,16 @@
    "groups": [],
    "lang": "en",
    "policy": true,
-   "direction": null,
+   "direction": "siet",
    "prio": true,
    "tier": "agency",
    "programs": [
     "cb-cbi"
    ],
    "si": true,
-   "score": 4.5
+   "score": 4.5,
+   "title_vi": "Dominica đóng chương trình CBI vào ngày 1/1/2030, ấn định hạn chót nộp hồ sơ",
+   "ai": true
   },
   {
    "id": "fa4f225e07b538b2",
@@ -23932,7 +26311,9 @@
     "cb-cbi"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Antigua và Barbuda đồng ý chấm dứt CIP vào năm 2030",
+   "ai": true
   },
   {
    "id": "9b369354148b1f7b",
@@ -24075,7 +26456,9 @@
     "eu-golden-visa"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Golden Visa Hy Lạp 2026: Chi phí, quy định và thay đổi thuế năm 2027",
+   "ai": true
   },
   {
    "id": "d94903be8cfb2038",
@@ -24324,7 +26707,9 @@
     "ca-suv"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Kiến nghị ưu tiên doanh nhân Start-Up Visa trong Sáng kiến nhập cư 2027 của Canada",
+   "ai": true
   },
   {
    "id": "7af7b9cef05de219",
@@ -24912,7 +27297,7 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": true,
+   "policy": false,
    "direction": null,
    "prio": true,
    "tier": "press",
@@ -24920,7 +27305,9 @@
     "us-eb3"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Thống đốc Shapiro ký dự luật về mức lương phổ biến tại văn phòng công đoàn xây dựng",
+   "ai": true
   },
   {
    "id": "4d08253c7edfc896",
@@ -25491,14 +27878,16 @@
    ],
    "lang": "en",
    "policy": true,
-   "direction": null,
+   "direction": "siet",
    "prio": true,
    "tier": "press",
    "programs": [
     "us-visa-bulletin"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Đang chờ Green Card Mỹ? Visa Bulletin tháng 12 mang tin xấu cho người Ấn Độ",
+   "ai": true
   },
   {
    "id": "9597bf2d516ab0ce",
@@ -25633,15 +28022,17 @@
     "khac"
    ],
    "lang": "en",
-   "policy": false,
-   "direction": null,
+   "policy": true,
+   "direction": "siet",
    "prio": false,
    "tier": "press",
    "programs": [
     "us-l1"
    ],
    "si": true,
-   "score": 2.0
+   "score": 2.0,
+   "title_vi": "Chính phủ Mỹ đề xuất thay đổi một câu trong mẫu đơn visa, ảnh hưởng đến H-1B, L-1, O-1, TN, E",
+   "ai": true
   },
   {
    "id": "c93ca0a2da7365bb",
@@ -26108,7 +28499,9 @@
     "cb-cbi"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Người Nigeria dẫn đầu số người xin hộ chiếu vàng Grenada giữa áp lực tài chính",
+   "ai": true
   },
   {
    "id": "16f48a9bd0aaa9a2",
@@ -26163,7 +28556,7 @@
    ],
    "lang": "en",
    "policy": true,
-   "direction": null,
+   "direction": "noi",
    "prio": true,
    "tier": "agency",
    "programs": [
@@ -26171,7 +28564,9 @@
     "us-visa-bulletin"
    ],
    "si": true,
-   "score": 4.5
+   "score": 4.5,
+   "title_vi": "Các diện EB-5 dành riêng vẫn Current: Visa Bulletin tháng 12 tiếp tục cho phép nộp đồng thời",
+   "ai": true
   },
   {
    "id": "06c57efb2253c683",
@@ -26574,15 +28969,17 @@
    "visas": [],
    "groups": [],
    "lang": "en",
-   "policy": false,
-   "direction": null,
+   "policy": true,
+   "direction": "noi",
    "prio": false,
    "tier": "press",
    "programs": [
     "us-visa-bulletin"
    ],
    "si": true,
-   "score": 2.0
+   "score": 2.0,
+   "title_vi": "Bảng USCIS tháng 12/2026: Áp dụng Dates for Filing cho tất cả các diện",
+   "ai": true
   },
   {
    "id": "8ff3da3179095d1b",
@@ -26726,7 +29123,9 @@
     "us-visa-bulletin"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Visa Bulletin tháng 12: Diện F2A tiến triển hạn chế, Bộ Ngoại giao cảnh báo khả năng lùi ngày. Ý nghĩa với các gia đình Cuba?",
+   "ai": true
   },
   {
    "id": "65796711ea6fcbb7",
@@ -26842,7 +29241,9 @@
     "cb-cbi"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "St. Lucia: Quốc gia CBI minh bạch nhất",
+   "ai": true
   },
   {
    "id": "cc840f4022356cd0",
@@ -26903,7 +29304,9 @@
     "us-visa-bulletin"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Visa Bulletin tháng 12/2026 của Mỹ: Điều người Ấn Độ xin Green Card cần biết",
+   "ai": true
   },
   {
    "id": "54713c106786f9a0",
@@ -26936,7 +29339,9 @@
     "us-visa-bulletin"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Visa Bulletin tháng 12: F2A tiến lên, Bộ Ngoại giao cảnh báo có thể lùi ngày. Ý nghĩa với các gia đình Cuba?",
+   "ai": true
   },
   {
    "id": "bda2886dcdde9d8a",
@@ -27040,7 +29445,7 @@
     "dau-tu"
    ],
    "lang": "en",
-   "policy": false,
+   "policy": true,
    "direction": null,
    "prio": true,
    "tier": "press",
@@ -27048,7 +29453,9 @@
     "au-858"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Úc nêu 4 nhóm người nước ngoài đủ điều kiện National Innovation Visa",
+   "ai": true
   },
   {
    "id": "42bc364c4cc0c519",
@@ -27189,7 +29596,9 @@
     "eu-golden-visa"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Các chương trình Golden Visa siết lại khi EU yêu cầu thay đổi một số chương trình quốc tịch",
+   "ai": true
   },
   {
    "id": "7515fa2c18e967d9",
@@ -27210,7 +29619,7 @@
    ],
    "groups": [],
    "lang": "en",
-   "policy": false,
+   "policy": true,
    "direction": null,
    "prio": true,
    "tier": "press",
@@ -27218,7 +29627,9 @@
     "cb-cbi"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Bình luận: Antigua và Barbuda được gia hạn CIP – nên tận dụng thế nào?",
+   "ai": true
   },
   {
    "id": "e693b005d3c65664",
@@ -27241,7 +29652,7 @@
     "dau-tu"
    ],
    "lang": "en",
-   "policy": false,
+   "policy": true,
    "direction": null,
    "prio": true,
    "tier": "press",
@@ -27249,7 +29660,9 @@
     "au-858"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Úc xếp hạng ưu tiên người nộp hồ sơ National Innovation Visa",
+   "ai": true
   },
   {
    "id": "2dd128975229e7dc",
@@ -27572,15 +29985,17 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": true,
-   "direction": "noi",
+   "policy": false,
+   "direction": null,
    "prio": true,
    "tier": "press",
    "programs": [
     "us-eb3"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Pennsylvania mở rộng quy định mức lương phổ biến sang công việc ngoài công trường",
+   "ai": true
   },
   {
    "id": "c87bc7fd66e92868",
@@ -27691,7 +30106,9 @@
     "us-eb1c"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "AAO chấp nhận kháng nghị EB-1C: Công ty nước ngoài sau sáp nhập vẫn đủ điều kiện",
+   "ai": true
   },
   {
    "id": "2b6a977c1c62d53d",
@@ -27752,7 +30169,9 @@
     "us-visa-bulletin"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Đang chờ Green Card Mỹ? Ý nghĩa của Visa Bulletin tháng 12/2026 đối với người Ấn Độ",
+   "ai": true
   },
   {
    "id": "09919659ed0be740",
@@ -27812,7 +30231,9 @@
     "au-858"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Global Talent Visa tại Úc",
+   "ai": true
   },
   {
    "id": "97755bd6fda2724a",
@@ -28034,7 +30455,7 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": true,
+   "policy": false,
    "direction": null,
    "prio": true,
    "tier": "agency",
@@ -28042,7 +30463,9 @@
     "ca-pnp"
    ],
    "si": true,
-   "score": 4.5
+   "score": 4.5,
+   "title_vi": "PEI PNP tháng 11/2026: Phát hành 116 thư mời",
+   "ai": true
   },
   {
    "id": "b30312360113a1c1",
@@ -28073,7 +30496,9 @@
     "ca-express-entry"
    ],
    "si": true,
-   "score": 2.0
+   "score": 2.0,
+   "title_vi": "Express Entry Canada: Các đợt rút thăm mới nhất, công cụ tính điểm CRS, điều kiện và quy trình PR",
+   "ai": true
   },
   {
    "id": "b208d5ea84989fe7",
@@ -28411,7 +30836,9 @@
     "us-visa-bulletin"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Visa Bulletin tháng 12 của Mỹ: Một số người Ấn Độ chờ Green Card được tiến sáu tháng, số khác vẫn mắc kẹt",
+   "ai": true
   },
   {
    "id": "0dc36a94f77a4171",
@@ -28745,7 +31172,9 @@
     "eu-golden-visa"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Golden Visa Bồ Đào Nha: Kế hoạch ngân sách, thuế và tuân thủ cho nhà sáng lập",
+   "ai": true
   },
   {
    "id": "9200567fdeb37d52",
@@ -28799,14 +31228,16 @@
    ],
    "lang": "en",
    "policy": true,
-   "direction": null,
+   "direction": "noi",
    "prio": true,
    "tier": "press",
    "programs": [
     "us-visa-bulletin"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Visa Bulletin tháng 12/2026: Ngày Green Card diện gia đình của Ấn Độ tiến lên, diện việc làm không đổi",
+   "ai": true
   },
   {
    "id": "9df217304c3449fa",
@@ -28949,7 +31380,9 @@
     "cb-cbi"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "St. Kitts và Nevis đồng ý chấm dứt chương trình quốc tịch đầu tư vào năm 2030",
+   "ai": true
   },
   {
    "id": "3cf8ec23fbca69f5",
@@ -29013,7 +31446,9 @@
     "us-visa-bulletin"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Visa Bulletin Mỹ: Trung Quốc đi trước Ấn Độ gần 8 năm trong hàng chờ Green Card EB-2, EB-3",
+   "ai": true
   },
   {
    "id": "ee89862cc5b45809",
@@ -29477,7 +31912,9 @@
     "us-eb3"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Tăng mức lương phổ biến ở Pennsylvania thực sự ảnh hưởng thế nào đến các dự án địa phương?",
+   "ai": true
   },
   {
    "id": "61874fb42fa89fc2",
@@ -29618,7 +32055,9 @@
     "us-visa-bulletin"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Visa Bulletin tháng 12 công bố: Không có cải thiện cho visa EB của Ấn Độ",
+   "ai": true
   },
   {
    "id": "07fd568d2ed4c998",
@@ -29947,7 +32386,9 @@
     "us-visa-bulletin"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Visa Bulletin tháng 12/2026: Ngày EB-1, EB-2, EB-3 của Ấn Độ không đổi",
+   "ai": true
   },
   {
    "id": "e9ec0927edd4ee98",
@@ -30054,7 +32495,7 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": true,
+   "policy": false,
    "direction": null,
    "prio": true,
    "tier": "agency",
@@ -30062,7 +32503,9 @@
     "ca-express-entry"
    ],
    "si": true,
-   "score": 4.5
+   "score": 4.5,
+   "title_vi": "Express Entry đợt #456: 600 ITA diện STEM với CRS 547",
+   "ai": true
   },
   {
    "id": "bf698226d8a0ef49",
@@ -30139,15 +32582,17 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": true,
-   "direction": "noi",
+   "policy": false,
+   "direction": null,
    "prio": true,
    "tier": "press",
    "programs": [
     "us-eb3"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Thống đốc Shapiro ký dự luật mở rộng yêu cầu mức lương phổ biến",
+   "ai": true
   },
   {
    "id": "95e8c75c565aa144",
@@ -30170,15 +32615,17 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": true,
-   "direction": "siet",
+   "policy": false,
+   "direction": "noi",
    "prio": true,
    "tier": "agency",
    "programs": [
     "ca-express-entry"
    ],
    "si": true,
-   "score": 4.5
+   "score": 4.5,
+   "title_vi": "Express Entry đợt #455: Mời 6.000 người nói tiếng Pháp, điểm cắt giảm xuống 401",
+   "ai": true
   },
   {
    "id": "ea6ce75e1e9f21f9",
@@ -30320,7 +32767,9 @@
     "eu-cbi"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Quốc tịch đầu tư: Chi phí Montenegro và các bước tiếp theo",
+   "ai": true
   },
   {
    "id": "4953b09fc1e02ab8",
@@ -30344,14 +32793,16 @@
    ],
    "lang": "en",
    "policy": true,
-   "direction": null,
+   "direction": "noi",
    "prio": true,
    "tier": "agency",
    "programs": [
     "ca-express-entry"
    ],
    "si": true,
-   "score": 4.5
+   "score": 4.5,
+   "title_vi": "Canada mời 600 lao động STEM trong đợt rút thăm Express Entry STEM đầu tiên kể từ 2024",
+   "ai": true
   },
   {
    "id": "cc2907f1b47e6f21",
@@ -30440,7 +32891,9 @@
     "us-visa-bulletin"
    ],
    "si": true,
-   "score": 9.0
+   "score": 9.0,
+   "title_vi": "Visa Bulletin tháng 12/2026",
+   "ai": true
   },
   {
    "id": "803a515ab11e5d42",
@@ -30486,15 +32939,17 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": true,
-   "direction": "noi",
+   "policy": false,
+   "direction": null,
    "prio": true,
    "tier": "press",
    "programs": [
     "us-eb3"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Thống đốc ký dự luật mở rộng yêu cầu mức lương phổ biến cho nhiều dự án hơn",
+   "ai": true
   },
   {
    "id": "3c3397b6687d1982",
@@ -30617,15 +33072,17 @@
    ],
    "groups": [],
    "lang": "en",
-   "policy": false,
-   "direction": null,
+   "policy": true,
+   "direction": "siet",
    "prio": true,
    "tier": "press",
    "programs": [
     "cb-cbi"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "St. Kitts và Nevis đạt thỏa thuận với EU, thu hẹp CBI vào năm 2030",
+   "ai": true
   },
   {
    "id": "cff1fc3cdaf6ff99",
@@ -30652,7 +33109,9 @@
     "eu-cbi"
    ],
    "si": true,
-   "score": 4.5
+   "score": 4.5,
+   "title_vi": "St. Kitts và Nevis chấm dứt chương trình quốc tịch đầu tư vào năm 2030 sau đàm phán với EU",
+   "ai": true
   },
   {
    "id": "37fe0d1b99684038",
@@ -30757,14 +33216,16 @@
    ],
    "lang": "en",
    "policy": true,
-   "direction": null,
+   "direction": "noi",
    "prio": true,
    "tier": "press",
    "programs": [
     "ca-express-entry"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Express Entry Canada: 600 người được mời nộp hồ sơ PR trong đợt rút thăm STEM đầu tiên kể từ 2024",
+   "ai": true
   },
   {
    "id": "5feb54aa22bdd08c",
@@ -31131,15 +33592,17 @@
    ],
    "groups": [],
    "lang": "en",
-   "policy": false,
-   "direction": null,
+   "policy": true,
+   "direction": "siet",
    "prio": true,
    "tier": "agency",
    "programs": [
     "cb-cbi"
    ],
    "si": true,
-   "score": 2.0
+   "score": 2.0,
+   "title_vi": "St. Kitts thống nhất lộ trình chuyển đổi CBI với EU: Tiếp tục nhận hồ sơ đến tháng 1/2029",
+   "ai": true
   },
   {
    "id": "8c295b52a2a59e24",
@@ -31162,15 +33625,17 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": true,
-   "direction": "siet",
+   "policy": false,
+   "direction": null,
    "prio": true,
    "tier": "gov",
    "programs": [
     "ca-express-entry"
    ],
    "si": true,
-   "score": 9.0
+   "score": 9.0,
+   "title_vi": "Các đợt rút thăm Express Entry 2026: Điểm cắt mới nhất theo từng diện",
+   "ai": true
   },
   {
    "id": "2daa24d770e37dfa",
@@ -31362,15 +33827,17 @@
    ],
    "groups": [],
    "lang": "en",
-   "policy": false,
-   "direction": null,
+   "policy": true,
+   "direction": "siet",
    "prio": true,
    "tier": "agency",
    "programs": [
     "cb-cbi"
    ],
    "si": true,
-   "score": 2.0
+   "score": 2.0,
+   "title_vi": "Antigua và EU thống nhất chấm dứt dần CBI: Ngừng nhận hồ sơ từ 31/1/2029",
+   "ai": true
   },
   {
    "id": "6e57a91b03468ad3",
@@ -31506,14 +33973,16 @@
    "groups": [],
    "lang": "en",
    "policy": true,
-   "direction": null,
+   "direction": "siet",
    "prio": true,
    "tier": "press",
    "programs": [
     "cb-cbi"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "St Kitts và Nevis chốt lộ trình thu hẹp chương trình quốc tịch đầu tư vào năm 2030",
+   "ai": true
   },
   {
    "id": "98eb726492c3b34c",
@@ -31625,7 +34094,9 @@
     "cb-cbi"
    ],
    "si": true,
-   "score": 2.0
+   "score": 2.0,
+   "title_vi": "Chương trình Citizenship by Investment của Dominica: Điều kiện và lợi ích",
+   "ai": true
   },
   {
    "id": "cc1d19c003854b80",
@@ -31934,7 +34405,7 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": true,
+   "policy": false,
    "direction": null,
    "prio": true,
    "tier": "agency",
@@ -31942,7 +34413,9 @@
     "ca-express-entry"
    ],
    "si": true,
-   "score": 4.5
+   "score": 4.5,
+   "title_vi": "Canadian Experience Class hay Federal Skilled Worker: Lộ trình nào tốt nhất năm 2027?",
+   "ai": true
   },
   {
    "id": "1369c92b639fd66c",
@@ -32188,7 +34661,9 @@
     "us-eb3"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Shapiro ký mang tính nghi thức Đạo luật Prevailing Wage của Pennsylvania cho lao động gia công theo yêu cầu",
+   "ai": true
   },
   {
    "id": "3bdc62a427435e31",
@@ -32381,7 +34856,9 @@
     "ae-golden-visa"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Golden Visa UAE 2026: Lộ trình dành cho nhà sáng lập doanh nghiệp",
+   "ai": true
   },
   {
    "id": "22f0fba650ad6f0e",
@@ -32404,7 +34881,7 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": true,
+   "policy": false,
    "direction": null,
    "prio": true,
    "tier": "agency",
@@ -32412,7 +34889,9 @@
     "ca-express-entry"
    ],
    "si": true,
-   "score": 4.5
+   "score": 4.5,
+   "title_vi": "Đợt rút thăm Express Entry mới nhất mời 600 ứng viên diện nghề STEM",
+   "ai": true
   },
   {
    "id": "e3ff9787219a6cba",
@@ -32711,7 +35190,9 @@
     "cb-cbi"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Antigua và Barbuda được gia hạn chương trình Citizenship by Investment, ấn định thời điểm kết thúc năm 2030",
+   "ai": true
   },
   {
    "id": "69645f54894f4c58",
@@ -32902,15 +35383,17 @@
     "dau-tu"
    ],
    "lang": "en",
-   "policy": false,
-   "direction": null,
+   "policy": true,
+   "direction": "siet",
    "prio": true,
    "tier": "agency",
    "programs": [
     "eu-golden-visa"
    ],
    "si": true,
-   "score": 2.0
+   "score": 2.0,
+   "title_vi": "Các chương trình Golden Visa châu Âu tiếp tục thu hẹp khi Hungary và Luxembourg tiến tới đóng cửa",
+   "ai": true
   },
   {
    "id": "47982b7a76b11dbe",
@@ -33057,7 +35540,9 @@
     "ca-express-entry"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Express Entry nối lại: 1.999 lời mời ở mức CRS 673, 6.000 lời mời ở mức 401",
+   "ai": true
   },
   {
    "id": "fc620dc3109bca8b",
@@ -33237,7 +35722,7 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": false,
+   "policy": true,
    "direction": null,
    "prio": true,
    "tier": "agency",
@@ -33245,7 +35730,9 @@
     "ca-express-entry"
    ],
    "si": true,
-   "score": 2.0
+   "score": 2.0,
+   "title_vi": "IRCC công bố phân bổ điểm CRS mới sau thay đổi hệ thống ưu tiên lương cao",
+   "ai": true
   },
   {
    "id": "04e2a01f8a925182",
@@ -33508,7 +35995,9 @@
     "ca-express-entry"
    ],
    "si": true,
-   "score": 2.0
+   "score": 2.0,
+   "title_vi": "Canada mời 600 lao động STEM nộp hồ sơ thường trú qua Express Entry",
+   "ai": true
   },
   {
    "id": "ffed0d765555f0b4",
@@ -33584,14 +36073,16 @@
    "groups": [],
    "lang": "en",
    "policy": true,
-   "direction": null,
+   "direction": "siet",
    "prio": true,
    "tier": "press",
    "programs": [
     "cb-cbi"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "EU cho St. Kitts và Nevis thời hạn đến năm 2030 để chấm dứt dần chương trình CBI",
+   "ai": true
   },
   {
    "id": "2b6978ff978c8334",
@@ -33691,15 +36182,17 @@
    ],
    "groups": [],
    "lang": "en",
-   "policy": false,
-   "direction": null,
+   "policy": true,
+   "direction": "siet",
    "prio": true,
    "tier": "press",
    "programs": [
     "cb-cbi"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "St. Kitts và Nevis sẽ chấm dứt dần CBI trước tháng 1/2030, được EU gia hạn thời hạn",
+   "ai": true
   },
   {
    "id": "4f659dce02b17bd0",
@@ -33750,15 +36243,17 @@
    ],
    "groups": [],
    "lang": "en",
-   "policy": false,
-   "direction": null,
+   "policy": true,
+   "direction": "siet",
    "prio": true,
    "tier": "agency",
    "programs": [
     "cb-cbi"
    ],
    "si": true,
-   "score": 2.0
+   "score": 2.0,
+   "title_vi": "Saint Kitts và EU thống nhất chấm dứt dần CBI: Ngừng nhận hồ sơ từ 31/1/2029",
+   "ai": true
   },
   {
    "id": "f59c16177ee2d766",
@@ -33811,14 +36306,16 @@
    ],
    "lang": "en",
    "policy": true,
-   "direction": null,
+   "direction": "noi",
    "prio": true,
    "tier": "agency",
    "programs": [
     "ca-pnp"
    ],
    "si": true,
-   "score": 4.5
+   "score": 4.5,
+   "title_vi": "Canada mở 5 lộ trình PR riêng và dành 5.000 suất PNP cho bác sĩ",
+   "ai": true
   },
   {
    "id": "6fa30f23b65a39cc",
@@ -33920,15 +36417,17 @@
    ],
    "groups": [],
    "lang": "en",
-   "policy": false,
-   "direction": null,
+   "policy": true,
+   "direction": "siet",
    "prio": true,
    "tier": "press",
    "programs": [
     "cb-cbi"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "CBI của St. Kitts và Nevis được EU gia hạn đến năm 2030",
+   "ai": true
   },
   {
    "id": "9296bb4a25111f56",
@@ -33980,7 +36479,7 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": true,
+   "policy": false,
    "direction": null,
    "prio": true,
    "tier": "agency",
@@ -33988,7 +36487,9 @@
     "ca-express-entry"
    ],
    "si": true,
-   "score": 4.5
+   "score": 4.5,
+   "title_vi": "Canada mời 6.000 ứng viên nói tiếng Pháp trong đợt rút thăm Express Entry ngày 25/11",
+   "ai": true
   },
   {
    "id": "dbbc1154041e908e",
@@ -34119,15 +36620,17 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": false,
-   "direction": null,
+   "policy": true,
+   "direction": "siet",
    "prio": true,
    "tier": "press",
    "programs": [
     "us-eb3"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Bộ Lao động Mỹ sửa đổi mẫu PERM cho bảo lãnh Green Card",
+   "ai": true
   },
   {
    "id": "f4c2d8aa91c0a414",
@@ -34152,15 +36655,17 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": false,
-   "direction": null,
+   "policy": true,
+   "direction": "siet",
    "prio": true,
    "tier": "press",
    "programs": [
     "us-eb3"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Bộ Lao động Mỹ sửa đổi mẫu PERM trước đợt cải tổ Green Card",
+   "ai": true
   },
   {
    "id": "a1bb2d7a979f470c",
@@ -34191,7 +36696,9 @@
     "eu-golden-visa"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Quỹ đầu tư Golden Visa Bồ Đào Nha: Cách thức hoạt động của lộ trình 500.000 EUR",
+   "ai": true
   },
   {
    "id": "8de143a045e0954d",
@@ -34247,7 +36754,9 @@
     "cb-cbi"
    ],
    "si": true,
-   "score": 0.5
+   "score": 0.5,
+   "title_vi": "Citizenship by Investment Jordan 2026: Chi phí và điều kiện",
+   "ai": true
   },
   {
    "id": "0f901c66a5a4e16b",
@@ -34325,14 +36834,16 @@
    "groups": [],
    "lang": "en",
    "policy": true,
-   "direction": null,
+   "direction": "siet",
    "prio": true,
    "tier": "press",
    "programs": [
     "cb-cbi"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Saint Kitts và Nevis đạt được lộ trình chấm dứt dần chương trình Citizenship by Investment đến năm 2030",
+   "ai": true
   },
   {
    "id": "29fba9547865f9e1",
@@ -34477,7 +36988,9 @@
     "us-eb5"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "EB5AN nộp 11 bản cập nhật Reg D 506(c) cho thấy đã bán 529 triệu USD trên các quỹ EB-5",
+   "ai": true
   },
   {
    "id": "3f7f94bd317cbbd1",
@@ -34558,7 +37071,7 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": true,
+   "policy": false,
    "direction": null,
    "prio": true,
    "tier": "agency",
@@ -34566,7 +37079,9 @@
     "ca-pnp"
    ],
    "si": true,
-   "score": 4.5
+   "score": 4.5,
+   "title_vi": "Chương trình đề cử tỉnh bang (PNP) nào dễ đạt nhất năm 2027?",
+   "ai": true
   },
   {
    "id": "68763409d0345cf8",
@@ -35037,7 +37552,9 @@
     "us-eb3"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Quy trình Green Card Mỹ có thể khó hơn với lao động Ấn Độ khi Bộ Lao động ban hành mẫu PERM sửa đổi",
+   "ai": true
   },
   {
    "id": "aca4a2c47ee97d2f",
@@ -35287,7 +37804,9 @@
     "ca-pnp"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Canada chính thức hóa lộ trình nhập cư nông thôn: Rural Community Immigration Program khởi động từ 1/1/2027",
+   "ai": true
   },
   {
    "id": "3dacf7c49c861a28",
@@ -35512,7 +38031,9 @@
     "cb-cbi"
    ],
    "si": true,
-   "score": 0.5
+   "score": 0.5,
+   "title_vi": "Citizenship by Investment Nauru: Hướng dẫn 2026",
+   "ai": true
   },
   {
    "id": "776f71e95f9c083e",
@@ -35627,6 +38148,33 @@
    "score": 2.5
   },
   {
+   "id": "17457aa6624bee8f",
+   "src_group": "khac",
+   "src_country": "EU",
+   "title": "Supporting European Financial Intelligence Units in implementing a common reporting standard - www.coe.int",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcHZLME1BVjduc2FSZ2RZWk5ZRzltQTItRXhrYnJBSmdDZXA4QTNBa0hndW1iS3F0LUJKOHMwbVQwT1VsMk1iRjVRbUNRVy0zcF95TGNDMHB5dy1NU1hlU2RlMVc2Yno3ZzdLMC03YW5WTkxJWkFJVHNReFRsdmFuRXM1Zm9qTTRSU2FIaDY4OVRBUVNtazhDa19OOTNsZ0JMM0ctUmk5cUhxQUVSSE96OXRXcGdfZU1GbDRtb21yQWVwWnVPMVJ2cWNjRmk?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "www.coe.int",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-khac-3",
+   "published": "2026-11-26T08:00:00+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "39a007df45010fcd",
    "src_group": null,
    "src_country": "US",
@@ -35657,7 +38205,9 @@
     "us-eb3"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Quy trình Green Card Mỹ đối với người Ấn Độ có thể bị siết với quy định lưu trữ hồ sơ PERM chặt chẽ hơn",
+   "ai": true
   },
   {
    "id": "52d45e637d27ff6e",
@@ -36381,7 +38931,9 @@
     "ca-express-entry"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Canada mời 6.000 người nói tiếng Pháp nộp hồ sơ thường trú qua Express Entry với mức điểm tối thiểu 401",
+   "ai": true
   },
   {
    "id": "2154b6c907f17f17",
@@ -36622,7 +39174,7 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": true,
+   "policy": false,
    "direction": null,
    "prio": true,
    "tier": "agency",
@@ -36630,7 +39182,9 @@
     "ca-express-entry"
    ],
    "si": true,
-   "score": 4.5
+   "score": 4.5,
+   "title_vi": "Canada mời 6.000 ứng viên Pháp ngữ trong đợt rút thăm Express Entry mới nhất",
+   "ai": true
   },
   {
    "id": "dd6e0a9c5fbb7f0e",
@@ -37042,7 +39596,7 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": true,
+   "policy": false,
    "direction": null,
    "prio": true,
    "tier": "press",
@@ -37050,7 +39604,9 @@
     "ca-express-entry"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Đợt rút thăm Express Entry mới nhất ngày 25/11 phát 6.000 ITA",
+   "ai": true
   },
   {
    "id": "f2ed2dc7fe1a2589",
@@ -37243,7 +39799,9 @@
     "ca-levels-plan"
    ],
    "si": true,
-   "score": 4.5
+   "score": 4.5,
+   "title_vi": "Đảng Bảo thủ bình luận về Kế hoạch mức nhập cư liên bang",
+   "ai": true
   },
   {
    "id": "b14fe07ce415d6df",
@@ -37264,7 +39822,7 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": true,
+   "policy": false,
    "direction": null,
    "prio": true,
    "tier": "press",
@@ -37272,7 +39830,9 @@
     "us-eb3"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Shapiro ký dự luật mở rộng prevailing wage cho công việc xây dựng ngoài công trường",
+   "ai": true
   },
   {
    "id": "565981144e64f190",
@@ -37401,15 +39961,17 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": true,
-   "direction": "noi",
+   "policy": false,
+   "direction": null,
    "prio": true,
    "tier": "press",
    "programs": [
     "us-eb3"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Pennsylvania mở rộng prevailing wage cho lao động gia công ngoài công trường",
+   "ai": true
   },
   {
    "id": "f8c9cb131c49e317",
@@ -37430,15 +39992,17 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": true,
-   "direction": "noi",
+   "policy": false,
+   "direction": null,
    "prio": true,
    "tier": "press",
    "programs": [
     "us-eb3"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Thống đốc Shapiro ký dự luật hỗ trợ người lao động Pennsylvania, mở rộng yêu cầu prevailing wage cho nhiều dự án hơn",
+   "ai": true
   },
   {
    "id": "4fb7655d76484c52",
@@ -37566,7 +40130,7 @@
    "visas": [],
    "groups": [],
    "lang": "en",
-   "policy": false,
+   "policy": true,
    "direction": null,
    "prio": false,
    "tier": "agency",
@@ -37574,7 +40138,9 @@
     "eu-cbi"
    ],
    "si": true,
-   "score": 0.5
+   "score": 0.5,
+   "title_vi": "Miễn thị thực EU cho Thổ Nhĩ Kỳ: 6 tiêu chí cuối cùng và rủi ro CBI",
+   "ai": true
   },
   {
    "id": "27fbc7b40f0c537e",
@@ -37628,7 +40194,9 @@
     "cb-cbi"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Citizenship by Investment: Sẽ tồn tại lâu dài?",
+   "ai": true
   },
   {
    "id": "ae3573f32117b0ef",
@@ -37710,15 +40278,17 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": false,
-   "direction": null,
+   "policy": true,
+   "direction": "noi",
    "prio": true,
    "tier": "agency",
    "programs": [
     "ca-pnp"
    ],
    "si": true,
-   "score": 2.0
+   "score": 2.0,
+   "title_vi": "Tòa án Ontario hủy bỏ quyết định từ chối hàng loạt của OINP ảnh hưởng 2.600 lao động nước ngoài",
+   "ai": true
   },
   {
    "id": "c759b289bb5c8e65",
@@ -37770,15 +40340,17 @@
     "dau-tu"
    ],
    "lang": "en",
-   "policy": false,
-   "direction": null,
+   "policy": true,
+   "direction": "siet",
    "prio": true,
    "tier": "press",
    "programs": [
     "us-eb5"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Điều tra gian lận EB-5: USCIS xem xét công cụ dữ liệu doanh nghiệp Sayari",
+   "ai": true
   },
   {
    "id": "fed259d4e7cc8ed0",
@@ -38282,14 +40854,16 @@
    ],
    "lang": "en",
    "policy": true,
-   "direction": null,
+   "direction": "siet",
    "prio": true,
    "tier": "press",
    "programs": [
     "us-eb5"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Phí nộp hồ sơ EB-5 tăng từ 30/11/2026: Những điều nhà đầu tư và chủ doanh nghiệp cần biết",
+   "ai": true
   },
   {
    "id": "4ba52b0a5f80c1bf",
@@ -38426,7 +41000,9 @@
     "cb-cbi"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Grenada đề nghị EU thêm thời gian để chấm dứt chương trình Citizenship by Investment",
+   "ai": true
   },
   {
    "id": "6a06fbb6e57e3efd",
@@ -38486,7 +41062,9 @@
     "ca-levels-plan"
    ],
    "si": true,
-   "score": 3.0
+   "score": 3.0,
+   "title_vi": "Đảng Bảo thủ đệ trình kiến nghị bác bỏ Kế hoạch mức nhập cư 2027–2029 của Canada",
+   "ai": true
   },
   {
    "id": "31a362e8f9c461d9",
@@ -38540,15 +41118,17 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": false,
-   "direction": null,
+   "policy": true,
+   "direction": "siet",
    "prio": true,
    "tier": "press",
    "programs": [
     "us-eb3"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Bảo lãnh Green Card Mỹ có thể khó hơn theo kế hoạch PERM",
+   "ai": true
   },
   {
    "id": "c9a1692c9e115cc0",
@@ -38855,7 +41435,9 @@
     "us-eb3"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Mỹ đề xuất quy định nộp hồ sơ PERM chặt chẽ hơn với chủ lao động tuyển người Ấn Độ",
+   "ai": true
   },
   {
    "id": "aae9d2a46ab1f664",
@@ -38986,15 +41568,17 @@
     "dau-tu"
    ],
    "lang": "en",
-   "policy": false,
-   "direction": null,
+   "policy": true,
+   "direction": "noi",
    "prio": true,
    "tier": "press",
    "programs": [
     "ae-golden-visa"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "UAE nêu 3 nhóm người thân mà người có Golden Visa được bảo lãnh không giới hạn độ tuổi",
+   "ai": true
   },
   {
    "id": "4b7e2c8bfcac19dc",
@@ -39072,14 +41656,16 @@
    ],
    "lang": "en",
    "policy": true,
-   "direction": null,
+   "direction": "noi",
    "prio": false,
    "tier": "press",
    "programs": [
     "eu-cbi"
    ],
    "si": true,
-   "score": 4.5
+   "score": 4.5,
+   "title_vi": "Chương trình Citizenship by Investment mới của Argentina",
+   "ai": true
   },
   {
    "id": "814e3b9478185470",
@@ -39354,14 +41940,16 @@
    ],
    "lang": "en",
    "policy": true,
-   "direction": null,
+   "direction": "siet",
    "prio": true,
    "tier": "press",
    "programs": [
     "us-eb5"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Phí EB-5 mới của Mỹ từ 30/11/2026: Những thay đổi",
+   "ai": true
   },
   {
    "id": "1359792fb79442f5",
@@ -39544,15 +42132,17 @@
     "dau-tu"
    ],
    "lang": "en",
-   "policy": false,
-   "direction": null,
+   "policy": true,
+   "direction": "noi",
    "prio": true,
    "tier": "press",
    "programs": [
     "eu-golden-visa"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Bồ Đào Nha đề xuất lộ trình Golden Visa mới 250.000 EUR cho đầu tư xã hội",
+   "ai": true
   },
   {
    "id": "00883d12e1e9d8aa",
@@ -40149,15 +42739,17 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": false,
-   "direction": null,
+   "policy": true,
+   "direction": "siet",
    "prio": true,
    "tier": "press",
    "programs": [
     "us-eb3"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Cải tổ PERM: Bảo lãnh Green Card Mỹ đối mặt thay đổi lớn nhất kể từ năm 2005",
+   "ai": true
   },
   {
    "id": "b60dd74aa15857aa",
@@ -40376,7 +42968,9 @@
     "ca-express-entry"
    ],
    "si": true,
-   "score": 4.5
+   "score": 4.5,
+   "title_vi": "Quy định CRS mới ưu tiên lương cao định hình lại nhóm ứng viên Express Entry Canada",
+   "ai": true
   },
   {
    "id": "cfd5d4a498fb8130",
@@ -40743,15 +43337,17 @@
     "dau-tu"
    ],
    "lang": "en",
-   "policy": false,
-   "direction": null,
+   "policy": true,
+   "direction": "noi",
    "prio": true,
    "tier": "press",
    "programs": [
     "eu-cbi"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Argentina công bố chi phí chính thức của chương trình Citizenship by Investment cho người nước ngoài",
+   "ai": true
   },
   {
    "id": "8428e9cd93e155b5",
@@ -41296,7 +43892,9 @@
     "ca-levels-plan"
    ],
    "si": true,
-   "score": 4.5
+   "score": 4.5,
+   "title_vi": "Kế hoạch mức nhập cư của Canada đặt hướng đi mới cho giai đoạn 2027–2029",
+   "ai": true
   },
   {
    "id": "1a1a10cb1163d863",
@@ -41319,7 +43917,7 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": false,
+   "policy": true,
    "direction": null,
    "prio": true,
    "tier": "press",
@@ -41327,7 +43925,9 @@
     "ca-express-entry"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Cải cách Express Entry của Canada nhắm vào các kỹ năng nền kinh tế cần",
+   "ai": true
   },
   {
    "id": "4ac3d3e443bdb642",
@@ -41506,7 +44106,7 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": true,
+   "policy": false,
    "direction": null,
    "prio": true,
    "tier": "press",
@@ -41514,7 +44114,9 @@
     "ca-express-entry"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Canada mời ứng viên thường trú trong đợt rút thăm Express Entry đầu tiên theo quy định mới",
+   "ai": true
   },
   {
    "id": "706c35a1917b3954",
@@ -41588,8 +44190,8 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": true,
-   "direction": "siet",
+   "policy": false,
+   "direction": null,
    "prio": true,
    "tier": "agency",
    "programs": [
@@ -41597,7 +44199,9 @@
     "ca-express-entry"
    ],
    "si": true,
-   "score": 4.5
+   "score": 4.5,
+   "title_vi": "Đợt rút thăm Express Entry #454 mời 1.999 ứng viên PNP, điểm cắt giảm xuống 673",
+   "ai": true
   },
   {
    "id": "0f8ccf3aab2d8e52",
@@ -41896,7 +44500,7 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": true,
+   "policy": false,
    "direction": null,
    "prio": true,
    "tier": "press",
@@ -41905,7 +44509,9 @@
     "ca-express-entry"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "IRCC nối lại rút thăm Express Entry với đợt PNP lớn nhất năm 2026",
+   "ai": true
   },
   {
    "id": "c8f1e5ea6cdcb0b4",
@@ -41979,7 +44585,7 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": true,
+   "policy": false,
    "direction": null,
    "prio": true,
    "tier": "agency",
@@ -41987,7 +44593,9 @@
     "ca-express-entry"
    ],
    "si": true,
-   "score": 4.5
+   "score": 4.5,
+   "title_vi": "Canada mời 1.999 ứng viên được tỉnh bang đề cử trong đợt rút thăm Express Entry ngày 23/11",
+   "ai": true
   },
   {
    "id": "23a70c415c7ca089",
@@ -42213,7 +44821,9 @@
     "eu-golden-visa"
    ],
    "si": true,
-   "score": 4.5
+   "score": 4.5,
+   "title_vi": "Quy định quỹ đầu tư Golden Visa Bồ Đào Nha được thông qua, áp dụng từ tháng 5/2027",
+   "ai": true
   },
   {
    "id": "fca41400ca69dfc0",
@@ -42811,7 +45421,9 @@
     "eu-cbi"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Chương trình quốc tịch đầu tư Malta: Tình hình và rủi ro năm 2026",
+   "ai": true
   },
   {
    "id": "acf715597de1d5ec",
@@ -43086,6 +45698,35 @@
    "score": 0.0
   },
   {
+   "id": "3d303ec39fd163ce",
+   "src_group": "chung",
+   "src_country": "EU",
+   "title": "Schengen Visa Rejection Reasons: All Official Refusal Grounds Explained (And How to Avoid Every Single One) - SchengenVisaInfo",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE82QlhYdk5xMThSWXlhT21MVHR2RW83aDUtajVhU0dkS2RDRE5vcE41dVU5MFJRcDJiY1VRZ0VtWGRfVDRZTFVMaTFpY2k4blVINUpzc3BpaHFtSGQ1bVNyR1lR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "SchengenVisaInfo",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-chung-1",
+   "published": "2026-11-24T08:00:00+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [
+    "schengen"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": -1.5
+  },
+  {
    "id": "083c428e070bee1f",
    "src_group": "khac",
    "src_country": "US",
@@ -43143,7 +45784,9 @@
     "eu-golden-visa"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Di chuyển quốc tế: Hướng dẫn toàn diện về Golden Visa Hy Lạp cùng Mercan",
+   "ai": true
   },
   {
    "id": "903b8637e7252ae6",
@@ -43201,7 +45844,9 @@
     "au-migration-program"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Cổng SkillSelect: 5 bước kiểm tra quan trọng để tránh chậm trễ",
+   "ai": true
   },
   {
    "id": "ad9a40c39ad43524",
@@ -43361,7 +46006,9 @@
     "us-eb5"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "BTM Consulting giới thiệu dự án EB-5 nông thôn West Moonlight Valley đã được USCIS phê duyệt I-956F",
+   "ai": true
   },
   {
    "id": "24a4407e34f6ca5d",
@@ -43384,15 +46031,17 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": false,
-   "direction": null,
+   "policy": true,
+   "direction": "noi",
    "prio": true,
    "tier": "press",
    "programs": [
     "ca-express-entry"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Canada nối lại phát thư mời qua Express Entry, chọn 1.999 ứng viên",
+   "ai": true
   },
   {
    "id": "3820e4fa1bd0b95b",
@@ -43467,7 +46116,7 @@
     "dau-tu"
    ],
    "lang": "en",
-   "policy": true,
+   "policy": false,
    "direction": null,
    "prio": true,
    "tier": "press",
@@ -43475,7 +46124,9 @@
     "ae-golden-visa"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Golden Visa UAE cho sinh viên tốt nghiệp quốc tế: Điều kiện, quy định GPA và xếp hạng trường, lợi ích và ý nghĩa với sinh viên Ấn Độ năm 2026",
+   "ai": true
   },
   {
    "id": "1a0f52b7cf112c93",
@@ -43529,7 +46180,9 @@
     "eu-golden-visa"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Lộ trình bất động sản MPRP Malta 2026: Yêu cầu, chi phí và thời gian cho nhà đầu tư",
+   "ai": true
   },
   {
    "id": "4ab1195a5316f766",
@@ -43589,7 +46242,9 @@
     "eu-golden-visa"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Cư trú theo diện đầu tư Panama: Hướng dẫn cho người mua năm 2026",
+   "ai": true
   },
   {
    "id": "627b5a83e890f7c5",
@@ -43613,7 +46268,7 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": true,
+   "policy": false,
    "direction": null,
    "prio": true,
    "tier": "agency",
@@ -43622,7 +46277,9 @@
     "ca-express-entry"
    ],
    "si": true,
-   "score": 4.5
+   "score": 4.5,
+   "title_vi": "Canada mời 1.999 ứng viên trong đợt rút thăm Express Entry PNP lớn nhất năm 2026",
+   "ai": true
   },
   {
    "id": "570ac647e4a996af",
@@ -43646,15 +46303,17 @@
     "khac"
    ],
    "lang": "en",
-   "policy": false,
-   "direction": null,
+   "policy": true,
+   "direction": "siet",
    "prio": true,
    "tier": "agency",
    "programs": [
     "us-eb3"
    ],
    "si": true,
-   "score": 2.0
+   "score": 2.0,
+   "title_vi": "Thay đổi mức lương hiện hành H-1B năm 2026: Điều nhà tuyển dụng cần biết",
+   "ai": true
   },
   {
    "id": "db575ab9f2f41092",
@@ -43700,7 +46359,7 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": true,
+   "policy": false,
    "direction": null,
    "prio": true,
    "tier": "press",
@@ -43708,7 +46367,9 @@
     "us-eb3"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Thượng viện Illinois thông qua dự luật xử lý lỗ hổng prevailing wage, chuyển sang Hạ viện",
+   "ai": true
   },
   {
    "id": "19e5aef85e1f69e0",
@@ -43739,7 +46400,9 @@
     "us-eb5"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Thẩm phán tạm bác vụ kiện gian lận nhà đầu tư EB-5 trị giá 100 triệu USD",
+   "ai": true
   },
   {
    "id": "14176deed19e6e7c",
@@ -43770,7 +46433,9 @@
     "eu-golden-visa"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Quy trình gia hạn Golden Visa Hy Lạp: Hướng dẫn năm 2026",
+   "ai": true
   },
   {
    "id": "42aa80587a9911e5",
@@ -43793,7 +46458,7 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": false,
+   "policy": true,
    "direction": null,
    "prio": true,
    "tier": "press",
@@ -43801,7 +46466,9 @@
     "au-migration-program"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "SkillSelect chuyển sang ImmiAccount: 5 thay đổi thiết yếu mọi người có EOI cần biết",
+   "ai": true
   },
   {
    "id": "1393b746977a3038",
@@ -43878,7 +46545,7 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": false,
+   "policy": true,
    "direction": null,
    "prio": true,
    "tier": "agency",
@@ -43886,7 +46553,9 @@
     "ca-express-entry"
    ],
    "si": true,
-   "score": 2.0
+   "score": 2.0,
+   "title_vi": "Canada công bố phân bổ điểm CRS sau các thay đổi liên quan đến lương cao",
+   "ai": true
   },
   {
    "id": "24ac7dbfff8f9efb",
@@ -44499,15 +47168,17 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": false,
-   "direction": null,
+   "policy": true,
+   "direction": "noi",
    "prio": true,
    "tier": "agency",
    "programs": [
     "ca-express-entry"
    ],
    "si": true,
-   "score": 2.0
+   "score": 2.0,
+   "title_vi": "Canada nối lại mời lao động định cư qua Express Entry",
+   "ai": true
   },
   {
    "id": "56d884253c9e8569",
@@ -44641,14 +47312,16 @@
    ],
    "lang": "en",
    "policy": true,
-   "direction": null,
+   "direction": "noi",
    "prio": true,
    "tier": "press",
    "programs": [
     "ca-express-entry"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Đợt rút thăm Express Entry ngày 23/11 gửi 1.999 thư mời PR",
+   "ai": true
   },
   {
    "id": "e1034ae905b1a495",
@@ -44852,7 +47525,7 @@
    "visas": [],
    "groups": [],
    "lang": "en",
-   "policy": true,
+   "policy": false,
    "direction": null,
    "prio": false,
    "tier": "agency",
@@ -44860,7 +47533,9 @@
     "cb-cbi"
    ],
    "si": true,
-   "score": 3.0
+   "score": 3.0,
+   "title_vi": "CBI Transparency Index 2026: 8/13 chương trình quốc tịch đầu tư đạt dưới 30%",
+   "ai": true
   },
   {
    "id": "2a71698bf9b99727",
@@ -45113,7 +47788,9 @@
     "eu-golden-visa"
    ],
    "si": true,
-   "score": 2.0
+   "score": 2.0,
+   "title_vi": "Giấy phép cư trú nhà đầu tư Thổ Nhĩ Kỳ: Hướng dẫn cư trú theo diện đầu tư năm 2026",
+   "ai": true
   },
   {
    "id": "affe4fa807b03ce3",
@@ -45260,7 +47937,9 @@
     "us-eb5"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Đầu tư EB-5 Mỹ: Phê duyệt Green Card và rút vốn",
+   "ai": true
   },
   {
    "id": "4f9640cd6510e42b",
@@ -45283,7 +47962,7 @@
     "dau-tu"
    ],
    "lang": "en",
-   "policy": true,
+   "policy": false,
    "direction": null,
    "prio": true,
    "tier": "press",
@@ -45291,7 +47970,9 @@
     "us-eb5"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "U.S. Immigration Fund thông báo hoàn vốn cho nhà đầu tư dự án EB-5 Via 57 West tại Manhattan",
+   "ai": true
   },
   {
    "id": "6437f269273658f0",
@@ -45314,7 +47995,7 @@
     "dau-tu"
    ],
    "lang": "en",
-   "policy": true,
+   "policy": false,
    "direction": null,
    "prio": true,
    "tier": "press",
@@ -45322,7 +48003,9 @@
     "us-eb5"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "U.S. Immigration Fund thông báo hoàn vốn cho nhà đầu tư dự án EB-5 Via 57 West tại Manhattan",
+   "ai": true
   },
   {
    "id": "3272a06d20dc18d5",
@@ -45355,7 +48038,9 @@
     "us-eb5"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Đầu tư EB-5 Mỹ: Phê duyệt Green Card và rút vốn",
+   "ai": true
   },
   {
    "id": "f5c86f2cd624a990",
@@ -45379,14 +48064,16 @@
    ],
    "lang": "en",
    "policy": true,
-   "direction": null,
+   "direction": "siet",
    "prio": true,
    "tier": "press",
    "programs": [
     "us-eb3"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "USDOL lên kế hoạch cải tổ yêu cầu chứng nhận lao động PERM: Điều nhà tuyển dụng cần biết",
+   "ai": true
   },
   {
    "id": "e3e93bd792029c3c",
@@ -45695,7 +48382,9 @@
     "ae-freezone"
    ],
    "si": true,
-   "score": 2.0
+   "score": 2.0,
+   "title_vi": "Điều hành công ty Dubai từ London: Thành lập tại IFZA, visa và vấn đề 183 ngày",
+   "ai": true
   },
   {
    "id": "9b285402ed6c51ba",
@@ -46269,14 +48958,16 @@
    ],
    "lang": "en",
    "policy": true,
-   "direction": null,
+   "direction": "noi",
    "prio": true,
    "tier": "agency",
    "programs": [
     "ca-pnp"
    ],
    "si": true,
-   "score": 4.5
+   "score": 4.5,
+   "title_vi": "Đợt rút thăm PNP mới nhất của Newfoundland and Labrador mời 98 ứng viên",
+   "ai": true
   },
   {
    "id": "739427f78d65827c",
@@ -46383,14 +49074,16 @@
    ],
    "lang": "en",
    "policy": true,
-   "direction": null,
+   "direction": "siet",
    "prio": false,
    "tier": "press",
    "programs": [
     "ca-levels-plan"
    ],
    "si": true,
-   "score": 4.5
+   "score": 4.5,
+   "title_vi": "Đảng Bảo thủ sẽ đưa ra kiến nghị bác bỏ kế hoạch mức nhập cư mới của Đảng Tự do",
+   "ai": true
   },
   {
    "id": "87f5104a5c4b5505",
@@ -46414,15 +49107,17 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": false,
-   "direction": null,
+   "policy": true,
+   "direction": "noi",
    "prio": true,
    "tier": "agency",
    "programs": [
     "ca-pnp"
    ],
    "si": true,
-   "score": 2.0
+   "score": 2.0,
+   "title_vi": "Các đợt rút thăm Alberta PNP mới nhất mời 374 ứng viên",
+   "ai": true
   },
   {
    "id": "f94ece1f3b5368f8",
@@ -46728,7 +49423,9 @@
     "us-eb5"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Nhà đầu tư kiện đơn vị bảo lãnh EB-5 CMB vì cáo buộc chuyển hướng 550.000 USD",
+   "ai": true
   },
   {
    "id": "324f701522990446",
@@ -46752,14 +49449,16 @@
    ],
    "lang": "en",
    "policy": true,
-   "direction": null,
+   "direction": "noi",
    "prio": true,
    "tier": "press",
    "programs": [
     "ca-express-entry"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Canada phát 1.999 thư mời trong đợt rút thăm Express Entry",
+   "ai": true
   },
   {
    "id": "d67bcde534557ebe",
@@ -46790,7 +49489,9 @@
     "ae-golden-visa"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Bất động sản Golden Visa UAE: Hướng dẫn năm 2026 cho nhà đầu tư và gia đình",
+   "ai": true
   },
   {
    "id": "18be6658c2e9f0f0",
@@ -46814,14 +49515,16 @@
    ],
    "lang": "en",
    "policy": true,
-   "direction": null,
+   "direction": "siet",
    "prio": true,
    "tier": "press",
    "programs": [
     "us-eb3"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "DOL đề xuất thay đổi lớn đối với quy định chứng nhận lao động PERM",
+   "ai": true
   },
   {
    "id": "2ebcc1dd7ab7aa56",
@@ -47017,14 +49720,16 @@
    ],
    "lang": "en",
    "policy": true,
-   "direction": null,
+   "direction": "noi",
    "prio": true,
    "tier": "agency",
    "programs": [
     "ca-pnp"
    ],
    "si": true,
-   "score": 4.5
+   "score": 4.5,
+   "title_vi": "Manitoba phát 1.116 thư mời trong đợt rút thăm MPNP mới nhất",
+   "ai": true
   },
   {
    "id": "6b6e38b22aca04bf",
@@ -47282,7 +49987,7 @@
     "dau-tu"
    ],
    "lang": "en",
-   "policy": true,
+   "policy": false,
    "direction": null,
    "prio": true,
    "tier": "press",
@@ -47290,7 +49995,9 @@
     "eu-golden-visa"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Golden Visa Bồ Đào Nha: Lộ trình, quy định và chi phí",
+   "ai": true
   },
   {
    "id": "e7a7fcbf6382551d",
@@ -47482,7 +50189,9 @@
     "eu-golden-visa"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Cư trú theo diện đầu tư Brazil (VIPER): Hướng dẫn nhà đầu tư năm 2026",
+   "ai": true
   },
   {
    "id": "a90c7a13beea6f78",
@@ -47979,7 +50688,9 @@
     "eu-golden-visa"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Golden Visa Bồ Đào Nha 2026: Còn áp dụng không và hoạt động thế nào?",
+   "ai": true
   },
   {
    "id": "ed207bc9739abe17",
@@ -48001,14 +50712,16 @@
    ],
    "lang": "en",
    "policy": true,
-   "direction": null,
+   "direction": "siet",
    "prio": true,
    "tier": "press",
    "programs": [
     "us-eb3"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Thượng viện thông qua dự luật bịt các lỗ hổng về mức lương hiện hành",
+   "ai": true
   },
   {
    "id": "3601146fee9bc118",
@@ -48262,14 +50975,16 @@
    ],
    "lang": "en",
    "policy": true,
-   "direction": "noi",
+   "direction": null,
    "prio": true,
    "tier": "agency",
    "programs": [
     "ca-express-entry"
    ],
    "si": true,
-   "score": 4.5
+   "score": 4.5,
+   "title_vi": "IRCC loại NOC 41201 khỏi nhóm Researchers của Express Entry và mở rộng điều kiện cho giáo sư đại học",
+   "ai": true
   },
   {
    "id": "fd02b37420f6ac39",
@@ -48325,7 +51040,9 @@
     "eu-golden-visa"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Golden Visa Bồ Đào Nha đang định hình lại chiến lược 'Kế hoạch B' của nhà đầu tư toàn cầu",
+   "ai": true
   },
   {
    "id": "d6faf38807c250ab",
@@ -48346,15 +51063,17 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": true,
-   "direction": "noi",
+   "policy": false,
+   "direction": null,
    "prio": true,
    "tier": "press",
    "programs": [
     "us-eb3"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "TIN Comply ra mắt PrevailingWageRules.com, công cụ tra cứu miễn phí về mức lương hiện hành",
+   "ai": true
   },
   {
    "id": "94f247987286ff3e",
@@ -48408,14 +51127,16 @@
    ],
    "lang": "en",
    "policy": true,
-   "direction": null,
+   "direction": "siet",
    "prio": true,
    "tier": "press",
    "programs": [
     "eu-golden-visa"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Biểu quyết Luật Quốc tịch xác nhận kéo dài lộ trình Golden Visa – nhưng vẫn còn bất định",
+   "ai": true
   },
   {
    "id": "a5e199c2a3881dbe",
@@ -48436,15 +51157,17 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": true,
-   "direction": "noi",
+   "policy": false,
+   "direction": null,
    "prio": true,
    "tier": "press",
    "programs": [
     "us-eb3"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "TIN Comply ra mắt PrevailingWageRules.com, công cụ tra cứu miễn phí về mức lương hiện hành",
+   "ai": true
   },
   {
    "id": "3f365ebb4e08d2d8",
@@ -48862,15 +51585,17 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": false,
-   "direction": null,
+   "policy": true,
+   "direction": "siet",
    "prio": true,
    "tier": "press",
    "programs": [
     "us-eb3"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Bộ Lao động đề xuất thay đổi sâu rộng quy trình Green Card PERM",
+   "ai": true
   },
   {
    "id": "02e927ef8d714335",
@@ -49148,7 +51873,9 @@
     "cb-cbi"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Bất động sản CBI St Kitts năm 2026: Danh mục kiểm tra cho người mua từ phê duyệt đến hoàn tất giao dịch",
+   "ai": true
   },
   {
    "id": "a3147e3d07f77e9f",
@@ -49255,7 +51982,7 @@
     "dau-tu"
    ],
    "lang": "en",
-   "policy": true,
+   "policy": false,
    "direction": null,
    "prio": true,
    "tier": "press",
@@ -49263,7 +51990,9 @@
     "eu-golden-visa"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Golden Visa tốt nhất châu Âu 2026: So sánh năm chương trình",
+   "ai": true
   },
   {
    "id": "3a76c0e3b2d9bc79",
@@ -49287,14 +52016,16 @@
    ],
    "lang": "en",
    "policy": true,
-   "direction": null,
+   "direction": "noi",
    "prio": true,
    "tier": "press",
    "programs": [
     "ca-express-entry"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Đợt rút thăm Express Entry ngày 26/11 vừa gửi 600 ITA",
+   "ai": true
   },
   {
    "id": "289da6d5d81a8e49",
@@ -49994,14 +52725,16 @@
    ],
    "lang": "en",
    "policy": true,
-   "direction": null,
+   "direction": "noi",
    "prio": true,
    "tier": "agency",
    "programs": [
     "ca-pnp"
    ],
    "si": true,
-   "score": 4.5
+   "score": 4.5,
+   "title_vi": "Đảo Hoàng tử Edward phát 116 thư mời trong đợt rút thăm PNP ngày 20/11",
+   "ai": true
   },
   {
    "id": "1afd10b258070975",
@@ -50134,15 +52867,17 @@
    "visas": [],
    "groups": [],
    "lang": "en",
-   "policy": false,
-   "direction": null,
+   "policy": true,
+   "direction": "siet",
    "prio": false,
    "tier": "press",
    "programs": [
     "eu-golden-visa"
    ],
    "si": true,
-   "score": 2.0
+   "score": 2.0,
+   "title_vi": "Ý yêu cầu xác thực tài khoản trên nền tảng Investor Visa",
+   "ai": true
   },
   {
    "id": "d2ec17f3d60b4b77",
@@ -50356,15 +53091,17 @@
    "visas": [],
    "groups": [],
    "lang": "en",
-   "policy": false,
-   "direction": null,
+   "policy": true,
+   "direction": "siet",
    "prio": false,
    "tier": "press",
    "programs": [
     "eu-golden-visa"
    ],
    "si": true,
-   "score": 2.0
+   "score": 2.0,
+   "title_vi": "Dự định định cư tại Ý? Người Ấn Độ nay phải qua kiểm tra mới trước khi nộp đơn Investor Visa",
+   "ai": true
   },
   {
    "id": "b3513bb0ea1c02ea",
@@ -50473,15 +53210,17 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": false,
-   "direction": null,
+   "policy": true,
+   "direction": "siet",
    "prio": true,
    "tier": "agency",
    "programs": [
     "us-eb3"
    ],
    "si": true,
-   "score": 2.0
+   "score": 2.0,
+   "title_vi": "DOL đề xuất cải tổ PERM lớn nhất trong nhiều năm: Kiểm tra thị trường lao động, cấm sau sa thải và nghĩa vụ tuyển dụng",
+   "ai": true
   },
   {
    "id": "0ad8da4da5608e0f",
@@ -50655,7 +53394,9 @@
     "eu-golden-visa"
    ],
    "si": true,
-   "score": 4.5
+   "score": 4.5,
+   "title_vi": "Ý siết quy trình Investor Visa; người Ấn Độ phải được chấp thuận trước khi nộp đơn",
+   "ai": true
   },
   {
    "id": "c7c1c12791b38d47",
@@ -50794,7 +53535,9 @@
     "eu-golden-visa"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "Những tầng ẩn của Golden Visa Bồ Đào Nha",
+   "ai": true
   },
   {
    "id": "d050f1b7a68efb37",
@@ -50933,14 +53676,16 @@
    ],
    "lang": "en",
    "policy": true,
-   "direction": null,
+   "direction": "siet",
    "prio": true,
    "tier": "press",
    "programs": [
     "eu-golden-visa"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Ý nghĩa của Luật Quốc tịch mới đối với người nộp đơn Golden Visa",
+   "ai": true
   },
   {
    "id": "b86ed5737f687443",
@@ -50988,15 +53733,17 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": false,
-   "direction": null,
+   "policy": true,
+   "direction": "noi",
    "prio": true,
    "tier": "agency",
    "programs": [
     "ca-express-entry"
    ],
    "si": true,
-   "score": 2.0
+   "score": 2.0,
+   "title_vi": "Canada nới lỏng Express Entry cho nhà nghiên cứu và giáo sư đại học",
+   "ai": true
   },
   {
    "id": "3a4e2c6847b9e33f",
@@ -51019,7 +53766,7 @@
     "tay-nghe"
    ],
    "lang": "en",
-   "policy": false,
+   "policy": true,
    "direction": null,
    "prio": true,
    "tier": "press",
@@ -51027,7 +53774,9 @@
     "au-migration-program"
    ],
    "si": true,
-   "score": 3.5
+   "score": 3.5,
+   "title_vi": "SkillSelect chuyển sang ImmiAccount từ ngày 28/11",
+   "ai": true
   },
   {
    "id": "552b9ac4eb9596e1",
@@ -51109,14 +53858,16 @@
    ],
    "lang": "en",
    "policy": true,
-   "direction": null,
+   "direction": "noi",
    "prio": true,
    "tier": "press",
    "programs": [
     "us-visa-bulletin"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Visa Bulletin tháng 11/2026: Lịch diện gia đình tiến trọn một năm",
+   "ai": true
   },
   {
    "id": "d862330c1c2d1715",
@@ -51483,7 +54234,9 @@
     "eu-golden-visa"
    ],
    "si": true,
-   "score": 4.5
+   "score": 4.5,
+   "title_vi": "Người Mỹ có thể chỉ còn năm tháng trước khi Bồ Đào Nha siết quy định quỹ Golden Visa",
+   "ai": true
   },
   {
    "id": "53c153e6cc75d659",
@@ -51766,7 +54519,9 @@
     "ca-express-entry"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Canada cập nhật quy định Express Entry cho nhà nghiên cứu",
+   "ai": true
   },
   {
    "id": "8cfbaa1c36be6176",
@@ -52024,7 +54779,9 @@
     "ca-express-entry"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Canada thay đổi quy định Express Entry cho lao động nước ngoài xin thường trú",
+   "ai": true
   },
   {
    "id": "2dcc1e71d59c3c42",
@@ -52157,14 +54914,16 @@
    ],
    "lang": "en",
    "policy": true,
-   "direction": null,
+   "direction": "siet",
    "prio": true,
    "tier": "press",
    "programs": [
     "us-eb3"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "DOL đề xuất hiện đại hóa toàn diện chương trình chứng nhận lao động PERM",
+   "ai": true
   },
   {
    "id": "706a96579f3ae49a",
@@ -53310,7 +56069,7 @@
     "dau-tu"
    ],
    "lang": "en",
-   "policy": true,
+   "policy": false,
    "direction": null,
    "prio": true,
    "tier": "press",
@@ -53318,7 +56077,9 @@
     "eu-golden-visa"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Golden Visa Bồ Đào Nha có phải chương trình cư trú theo diện đầu tư thông minh nhất châu Âu?",
+   "ai": true
   },
   {
    "id": "4ca3a768b35d28b1",
@@ -54136,7 +56897,7 @@
    ],
    "groups": [],
    "lang": "en",
-   "policy": true,
+   "policy": false,
    "direction": null,
    "prio": true,
    "tier": "press",
@@ -54144,7 +56905,9 @@
     "cb-cbi"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Chi phí quốc tịch đầu tư St Kitts năm 2026: Phí, tổng chi phí và lập ngân sách",
+   "ai": true
   },
   {
    "id": "b5a43a980b0b975b",
@@ -54558,6 +57321,35 @@
    "score": 1.0
   },
   {
+   "id": "013d106b759e76f4",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Schengen Visa Trends from Ghana (2014 – 2025) - SchengenVisaInfo",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jT1BtUHRjaFZDbWhmLWtkdURzajlrWFozMUF0T013VWczVDFJWTBRd3k0T3JFcDdLUHdMeGI5MFowV012bnZzMExvSUh4UmUxd3o5NWJicWFQZw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "SchengenVisaInfo",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-blue-card",
+   "published": "2026-11-20T08:00:00+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [
+    "schengen"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": -1.5
+  },
+  {
    "id": "60a86460f8e583d1",
    "src_group": "khac",
    "src_country": "EU",
@@ -54780,14 +57572,16 @@
    ],
    "lang": "en",
    "policy": true,
-   "direction": null,
+   "direction": "siet",
    "prio": true,
    "tier": "press",
    "programs": [
     "us-eb3"
    ],
    "si": true,
-   "score": 6.0
+   "score": 6.0,
+   "title_vi": "Đề xuất quy định PERM: Lập luận mạnh nhất ủng hộ và phản đối",
+   "ai": true
   },
   {
    "id": "03b453c5bfd36f0d",
@@ -68254,6 +71048,60 @@
    "score": 0.0
   },
   {
+   "id": "ed09dcb130b29904",
+   "src_group": null,
+   "src_country": "US",
+   "title": "New US court ruling protects 1.14 million international students from DHS rule - The American Bazaar",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTWpsbXVGR2gycUxGaHRyR0hpOHR3dE1pd0p5MzZHVlpudFlmTkh1NVI4NE1uWGh1UVg1Rk1fTTRKcjQ0QWxuZTVzb1E1aDJzX1E0Y3JNaU1BYzE4WDFwZXhiSjVScUJnOHJ6aEM5TU1FRGhQc1FBX0xteERkaHVDOEJqUnpnMUJKa0gxZ0JyN19UdW5BQ1dIVzVqdE16ZE0zN1U5SlF3N09scFMxNWh0ZUdGRFFuLTlY?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The American Bazaar",
+   "country": "US",
+   "type": "news",
+   "source": "us-student",
+   "published": "2026-11-17T08:00:00+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "76bfb1b07207ec9b",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "US court strikes down Trump's plan to cap foreign students' visa stays - Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSlVHX3g3RzhZc25Fb1NTVzVDTDFvbzB6SktuekVCVXNzWEZHSXJ2OUZfUUdhd01KbVMtdDBUNE43em1aYVVya3BBb1hHaGt1WGlGRXN4TGI0U3JMYkxxYkpGNlZwdHZyUFpueEN4djMtRjZOOEFvMm5PR1prblo1WXhYQVZLU1hZWVVBOXltZE1MMDE3MHVvUmROWHhtcWxvaXg3UFJuQmY3LUtUTlNZTW41RGhLbE01am16X3QwT0FMd0ZoVnpSM2VBUnBMZWvSAdQBQVVfeXFMTm55TFYwbWpkSDRqbExXMjdRR3BibkY1a3otNWJnRlh4TlJHMmg4NlZxcTNCRXBQUGtSdWlxUVgyNFRLdzJaV25JQndiRWZxQlNqVHNyQ3c0bUJLb1VETHJXRVJFbkRha0hSMG9rM3M1ZEEzQXBjQ2l6VDlac2NoVjNOT2RiXzRaYzhXa1htcVFOMnMwRzVFVHlxUmc5Mk1fQkQtdmVHNGRUVFV2Qml4azNiRDFSWDZQeWMwQ29xVTkwOGdIQWR1MEtldUg2RWJkVE11czQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Business Standard",
+   "country": "US",
+   "type": "news",
+   "source": "nz-student",
+   "published": "2026-11-17T08:00:00+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
    "id": "9daac4af10fc983d",
    "src_group": null,
    "src_country": "US",
@@ -73486,6 +76334,64 @@
    "score": 5.5
   },
   {
+   "id": "e7d8d735ed404dc7",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Social Democrats offer work permit overhaul in 135-point pitch to Centre Party - The Local Sweden",
+   "link": "https://news.google.com/rss/articles/CBMiowNBVV95cUxQaVprbDhKRUg0blZBTklUbUlJRkpSWURnUEliQUNGT3pNdVZlUE5fLUZQVF9FWXdlQUlVdThpNTFkUkRncFpKZmp2ZWN6b0JBZjlqU19DcVV0cWpGd2hfNW5TbWNQVTJpQ21lQTBiZm9vb2Nfb2x6M2pJX2c0d3JRN3VmRmdrSGI3UlpUbHBZTnlIaDFzUGQtWDBKZHRhUFpmVFk2QzhPWnBESVVVc1QxOTd4dURXWTNFUV9jVk9ZYnYxZFRxRHhsN3lMVHhQUUxaSHdtVmRuUl9rRDRUc3BNNUI2VWdlempiSEQ0Q1RtY29udksxVFl6eVJnZlRINWFoQ1VoLXZHR3M3alN1cTh1ck9qejFzWUZSYjBoUGFQTlR0OW50MnBWZjV1X0JaX1NySkRPNnpFOFhmMGJCc25xVFZCbGk5aWpUVU9laVdpdERPMmlHeGtfU3BEaldjRnFxaFBTeG9fcWp1SDg2VkNhOG1PZHR0X2FmM1VzSVdvYnNLb1pZdWRodTNfMHpMWlJDNE41QWljazJqaDJRS21aaldQVQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Local Sweden",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-work",
+   "published": "2026-11-16T08:00:00+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "23fb1110d4f22401",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "Indians still make up one of the largest cohorts of international students in the US: What makes the Amer - The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPdFFKdTZFSEVna0FOeE93dlRaUXBSclYzRHozMXIyN0lzbEFrN3RZLXV1M3hPOXhkZjdxaXJrMDRNQ3FCUXVpSXpfVm11N190UDNsb3BxcWZYckx5OVdIRmVnRlJ3aFBLaDdfWUZ6dWJiVGx2cGlqcTBUa2U5MGUtSkt2WFJPQno2SW93MjR0WWdTbXhudDVoWnBXWkNuTUYxUmR3cTROZ041UklfWlBZRi03QzZBU1dkNHBQZGhpTjNkYWcyQWpQSFVpUEhaQUhPbnhTRVZCc0FXXzRQbG1XRmdRQy10SGJrUjNIeUxNb2k1cjQ1REJIMV9Nd1drMWNkblFFRWNLMkpFVUhDTUlfWk01VU90N1RxRlpfdmFRcFBSeW1NOTBLN2VpZDF5ei1ud3o5VHF3UdIBvAJBVV95cUxPcU83UjFjTVBLaHowcXhpN0ZaMjVjeUUzcVVCNlAzS0FHOTdsTXRGaWFXVkdBeExuTk9FYmpQSVdpZm1BV1JFRTh1Wmdlb1VYTVVORUdaTzFPS2VXS0hTQmtzc1hEYkJSR0pRSHRsck01V2VZQ25xT3BnQlBYdGhSUW8tdGl1SFh2N0VSSmd5M2RRcmxRQ3g4QnJEOThHNXBUaEFhNUFOc1ZwZ1hvdGhzemFuSTU4Y0RRYTRURGJCdFVCai1scHd2OHEzMVhQVEQ2ZXllYlFnSkdQX0JHVUdRd2NLQkNJTGtwajFLdk41TUhlVUhJdkF1SDBoUzRXcGVBb28tbFpVWGVwdUh4YXpWTGR6NVFBM2JxTzY0TkJhMTFYcC14cGlBSHAycHo5dDJPY0dnTFJDNm9nZi1k?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Times of India",
+   "country": "US",
+   "type": "news",
+   "source": "nz-student",
+   "published": "2026-11-16T08:00:00+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "8ef05ccfc5846223",
    "src_group": "chung",
    "src_country": "CA",
@@ -77761,6 +80667,31 @@
    "lang": "en",
    "policy": true,
    "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "408f71bdadad86c9",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "US Visa Restrictions Delay African Contestants at Miss Universe - NewzTodays",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaFZneTZIN3JjUUNya3ljSnhhRTZVYUhmZk5wRWk5U3pLdjF6M3oxMUZ6R1N2SWhqZ3Q4TXlRWm9GVzV2T0dKNU04cjQ5MmVDcFZpT3Rtb1BhTjRxXzQ2NFRfZWxvLTBBU0hHZlY1WTJRZk9mRms1dFRwSzh1Z05MVjlpaWVzaXBpNVdQbUdRUjU?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "NewzTodays",
+   "country": "US",
+   "type": "news",
+   "source": "nz-smc",
+   "published": "2026-11-14T06:01:07+00:00",
+   "fetched": "2026-12-07T22:55:44.440814+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
    "prio": false,
    "tier": "press",
    "programs": [],
