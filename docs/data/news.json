@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T00:18:17.188125+00:00",
+ "updated": "2026-12-07T09:00:18.966914+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -352,7 +352,7 @@
    "id": "us-gov-uscis",
    "name": "USCIS – Newsroom",
    "ok": true,
-   "count": 4
+   "count": 5
   },
   {
    "id": "us-gov-state",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 23
+   "count": 25
   },
   {
    "id": "au-travel-vn",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 22
+   "count": 24
   },
   {
    "id": "nz-travel-vn",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 15
+   "count": 19
   },
   {
    "id": "au-du-lich-vi",
@@ -496,13 +496,13 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 38
+   "count": 34
   },
   {
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
    "ok": true,
-   "count": 17
+   "count": 18
   },
   {
    "id": "au-parent",
@@ -556,19 +556,19 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 34
+   "count": 32
   },
   {
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 28
+   "count": 26
   },
   {
    "id": "us-eb5",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 34
+   "count": 33
   },
   {
    "id": "us-visa-bulletin",
@@ -639,26 +639,26 @@
   {
    "id": "us-sheet-tay-nghe-1",
    "name": "Sheet – Mỹ – Tay nghề (1)",
-   "ok": true,
-   "count": 17
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-sheet-dau-tu-1",
    "name": "Sheet – Mỹ – Đầu tư (1)",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
-   "ok": true,
-   "count": 9
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-sheet-khac-2",
@@ -681,8 +681,8 @@
   {
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
-   "ok": true,
-   "count": 18
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-student",
@@ -718,19 +718,19 @@
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
    "ok": true,
-   "count": 26
+   "count": 24
   },
   {
    "id": "ca-sheet-tay-nghe-1",
    "name": "Sheet – Canada – Tay nghề (1)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -741,14 +741,14 @@
   {
    "id": "ca-sheet-dau-tu-2",
    "name": "Sheet – Canada – Đầu tư (2)",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 40
+   "count": 39
   },
   {
    "id": "eu-golden-visa",
@@ -766,31 +766,31 @@
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
    "ok": true,
-   "count": 35
+   "count": 33
   },
   {
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 13
+   "count": 19
   },
   {
    "id": "eu-student",
    "name": "Google News – Châu Âu – Du học châu Âu",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 12
+   "count": 11
   },
   {
    "id": "eu-family",
    "name": "Google News – Châu Âu – Đoàn tụ gia đình",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-schengen",
@@ -807,14 +807,14 @@
   {
    "id": "eu-sheet-chung-1",
    "name": "Sheet – Châu Âu – Chung các loại (1)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-sheet-chung-2",
    "name": "Sheet – Châu Âu – Chung các loại (2)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-sheet-dau-tu-1",
@@ -832,7 +832,7 @@
    "id": "eu-sheet-khac-1",
    "name": "Sheet – Châu Âu – Khác (1)",
    "ok": true,
-   "count": 33
+   "count": 31
   },
   {
    "id": "eu-sheet-khac-2",
@@ -843,32 +843,32 @@
   {
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
-   "ok": true,
-   "count": 31
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-smc",
    "name": "Google News – New Zealand – Skilled Migrant · Định cư tay nghề",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
    "ok": true,
-   "count": 12
+   "count": 13
   },
   {
    "id": "nz-investor",
    "name": "Google News – New Zealand – Active Investor Plus · Đầu tư",
    "ok": true,
-   "count": 31
+   "count": 28
   },
   {
    "id": "nz-business",
    "name": "Google News – New Zealand – Doanh nhân · Business Investor",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "nz-student",
@@ -879,14 +879,14 @@
   {
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-family",
    "name": "Google News – New Zealand – Bảo lãnh gia đình · Parent Boost",
-   "ok": true,
-   "count": 4
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-residence",
@@ -909,8 +909,8 @@
   {
    "id": "nz-sheet-dau-tu-1",
    "name": "Sheet – New Zealand – Đầu tư (1)",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-sheet-chung-1",
@@ -922,7 +922,7 @@
    "id": "ae-sheet-chung-2",
    "name": "Sheet – Dubai (UAE) – Chung các loại (2)",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   {
    "id": "ae-sheet-dau-tu-1",
@@ -945,32 +945,32 @@
   {
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
-   "ok": true,
-   "count": 7
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "cb-grenada",
    "name": "Google News – Caribe – Grenada · CBI",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "cb-antigua",
    "name": "Google News – Caribe – Antigua & Barbuda · CBI",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
    "ok": true,
-   "count": 22
+   "count": 21
   },
   {
    "id": "cb-dominica",
@@ -981,11 +981,476 @@
   {
    "id": "cb-regional",
    "name": "Google News – Caribe – Quy định chung CBI Caribe (ECCB, OECS, EU/Mỹ)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   }
  ],
  "items": [
+  {
+   "id": "61530f5ee27b0c8f",
+   "src_group": "chung",
+   "src_country": "AE",
+   "title": "Dubai residents can renew, cancel residence visas on WhatsApp - Madhyamam",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdjhVeDhRbUhid0NhLXBRY254a0w0VDZfMFZrOHEzVlF6RXJfLUVRakpKOEtTZEpqbzd2Sk8zc19SWF9JTnlEVmE1NHJPYjBKZTk3ZElaZUpvTUozQkJobU9xRzBFelNNTGpaWmRoZUp1OEs3SmdHT1ZUTXdFeE1hSURfeDBhWFVuXzNNS1ZXaVlCemt6SXpyNWZJcjVaeVAwYW1BcktKeExoaWVER2k5X2dR0gG3AUFVX3lxTE5HZ2UtOEloeVBva0phc3pXbkVtclF6eUt5d2NoMlltemZtQktTLXFBVlJlTkVfNnBsa0Y0TDNyLU1YTlJGYU4yQ0Q0YmlUb1ludm5GWmVwMWIwa1lISEI2MTJIUkgwRURNaUhZdzZFdmhyOVZTbE5wZkllT0plb0lSV2x3NWh6NE5qNzJTNHdfZUtKeGRvT0FSR0J0ZW9mVTgzZEZ2LXRETHRtMFpkTTJMd2dMR2daMA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Madhyamam",
+   "country": "AE",
+   "type": "news",
+   "source": "ae-sheet-chung-1",
+   "published": "2026-12-07T08:58:31+00:00",
+   "fetched": "2026-12-07T09:00:18.966914+00:00",
+   "visas": [
+    "residence"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "50d898d0b530ea3a",
+   "src_group": "dau-tu",
+   "src_country": "EU",
+   "title": "Cyprus Permanent Residency By Investment: 2026 Rules - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaTlWMVc0WXhzQmZsOTI3RW9oTjNlVThkQmlpUGJzOTJWQkgzeE5XME5nS1hEeHN0QllkQXlFajl4c0RoQnNVVVY0S2lWTTRQaWxjd19ycTFBaXByam5QUjViTFVlRWRjSklheWFtNmthUDdZME5VeEtxd2lBdEZ3ckh4c2psTFZfV3V4dFk2NEZqNkpvdzRLS1hzaXcwTjNHdWNNS2xPOXoyQzZE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal 500",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-dau-tu-1",
+   "published": "2026-12-07T08:22:50+00:00",
+   "fetched": "2026-12-07T09:00:18.966914+00:00",
+   "visas": [
+    "golden-visa"
+   ],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "eu-golden-visa"
+   ],
+   "si": true,
+   "score": 6.0
+  },
+  {
+   "id": "84d49ef242080568",
+   "src_group": "chung",
+   "src_country": "US",
+   "title": "Derivative Citizenship Claim Fails Despite 1976 Date on Green Card - immigration-analytics.com",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ3ZxSWlDb1JkUGVBdUJ6Ml85NVhaaGtOM2xkaFEtb2ZmbTFmRDFPOTlWQUhyV2F1SUM3TjBnd0RtakdZVTlrOVBoRkE0TjVVSzJuYVVzODJNN1NZTXl6NmZ1aktIb0FGUVRRSWxFbjB2Ti1kV19HenBXTzBJVmRVRERDM09BeGZHRmduVQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "immigration-analytics.com",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-chung-1",
+   "published": "2026-12-07T07:56:20+00:00",
+   "fetched": "2026-12-07T09:00:18.966914+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "cb0a840c6d224534",
+   "src_group": null,
+   "src_country": "US",
+   "title": "India visa update: Free 30-day tourist e-visas extended to six ASEAN nations - Gulf News",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV3JlLVNEZm95TVowclgyeEdjMWhxUlFxNFRZZTZTRTdEc282ejQxejVRM3dSSW56YzVYYzhKWHo3UmJ3Z1JzUkh6UmFaRGg1Wm03NE1SdXBiUm16U3ppbUJ4WVZHLWszTHItOUNvVHhKRXdwUl9fczZnZFl6T0dVMkc3cnduNVFnNU9zZVVKdFhaTlg4TXROMnBpQU1famVLNDhibXZYZWFLRjNxeWFuQnA4QkZCdVRTLXQzNnlJdTFQRknSAdgBQVVfeXFMT2ZwSjdtVHl2OWR6UlNpZWtJMmlORkVQVUJ1MUwxb2t6ekFUczU3WlJMQ2V0RWM5REFTdHdYRzFqS0JsYnhlYy1oUGs2YVFaRHdoSko1YVNneWstMzRQNDlJRW5EM1J3MlFPbXpCRkJ2M1BxMmVkeE1McWNENllDMm1LNEJaM1c0dlJEMlpmTnRNa2prSU5xbHFfaWt3cUs0Q0g5WDlDYmNmaEVOejVBMEkyOUtTTGZDcThGTzNRVks0QWZhZXlGd21qT01RaDlkaXc5TXVxWGZy?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Gulf News",
+   "country": "US",
+   "type": "news",
+   "source": "us-travel-vn",
+   "published": "2026-12-07T07:41:28+00:00",
+   "fetched": "2026-12-07T09:00:18.966914+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "398fb9c0b9a56e93",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "New Zealand Golden Visa Adds Risk Test: Sanctions Links Can Sink Bids - IMI Daily",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQclg0UHo5cUIwcWxVSDRpTnU2T0EzNE5IQlNVXzIzanA4bDA3OGVlNENJdDFsaWVLeDE4bFZZd1VycW83cTd2ckE2VTJ3WUk0MkZBVGFOX3lGSmd2WndUa2xqelhEa0tDbFhmdWpoVU91cVkwZW1ybWItX1RkS00tczdQcWpWZjd5aEVjbGdXanVZUQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "IMI Daily",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-residence",
+   "published": "2026-12-07T07:22:35+00:00",
+   "fetched": "2026-12-07T09:00:18.966914+00:00",
+   "visas": [
+    "investor"
+   ],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "add7d0f0e5cf477d",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "University of Toronto official on Canada’s visa curbs: ‘Our capacity to admit international students unchanged’ - The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOblRBbzR6QjQ1ZEFDMzFfU0xWRFJMeHhlTFZQeEhIdVlnT1REUDNNQk9uc0JYel9ldGhVS2d4eGdNXzRna25fWVNGaEUweGl5cGZxNDNlLUhRWXN4TTBjS0Y2aDViSTBJRE1POTl2Y3ZMUlhrV3phc0Fvb3psNDUtMjZJazlNXzJIXzNCb1hkMWJLYzBtLTlxT0VEQm50Nzk2TGtrQk0wVm40NkY0RlFjY252UjZPWDN0NlNOZG5DZjJqZzJiV0Z6T1Y5dml4eUhVY3VWN05qSjA3WkV5RkZPQXFGaUVzSlk0enRhZVNGdEVSWUozd2FhR2NQS1F2VU5FZlNIdtIBiwJBVV95cUxPaGIxYlBpOS1FQm4wVlhDRGV3WFZZZXAwM05SRGpZMmxnNW1oUm9IeXZicm1xUEs1aGRHYk9UMXlzZlRyZXdGM0g1Ym1TMVFFV1NfdU9kMkhkand6V25wTnU4S0IyWkFvUF9aN2NOU2N1TzdVazk5VDJ3UVZsMTZudEY5bUdraHhyWDJfVkJTM1Z5N1hFZUFrQnlNLUYyQktFVVJrMzI1RmNKb1VFR2ROaTBqU3dBS0FudnktQ2ltMHBnNHdtQlYtVlNHX1kxOUhsUk9hbDAtNTZHQ0JOTGZDanhZSUVqaGZTdEFwbk5QWWtiQTByUURhRFhGbnp4cC10dnd5WGo0enptM1k?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Indian Express",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-student",
+   "published": "2026-12-07T07:09:43+00:00",
+   "fetched": "2026-12-07T09:00:18.966914+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "f7169e29b172b9ab",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Australia Announces New Bridging Visa Application Rules for Foreigners - Yen News",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUVpQVlRvU2VOMzY1VXhwVWFoZmgwVTg2cU1DQVBzSWZSRVJTQkpOT2dYXzJ3UGh6d2ZVU0hRM2pVNUNTc3JFaDlpVGFzdm5EU3poNEdwVjhCSEowUW5uTG9QOHExQmFjZy1oanNsYmNkVzR6NVZ1MmZRQXctczl2SExuSWdxdDg5OXdBYk5rV0tadHZTaDR0QTRaOA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yen News",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-2",
+   "published": "2026-12-07T06:56:20+00:00",
+   "fetched": "2026-12-07T09:00:18.966914+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "1f1fcf0a1f1a58aa",
+   "src_group": "khac",
+   "src_country": "EU",
+   "title": "EU Anti-Money Laundering Authority Opens Consultation - Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUXFiTzBJSTdlczZnY05pTTA0akVtemllLXBsVGNrc1A2aFpKYkdaNG5UajVaN1BUakI0bkVVVFlPRVNMak00Qkoxc2JFenBRTklOaUUxaE0tTGQ3QmduRDFSZkdBd2p3dERzOHRtMEx1VFpxUFlKcE1RRE4yRDQxdnVJQUZwOVFyYVpHOUZqeUVkaTlIdzlV?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Wisevoter",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-khac-2",
+   "published": "2026-12-07T06:44:00+00:00",
+   "fetched": "2026-12-07T09:00:18.966914+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "23e08908d62a0598",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "I asked Waikato Museum to respect our flag. Someone asked if I had a say as a migrant - https://awaaz.co.nz/",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSXl2enQ0Zmo2Zkp3S2NjUndlV01Xemd0RTBBSHFwUW5hLUcybndZYWJ6N1pndTgwT2plU1QzbnQ3X3pLdERFb1gxVWRrRFRPWUtyeVRNQWVnSkNoenBpRHpzbWN3bHgtMDgtdC0wV2xPeEZQTm5lckJicXNpWVFEbWhuVjVSbjhBNXdRZHRLTEdCdzMyQ2VXcUJyTUR0Y3dsdFdOb25tTXNkWmxwamNnVWs5bXNYVnBxckd3?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "https://awaaz.co.nz/",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-07T06:29:48+00:00",
+   "fetched": "2026-12-07T09:00:18.966914+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "0b4784a589fd5ccb",
+   "src_group": "chung",
+   "src_country": "AE",
+   "title": "Dubai residents can renew or cancel visas through WhatsApp - Aaj English TV",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLWhJRlROaVd2aFF0emI2ajlMU043TDdJVjM2QlNBb1ZGcFN4UGJFN1ZIZ082VGpJNkgzam9NQ2RaZGJYNWpLSzk4aDFQZlpjbGhWY0RfcjZENlhQSjlsbXdWd2dkeUdNTTZiUTNJVEU2QUxxMFhmSXl5RXdOQ2NnMjM3NExxQzJKOHU4cWNxaGR2V0tIQVFQLTRYYWLSAVNBVV95cUxQVERwTjd6OHc1YVlmT3NucGJDU0N5MWtxY2p2Tmh2OFZJYXlwOWNLQTktNHRvX21ndmFpVThYTTM2R25uZkpDV01aemxLWjVLdGo1aw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Aaj English TV",
+   "country": "AE",
+   "type": "news",
+   "source": "ae-sheet-chung-1",
+   "published": "2026-12-07T06:23:15+00:00",
+   "fetched": "2026-12-07T09:00:18.966914+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "6740223af3c042aa",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "NZ's $5 million investor visa shift: What does it mean for housing and immigration? - Indianweekender",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRHZnZGFrb3NvMzZBRXBxMUhZX2wxUHVvbktKRkY5YjNSc21XaFBwVThMdUVaQ1dfaTRMalgzN29iN0pYNFdTZXRrc0d0cWVoSGlLc3ZOTUxxdjlNbWkyUHUxWDdfZ0h1LU16RUFvZDJzX3REVHNBSmRncHZBWHhHQV9HeF9za2x3NUFFZ2FRV1RvR3hsTHZGUEdXTlQ1TklfMGpyVUZnYzRuNHpWY1Q2TGJYc3N3a2ZhZE9HZDRvbWNWU0pSQ0kyejNR0gHKAUFVX3lxTE1EdmdkYWtvc28zNkFFcHExSFlfbDFQdW9uS0pGRjliM1JzbVdoUHBVOEx1RVpDV19pNExqWDM3b2I3Slg0V1NldGtzR3RxZWhIaUtzdk5NTHF2OU1taTJQdTFYN19nSHUtTXpFQW9kMnNfdERUc0FKZGdwdkFYeEdBX0d4X3NrbHc1QUVnYVFXVG9HeGxMdkZQR1dOVDVOSV8wanJVRmdjNG40elZjVDZMYlhzc3drZmFkT0dkNG9tY1ZTSlJDSTJ6M1E?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Indianweekender",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-07T06:23:08+00:00",
+   "fetched": "2026-12-07T09:00:18.966914+00:00",
+   "visas": [
+    "investor"
+   ],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "nz-aip"
+   ],
+   "si": true,
+   "score": 3.5
+  },
+  {
+   "id": "de0d04b47c2ef074",
+   "src_group": "tay-nghe",
+   "src_country": "AU",
+   "title": "Student visa fees in 2027 for Australia, the UK, the US, Canada, and Singapore: Which country has the most expensive visa? - Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYW9QS0J6ZHo1TFhTaFBrc21MRzdzWWZQVnotdEg2Vm01d0VfWnYwb2RkdXJhZzRSRXNfTVBaNlpiRDltRmpjNmNFckVCOFBlSW12M0xRVGJWV3lVOFdaZFVpeW1MdXRFaGJNZlV3OFZGTEJkWXNfVWpHdVRnMVBKM3NySzVQSkQxaWxNLUdnS25INFZpc1cwczZ0aWVMUVRt?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Vietnam.vn",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-tay-nghe-2",
+   "published": "2026-12-07T04:48:19+00:00",
+   "fetched": "2026-12-07T09:00:18.966914+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
+  {
+   "id": "853a2b8af5f44f37",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia Tightens Visa Rules With Additional Visa Fees For Applicants - Travel and Leisure Asia",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMWJ1UWN6djhiaERWUThKRmlVemdUcW9NeEVjX1VSOTNmOHd4U0E4dW44bGVobC0xOWlWVHpNSG1yVl9DZ2NHd2xvQkprd3NXVy0ycDdKUDNDYko4OHVoV1BFRHprZTc3eEh6WTY4ZTZNUHlzYkp0RmlKNW01aVpEZU4xVy1IdlFfaGxqYlNJemlaak9YcnZXZ3hCVE5BZ0cyQ05LM0ctX0h0dXgtTzNISWcySmVDM3Fm0gG-AUFVX3lxTE5GVHZsY295TXBYMXJ1Q1JrUTZDVGF1YW56bzlERUdhcVM3X3BkMUs2Xzc4ZTZzQm5xRktFLWgyRU0tT0JnVEZoMEhUcENyREphRzl2T3BCR01XYV83Ul9PXzZBaU50YTBncWVpVUV0em1RMkVZNzdId2xnVnM3T0FkVnlhcU05bHdXZFZsdGJMVmxhZTRjUTVWUWhPWlFWWmVHalFYTExfSWFDc3NCZ1ZtcGVLeHNaaVEtQ2dSZXc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Travel and Leisure Asia",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-07T04:01:00+00:00",
+   "fetched": "2026-12-07T09:00:18.966914+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "c7c632b93e094a97",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "Migration linked to rental housing development takes effect - Indian Newslink",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNmVMeFloemxXa2ZLZzg4d2pHb0pXa0JxVEE3eXAtLUp6a0VGaXhsSGNuVlVUTm1kUy1ienpMNjdnRm9VQU00b1lJbURYUjNmT2JNT25pNmxhaWl3c0NVeXBiR0poZWp5OXNQYXU5Qk0wV2kxUF95MGttSTUtcHdHNUpwRDJMZEhNODlOOXM1SlY0WGU0TlpN?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Indian Newslink",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-investor",
+   "published": "2026-12-07T03:36:05+00:00",
+   "fetched": "2026-12-07T09:00:18.966914+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "ccbfd43a72023f61",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Australia's offshore processing of asylum seekers, explained - France 24",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcVFocWY1dXZXbGtkRFBiSGNpcGNGLXJ0SEZJTV9UaUw3WWRQZUstUUhhdzlLR0lNOW1PSEpuQmdyR0JNZmUtTm05RVkyeHBRbWxwSENKV1BVRUZycG51cHl2RGlRUXlpc2RkYjNSLUp0bVl6SF9DQXFMaVZEbnk3MTdQQkEzOTFWblNqa3B4Q0lsSFRVZmd4bmN6bW5MWTgtaFV6T2JpWXFhZw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "France 24",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-1",
+   "published": "2026-12-07T02:11:21+00:00",
+   "fetched": "2026-12-07T09:00:18.966914+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "1fbf4eafb547273f",
+   "src_group": null,
+   "src_country": "US",
+   "title": "India waives 30-day tourist e-visa fees for six Southeast Asian countries - VnExpress International",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUFFSQjc3dlloeC1ORVFCT2NXV3RqaHZrb2Fod29odkNuR19rZ3FqMHZLNGxlY1pyLVVYV3lpWTdDclJ5NTVCTTBnb01oMlFadnV6VGdhejFOMUM5WFZxYUxsTG1pcHJvcThEZVZtSlVVN0pUNFZVNlB3bjZSM3FRVG9oT21ZTjhZM3VzNzV6eldTNUtYV0dxWTZiSHVReWYzNWxfUTlDXzNQMExWazJ2QjQyLUMyaF9ySDlWaENaTnJDdFNubUE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "VnExpress International",
+   "country": "US",
+   "type": "news",
+   "source": "us-travel-vn",
+   "published": "2026-12-07T01:48:06+00:00",
+   "fetched": "2026-12-07T09:00:18.966914+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "760de16c5a34ccd9",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "Three immigration advisers penalised: Important lessons for NZ’s more than 2,500 Tongan overstayers - Kaniva Tonga News",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRDhzb3BXNUItZDNvS191T1lLZUh4aHJSMC1IQkgyVWp4ZUU1b3RLUEdhUTd3cGllWWFKb01IQTM4QjNNUFp6blJfWllGcXlaTHo1TzJpSFNCejIxcElQWWVrd1pDVUZrYlVvemZGMHJmbkFHV19RZzNLRTF5MVFEUzhXaGNpT0tFM0NxTjRVZVk5MXgwbmw5RnZVR2s0QjRXdzRIemdHREhEbTdGOEt4TElxZUlVazBfaFhMR25YV0JFdENrVWhDdVFVRQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Kaniva Tonga News",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-06T23:47:36+00:00",
+   "fetched": "2026-12-07T09:00:18.966914+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "a58d6b45b18de748",
    "src_group": "chung",
@@ -1459,6 +1924,35 @@
    "lang": "en",
    "policy": true,
    "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "0ddd43eb42089803",
+   "src_group": "chung",
+   "src_country": "AE",
+   "title": "Dubai Residents Can Now Renew Or Cancel Residence Visa On WhatsApp In Minutes - TimelineDaily",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOelN4ZnYyZnQ1TXptYnBEUkw5dktROTkyaC1jelljaC1GZTQxMUJZOFd2cXhkN2pDTnZkUmlJcXZQQjFSR3piRXRrQWlwQTVGUUNvdmhnbXRTSkFLZU1HRnVETVV4d3UwUkphcWk1c09DdGpDdm02Wks1Q3JJMVBUWjJUT0lfZzZncVVTQ3FrTEhQNnk2QUtfYVpQeVhHZ0szSmFaZnhpekxvRU9oLUkxeFFn?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "TimelineDaily",
+   "country": "AE",
+   "type": "news",
+   "source": "ae-sheet-chung-1",
+   "published": "2026-12-06T15:35:13+00:00",
+   "fetched": "2026-12-07T09:00:18.966914+00:00",
+   "visas": [
+    "residence"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
    "prio": false,
    "tier": "press",
    "programs": [],
@@ -61991,6 +62485,31 @@
    "score": 6.0
   },
   {
+   "id": "1bce549106c7e9a5",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada Has 168,855 Pending Family Immigration Cases - Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOci1EbDZpejU4UGdkZEZSN0hzbFZoWjU4NFoyQ0NlblhZOEQyUkJITWpKdkdCOG9FWV9WQVI5T3JsdE9XS1lxSHhlV0FlZER2SUF6RDhVRWtrVUpjSC1zOHo5MHJad21zSzlvVDJXc3dJcnhxRTFQUER2dmRoOV9wdGVZZW1KSlljNXFHY0hwVi1nbm1SQVVBRA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Wisevoter",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-family",
+   "published": "2026-11-18T08:00:00+00:00",
+   "fetched": "2026-12-07T09:00:18.966914+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "db13f6a697297f3a",
    "src_group": null,
    "src_country": "CA",
@@ -67681,6 +68200,60 @@
    "score": 3.0
   },
   {
+   "id": "05f95c6b540f0008",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Gangs using Indian international students as 'money mules' in Canada's extortion crimes, new report finds - Vancouver Sun",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVC1hSW5saEpVQzRYSG1xUG9Nbmh1Wmk3UWNkTUpvSWFBWkRCX0NyZmdFY2lXSTdtLUJCbXo5SklES0g2TlVOOUVXOWVNdDl5SUppQk9Ic2FNS0QzOVFHRlozTGtTQjZDUFd6NjhOVnVJcHNIYndkbkExcEdwVnlqdWUwRjNxY282YWpRQ0pZQm5uWFJ6bEpWNi1fTG5nNy0yVVdlQzVXdnN1bjNaNjRxRzNsQm5HMlhNZTltRGtiQkw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Vancouver Sun",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-student",
+   "published": "2026-11-17T08:00:00+00:00",
+   "fetched": "2026-12-07T09:00:18.966914+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "5e64a3089812d50e",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Carney’s immigration scam - The Niagara Independent",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01Y0htYWZSMnRzd1ZtNHNSUU9iTkw1MVZWU1NCdmJlcDNiWDNXdFhFVThWMkNRRFFEcFAyUks2dWh0OU5SOE5hcExYV0t6eGFnQ2NhaG11WkVJM3lkbWJOUFNGUUNTdw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Niagara Independent",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-pr-citizenship",
+   "published": "2026-11-17T08:00:00+00:00",
+   "fetched": "2026-12-07T09:00:18.966914+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "9daac4af10fc983d",
    "src_group": null,
    "src_country": "US",
@@ -72886,6 +73459,31 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "109426135d06c537",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "INZ 1146 Form for Partners Supporting Partnership-Based Temporary Entry Applications - Immigration New Zealand",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPV3ZSSzVPZUZKcVVRX19xdW5JY2dmeHFJU2p0WUFwWVNOaVJTNHJBSWxSZVVjdndibThTM3V6d2RldHR6Ty1SX3lTLUhPT2VOZ2JYek1nYm83X3NxYWlKUXo0LV9faFVxUFo3aXktOFluQ3daQXBMYUNwZTdfNXItZml0VGtzUDVhZXZDMEVCRkRHUzh2ODdmOFF6ZW82R09PSjJWYVpvQUxNMlY4TlppVkR0S3o1NXdvLVE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Immigration New Zealand",
+   "country": "NZ",
+   "type": "official",
+   "source": "nz-gov",
+   "published": "2026-11-16T08:00:00+00:00",
+   "fetched": "2026-12-07T09:00:18.966914+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "gov",
+   "programs": [],
+   "si": false,
+   "score": 5.5
   },
   {
    "id": "8ef05ccfc5846223",
