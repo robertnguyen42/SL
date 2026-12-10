@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T10:58:25.870665+00:00",
+ "updated": "2026-12-10T11:30:18.501710+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -346,7 +346,7 @@
    "id": "au-gov-minister",
    "name": "Bộ trưởng Nội vụ / Di trú Úc",
    "ok": true,
-   "count": 6
+   "count": 5
   },
   {
    "id": "us-gov-uscis",
@@ -424,7 +424,7 @@
    "id": "ae-travel-vn",
    "name": "Google News – Du lịch AE cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "us-du-lich-vi",
@@ -568,7 +568,7 @@
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 18
+   "count": 19
   },
   {
    "id": "us-eb5",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 39
+   "count": 40
   },
   {
    "id": "us-visa-bulletin",
@@ -687,8 +687,8 @@
   {
    "id": "ca-student",
    "name": "Google News – Canada – Study Permit · Du học",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-work",
@@ -699,8 +699,8 @@
   {
    "id": "ca-family",
    "name": "Google News – Canada – Bảo lãnh gia đình",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-pr-citizenship",
@@ -717,8 +717,8 @@
   {
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
-   "ok": true,
-   "count": 28
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -735,20 +735,20 @@
   {
    "id": "ca-sheet-dau-tu-1",
    "name": "Sheet – Canada – Đầu tư (1)",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-sheet-dau-tu-2",
    "name": "Sheet – Canada – Đầu tư (2)",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 38
+   "count": 37
   },
   {
    "id": "eu-golden-visa",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 21
+   "count": 22
   },
   {
    "id": "eu-student",
@@ -844,19 +844,19 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 19
+   "count": 20
   },
   {
    "id": "nz-smc",
    "name": "Google News – New Zealand – Skilled Migrant · Định cư tay nghề",
    "ok": true,
-   "count": 37
+   "count": 38
   },
   {
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
-   "ok": true,
-   "count": 12
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-investor",
@@ -903,8 +903,8 @@
   {
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -928,13 +928,13 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "ae-sheet-dau-tu-2",
    "name": "Sheet – Dubai (UAE) – Đầu tư (2)",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-sheet-khac-1",
@@ -975,17 +975,75 @@
   {
    "id": "cb-dominica",
    "name": "Google News – Caribe – Dominica · CBI",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "cb-regional",
    "name": "Google News – Caribe – Quy định chung CBI Caribe (ECCB, OECS, EU/Mỹ)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   }
  ],
  "items": [
+  {
+   "id": "df8433caaed4f7e0",
+   "src_group": "chung",
+   "src_country": "AE",
+   "title": "UAE Announces Official Cost Of 120-Day Job Exploration Visa For Foreigners - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVjZ0VkoyT05nQ1NraVRCbGVXYndDNUVLRkh3OG9MR1lnM00yazA2ano2MTFGQkpyeGdMTzVWM041Sm9EUzdyQ2dQek9DZUFQbm8yTENhcUpYQVdCRlNpZDNJazlZQWgybnBkQnFYdDdZdXljeWxYNFVoZzJQUy1sTFczWlhRczJYZm1Iblg5cVNHenRLVTlOSE1ZY18yMUNCTGJXTUpR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "AE",
+   "type": "news",
+   "source": "ae-sheet-chung-1",
+   "published": "2026-12-10T11:21:39+00:00",
+   "fetched": "2026-12-10T11:30:18.501710+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "2f26fb0b64f2161d",
+   "src_group": "tay-nghe",
+   "src_country": "CA",
+   "title": "BC PNP Invites 358 Care & Build Workers (Dec 2026) - ImmigCanada Immigration Consulting Services",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUHFUZkRoYzFhVmUteW5SbGFZUk1QVnRzNHFpZmdvVFA3YV8zTlJGSzNOUmVTbUlIMFV0c2FoLUUxTVhmY0hHVnpQZ3gxYXNHNmIxOFRVVFlZNnZ4S2hRdy1idl9DVDlfcmRZVWw3c2V0MGM5eXFnZzlMRG5INTVOTFBBWGRRNmhDN2pYN08xZnJRZVNSZzNza1FIalhkWkJt?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "ImmigCanada Immigration Consulting Services",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-tay-nghe-1",
+   "published": "2026-12-10T10:59:35+00:00",
+   "fetched": "2026-12-10T11:30:18.501710+00:00",
+   "visas": [
+    "pnp"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [
+    "ca-pnp"
+   ],
+   "si": true,
+   "score": 2.0
+  },
   {
    "id": "f5d3330ff623d927",
    "src_group": null,
@@ -1696,6 +1754,31 @@
    "programs": [],
    "si": false,
    "score": 1.5
+  },
+  {
+   "id": "022f53abdec43461",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "TotalEnergies and RWE merge three sites to create 5 GW wind energy hub offshore Germany - Offshore Magazine",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcDhSN01QZTJUdXpfXzZOWkZGQUdiY085bVc5dDR6cUNUSDVlSzJDX0VuRjNLNThLSHhVNmJJbnhtMFR6QlJjcDFvNVhqQUtJVkotRFhjS1BrSkM3MmFBYXBwcTl6b212MFY1UzdQSzNOOXYyazlPX3RMdjE5OTRCeG54RGJTNG9mVElCTVhFUzlCcERVWXFxLVNXRkxnTVNpeGZqaGRCWHVCOVNDT2RQNjlXMkpWTVZXUzJmc1NIVzZYR1pQekhwT0lsdUEzVVFCMG5KV2c3c0M3SWtFWFVDeA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Offshore Magazine",
+   "country": "EU",
+   "type": "news",
+   "source": "au-sheet-chung-1",
+   "published": "2026-12-09T23:23:44+00:00",
+   "fetched": "2026-12-10T11:30:18.501710+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "98da42bccd2011c1",
@@ -2456,6 +2539,35 @@
    "fetched": "2026-12-09T18:59:47.192131+00:00",
    "visas": [],
    "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "70443fd148e8bf29",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "ESTA Feb 2027 40.000 put (ESTA270219P00040000) stock price, news, quote and history - Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DaElVMW5jZGlWRUlETThSOEtRbTBLdG1KME5wTFBxQkF5UGMtM3R3c01RdUdYUEZqMG4xLWNqbGlhUmxOcHd5YlVxVGZaY0o2ZWdMQ1djQU9JdF9VT3FlekhiZUtvdw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yahoo Finance Singapore",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-09T16:49:54+00:00",
+   "fetched": "2026-12-10T11:30:18.501710+00:00",
+   "visas": [
+    "visitor"
+   ],
+   "groups": [
+    "khac"
+   ],
    "lang": "en",
    "policy": false,
    "direction": null,
@@ -25218,6 +25330,35 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "83ab0548a7410c3d",
+   "src_group": null,
+   "src_country": "US",
+   "title": "US student visa wait times see sharp decline in Delhi, Mumbai, Chennai: Check latest figures - Business Today",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQN0dwY1dINWhUaEd4bjZ3T013RV9DbEs5TllCS1BuY0tVUnZaa3pNZnZ4SlJ4VEFGcmRmd2dBNkViU3VkTHF4Y3BsN0pOUlJyZFE1bWgxTlVBMzQ5dlF3UUR0bWdLX2JuMWt2V21FVlo3VFpmc3k1SzJiVVNOdy05aDNBQ3RmLTlSSzNlUjItVHRtU1FXbW1WQ05IaV9QaXdBVDI3Yl9sRy1MVTJEYWdHREZnZTY3c25YSUlxbmlEcWhKYTVhMXJHdHZkZUZ6VjBEODlvRkh0X01TT2l3YkUwWTBuUW56Z9IB6wFBVV95cUxOc2hXYXJaY2QzcTNhb0NVaVpacmFkOF9aZFV1MTQzWU5HSmhLSG9pdEhyZmpwODhZbXZiQmgxMWcxdmRJT1NmWkdWT2Nid3ZTWG9tWGs0MGZmd2FyLWxQWGEzY3h6RU9pdGlfN0toS09nd1lKWkFLb0tvVFdaeWtwbkp3MXpPRlF6Y2dabHloUzJYRkk4ZGpvSGZLam93MFBZdGMtd1U0bncwQ0dCemswcy1EOGFYMXFaVDgtTk9QQ3d0YU1lV3p0V2hsa0FyMFFQbi0yZXZVaWVWb0lVb0Q0ZG9Eczdrc0FaYXZr?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Business Today",
+   "country": "US",
+   "type": "news",
+   "source": "us-student",
+   "published": "2026-12-01T21:05:03+00:00",
+   "fetched": "2026-12-10T11:30:18.501710+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "e86dcb1b02b93712",
