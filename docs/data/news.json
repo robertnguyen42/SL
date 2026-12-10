@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T12:34:06.005995+00:00",
+ "updated": "2026-12-10T13:05:57.338432+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -327,14 +327,14 @@
   {
    "id": "nz-gov",
    "name": "Immigration New Zealand",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "nz-en",
    "name": "Google News – NZ Immigration",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "au-gov-immi",
@@ -417,14 +417,14 @@
   {
    "id": "nz-travel-vn",
    "name": "Google News – Du lịch NZ cho công dân Việt Nam / ĐNA",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 4
   },
   {
    "id": "ae-travel-vn",
    "name": "Google News – Du lịch AE cho công dân Việt Nam / ĐNA",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-du-lich-vi",
@@ -459,14 +459,14 @@
   {
    "id": "ae-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch AE",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-skills-in-demand",
    "name": "Google News – Úc – 482 · Tay nghề tạm trú (Skills in Demand)",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-employer",
@@ -489,14 +489,14 @@
   {
    "id": "au-graduate",
    "name": "Google News – Úc – 485 · Tốt nghiệp ở lại làm việc",
-   "ok": true,
-   "count": 21
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 31
+   "count": 30
   },
   {
    "id": "au-partner",
@@ -556,13 +556,13 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 13
+   "count": 16
   },
   {
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 38
+   "count": 37
   },
   {
    "id": "au-sheet-khac-1",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 40
+   "count": 36
   },
   {
    "id": "us-visa-bulletin",
@@ -640,7 +640,7 @@
    "id": "us-sheet-tay-nghe-1",
    "name": "Sheet – Mỹ – Tay nghề (1)",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "id": "us-sheet-dau-tu-1",
@@ -682,7 +682,7 @@
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
    "ok": true,
-   "count": 20
+   "count": 19
   },
   {
    "id": "ca-student",
@@ -711,8 +711,8 @@
   {
    "id": "ca-sheet-chung-1",
    "name": "Sheet – Canada – Chung các loại (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-sheet-chung-2",
@@ -730,7 +730,7 @@
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 15
+   "count": 16
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 35
+   "count": 36
   },
   {
    "id": "eu-golden-visa",
@@ -759,8 +759,8 @@
   {
    "id": "eu-citizenship-investment",
    "name": "Google News – Châu Âu – Quốc tịch đầu tư (Malta…)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-blue-card",
@@ -813,8 +813,8 @@
   {
    "id": "eu-sheet-chung-2",
    "name": "Sheet – Châu Âu – Chung các loại (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-sheet-dau-tu-1",
@@ -831,8 +831,8 @@
   {
    "id": "eu-sheet-khac-1",
    "name": "Sheet – Châu Âu – Khác (1)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-sheet-khac-2",
@@ -970,7 +970,7 @@
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
    "ok": true,
-   "count": 20
+   "count": 21
   },
   {
    "id": "cb-dominica",
@@ -986,6 +986,62 @@
   }
  ],
  "items": [
+  {
+   "id": "24dd71437a71377f",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "From Spain to Greece: Housing Pressures Reshape Property-Based Golden Visas in Southern Europe - GlobeNewswire",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPSzNLTHFFcFh5TEx3NU1lYjJud1NKbHJObHpSVTFmN2UyRzJ0cVUyRTNZRlNFdjd1NHRrcFpsQ0VBRWNwMU1CV1JmZks2MVAtTVVXeGJWVEd5NWpLNF9ENlljeWlpZHdhc0lGYmRQZXhPcDlyMjZRU0pnU2RhLTBpUjh4Z0RDdVUtelhSaXRzVHczNDN5Yk1yc196UWFOeVo0dExPQVhXVmhKcjE5VWdYVDVsRWVYQW1ad1VTQmZnamdGUHJTb1BXZmtDUTI1Y2lHMFc4R1BfZmdwVnV3RFZCSk5oQW9EYlZhMjJaSjBlQ0Y5d0NUWEhteg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "GlobeNewswire",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-golden-visa",
+   "published": "2026-12-10T13:00:00+00:00",
+   "fetched": "2026-12-10T13:05:57.338432+00:00",
+   "visas": [
+    "golden-visa"
+   ],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "eu-golden-visa"
+   ],
+   "si": true,
+   "score": 3.5
+  },
+  {
+   "id": "a6f50d9631c7ed2e",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Odunlami Law Opens Houston Office to Serve Immigrant Families - Kitsap Sun",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSDBJNVVBb0dETjRWdkUyV19ZMU12VWNvejdGSHFEOXJmY3FxaHNSMVFnZGRlN3BmUUtBN0FIaFNyS2VBd2ZkdDBKOUNKMmVycUR1dHlzNV9uQzFZb1VUZGtnczdwdUxyVUFuRzY0aUlkQ2I0QmpIYkNSS0JjTnVqM3hrUFhaRlljMnJpbVUtc1FjMWM4aENONlFQQjVHTm1Bb3UtQXlNMDk5Mk56c1hDc3EyNXBrQQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Kitsap Sun",
+   "country": "US",
+   "type": "news",
+   "source": "us-family",
+   "published": "2026-12-10T12:40:45+00:00",
+   "fetched": "2026-12-10T13:05:57.338432+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
   {
    "id": "0934b0dbe0ba9dbc",
    "src_group": null,
@@ -1648,6 +1704,31 @@
    "programs": [],
    "si": false,
    "score": 1.5
+  },
+  {
+   "id": "94e4abec6acb838c",
+   "src_group": null,
+   "src_country": "US",
+   "title": "USCIS set to compete $20M+ Next Generation Analytics Services (NGAS) Contract - OrangeSlices AI",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS29aVU9nZURWdFdvXzQycGVwc0NGREhfQkIxMldMLUM2WkpNU3FlWlpoTWhIbEpMWWRfcFdvMmpnZXRwVWFLbVBKSFlGWVpqNWZ6a0xfVF9UZkFGUEhnOW5PX0dZR2l0OW43SXQ1UFdrMGhWejJJNmVJUkRTT2oyUFV3dDhvRk1SM2FsdjhCRVdQd0hKVnY5Ng?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "OrangeSlices AI",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-10T03:53:59+00:00",
+   "fetched": "2026-12-10T13:05:57.338432+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "a24fb9ab0ab76d33",
@@ -12313,6 +12394,31 @@
    "groups": [
     "chung"
    ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "e938bc289020c43f",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "China Extends Its 30-Day Visa Waiver for 49 Countries Through 2028 - deeparrival.com",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYzRyVlludUlWQngwamdNNGRJcHdqQXI5Y1lqVjQ5VzZkeXN4WFMzR1ROR1NvLU8zOXd5Xy1mUGREN3R1UUV5dkJSWk5tSGJKVFNrNFQtUC1qLW5md3B2YzFpZWVBM2FLUmRQSUZmd2otNnczbmNtOFJMZ0JvUmJtajJoU3h6SEFiYWFnZENsVFNTY016d3lMdmtn?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "deeparrival.com",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-05T18:51:39+00:00",
+   "fetched": "2026-12-10T13:05:57.338432+00:00",
+   "visas": [],
+   "groups": [],
    "lang": "en",
    "policy": false,
    "direction": null,
@@ -27299,6 +27405,33 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "a0baa333246459e0",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Australia imposes $1,000 fee on onshore visa applicants, affecting Indian students - FlipItMoney",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTl9xMmlEUFVfWVpncGh2Q1Z4ckN3ZXVSTE1mY01SbzNIdFVUVDEtaDY1cXllcmJOQzNqaGlwQWtUVzlJd1hjTHIyZG1YRlh5QjdPNm1TQlE1czU0Z2VOTVFQbzhnQ051ci1aTVVPcVF3MlFyX1BNOV96QjJVbWR0NzlXUlNzT0NmbTNJMjB5TWZkZnlveURLSkQ3d2lRXzJORWo5azZNSWFVdw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "FlipItMoney",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-2",
+   "published": "2026-12-01T13:55:46+00:00",
+   "fetched": "2026-12-10T13:05:57.338432+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "8ea441a374f1aeaf",
