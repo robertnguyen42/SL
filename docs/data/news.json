@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T10:26:30.370976+00:00",
+ "updated": "2026-12-10T10:58:25.870665+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -346,7 +346,7 @@
    "id": "au-gov-minister",
    "name": "Bộ trưởng Nội vụ / Di trú Úc",
    "ok": true,
-   "count": 5
+   "count": 6
   },
   {
    "id": "us-gov-uscis",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "id": "au-travel-vn",
@@ -424,7 +424,7 @@
    "id": "ae-travel-vn",
    "name": "Google News – Du lịch AE cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "us-du-lich-vi",
@@ -555,20 +555,20 @@
   {
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 13
   },
   {
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 36
+   "count": 37
   },
   {
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 19
+   "count": 18
   },
   {
    "id": "us-eb5",
@@ -658,7 +658,7 @@
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "us-sheet-khac-2",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 37
+   "count": 38
   },
   {
    "id": "eu-golden-visa",
@@ -850,7 +850,7 @@
    "id": "nz-smc",
    "name": "Google News – New Zealand – Skilled Migrant · Định cư tay nghề",
    "ok": true,
-   "count": 38
+   "count": 37
   },
   {
    "id": "nz-aewv",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "cb-grenada",
@@ -981,11 +981,36 @@
   {
    "id": "cb-regional",
    "name": "Google News – Caribe – Quy định chung CBI Caribe (ECCB, OECS, EU/Mỹ)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   }
  ],
  "items": [
+  {
+   "id": "f5d3330ff623d927",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada visa processing: 34 days for Indian tourists, 7 weeks for students - Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSGhfY0tQQXo1dk9reGdGbWU3eDlTSU5KR2x4TjVxN1laWXFjZnJ5YngyNl9Nb1RvTDhhUUFkTmtlZHRPaUphMGRRVVJZSjA4RmFLY1BsLW1WV01YVllhOVBRNEFKLVp3cE9Hd2tFdHl6cUtkbUNIWXZtMmJQRHZ6MWRTN0R3cTlabXdmWl9nOXpqTnFKU2R5d3l5XzdZaV9JemRpWkN4bUhncUx6bXBqWmJlQXlxSXliZHE5cFZCcmROQy1ENXhxTjdjWlZCc3A3Qmo00gHYAUFVX3lxTE9TYndZaHFZalZiVEtMSGZwTm5OaGk5YlY3NWtyREw2VlhqZWFPbG5XZTVKeERFRmtDZFplY0liQ2xPMGJoTnRoRXBpNXpLUmp1cFJ4Q3VIZHZYcU5sNWRFYmtfRFBaZ1p6MVdjclRHdUNnLTV1R3pzZ2hoa1ZjSlk1TWtneW8ybTZuZ0NVRmpDb3JpQ0R0a3VJbm5fdDU2SmVVYXMxaWg4VVBCNE9IenBqQWZzMVN3R2VTQ05SUWpySmVYeXg5M1hxUzhCSlh4aXd0V2NtSXRTdA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Business Standard",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-student",
+   "published": "2026-12-10T10:43:23+00:00",
+   "fetched": "2026-12-10T10:58:25.870665+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "6b9f16669af896ea",
    "src_group": null,
@@ -1041,6 +1066,62 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "e661350e422f78c8",
+   "src_group": "tay-nghe",
+   "src_country": "NZ",
+   "title": "Chinese migrant worker in Auckland denied job over English skills - Indian Weekender",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQb1RrdXFfeG5fYWg5eW5nWnhHc1U5S2tFQXBlNUYxNlY4RUZTTkhsa2dKdlI5N0liQjQyc2dqcHh2dFJpcmZaU0RqV3BIeGY0V2h2dUpNY19ZSUxWV0NHWFNEWjZlbkpTeHVNcDM5MVRBMDZLOWtURWV1S0M1X0J6d2dxbXFlSHBqTExCdTNOVmlOLUcyNW9mYUJRcjVCa1h3VS1EMWZac2ZlNl81TkRUM3hJQTVSVDDSAbcBQVVfeXFMUG9Ua3VxX3huX2FoOXluZ1p4R3NVOUtrRUFwZTVGMTZWOEVGU05IbGtnSnZSOTdJYkI0MnNnanB4dnRSaXJmWlNEaldwSHhmNFdodnVKTWNfWUlMVldDR1hTRFo2ZW5KU3h1TXAzOTFUQTA2SzlrVEVldUtDNV9CendncW1xZUhwakxMQnUzTlZpTi1HMjVvZmFCUXI1QmtYd1UtRDFmWnNmZTZfNU5EVDN4SUE1UlQw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Indian Weekender",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-sheet-tay-nghe-1",
+   "published": "2026-12-10T09:12:08+00:00",
+   "fetched": "2026-12-10T10:58:25.870665+00:00",
+   "visas": [],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "a1834c85ed9babbe",
+   "src_group": "chung",
+   "src_country": "EU",
+   "title": "SchengenVisaInfo Launches a Free Visa Wizard That Tells Applicants Where, When and How to Apply for a Schengen Visa - Schengen Visa Info",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNM05ZNXZLcm1GXzBFQlJVRWpEdWpFSEk3SnRyRU9VOEdQR2FBMExoNlhjRloxenA4Z1YyZUFxbDR5cjQ4ZHUxTlAwaUdwZzloY1h5bnlPMXVkOWI1dUwzUldmV2xCNHk5RU84U1JsSTd1azF3cEZab1ZzQUtZZzNsaWl6dmQ2Zw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Schengen Visa Info",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-chung-1",
+   "published": "2026-12-10T08:25:12+00:00",
+   "fetched": "2026-12-10T10:58:25.870665+00:00",
+   "visas": [
+    "schengen"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 1.0
   },
   {
    "id": "ef0feccd57753b23",
@@ -1143,6 +1224,31 @@
    "groups": [
     "khac"
    ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "d834d48775f434dc",
+   "src_group": null,
+   "src_country": "US",
+   "title": "NBI nabs recruiter in ‘visa-to-America’ scam victimizing 200 teachers - Inquirer.net",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNckdDNHdyTllJeUYzRU5KR0w1ekZVT1ZLOWctZ2pKV0dkZ0hBaEVOT0htb19BWVRpeG81TlotZElOOXgxekM2SkstbEJZNE9mejlYWmlvR2JDS2JMckFrZmhLbUJwdlZDMmllS2d6RmpfbmFVN1ctelphSXY5TGU2aFpENFdCNW5kY1dOemQ0OExoTU5mZVpXaTZ2TnIzUkl5UmFDc21ZbVByRUdy0gGyAUFVX3lxTE5fdmZLbC1rNXVEeWhUajFGTzNfMkxFSnBpSVRmaHgwcjdjTElKRUREaU5xQlZ0MnZXeDRKT21LYmhUcHZRY0ZSM0c4bVktal9QWDZuTS1BeTlHTXd4cWdZdjBjU0JnMnBFOC1PdTFOQjc1YXk5akxhT3lVMmNRVjJtZldLS1lETzRTQTVlVFdtRnc3WmVzOU1hdHdxaFBLUDF2RFlNZGhQNlgwS1dZTUlTU1E?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Inquirer.net",
+   "country": "US",
+   "type": "news",
+   "source": "us-travel-vn",
+   "published": "2026-12-10T07:02:00+00:00",
+   "fetched": "2026-12-10T10:58:25.870665+00:00",
+   "visas": [],
+   "groups": [],
    "lang": "en",
    "policy": false,
    "direction": null,
