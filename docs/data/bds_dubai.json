@@ -1,0 +1,21 @@
+{
+ "source": "DXBinteract (dữ liệu giao dịch Dubai Land Department)",
+ "page": "https://dxbinteract.com",
+ "as_of": "2026-12-10",
+ "unit": "AED/sqft",
+ "psf_year": [{"year": 2024, "psf": 1536, "yoy": 11.5}, {"year": 2025, "psf": 1671, "yoy": 8.8}, {"year": 2026, "psf": 1718, "yoy": 2.8, "partial": true}],
+ "cagr_5y": 12.39,
+ "phase": "Đỉnh lịch sử / mở rộng (tăng 5 năm liên tiếp)",
+ "months": [{"m": "07/2026", "psf": 1690, "mom": -0.2}, {"m": "08/2026", "psf": 1690, "mom": 0}, {"m": "09/2026", "psf": 1659, "mom": -1.9}, {"m": "10/2026", "psf": 1639, "mom": -1.2}, {"m": "11/2026", "psf": 1693, "mom": 3.3}, {"m": "12/2026", "psf": 1725, "mom": 1.9, "partial": true}],
+ "rent": {"psf": 77, "yoy": 9.7, "phase": "Gần đỉnh chu kỳ (đỉnh 78 năm 2016)"},
+ "areas": [
+  {"name": "Dubai South", "volume": 14861, "psf": 1659, "yoy": 1.0, "yield": 8.02},
+  {"name": "Al Barsha South 4", "volume": 10368, "psf": 1468, "yoy": 1.2, "yield": 6.84},
+  {"name": "Wadi Al Safa 3", "volume": 7587, "psf": 1493, "yoy": -0.9, "yield": 5.73},
+  {"name": "Jabal Ali First", "volume": 6969, "psf": 1509, "yoy": 9.9, "yield": 6.67},
+  {"name": "Wadi Al Safa 5", "volume": 6901, "psf": 1460, "yoy": 6.6, "yield": 6.48},
+  {"name": "Business Bay", "volume": 5118, "psf": 2389, "yoy": -2.4, "yield": 6.52},
+  {"name": "Dubai Islands", "volume": 4543, "psf": 2734, "yoy": 14.7, "yield": 5.12},
+  {"name": "Wadi Al Safa 4", "volume": 3737, "psf": 1724, "yoy": -10.3, "yield": 5.97}
+ ]
+}

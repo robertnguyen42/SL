@@ -56,6 +56,26 @@ button,input,select{font:inherit;color:inherit}
 .fb summary{cursor:pointer;font-size:13px;font-weight:700}
 .fb a{display:block;padding:3px 0;color:var(--text);text-decoration:none;font-size:13px}
 .fb a:hover{color:var(--accent)}
+/* Thị trường BĐS */
+.bds{background:var(--card);border:1px solid var(--line);border-radius:10px;margin-bottom:14px}
+.bds>summary{cursor:pointer;padding:10px 14px;font-weight:700;font-size:14px}
+.bds-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px;padding:0 14px 14px}
+.bds-card{border:1px solid var(--line);border-radius:8px;padding:10px 12px;min-width:0}
+.bds-card h4{margin:0 0 2px;font-size:14px}
+.bds-card .src{font-size:12px;color:var(--muted);margin-bottom:8px}
+.bds-card .src a{color:var(--accent)}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:8px}
+.kpi{background:var(--soft);border-radius:6px;padding:6px 8px}
+.kpi b{display:block;font-size:16px;font-variant-numeric:tabular-nums}
+.kpi span{font-size:11.5px;color:var(--muted)}
+.bds table{width:100%;border-collapse:collapse;font-size:12.5px;font-variant-numeric:tabular-nums}
+.bds th{text-align:right;font-weight:600;color:var(--muted);padding:3px 4px;border-bottom:1px solid var(--line)}
+.bds td{text-align:right;padding:3px 4px;border-bottom:1px solid var(--line);white-space:nowrap}
+.bds th{white-space:nowrap}
+.bds th:first-child,.bds td:first-child{text-align:left}
+.bds tr.tot td{font-weight:700}
+.up{color:var(--noi)}.dn{color:var(--siet)}
+.bds .tw{overflow-x:auto}
 
 /* Kết quả */
 .res-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:12px}
@@ -143,6 +163,7 @@ button,input,select{font:inherit;color:inherit}
  <div class="scrim" id="scrim"></div>
 
  <main id="main" aria-live="polite">
+  <details class="bds" id="bds" hidden></details>
   <div class="res-head" id="reshead"></div>
   <div id="results"></div>
  </main>
@@ -356,8 +377,39 @@ async function loadFacebook(){
     box.innerHTML=`<details><summary>📘 Facebook đối thủ (${f.pages.length})</summary>${f.pages.map(p=>`<a href="${esc(p.url)}" target="_blank" rel="noopener" title="${esc(p.note||p.url)}">${esc(p.name)}</a>`).join("")}</details>`;
     box.hidden=false}catch(e){}
 }
+async function loadBDS(){
+  const get=u=>fetch(u+"?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).catch(()=>null);
+  const [au,ae]=await Promise.all([get("data/bds_au.json"),get("data/bds_dubai.json")]);
+  if(!au&&!ae)return;
+  const pc=v=>v==null?"–":`<span class="${v>0?"up":v<0?"dn":""}">${v>0?"+":""}${v.toLocaleString("vi-VN")}%</span>`;
+  const n=v=>v.toLocaleString("vi-VN");
+  let h="";
+  if(au){const nat=au.rows.find(r=>r.key==="National")||{},cap=au.rows.find(r=>r.key==="Capital cities")||{},reg=au.rows.find(r=>r.key==="Regional areas")||{};
+    const main=au.rows.filter(r=>!/^Regional /.test(r.key));
+    h+=`<div class="bds-card"><h4>🇦🇺 Giá nhà Úc · tháng ${esc(au.month)}</h4>
+    <div class="src">Nguồn: <a href="${esc(au.pdf)}" target="_blank" rel="noopener">PropTrack Home Price Index</a> · phát hành ${esc(au.published||"")}</div>
+    <div class="kpis"><div class="kpi"><b>$${n(nat.median||0)}</b><span>Giá trung vị toàn quốc</span></div>
+    <div class="kpi"><b>${pc(nat.mom)}</b><span>Theo tháng</span></div><div class="kpi"><b>${pc(nat.yoy)}</b><span>Theo năm</span></div></div>
+    <div class="src">Theo năm: thủ phủ ${pc(cap.yoy)} · ngoài thủ phủ ${pc(reg.yoy)} · toàn quốc cách đỉnh ${pc(nat.peak)}</div>
+    <div class="tw"><table><tr><th>Khu vực</th><th>Tháng</th><th>Năm</th><th>Từ đỉnh</th><th>5 năm</th><th>Trung vị AUD</th></tr>
+    ${main.map(r=>`<tr class="${/Capital|National/.test(r.key)?"tot":""}"><td>${esc(r.name)}</td><td>${pc(r.mom)}</td><td>${pc(r.yoy)}</td><td>${pc(r.peak)}</td><td>${pc(r.y5)}</td><td>${n(r.median)}</td></tr>`).join("")}</table></div></div>`}
+  if(ae){const last=ae.months.filter(m=>!m.partial).pop()||{},y=ae.psf_year[ae.psf_year.length-1]||{};
+    h+=`<div class="bds-card"><h4>🇦🇪 BĐS Dubai · đến ${esc(ae.as_of.split("-").reverse().join("/"))}</h4>
+    <div class="src">Nguồn: <a href="${esc(ae.page)}" target="_blank" rel="noopener">DXBinteract</a> (giao dịch DLD) · đơn vị AED/sqft</div>
+    <div class="kpis"><div class="kpi"><b>${n(last.psf||0)}</b><span>AED/sqft T${esc(last.m||"")} (${pc(last.mom)})</span></div>
+    <div class="kpi"><b>${pc(y.yoy)}</b><span>Năm ${y.year}${y.partial?" đến nay":""}</span></div>
+    <div class="kpi"><b>${n(ae.rent.psf)}</b><span>Thuê AED/sqft/năm (${pc(ae.rent.yoy)})</span></div></div>
+    <div class="src">Tăng TB ${pc(ae.cagr_5y)}/năm trong 5 năm · Giá: ${esc(ae.phase)} · Thuê: ${esc(ae.rent.phase)}</div>
+    <div class="tw"><table><tr><th>Khu sôi động (12 th)</th><th>Giao dịch</th><th>AED/sqft</th><th>Năm</th><th>Lợi suất</th></tr>
+    ${ae.areas.map(a=>`<tr><td>${esc(a.name)}</td><td>${n(a.volume)}</td><td>${n(a.psf)}</td><td>${pc(a.yoy)}</td><td>${a.yield.toLocaleString("vi-VN")}%</td></tr>`).join("")}</table></div></div>`}
+  const box=document.getElementById("bds");
+  box.innerHTML=`<summary>🏠 Thị trường BĐS Úc & Dubai</summary><div class="bds-grid">${h}</div>`;
+  try{box.open=localStorage.getItem("bdsOpen")!=="0"}catch(e){box.open=true}
+  box.ontoggle=()=>{try{localStorage.setItem("bdsOpen",box.open?"1":"0")}catch(e){}};
+  box.hidden=false;
+}
 readHash();document.getElementById("q").value=S.q;document.getElementById("showall").checked=S.all;
-loadFacebook();load();setInterval(load,POLL_MS);
+loadFacebook();loadBDS();load();setInterval(load,POLL_MS);
 </script>
 </body>
 </html>

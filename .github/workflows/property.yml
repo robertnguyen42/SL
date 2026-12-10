@@ -1,0 +1,28 @@
+name: Cập nhật BĐS Úc (PropTrack)
+on:
+  schedule:
+    - cron: "37 23 * * *"   # kiểm tra mỗi ngày 6:37 sáng giờ VN; chỉ tải PDF khi PropTrack ra báo cáo tháng mới
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  property:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - run: pip install -q pypdf
+      - run: python fetch_property.py
+      - name: Commit nếu có báo cáo mới
+        run: |
+          git config user.name "ditru-bot"
+          git config user.email "ditru-bot@users.noreply.github.com"
+          git add docs/data/bds_au.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m "BĐS Úc: báo cáo PropTrack mới"
+          for i in 1 2 3; do
+            git pull --rebase -X theirs -q && git push -q && exit 0
+            git rebase --abort 2>/dev/null; sleep $((i * 10))
+          done
+          exit 1
