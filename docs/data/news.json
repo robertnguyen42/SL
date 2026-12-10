@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T08:19:05.178606+00:00",
+ "updated": "2026-12-10T08:50:56.320853+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -375,8 +375,8 @@
   {
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
-   "ok": true,
-   "count": 16
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "cb-gov",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "id": "au-travel-vn",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 24
+   "count": 25
   },
   {
    "id": "au-du-lich-vi",
@@ -478,7 +478,7 @@
    "id": "au-skilled",
    "name": "Google News – Úc – 189 / 190 / 491 · Tay nghề độc lập & đề cử",
    "ok": true,
-   "count": 25
+   "count": 24
   },
   {
    "id": "au-student",
@@ -562,7 +562,7 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 34
+   "count": 35
   },
   {
    "id": "au-sheet-khac-1",
@@ -747,8 +747,8 @@
   {
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 38
   },
   {
    "id": "eu-golden-visa",
@@ -850,7 +850,7 @@
    "id": "nz-smc",
    "name": "Google News – New Zealand – Skilled Migrant · Định cư tay nghề",
    "ok": true,
-   "count": 38
+   "count": 37
   },
   {
    "id": "nz-aewv",
@@ -987,6 +987,35 @@
  ],
  "items": [
   {
+   "id": "ef0feccd57753b23",
+   "src_group": "chung",
+   "src_country": "EU",
+   "title": "Analysis: EU presses ahead with border digitisation amid EES concerns - Travel Weekly - Home",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVzRjNWRsLXJrWmt4TFJjVFpNdklqZExiRWg4elJDazNCb1Q0Vk1sWndqN3k0WVJjN295Y2RaaC1EWXdoZm9yRWdyME8tVll2Q3gxdU03NUE1dWZySGdxenUyRFcwSzBrYk1pdk9PcGJWNTk4b2MwSWd2MnhnbzZ6UEFJZVJjREkxa1NoSkhBWEgyTWJlMzNBdUEzOHV2clZrYVE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Travel Weekly - Home",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-chung-1",
+   "published": "2026-12-10T08:00:00+00:00",
+   "fetched": "2026-12-10T08:50:56.320853+00:00",
+   "visas": [
+    "schengen"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "e93eca11d8e2a597",
    "src_group": null,
    "src_country": "AU",
@@ -1091,6 +1120,31 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "5c4205ef1acf5abf",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Six Pakistanis pose as hockey players to enter US, get caught during visa interviews - News9live",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZEFnbXRTeWRzb2lNUFJoZnFOQ2doZmtob0VNS0RReHU5dGVlWklmNnVaZ1hrUXhNSlRpRTY0VnFqYm01UDVrZDZLTTEtaWVPZWJEa1FvU1VSZlJiWlk1aVc3ZGxFc3FYbFlFRUhTSEtmUnJJVEpBVF9zVzIzQlRub2Z0Tk9pMVVRaVJETDRENjhjSl9pb0hndVRTUEppNE1ZR0NnLVZFcEd3OWlET3UyYlJSazRRaXlWR3pkckp1VGnSAcYBQVVfeXFMTktJdUtsODd4VEwyQy1oNmZrMnJpQk5uV3BvQmtzTWFfRkk3UzViTmIxamdKYzlxVThsb19NeTdpTW9PanJyNzMtUmdwR0xZaENqQm53TzNGR2VDMTJQZndYSS1SSGlqS2lvbmxLMmVRUzhzN3huRmlCNUo0SEFnUHo3VmhxR3oxYWdoa0pxdWo4cDgyb2N6V3c3TXZaVm5naUIzS2drOEhKN0g0dUdWZFhmRVBFd1g3bHp0OFdiSjJFMW95MjB3?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "News9live",
+   "country": "US",
+   "type": "news",
+   "source": "us-visitor",
+   "published": "2026-12-10T06:20:50+00:00",
+   "fetched": "2026-12-10T08:50:56.320853+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "fd649f2268ec7444",
@@ -3983,6 +4037,31 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "ffd2513bc905851d",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Visa rule changes impact farmers and backpackers in rural Australia - thecanadianpressnews.ca",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOeUJoSWVVZU1qa05qZHNDenpOXzFMTjQzZXRJZ2w2REUwSkgybkJEMzVvalNsSmkwTTVSa0RLRzZEbUxBd2xNUmhfQlI2dGphRzFvODhrbjlkUmtsNWlMUU8zbG9pOU9yN2VITWxPcGJ0N0Z5bERRdDlmRDg3MHRibXVOaThxc0pFU3gyMHhIdkZvQkdHb1JKcTY4N1F1WS0wczllQTNDZWJuTmNwZWowWWgyQ1NJTWZhX0pNUTdsczFGVlB0alF0SWdTRFBNSVZPYW1RZDZfanliQ3lrNFV5Q19Bd2hldw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "thecanadianpressnews.ca",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-09T01:02:53+00:00",
+   "fetched": "2026-12-10T08:50:56.320853+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "36db2c7758b5e17a",
