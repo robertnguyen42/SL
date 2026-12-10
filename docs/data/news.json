@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T09:54:40.077310+00:00",
+ "updated": "2026-12-10T10:26:30.370976+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 34
+   "count": 33
   },
   {
    "id": "au-travel-vn",
@@ -555,8 +555,8 @@
   {
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
-   "ok": true,
-   "count": 13
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-dau-tu-1",
@@ -838,13 +838,13 @@
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
    "ok": true,
-   "count": 11
+   "count": 12
   },
   {
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 20
+   "count": 19
   },
   {
    "id": "nz-smc",
@@ -927,8 +927,8 @@
   {
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 8
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -957,8 +957,8 @@
   {
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "cb-antigua",
@@ -981,8 +981,8 @@
   {
    "id": "cb-regional",
    "name": "Google News – Caribe – Quy định chung CBI Caribe (ECCB, OECS, EU/Mỹ)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   }
  ],
  "items": [
@@ -1142,6 +1142,33 @@
    ],
    "groups": [
     "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "02e47262f7fe3c41",
+   "src_group": "chung",
+   "src_country": "AE",
+   "title": "Dubai WhatsApp visa service records 147 transactions in first 36 hours - The Filipino Times",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdk1faE9LNzZWanRiR2F5NFFoRlFIMFRYMDZJV01aUjUzTmtPTVJ0RHlHUDRMNWlUaVczcDd6WFVqaVZLc0pfckRqbXUtMEtOZERDem5TajNuV1g4QS1MZlVSdkp2LTJoRlU3TG81RjJYM3F3ZkJYMmw4OFBkd1dUb21rekN0OWRrMXZwVnpuRzFweDJoOURWVG14Y29pN2l4b1Y5Z0gycU5hN3pQSkJmcFExZ3VCRGlvZzhidg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Filipino Times",
+   "country": "AE",
+   "type": "news",
+   "source": "ae-sheet-chung-1",
+   "published": "2026-12-10T07:00:18+00:00",
+   "fetched": "2026-12-10T10:26:30.370976+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
    ],
    "lang": "en",
    "policy": false,
@@ -6611,6 +6638,33 @@
    "score": 3.5,
    "title_vi": "Số nhà đầu tư Thổ Nhĩ Kỳ tham gia chương trình Golden Visa Hy Lạp tăng gấp đôi",
    "ai": true
+  },
+  {
+   "id": "a6fbadf99d8559a4",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "What higher Australian visa fees mean for Indian students planning to work after graduation - EdexLive",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVGNEU2c4cnV0UGh3YW5idUVTTUpESkh3QV9NVkpMUnhnaU4wZ1MzYkxXWmcyUndMMno1Z3lZaDJvN3lVYlpSeEtuVHhKUll1NnZ0dDJiVmtCU3g4MFQ2RVU5bFhhOEdTSDFlY3RQVUtNQ3gxYjAwR1laVEdsc0ZxcHU5TmVFNDFvTVZCZkVQSTNmdFJDNk5BcG5BM1gtMFhxOUc0MGpFR0lTRzdObUdlU1lESnBTZk9KdUVTZ0530gHLAUFVX3lxTFBpVGlSakd2RzZNZ3QtbHV5bW55NGg0TDVoOHZ1M0UyaXhCXzJDamVJVWlwbk95bHJ4c2laQ0ljc2lmYTRtRmtuYTdsazByTXlFVUk5OUVBVGNTVG9maTdCTHZZdTVXMVU1R28zUFZlR05PSTZwZFBDcGJpNDFYUm5zbk9vcENNYmxyM3pNTGVyVGd5NE44STZwRlJvMGZRVWtVWFZhQU9MTElFNUVnWHR1cEV4b2Z0Mlo1eG9BZXFWc3pZNVl0MVZ0Zzdn?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "EdexLive",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-2",
+   "published": "2026-12-08T02:30:00+00:00",
+   "fetched": "2026-12-10T10:26:30.370976+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "d0ab71e0e990420f",
