@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T08:50:56.320853+00:00",
+ "updated": "2026-12-10T09:22:49.001843+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -375,8 +375,8 @@
   {
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 16
   },
   {
    "id": "cb-gov",
@@ -429,8 +429,8 @@
   {
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
-   "ok": true,
-   "count": 25
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-du-lich-vi",
@@ -562,7 +562,7 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 35
+   "count": 36
   },
   {
    "id": "au-sheet-khac-1",
@@ -640,7 +640,7 @@
    "id": "us-sheet-tay-nghe-1",
    "name": "Sheet – Mỹ – Tay nghề (1)",
    "ok": true,
-   "count": 34
+   "count": 33
   },
   {
    "id": "us-sheet-dau-tu-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 38
+   "count": 37
   },
   {
    "id": "eu-golden-visa",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 21
+   "count": 22
   },
   {
    "id": "eu-student",
@@ -3070,6 +3070,35 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "7833d2019481f7ef",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Canada Sets New Immigration Fees for Work Permits and Status Restoration - Yen News",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ3VpT0FMREVTVkpSU0d3RTU4U0Y0cVl6MERvNDNFamFMZllnXzI3ZE1NOGdtcjVyN041NnRlck4xNlVmODJuSS05SUd0RVcyMDJJTVVVNUNZWHRTOEVILWFhb29aMGQxblh4UVl6SWR0ZDRXVHZaRWItRHplQlJGZVN2QTFVOGs2VjZmMGo1Z3BhZWNjbHBEWg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yen News",
+   "country": "CA",
+   "type": "news",
+   "source": "eu-work",
+   "published": "2026-12-09T08:34:17+00:00",
+   "fetched": "2026-12-10T09:22:49.001843+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
   },
   {
    "id": "d632152de1a6274a",
@@ -6016,6 +6045,35 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "5f94f3f668f6c2b2",
+   "src_group": "chung",
+   "src_country": "US",
+   "title": "ACA Tax Credits: Green Card Holders Get a Second Window to Jan. 31 - immigration-analytics.com",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcVd3SnNWcXZjbURqbFVkZ2NzNkM3aDJQdDdBSkNjVFdYMXVUbHotbDZCRVdsZVd1Tmx2bHNyUk5VSU14akI3TXV1ZGl4WGRzUlZYSmRONEdScGxhU2JoLXR2aUtLa0N2ZUhkaWhaV3hHMXc3WWZ5QTkwLWs0LWJIUGlDWHpmVGQ1N0lxWHJONUlkLVRVbWpGZG5WMGNVbEpm?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "immigration-analytics.com",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-chung-1",
+   "published": "2026-12-08T07:12:11+00:00",
+   "fetched": "2026-12-10T09:22:49.001843+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
   },
   {
    "id": "b25c3d8d3be7cf99",
@@ -16235,6 +16293,31 @@
    "groups": [
     "khac"
    ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "21ec09e7bcc8f0ba",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Migrant workers in Czechia: experts disagree with ministers - Around Prague",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZzdCM2ZtLWUzX2tyTmxxS19vWXhzZU9RS20xYmRFbEkwWUdzQUFOYk52blNZUVFpMXM4QzNiOFh6VzBJYkR6Z2ZIdlpxTl9GcHFOUUZGRjJxLXV2UnlQRUtmR1Fpdms2TnNZTUtySGJZQTNydUFnOTI5NHp0WGxoYzhpMy1pU3F2Q2Vqbm5pOGJCQkFpSEZ6SjhaMmxtQlVoTi03dWEzWWQ0aDdiZFlNRTBqZUI4QWhO?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Around Prague",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-family",
+   "published": "2026-12-04T08:10:24+00:00",
+   "fetched": "2026-12-10T09:22:49.001843+00:00",
+   "visas": [],
+   "groups": [],
    "lang": "en",
    "policy": false,
    "direction": null,
@@ -42062,6 +42145,35 @@
    "score": 0.0
   },
   {
+   "id": "5c4e304fc7b12707",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "70+ Scholarships Closing in December 2026 Worldwide for International Students – Fully Funded Opportunities for 2027 - Global South Opportunities",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5EOTU4dUozM2xaWmRPeXc1UW9vSzZOOU1mUi1tTG9WRjZPYWo3YVFiU2V2NmVqWHN5aWRjd0NpUlY2U3ZiVzZPOTA1WDN6YjVmRUJubGR0NnNQY2NjRXJLYks3R0g2dTRTVVhfTVozakZRWXlPNWFqYQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Global South Opportunities",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-student",
+   "published": "2026-11-27T08:00:00+00:00",
+   "fetched": "2026-12-10T09:22:49.001843+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "294b05dcf9ef831b",
    "src_group": "chung",
    "src_country": "US",
@@ -65709,6 +65821,39 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "daf4f4e8d347201c",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "US PERM Green Card Rules 2026: Major Changes Proposed - Y-Axis Overseas Careers",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVHN4WjFBR3dsUHFXeUp2UmJDMHhkTFAwTjJieDhKSjQwSzU2Qnd6bTRPTk1sOEY3NE5uNXBPYlVGVXdwclJQZHFJQ2lNUEhlYnNXODRYZmtQSkxOU3ZnOUNsaHR1b09WU1Zvclg2cHZjcW1DdWlfTnd1UmRDVUl6Ynh4YlB0WDRtbFFkUnhzUkFfYjJpYmJuOU1mdllLS091VHBhdjc5YklmOXRBV3JDa0JZeHRyQjBxNy1IbTNCeTRRUE9mX2pB?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Y-Axis Overseas Careers",
+   "country": "US",
+   "type": "news",
+   "source": "nz-investor",
+   "published": "2026-11-20T08:00:00+00:00",
+   "fetched": "2026-12-10T09:22:49.001843+00:00",
+   "visas": [
+    "eb-work",
+    "green-card"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [
+    "us-eb3"
+   ],
+   "si": true,
+   "score": 4.5
   },
   {
    "id": "60a86460f8e583d1",
