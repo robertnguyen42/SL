@@ -1,7 +1,7 @@
 name: Cập nhật BĐS Úc (PropTrack)
 on:
   schedule:
-    - cron: "37 23 * * *"   # kiểm tra mỗi ngày 6:37 sáng giờ VN; chỉ tải PDF khi PropTrack ra báo cáo tháng mới
+    - cron: "7 2 3,7 * *"   # 9:07 sáng giờ VN ngày 3 hàng tháng (PropTrack ra báo cáo đầu tháng); ngày 7 kiểm tra lại phòng khi ra trễ, đã có thì bỏ qua
   workflow_dispatch:
 permissions:
   contents: write
