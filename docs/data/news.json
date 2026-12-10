@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T13:05:57.338432+00:00",
+ "updated": "2026-12-10T13:37:49.420056+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -405,8 +405,8 @@
   {
    "id": "ca-travel-vn",
    "name": "Google News – Du lịch CA cho công dân Việt Nam / ĐNA",
-   "ok": true,
-   "count": 4
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-travel-vn",
@@ -423,8 +423,8 @@
   {
    "id": "ae-travel-vn",
    "name": "Google News – Du lịch AE cho công dân Việt Nam / ĐNA",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 10
   },
   {
    "id": "us-du-lich-vi",
@@ -447,8 +447,8 @@
   {
    "id": "eu-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch EU",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-du-lich-vi",
@@ -459,14 +459,14 @@
   {
    "id": "ae-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch AE",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "au-skills-in-demand",
    "name": "Google News – Úc – 482 · Tay nghề tạm trú (Skills in Demand)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 10
   },
   {
    "id": "au-employer",
@@ -489,8 +489,8 @@
   {
    "id": "au-graduate",
    "name": "Google News – Úc – 485 · Tốt nghiệp ở lại làm việc",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 21
   },
   {
    "id": "au-investor",
@@ -556,19 +556,19 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 16
+   "count": 15
   },
   {
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 37
+   "count": 36
   },
   {
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 18
+   "count": 19
   },
   {
    "id": "us-eb5",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 36
+   "count": 30
   },
   {
    "id": "us-visa-bulletin",
@@ -682,7 +682,7 @@
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
    "ok": true,
-   "count": 19
+   "count": 20
   },
   {
    "id": "ca-student",
@@ -730,7 +730,7 @@
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 16
+   "count": 15
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 36
+   "count": 37
   },
   {
    "id": "eu-golden-visa",
@@ -766,7 +766,7 @@
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
    "ok": true,
-   "count": 20
+   "count": 19
   },
   {
    "id": "eu-work",
@@ -831,20 +831,20 @@
   {
    "id": "eu-sheet-khac-1",
    "name": "Sheet – Châu Âu – Khác (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
    "ok": true,
-   "count": 10
+   "count": 12
   },
   {
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 20
+   "count": 21
   },
   {
    "id": "nz-smc",
@@ -855,8 +855,8 @@
   {
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
-   "ok": true,
-   "count": 12
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-investor",
@@ -904,7 +904,7 @@
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -921,8 +921,8 @@
   {
    "id": "ae-sheet-chung-2",
    "name": "Sheet – Dubai (UAE) – Chung các loại (2)",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-sheet-dau-tu-1",
@@ -986,6 +986,63 @@
   }
  ],
  "items": [
+  {
+   "id": "ede78a59d6bc9e7d",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "Four face travel ban as BFL fixing probe intensifies - www.daily-sun.com",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWDlwTzJOMHdLa0FvQVZTWEhlMW9MTUpMcm1hTE1BMm9iRDFNZUtfRmJJZ2hobmdMLWVEN0FEU1d5bGljdEhieDhRLTZBX0M4RldiTDhadkhEMjJ4VEN0Y3RfMGNnX2FQUFphXzY0Y2FlQXdaVTNZZXBONzlzNEVVSEtOV3gyMFBoUGZJREZEcjlkdkVDYXo4?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "www.daily-sun.com",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-10T13:32:38+00:00",
+   "fetched": "2026-12-10T13:37:49.420056+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "da3990119dcff4a7",
+   "src_group": "khac",
+   "src_country": "CA",
+   "title": "Canada Updates Immigration Processing Times, With Citizenship Certificates Taking Up to 35 Months - Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdHlhMnBrcWRlaWkydndsbDdwMjZHTlFTOTBRc1VseWMyeGZkQzZsOGdERUg5MHNVb01YRm1fSmRVLWF5ZUZ0TnRrcmdvaExhSXZ6ZnNnLVBuZ1A4YVVka3d6dkpMdHBYNmpILTdnR2hlWnhlbnZudzZzQmhyYm5jM1VNc0k4b0F1a1NubVg3a0Q2VU9sSFBTUEVDSkRUamxu?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Wisevoter",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-khac-1",
+   "published": "2026-12-10T13:20:00+00:00",
+   "fetched": "2026-12-10T13:37:49.420056+00:00",
+   "visas": [
+    "pr-citizenship"
+   ],
+   "groups": [
+    "chung",
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "24dd71437a71377f",
    "src_group": null,
@@ -3270,6 +3327,35 @@
    "score": 0.0
   },
   {
+   "id": "8ecfd087e55fe92d",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Qatar Lists 4 Requirements For Citizens Of 3 Countries To Get Free Tourist Visa - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWUZHVzh2Q3BZZElGYXI2VEg2R3Vac21GVnBIeDBjYXlleGJsWGM3cDU0V1VnQVJjYl8wX2JqMU1yS2lvbkR1cG5NSHFpd3BrbmZrU3c5M0NZY0tOeHpRaUFuMmZJNG1wbEJCM2tlZ2RNLVB0VDZTeDdiRnJidzAycUNKaGxkZjMxbllORFlKUDRiZWV6OXNGSE1tYTRvdVpDV25n?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "US",
+   "type": "news",
+   "source": "us-visitor",
+   "published": "2026-12-09T13:28:07+00:00",
+   "fetched": "2026-12-10T13:37:49.420056+00:00",
+   "visas": [
+    "visitor"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "96b5fe11cd3b94c6",
    "src_group": null,
    "src_country": "US",
@@ -3293,6 +3379,35 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "7319d9f3c553bb4d",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Qatar Announces 1 Website Citizens Of 3 Countries Must Use For Free Tourist Visa Or Get Rejected - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYzJzS283SHdEQlRSbWh4bW1zREpUcVJZdWJ2N0FXd2xzNzdGZWZWeE1UalE4ck1Qa214eXV2d1BaejVzTzhZa3JyYVE3Y00waGdUQWtQY0lNcEFXVW1idEJ4NGJVSENRcHc0SE5pb3JYVm5DMFU3SXoxZ0dhMHJRR2Fya2NWLWEyUFhpdlZRQlN1amhLT1p4NER5TVRNWWw1T1JKaHlrRDM0MjY3cFE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "US",
+   "type": "news",
+   "source": "us-visitor",
+   "published": "2026-12-09T12:34:30+00:00",
+   "fetched": "2026-12-10T13:37:49.420056+00:00",
+   "visas": [
+    "visitor"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "ec18028777a85910",
@@ -3459,6 +3574,35 @@
    "programs": [],
    "si": false,
    "score": -1.5
+  },
+  {
+   "id": "bd42218c3e830d83",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "IRS Citizenship Query Weighs on Immigrants Counting on Refunds - Bloomberg Tax",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYzhVVW5oWHFXRDZnSk5kYlgxSWhQYlcwMmFQcVE3Zk45Y1NZUHNkRzdsLTFHclQxcF9NSU1Zd3dnel9jcFdrV1pHdDdKY2hLclVZd3U2ejFJVmIzc196T1E3dFUzMUJrcFJ6aU00SDJfZWhtUmRHOFpzWDlwYlJiTmtjRTFKdGRJbVZYT1c2cHhjaWJaWUlCcUlOVjhiMW9jSk01SGJ0bzVEb1RnV0E?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Bloomberg Tax",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-residence",
+   "published": "2026-12-09T10:00:00+00:00",
+   "fetched": "2026-12-10T13:37:49.420056+00:00",
+   "visas": [
+    "residence"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "fe59b96b20c9870a",
@@ -11843,6 +11987,35 @@
    "fetched": "2026-12-06T08:54:59.163577+00:00",
    "visas": [],
    "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "5db0f2078a44d846",
+   "src_group": null,
+   "src_country": "US",
+   "title": "24-year-old Indian woman on six-month tourist visa found buried in London park - Mathrubhumi English",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaFdxdkRELXVWdWN4cnlvR1R1eXBRUlY3TjJGbjJxZ2xiU3ZyZGRRTHZFdVhaV3FrdVFxRDBWMTFMOXZSRVZtVXE2Z084T3dkU2ZlNnd2UWQxcmJ1M1ZqVVJpYUJENFhkMkhvelp0NFdxUGJwTmkzMWd2ZDVKQ2lsQ1ZFYWUwSUtPejdvc256Qnppel9fbDNhTWt1ME04Qk1fN0U5bU9KRWtncTlmZFMwOUx5QTfSAboBQVVfeXFMTk5VYU5OTmg0V29YTU0yVTZVa3hsUFVESTgyMmQxMjZoUFlTb2liOE1jZjA1alRKNXhOcm5LdGhSNEVtdzZDWDBRU2RYeE5MckEwSXY0YzBfR3FBd2JqWVJ4VTFlNWZya2tzY1laYlZHSmhjbmlmNVlvTlNjV2dWaEd4dUVuMUgzbGxkS1BTSWJfWjFibHhPa2c3aWdtNXBQQkRiVDljM3JYUkJ4WGNzWV9FOTdOclhLZjV3?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Mathrubhumi English",
+   "country": "US",
+   "type": "news",
+   "source": "us-visitor",
+   "published": "2026-12-06T05:46:28+00:00",
+   "fetched": "2026-12-10T13:37:49.420056+00:00",
+   "visas": [
+    "visitor"
+   ],
+   "groups": [
+    "khac"
+   ],
    "lang": "en",
    "policy": false,
    "direction": null,
