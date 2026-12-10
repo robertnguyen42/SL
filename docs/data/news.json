@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T09:22:49.001843+00:00",
+ "updated": "2026-12-10T09:54:40.077310+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -429,8 +429,8 @@
   {
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 24
   },
   {
    "id": "au-du-lich-vi",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "us-sheet-khac-1",
@@ -718,7 +718,7 @@
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
    "ok": true,
-   "count": 29
+   "count": 28
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 22
+   "count": 21
   },
   {
    "id": "eu-student",
@@ -838,19 +838,19 @@
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
    "ok": true,
-   "count": 12
+   "count": 11
   },
   {
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 19
+   "count": 20
   },
   {
    "id": "nz-smc",
    "name": "Google News – New Zealand – Skilled Migrant · Định cư tay nghề",
    "ok": true,
-   "count": 37
+   "count": 38
   },
   {
    "id": "nz-aewv",
@@ -927,8 +927,8 @@
   {
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
-   "ok": true,
-   "count": 9
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "id": "cb-grenada",
@@ -957,8 +957,8 @@
   {
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "cb-antigua",
@@ -981,11 +981,67 @@
   {
    "id": "cb-regional",
    "name": "Google News – Caribe – Quy định chung CBI Caribe (ECCB, OECS, EU/Mỹ)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   }
  ],
  "items": [
+  {
+   "id": "6b9f16669af896ea",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "New Zealand international student enrolments jump 95%; India remains one of largest source markets - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNb1ZOOHo5RzlHUlpxMUlZaWNWalVnQ3g5NDJYME9NQ3JfcFNvNy05R1E4Q1NOSGoxTzRrZEJpcHpjTVNUbmZvQ25GQXQwZERvM2IwMVhNcjhMUlFOcEhfdVJRNGNpekc1TF9BTXA2MWVoeWd0Y1o5d1NrWS1LSXZjTkVwOVMxbXpsQWVHM1dZSGRINVl3azY1elBiMktsQmFnRDBtWmYtZ05xMld5U2d1cUN2X2VKMk0zdGhINGtlMTVqZjhGQ2VHSHJOSXo1M2t4S0RoVDNqd3NYSFpaWHQ2bGs5VFI5cWl2MU9uTVVJM0s2UdIB9wFBVV95cUxQUlJWakdULWNiNS02Mm9PTGh6S3NfSlJRaEgyNWY4RW5DM0V1eHZ6VWFXR2hwaVRMTVFiNTdmSndaM2NrNGdIZGZrc3dLMFUySXRtZXZpUWZ3OEV4TFdNZzAxaHJoZ0J0N2RUSmZiQmF2eFVRUmhYX0FBcFFCT2N4cWxtd0pNSExDc2pHbHkyTUEyMUttd2xUcS1MbUVaTldacTVSMzlmWDhIMEs4UjJIWEM4czR3R1MzelNMQTRzV1JGdW9XLU1JNnppSHlJYkV2UWxlV09VZ3ZzSUN6b3llVWE4VHBrZ0VDSFo0aU9xVEtJSDhhSkJB?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Economic Times",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-student",
+   "published": "2026-12-10T09:37:17+00:00",
+   "fetched": "2026-12-10T09:54:40.077310+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "6ccc0702d578ae8e",
+   "src_group": "chung",
+   "src_country": "CA",
+   "title": "Canada invites 6,000 experienced workers to apply for permanent residence - The Filipino Times",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMEFWNHVEQXdONU1jRzVOUUU3Qm9VNWRWTXFUT1kySzVOMHlRSW1vQUVWZzI3cUxhMm5DdVNiR1lOOEY3Rm9wSlBKRGNoUGNKMmN5QUVxRGw1WHNEZFU0TS03YnhFRExtcXpMOThnQWdSdldZTXRBbUJiVUpVZF80blhBeHRZVGtxU21rVWlneVpBcWVPVnltTDFRcUFsSjdxdTA1MldUbWZWUm4xVl9HcnI4cHp2LWJOVlk2UzhNOA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Filipino Times",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-chung-1",
+   "published": "2026-12-10T09:30:15+00:00",
+   "fetched": "2026-12-10T09:54:40.077310+00:00",
+   "visas": [
+    "pr-citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "ef0feccd57753b23",
    "src_group": "chung",
@@ -25223,6 +25279,31 @@
    "groups": [
     "khac"
    ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "77cfd584409fa37e",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia adds A$1,500 charge to selected visa applications filed in the country - Diya TV",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOV0laU3ZsbXBNT1I3S3JkZ2VxRFhpRUVQSlR2N2ZiSDBTaHNiZ0RtUVRsVjJmVjFLcUZfeUdkTThOSkdldi1UVnp4eTBhczV2UnY4NHVuUkxSVFVSYUdrZ2RBSXFlY3RBbHBCOWNEeEVqVFpHM0RPTkh4Y0xZdkl4cTF5Uzk1dlNHaEJUV054TGJYZVBIQUdzaTVQR0tGQkxfUnYw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Diya TV",
+   "country": "AU",
+   "type": "news",
+   "source": "au-student",
+   "published": "2026-12-01T19:18:00+00:00",
+   "fetched": "2026-12-10T09:54:40.077310+00:00",
+   "visas": [],
+   "groups": [],
    "lang": "en",
    "policy": false,
    "direction": null,
