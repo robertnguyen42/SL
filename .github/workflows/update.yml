@@ -9,34 +9,33 @@ concurrency: { group: update-news, cancel-in-progress: false }   # không chạy
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
         with: { python-version: "3.12" }
-      - run: python sync_keywords.py   # lấy keyword mới nhất từ Google Sheet (lỗi thì giữ bản cũ)
-      - run: python fetch_news.py
-      # Dịch tiêu đề tin tiếng Anh sang tiếng Việt (Claude Opus 5.5). Chỉ dịch tin lấy về từ 09/11/2026, không dịch bù tin cũ.
-      # Chưa có secret ANTHROPIC_API_KEY thì translate.py tự bỏ qua, không lỗi.
-      - run: pip install -q anthropic pydantic
-      - run: python translate.py
-        env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          TRANSLATE_MODEL: claude-opus-5-5
-          TRANSLATE_SINCE: "2026-11-09T00:00:00+00:00"
-          TRANSLATE_LIMIT: "300"
-      - run: python export_slim.py   # bản dữ liệu gọn cho web app nội bộ (Apps Script)
+      # GitHub chỉ kích hoạt lịch vài lần/ngày, nên mỗi lượt tự lặp: 11 vòng × 30 phút ≈ 5,5 giờ.
+      # Lượt sau xếp hàng chờ lượt trước xong (concurrency), nên tin được làm mới gần như liên tục.
       # AI phân loại Siết/Nới (classify.py) đang TẮT để không phát sinh chi phí API.
-      # Bật lại: thêm 2 bước "pip install -q anthropic pydantic" và "python classify.py" (env ANTHROPIC_API_KEY) vào đây.
-      - name: Commit nếu có tin mới
+      - name: Lấy tin và commit (lặp mỗi 30 phút)
+        timeout-minutes: 350
         run: |
           git config user.name "ditru-bot"
           git config user.email "ditru-bot@users.noreply.github.com"
-          git add docs/data/news.json docs/data/news_si.json sheet_keywords.csv $(ls docs/data/ai_labels.json docs/data/translations.json 2>/dev/null)
-          git diff --cached --quiet && exit 0
-          git commit -q -m "Cập nhật tin $(date -u +%F' '%H:%M)"
-          # Thử đẩy 3 lần; nếu trùng file với lần chạy khác thì giữ bản mới vừa lấy (-X theirs)
-          for i in 1 2 3; do
-            git pull --rebase -X theirs -q && git push -q && exit 0
-            git rebase --abort 2>/dev/null; sleep $((i * 10))
+          ROUNDS=${{ github.event_name == 'workflow_dispatch' && 1 || 11 }}
+          for r in $(seq 1 $ROUNDS); do
+            echo "::group::Vòng $r/$ROUNDS"
+            python sync_keywords.py || true   # lấy keyword mới nhất từ Google Sheet (lỗi thì giữ bản cũ)
+            python fetch_news.py || echo "fetch lỗi, thử lại vòng sau"
+            git add docs/data/news.json sheet_keywords.csv $(ls docs/data/ai_labels.json 2>/dev/null)
+            if ! git diff --cached --quiet; then
+              git commit -q -m "Cập nhật tin $(date -u +%F' '%H:%M)"
+              # Thử đẩy 3 lần; nếu trùng file với lần chạy khác thì giữ bản mới vừa lấy (-X theirs)
+              for i in 1 2 3; do
+                git pull --rebase -X theirs -q && git push -q && break
+                git rebase --abort 2>/dev/null; sleep $((i * 10))
+              done
+            fi
+            echo "::endgroup::"
+            if [ $r -lt $ROUNDS ]; then sleep 1800; fi
           done
-          exit 1
