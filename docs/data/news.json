@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T05:13:33.665000+00:00",
+ "updated": "2026-12-11T05:45:26.550786+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -376,7 +376,7 @@
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
    "ok": true,
-   "count": 19
+   "count": 18
   },
   {
    "id": "cb-gov",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 27
+   "count": 26
   },
   {
    "id": "au-du-lich-vi",
@@ -466,7 +466,7 @@
    "id": "au-skills-in-demand",
    "name": "Google News – Úc – 482 · Tay nghề tạm trú (Skills in Demand)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "au-employer",
@@ -562,13 +562,13 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 35
+   "count": 36
   },
   {
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 24
+   "count": 25
   },
   {
    "id": "us-eb5",
@@ -579,8 +579,8 @@
   {
    "id": "us-eb-work",
    "name": "Google News – Mỹ – EB-1 / EB-2 / EB-3 · Định cư diện việc làm",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-h1b",
@@ -604,13 +604,13 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 26
+   "count": 24
   },
   {
    "id": "us-visa-bulletin",
    "name": "Google News – Mỹ – Visa Bulletin · Lịch chiếu khán",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-green-card",
@@ -730,7 +730,7 @@
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 18
+   "count": 17
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -838,7 +838,7 @@
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "eu-sheet-khac-3",
@@ -850,7 +850,7 @@
    "id": "nz-smc",
    "name": "Google News – New Zealand – Skilled Migrant · Định cư tay nghề",
    "ok": true,
-   "count": 37
+   "count": 38
   },
   {
    "id": "nz-aewv",
@@ -898,7 +898,7 @@
    "id": "nz-sheet-chung-1",
    "name": "Sheet – New Zealand – Chung các loại (1)",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "id": "nz-sheet-tay-nghe-1",
@@ -910,7 +910,7 @@
    "id": "nz-sheet-dau-tu-1",
    "name": "Sheet – New Zealand – Đầu tư (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "ae-sheet-chung-1",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -1311,6 +1311,36 @@
    ],
    "si": true,
    "score": 6.0
+  },
+  {
+   "id": "6cfc87ea0c5a2b36",
+   "src_group": "tay-nghe",
+   "src_country": "US",
+   "title": "Trump overhauls H-1B visa wage rules: Immigrant workers pay hiked by up to 30%; what it means for Indian pr... - Bhaskar English",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQX0x4dWl5UFh5ejFLYWNpWngzSk1jemxuWENMVnd1TE9LUUtnZ25UM21ET19LYXFUZDM3TFlpY3NPVXRGbE1RbmNkaUVSNE5UTkx6R3NwLVFKNnl0WTFOTEhKUHZERktfNngxNWtDMXRiOHlPaVVCS0JjQlVqNlRNTzd2c2JZV0VzMnJvZjJzdVRJWlBwYkF6eFVBcVMyeFVhRVFTYldEOVhDWHJLdlBxV01n0gG3AUFVX3lxTFBCZTR1SGpCSTJyX3VpUmZvcFZJT0JIamJ2dDFhdHdpWjlBbFpQSU9LU0o5S0VXLTJacGI1MjBXYjR2TkRVWUJBWkE2VjlLWXhacnhjZWw5RkFSOTNNR2g4SWJ6eEtub0FUZEpkczlOU0RXNU9sYTFsN3lsODgzOXRBWHFHU01oV0E1V2FUT1ZnSS1HZFVfNmFGbDdiMjZrUVR1Y0g1TjZ2SXRJZWpDMTNhXy1nZ0RJbw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Bhaskar English",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-tay-nghe-1",
+   "published": "2026-12-11T01:46:36+00:00",
+   "fetched": "2026-12-11T05:45:26.550786+00:00",
+   "visas": [
+    "h1b"
+   ],
+   "groups": [
+    "tay-nghe",
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
   },
   {
    "id": "a224cba07b347250",
@@ -16818,6 +16848,33 @@
    ],
    "groups": [
     "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "074226e1abaedc10",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Australia Adds Extra Charge For 1 Category Of Visa Applications - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNGVUQUhEVDJZY2V6Sy1UVGd6eVJId0VXS09NN28tVnk1ZEZHV3hoSmNOLWp3NUc3bE55RThwSExEYVlmUFlyYWxpUVVmRU9hWDlJMXFReGdHeTVVU3VMRVpNR09uLVZyaUhMbExFWHVKUU84d2JqcEQzNjNuX2NGYkhoMm9Zanc3RmZtWVBvRXRFVmxCWEJF?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-2",
+   "published": "2026-12-04T22:57:41+00:00",
+   "fetched": "2026-12-11T05:45:26.550786+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
    ],
    "lang": "en",
    "policy": false,
