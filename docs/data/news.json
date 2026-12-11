@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T06:17:21.701696+00:00",
+ "updated": "2026-12-11T06:49:17.550817+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 26
+   "count": 27
   },
   {
    "id": "au-du-lich-vi",
@@ -502,7 +502,7 @@
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
    "ok": true,
-   "count": 13
+   "count": 14
   },
   {
    "id": "au-parent",
@@ -556,7 +556,7 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 14
+   "count": 13
   },
   {
    "id": "au-sheet-dau-tu-1",
@@ -658,7 +658,7 @@
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "us-sheet-khac-2",
@@ -681,8 +681,8 @@
   {
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
-   "ok": true,
-   "count": 20
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-student",
@@ -693,8 +693,8 @@
   {
    "id": "ca-work",
    "name": "Google News – Canada – Work Permit · Lao động",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-family",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 34
+   "count": 33
   },
   {
    "id": "eu-golden-visa",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 22
+   "count": 21
   },
   {
    "id": "nz-smc",
@@ -986,6 +986,39 @@
   }
  ],
  "items": [
+  {
+   "id": "f8f5e1eb91ed070d",
+   "src_group": "tay-nghe",
+   "src_country": "US",
+   "title": "US revises H-1B , EB-2 and EB-3 visa salary rules: What changes for Indian IT professionals in 2027? - News9live",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWTloTzFoLU9BOHpMbmVUbU95ZnU5RnU3dXgzd3FreVdKTi03UFh3Vi1oeENKSzU3dS1IOThfemFvX01Gc0d6RndsMm42UjdOdmRpWlJlSkdPaVdaTzBQcVBVc05nTTEydmhwNHh3MHhnUHFfbU0waUpKLTVnTGF2eGI4U2ZCRUh3Mm12NXdpbzgzNlIxdHA3YzR2eEZ6bTdLVXdoMUQ5b2hndWRHQ1HSAbMBQVVfeXFMT3k4Q19pSjVlZjE1Wjk1enJ6NFYxNFd3dmZPLVlhTmFXNHNzUWo2am9lZEV5MXh0ZmY4UFRyS243Zm5yVVpGQ0hfZHR4YmNMRGtjZFhMY0JCeGVBYnhJM3Q0X29Vbk5UejZUSVJVX0xCemo2NkVzMXJLeDhfRnNjNmVqdzU0WGlWNVpIT09fVVV4M3o5blMzZFVaSzJiM0tVZWtMbUIydmZWTU5zWXJDSW5lRlk?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "News9live",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-tay-nghe-1",
+   "published": "2026-12-11T06:26:27+00:00",
+   "fetched": "2026-12-11T06:49:17.550817+00:00",
+   "visas": [
+    "eb-work",
+    "h1b"
+   ],
+   "groups": [
+    "tay-nghe",
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "us-eb3"
+   ],
+   "si": true,
+   "score": 6.0
+  },
   {
    "id": "15659bd4e73b89d7",
    "src_group": "khac",
@@ -6146,6 +6179,33 @@
    "published": "2026-12-09T08:00:00+00:00",
    "fetched": "2026-12-11T02:01:51.907379+00:00",
    "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": -1.5
+  },
+  {
+   "id": "3ff2df1b5b08c940",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "New Zealand's International Student Enrolments Soar 95%, Creating More Study Opportunities. Check Your Eligibility! - Y-Axis Overseas Careers",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX05hUjBLUEFJV09LV2xudXpyX1pYcFlkalNlYjVRc1FXc3ZpdXBuRElNcmszN2N5OVdnbnhuU3ZzMzRQcDBPS3pfbC0weFdZakJqczN3M09tZGxpbWhLTGR0WFpFWDR0Q3REUUlialRNV0x6UU9jb0NUdWQyYi1NbVBSd1RmUWh3MEQ2RmR1Qms3UFBZcDZfRkJtNA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Y-Axis Overseas Careers",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-student",
+   "published": "2026-12-09T08:00:00+00:00",
+   "fetched": "2026-12-11T06:49:17.550817+00:00",
+   "visas": [
+    "student"
+   ],
    "groups": [],
    "lang": "en",
    "policy": false,
@@ -13224,6 +13284,33 @@
    "fetched": "2026-12-07T00:18:17.188125+00:00",
    "visas": [],
    "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "a8fa965d9992ee36",
+   "src_group": "chung",
+   "src_country": "AE",
+   "title": "Renew or cancel visas through WhatsApp - News of Bahrain",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdU40YnAwc1RrdFhENzJrdnItMHBXLUxEVFNHbFlxUUtQb05SVjA0ZlV0Q3JmSHN0RFIyaGlUelo5c0Y2RGxaY090ZjJXcHdqZDZXNnZ2TUZOcjlxU2stQmM4ODljRTI5RXVGRlNIbk56SVdGWWxMSEtPX0ZvTUdqcGwxVDZGUQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "News of Bahrain",
+   "country": "AE",
+   "type": "news",
+   "source": "ae-sheet-chung-1",
+   "published": "2026-12-06T18:27:16+00:00",
+   "fetched": "2026-12-11T06:49:17.550817+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
    "lang": "en",
    "policy": true,
    "direction": "siet",
