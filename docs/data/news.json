@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T22:29:39.883383+00:00",
+ "updated": "2026-12-11T23:01:25.968331+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -339,8 +339,8 @@
   {
    "id": "au-gov-immi",
    "name": "Home Affairs Úc – Tin di trú",
-   "ok": true,
-   "count": 7
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-gov-minister",
@@ -357,8 +357,8 @@
   {
    "id": "us-gov-state",
    "name": "Bộ Ngoại giao Mỹ – Visa Bulletin & thị thực",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-gov-dol",
@@ -369,14 +369,14 @@
   {
    "id": "ca-gov-canada",
    "name": "Canada.ca – Di trú",
-   "ok": true,
-   "count": 7
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
-   "ok": true,
-   "count": 19
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "cb-gov",
@@ -399,8 +399,8 @@
   {
    "id": "au-travel-vn",
    "name": "Google News – Du lịch AU cho công dân Việt Nam / ĐNA",
-   "ok": true,
-   "count": 4
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-travel-vn",
@@ -411,20 +411,20 @@
   {
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
-   "ok": true,
-   "count": 34
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-travel-vn",
    "name": "Google News – Du lịch NZ cho công dân Việt Nam / ĐNA",
-   "ok": true,
-   "count": 4
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-travel-vn",
    "name": "Google News – Du lịch AE cho công dân Việt Nam / ĐNA",
-   "ok": true,
-   "count": 7
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-du-lich-vi",
@@ -435,8 +435,8 @@
   {
    "id": "au-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch AU",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-du-lich-vi",
@@ -447,14 +447,14 @@
   {
    "id": "eu-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch EU",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch NZ",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-du-lich-vi",
@@ -466,49 +466,49 @@
    "id": "au-skills-in-demand",
    "name": "Google News – Úc – 482 · Tay nghề tạm trú (Skills in Demand)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
-   "ok": true,
-   "count": 9
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-skilled",
    "name": "Google News – Úc – 189 / 190 / 491 · Tay nghề độc lập & đề cử",
-   "ok": true,
-   "count": 25
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-student",
    "name": "Google News – Úc – 500 · Du học",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-graduate",
    "name": "Google News – Úc – 485 · Tốt nghiệp ở lại làm việc",
-   "ok": true,
-   "count": 20
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 37
+   "count": 33
   },
   {
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
    "ok": true,
-   "count": 13
+   "count": 12
   },
   {
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
-   "ok": true,
-   "count": 23
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-citizenship",
@@ -525,8 +525,8 @@
   {
    "id": "au-sheet-chung-2",
    "name": "Sheet – Úc – Chung các loại (2)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-chung-3",
@@ -537,14 +537,14 @@
   {
    "id": "au-sheet-tay-nghe-1",
    "name": "Sheet – Úc – Tay nghề (1)",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-tay-nghe-2",
    "name": "Sheet – Úc – Tay nghề (2)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-tay-nghe-3",
@@ -556,7 +556,7 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 17
+   "count": 15
   },
   {
    "id": "au-sheet-dau-tu-1",
@@ -585,8 +585,8 @@
   {
    "id": "us-h1b",
    "name": "Google News – Mỹ – H-1B · Lao động chuyên môn",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-l1-e2",
@@ -603,8 +603,8 @@
   {
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
-   "ok": true,
-   "count": 31
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-visa-bulletin",
@@ -658,7 +658,7 @@
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "us-sheet-khac-2",
@@ -718,7 +718,7 @@
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
    "ok": true,
-   "count": 29
+   "count": 28
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 33
+   "count": 32
   },
   {
    "id": "eu-golden-visa",
@@ -765,14 +765,14 @@
   {
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
-   "ok": true,
-   "count": 17
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
-   "ok": true,
-   "count": 21
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-student",
@@ -784,7 +784,7 @@
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 12
+   "count": 13
   },
   {
    "id": "eu-family",
@@ -795,8 +795,8 @@
   {
    "id": "eu-schengen",
    "name": "Google News – Châu Âu – Schengen · Du lịch, ETIAS/EES",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-uk",
@@ -807,8 +807,8 @@
   {
    "id": "eu-sheet-chung-1",
    "name": "Sheet – Châu Âu – Chung các loại (1)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-sheet-chung-2",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 18
+   "count": 20
   },
   {
    "id": "nz-smc",
@@ -897,8 +897,8 @@
   {
    "id": "nz-sheet-chung-1",
    "name": "Sheet – New Zealand – Chung các loại (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "nz-sheet-tay-nghe-1",
@@ -951,8 +951,8 @@
   {
    "id": "cb-grenada",
    "name": "Google News – Caribe – Grenada · CBI",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "cb-st-kitts",
@@ -986,6 +986,35 @@
   }
  ],
  "items": [
+  {
+   "id": "00eb9b836a69af7d",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Green Card and Visa Applicants Affected by Executive Order - International Legal and Business Services Group",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPM3JwRXgxWFdVUktVSDZOT0RVZ3lPQ29sMGR2NzFrckNieVhLXzFnbThIVXYxOVRqYjZnMjFWd1hzQVlvYl95N1VSQmhRQ19WS2JwalVza0E0OGM3MWdVOVNYMXZJc0xKVEp6d1hhLTg0WDhEM0RxQ1p2ZGtNVlBlRG1GWkd1S2MwdUtZUkVYOXFOcDBTV2lPaGRYYVV6eE1J?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "International Legal and Business Services Group",
+   "country": "US",
+   "type": "news",
+   "source": "us-green-card",
+   "published": "2026-12-11T22:31:23+00:00",
+   "fetched": "2026-12-11T23:01:25.968331+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
   {
    "id": "8217c0be730fd8d6",
    "src_group": null,
@@ -1816,6 +1845,31 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "881e4c11ded1f4c3",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "HRTO Rules Against Work Permit Rejection Over U.S. EAR - ImmigCanada Immigration Consulting Services",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVS12QmdEc1ZEeGEwMEtDSDlwV180Rm9RYzREekU1QUZ1d2FmeV9reUhBU00xR3ZUZGZDRnRIU1hWNUd6QkdQY0x0T2JZZnN1anN0a3BLbzBtLXFPU2paTU1DSnIxQnhvTlRySW1wd3Y4a1lrZVVjNEtlSkUyWUpqb1Q5LUNHcXUyeXJ2SEdVVVYxTEY5V0JlTnBNeVhuR2hGOVp2eXlwVQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "ImmigCanada Immigration Consulting Services",
+   "country": "US",
+   "type": "news",
+   "source": "ca-work",
+   "published": "2026-12-11T14:54:00+00:00",
+   "fetched": "2026-12-11T23:01:25.968331+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 1.0
   },
   {
    "id": "2c2fd60ad608801b",
@@ -7590,6 +7644,35 @@
    "score": 0.0
   },
   {
+   "id": "9915e47fe3faacad",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada Sets 309,670 Study Permit Cap for 2027, Releases Provincial Allocations - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVGlZMGN1ZkZCV1BGYVRRLWtYSlJXc3h1MXloSlEzYW96anFpTlJnTUdSMEpYOTRUUl94SzRRMEpwSjFmdnhFOWNlei1fNnV2YkhNZXVEYTNNS1lOdnRDMm9kUFpjY0xvY1lvZTRoSDJxY1ljcXdFVDRxY0prT2JCaE84TWp6eUNDSV9WTk9fQTZ6a1cycnR3SnI0TnhkcmJKd0RQSXR0dmRXdTBo?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-student",
+   "published": "2026-12-09T16:25:10+00:00",
+   "fetched": "2026-12-11T23:01:25.968331+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
    "id": "f5d1ebc7558c6ed8",
    "src_group": "tay-nghe",
    "src_country": "US",
@@ -10352,6 +10435,35 @@
    "fetched": "2026-12-08T20:34:09.811989+00:00",
    "visas": [],
    "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "5621ba173ccea495",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada Allows foreign Workers to Study Without a Study Permit, gives deadline - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSmpGM2lYQ3hRLTJreF9WV1BrbUVNMUN5WFV6VzJEd2F5SzMzU250UDB5ei1NR3IxeEYtYmJRbnBSNVdWejNXcm5VRGZUVThwcHFmZjhpMDVzMHo2b3huUy1QbmNLbERsQjc1U3ZNcDVmZVk2eWtUbkdWNHl1SV9RZnd1bXRLdERSNTZWQ2hJaUlIZFhuQkc0aHc0bDB1UzFo?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-student",
+   "published": "2026-12-08T18:03:51+00:00",
+   "fetched": "2026-12-11T23:01:25.968331+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
    "lang": "en",
    "policy": false,
    "direction": null,
@@ -13384,6 +13496,35 @@
    "score": 2.5
   },
   {
+   "id": "5bca02590f3b20e9",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada waives 2027 study permit requirement for 4 categories of foreigners - Yen News",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYTZhN3pDODdaR1VHbjlhUjJaQlVMUXVNNXE4aEU3V2VrbGlaajBkcjY5SW5QNDNKWVpIUm8xZ1JMUFRnREtOdjQxOVhxb1JCS2hYU0xjTm5XU2dIN2o4NF9vaGFTMVk1d1Y4OUw3aDVIbDlIc3pLc1dTT2dsd2ROMXRReWZ3RzhFRmo0d2lKci1DMTRKYmZIdGI5N3Q2cXROVDR6ak55ZGpmc1k?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yen News",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-student",
+   "published": "2026-12-07T17:55:12+00:00",
+   "fetched": "2026-12-11T23:01:25.968331+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "16ec121a7408029f",
    "src_group": null,
    "src_country": "EU",
@@ -13491,6 +13632,35 @@
    "visas": [],
    "groups": [
     "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "c526cbb79c9b6bff",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada allocates 2027 study permit spaces to 13 provinces and territories - Yen News",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPams4bTlUb2NSd3JrOWEzVXJVQUdwTnRyemJuYkN6ZVBZN21GNVhUQ291X0J2RV9wcjloMFFsb2xaZGdqQ3h1aFdSR0g1WFZTQjR3ZGpJMnh6NjJFWlNkdjNGMVYzVGt1R00ycndqT29BT29vSW9SYURMWlA1YkhIOEN4X1VGYzNkY1FQQjNRaXM5OTlEZWhEc19rZS11a21LT2VkdWh3?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yen News",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-student",
+   "published": "2026-12-07T17:21:31+00:00",
+   "fetched": "2026-12-11T23:01:25.968331+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
    ],
    "lang": "en",
    "policy": false,
@@ -13846,6 +14016,35 @@
    "score": 2.5
   },
   {
+   "id": "1412d375a9152db0",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada cuts foreign student intake as 2027 study permit target drops to 403,000 - Yen News",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOd2Y2WS1TS2dMMWdVdGJQSkJKc3V2Mm1nYUY1dDM1Y2k4ZVRoM0x5UFdvY3pJdVVUSFZJYXJIZTI2X2RldzFJVDBWbWtjVTlQQU14VW00MlhJdVRoMHRHWFlVTDJIT2tnLTYzRlk5TVZ3N1ZoTXdYb2Jfa3JaSENZNHEtZHp1MnAzb1NONTlfRQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yen News",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-student",
+   "published": "2026-12-07T15:43:02+00:00",
+   "fetched": "2026-12-11T23:01:25.968331+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
    "id": "8d6f917f9d1badbe",
    "src_group": "chung",
    "src_country": "US",
@@ -13979,6 +14178,35 @@
    "score": 0.0
   },
   {
+   "id": "fa6f99cbd452913e",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada Exempts 4 Categories of Foreign Students from New 2027 Study Permit Requirement - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPd3djRElHWERMMEMxRy1IeS0tT0pNTXA2TndtM1JxRzVzUWJsdTEwN2RYTnNfdEpOX08yT1RKQ0xNTmNDWGJKY3F0N1dqZUtxaG13anFTVU5VVXJlOWg5Sk1iakxuRUVmQkdBdUpWTWxYZ01WLV9QQ3o0NFdMWGNLNmxRMmhPMWVTY1BySmhoZnRXclBjRE05REhiS0M0aWRuRTk1N3JsV1NlaTFxMkdJ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-student",
+   "published": "2026-12-07T15:08:16+00:00",
+   "fetched": "2026-12-11T23:01:25.968331+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "7f1cfe69f416e3a7",
    "src_group": "khac",
    "src_country": "AU",
@@ -14007,6 +14235,35 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "f34b88015c74125b",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada Releases 2027 Study Permit Allocations for 13 Provinces and Territories, Names Top Recipients - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMEptU1J4LWlQNlM0WFlMdmdSTF9kRTVUSmp2STJfclloZkFlQ19BU21tQldzUGxGZDBlLTlFRTZDbGVneWxYMVpFaXI3NURlc09wYUlpYmxVb3dtS2FLci1ubTk5bXowLUFWMURQN3hoZ18tWVlkbHE3YzlVR2ZMczVibkUxM0FXS3NiVUt3ZTZ2RURNZUdNRFZvdWprUDQ0ZHFEa0IxREZjRFdqd0VRVjcyLUZsQXU4QUQ1Rk5QVnNGVHNPdEE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-student",
+   "published": "2026-12-07T14:51:05+00:00",
+   "fetched": "2026-12-11T23:01:25.968331+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "daa1808a2eeb98fb",
@@ -14154,6 +14411,35 @@
    "score": 6.0,
    "title_vi": "New Zealand ra mắt lộ trình Build to Rent cho người xin visa nhà đầu tư",
    "ai": true
+  },
+  {
+   "id": "584cc26a0fc314eb",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada Sets 2027 Study Permit Target at 403,000, Reduces New Student Intake to 150,000 - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUVROQlZsNi1wX1lBVk16M1RGby1VSXBoeG9aSy1QZFZZNFBuX25tSE1EUlEyQndjUmctaXpFYnhheGFFZE9fc2x2WkJtNkpiZzZTTHFWTlNwb2pWckZHOEdSTUhWeTlvcnM5QXFPNXFJdFlHZVl0bVpZaDZoQ2FyYUtLcTNuVEd6QXFsdllfUXBqTWVtbTYtNHdkQnFaMG5mQVRid3FzSmVfdVFQaEE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-student",
+   "published": "2026-12-07T14:12:56+00:00",
+   "fetched": "2026-12-11T23:01:25.968331+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "22436d290977dc5c",
