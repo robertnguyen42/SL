@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T21:57:55.673708+00:00",
+ "updated": "2026-12-11T22:29:39.883383+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -340,7 +340,7 @@
    "id": "au-gov-immi",
    "name": "Home Affairs Úc – Tin di trú",
    "ok": true,
-   "count": 5
+   "count": 7
   },
   {
    "id": "au-gov-minister",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 34
+   "count": 36
   },
   {
    "id": "au-travel-vn",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 33
+   "count": 32
   },
   {
    "id": "au-du-lich-vi",
@@ -478,7 +478,7 @@
    "id": "au-skilled",
    "name": "Google News – Úc – 189 / 190 / 491 · Tay nghề độc lập & đề cử",
    "ok": true,
-   "count": 24
+   "count": 25
   },
   {
    "id": "au-student",
@@ -502,7 +502,7 @@
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
    "ok": true,
-   "count": 12
+   "count": 13
   },
   {
    "id": "au-parent",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "id": "us-visa-bulletin",
@@ -658,7 +658,7 @@
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "us-sheet-khac-2",
@@ -706,7 +706,7 @@
    "id": "ca-pr-citizenship",
    "name": "Google News – Canada – Thường trú (PR) – Quốc tịch",
    "ok": true,
-   "count": 39
+   "count": 38
   },
   {
    "id": "ca-sheet-chung-1",
@@ -718,7 +718,7 @@
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 32
+   "count": 33
   },
   {
    "id": "eu-golden-visa",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 20
+   "count": 18
   },
   {
    "id": "nz-smc",
@@ -897,8 +897,8 @@
   {
    "id": "nz-sheet-chung-1",
    "name": "Sheet – New Zealand – Chung các loại (1)",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-sheet-tay-nghe-1",
@@ -951,8 +951,8 @@
   {
    "id": "cb-grenada",
    "name": "Google News – Caribe – Grenada · CBI",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "cb-st-kitts",
@@ -986,6 +986,64 @@
   }
  ],
  "items": [
+  {
+   "id": "8217c0be730fd8d6",
+   "src_group": null,
+   "src_country": "US",
+   "title": "DOL Raises Prevailing Wage Levels for PERM, H-1B Visas, and Other Employment-Based Filings - Ogletree",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTWlKeGVtTjhtNEdvcVZXQTg1YnIwLWl1cUlacnc5cWVCUV8zV1Z3dkRWTGZFZllLYUZmdC1ibEJZcmFqVllQTnkwaFNGT2k5WjJMenc3MHlrZUNKNFFEYjFCUjhoWUVmdEJfTVhkaGI3TWxBQmxOVFBZWE1Kclh3M3daQ1pVQmtIeTlvRHBRSmI2TTRJalNnZFdFbU5lTVV2aEVXd0VXR1FVei1vRkdCQW9lckxKb2pFVjZrUHQzZThEYkZTdFJqZXZKeHhaVWxaNGtiVDhxRQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Ogletree",
+   "country": "US",
+   "type": "news",
+   "source": "us-h1b",
+   "published": "2026-12-11T22:29:40+00:00",
+   "fetched": "2026-12-11T22:29:39.883383+00:00",
+   "visas": [
+    "eb-work",
+    "h1b"
+   ],
+   "groups": [
+    "tay-nghe",
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "us-eb3"
+   ],
+   "si": true,
+   "score": 3.5
+  },
+  {
+   "id": "5e2d9bedb1847a53",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australian visa holders 'discouraged' from staying as fees skyrocket to $1,500 - Yahoo News Australia",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZFpYaEhGcjZoUTJTeFlEYXpETzE2MGxPdEhDZVlzMnE0V2FtWmR4UTlLaThQeVRRVUp4cGNEamlpd0F1UFZMVzBUTjJZZjJFWDRzRE9QbEpRVzVBWjNCSWstT2VQZTduYnpZeTJTN0NKSHpDQXRFbFpGMDBkTzdTdkJMWXkxS3dkSGVaYzA3X2tLYWpfWkxNV0doRk1Cc1BpZ3pyamt6RnhGc1ZXTU9UMG5fRDhsdw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yahoo News Australia",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-11T22:00:00+00:00",
+   "fetched": "2026-12-11T22:29:39.883383+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
   {
    "id": "a5c6b1ea706adb95",
    "src_group": null,
@@ -1366,6 +1424,35 @@
    "score": 4.5
   },
   {
+   "id": "3b20d9cc06453ac6",
+   "src_group": "chung",
+   "src_country": "US",
+   "title": "US Labor Dept Suspends Kroger Green Card Applications, Investigates Foreign Hiring - WHMI",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaEtZNnJsajFaVU04SEstbU1ocWlVQVhWcmtkOWNpR1RIcFBrbEc3Nkt5MVpnVGpwTmxES2g2bDZWWUppeFR2dzRZWENjREV5SHh2cm85WUhJWlNzNnpzaGg4U0pxVXE2aE04d2JQRlBDY3FrSU9hZDdPYlhpZDFlZ0pXeWpVVld2eldKRm9pbTRWcV93RlFrZGNmNmtUcEpqbnB4SENPQlBCYy04ajA5TVh1MkZRUQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "WHMI",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-chung-1",
+   "published": "2026-12-11T18:08:56+00:00",
+   "fetched": "2026-12-11T22:29:39.883383+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
+  {
    "id": "51e425a4fb266a24",
    "src_group": "chung",
    "src_country": "EU",
@@ -1513,6 +1600,33 @@
    "score": 2.5
   },
   {
+   "id": "9a089a52e7ce8838",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "CIDG seeks travel ban on 14 in Basti Roque death probe - Panay News",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVDRsZWViX1JhZWR6NzFYY1hwU0xsWUh6TFhud3V3OWFYREUwbGkxRXR4OUdfWTk1Q3Jla0x4bnpWTmhld1l0M2tNMExOVlY2VnBLSFBiZ25WemtCRTdlcmxIblZhX2U4N2p4RDUxQ3hGdDVNSnd1clliYndydUVGN3lCMjRscnlI?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Panay News",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-11T16:26:00+00:00",
+   "fetched": "2026-12-11T22:29:39.883383+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
    "id": "66dc27b83dce4b26",
    "src_group": null,
    "src_country": "US",
@@ -1536,6 +1650,31 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "1be7c3691b6fba25",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Ghana named among countries whose immigration systems were allegedly hacked - Yen News",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaHdTRXRUVzFDdjFtOEVWNkRQWUVkU09EenNCNC1TMnBDRzZnM1JNZjZYRTlfUVdpYUthTHpSVXpkQnFaLVh5UjRqTWNGRFVKalhEc0t1SlgtWjBtN3VFR281VjdJM3gycmwxSDVTTUR4eEVFVWlBNDUtWkVHc19nMmhJYl8wQVd3X21OV0lRSElwbk0wdUo5UTZCVmNhY2dVcDJvWnhBNFhtRDl6SE1zSVlDNktJVFBnY2c?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yen News",
+   "country": "US",
+   "type": "news",
+   "source": "us-family",
+   "published": "2026-12-11T16:14:18+00:00",
+   "fetched": "2026-12-11T22:29:39.883383+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "53b9ce2496a7a009",
@@ -2551,6 +2690,31 @@
    "visas": [
     "visitor"
    ],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "28a7995ade1628df",
+   "src_group": null,
+   "src_country": "US",
+   "title": "US Ends Protected Immigration Status for All Citizens of One Country - Yen News",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNHphNUYyQ2d0c1VPdWtGa3RVa3lHQmhYbjBtcXlqTEFtaXVxRzFfMzdxTXQzbGZOU1lCazBHUjRNQXBiTFRmRHVXQnRIelZCWVVQQ3BJaGhqZTlxMlVRZGFFZGpTdGg4d2UwVHRReV81cGtPRHV2VHhaM0tINThoaU5RdGRyeVh2a2hzZ0F4MA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yen News",
+   "country": "US",
+   "type": "news",
+   "source": "us-family",
+   "published": "2026-12-11T10:13:07+00:00",
+   "fetched": "2026-12-11T22:29:39.883383+00:00",
+   "visas": [],
    "groups": [],
    "lang": "en",
    "policy": false,
