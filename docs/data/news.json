@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T02:01:51.907379+00:00",
+ "updated": "2026-12-11T02:33:53.680825+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -333,8 +333,8 @@
   {
    "id": "nz-en",
    "name": "Google News – NZ Immigration",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "au-gov-immi",
@@ -351,8 +351,8 @@
   {
    "id": "us-gov-uscis",
    "name": "USCIS – Newsroom",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 8
   },
   {
    "id": "us-gov-state",
@@ -369,8 +369,8 @@
   {
    "id": "ca-gov-canada",
    "name": "Canada.ca – Di trú",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 7
   },
   {
    "id": "ae-wam",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 31
+   "count": 32
   },
   {
    "id": "au-travel-vn",
@@ -447,8 +447,8 @@
   {
    "id": "eu-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch EU",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 1
   },
   {
    "id": "nz-du-lich-vi",
@@ -562,7 +562,7 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 35
+   "count": 34
   },
   {
    "id": "au-sheet-khac-1",
@@ -573,8 +573,8 @@
   {
    "id": "us-eb5",
    "name": "Google News – Mỹ – EB-5 · Đầu tư định cư",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-eb-work",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 25
+   "count": 26
   },
   {
    "id": "us-visa-bulletin",
@@ -658,7 +658,7 @@
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "us-sheet-khac-2",
@@ -718,7 +718,7 @@
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
    "ok": true,
-   "count": 31
+   "count": 30
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -838,7 +838,7 @@
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
    "ok": true,
-   "count": 9
+   "count": 11
   },
   {
    "id": "eu-sheet-khac-3",
@@ -850,7 +850,7 @@
    "id": "nz-smc",
    "name": "Google News – New Zealand – Skilled Migrant · Định cư tay nghề",
    "ok": true,
-   "count": 38
+   "count": 37
   },
   {
    "id": "nz-aewv",
@@ -986,6 +986,40 @@
   }
  ],
  "items": [
+  {
+   "id": "797468d77c5471c2",
+   "src_group": "tay-nghe",
+   "src_country": "US",
+   "title": "US finalises historic prevailing wage rule, raises salary thresholds for H-1B and green card visas - CNBC TV18",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQjN6TFQydF93Rnd3LW04eVVRejdBXzNXUWk0TGhaMExrTE5kdTNXYVEyREtwZnNsTTZJMUpTOHc3V3BoaUpNZE9GbnNMSXRVNlNrLTFOaVl3WE1EeGRKOVU0TDltYzN1SGZaM3VaUFNtR0dVbUx5WlNqa1ctTjNZb1gySEE1aG1ydDMwbGsxYXNMajFmVlpSMmozWTZtbnRZNTQ5T29uS1BXSld2QkNpY1ZCaU5KdXFjQ3ZlNjdQbmFiSkQtR1diRDlNR05sbkZfYkpR0gHYAUFVX3lxTE9lYUxQTFZiZnRyU0tnUWRJb1l6SlhvV2JPdndpV211ZXNmdUJqdzU4WjNDWG9uaEhKaDNQYmtpWHRuZW5WcHFuQzRXNTVubW5LRlVfSV9qWlFqcFlJYml3Wlo0dzVHb2dvNE5naVlaMWoyS2xYLXJ4VXNsd0FuaFBXamtBSWdnVXNBZzNaOVBwTWRJSjZTd2xVOUtMLXFoRlNldnNhZU05dXMzQlcxS25sb0NnZ1Rsc2U1YjdrcmNPNGVXVWVQanJ4eG8tRFJnRnpJTFJtdF93Wg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "CNBC TV18",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-tay-nghe-1",
+   "published": "2026-12-11T02:21:09+00:00",
+   "fetched": "2026-12-11T02:33:53.680825+00:00",
+   "visas": [
+    "h1b",
+    "green-card"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe",
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "us-eb3"
+   ],
+   "si": true,
+   "score": 6.0
+  },
   {
    "id": "a224cba07b347250",
    "src_group": null,
@@ -1149,6 +1183,31 @@
    ],
    "si": true,
    "score": 4.5
+  },
+  {
+   "id": "c115a8f83096b64e",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "Former INZ employee claims he didn't know drink driving could cost him NZ residency - https://awaaz.co.nz/",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaktQSElXSENHYzdhVF9tbVVfTElvYjlaSGl4cGc3VW9LcXFEN3ZfVFpZd0tCV0d0NGFrVmR1dkdKVTNUa3lscURtWDlyR2xXX01nV2UyNjBvY3JWWHhNT2dSYTlYZTVFd2wwbm4ydVJQWU4ya0l2MklZT2hKSExVWE1kb2JGR3ZpQjBLMFdZRDVpTjZiWDA5V05XR2t6Y3dTeWk2ZURiWTNaUEo4OHU0NjVYeWZyWWt2YUdV?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "https://awaaz.co.nz/",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-10T22:07:56+00:00",
+   "fetched": "2026-12-11T02:33:53.680825+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "25d9318c1be524aa",
@@ -1341,6 +1400,31 @@
    "programs": [],
    "si": false,
    "score": 4.0
+  },
+  {
+   "id": "a93217a6cd4e87b8",
+   "src_group": null,
+   "src_country": "US",
+   "title": "DHS Terminates Chain Migration Loopholes Prone to Fraud and Abuse, Threats to National Security - USCIS (.gov)",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdmRjZ0hVQS1jNnZKc2d3RWx2THBJa2RESkwzWmtPbFJnOEF1OUI2NUdVM0pITlJjYzFkcXZtcTh0bjdaSUNFSzdEQXMzUEstcTctRE9Xa2ZOU3BkOF9PSUxWbS1IbUlQNXZkZEpHMWk5bHFKRDVJckMzN1o1Y2taX09Mcm1IZEJMdTZKdUhtR0M0bzVkc2pYWXJpb0txWmNoOFJzdE84WkFNUG9CWjNfT0NrWjhYaHg1WWhzdDk3R2VwaUY2cWVIcmRYOTM1M0d4Sm0yS2NR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "USCIS (.gov)",
+   "country": "US",
+   "type": "official",
+   "source": "us-gov-uscis",
+   "published": "2026-12-10T21:21:19+00:00",
+   "fetched": "2026-12-11T02:33:53.680825+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "gov",
+   "programs": [],
+   "si": false,
+   "score": 5.5
   },
   {
    "id": "7e59f57834878e40",
@@ -1807,6 +1891,31 @@
    "score": 0.0
   },
   {
+   "id": "e96b692b74a25c11",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "Government refuses to answer questions on US border deal - RNZ",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTHFUUlgxZ1Z0U3dDenRMTmFiOWgwaFRKMnU1My1sQ2J1R3JmZ1Y3MUFhRmRfNDlMZ1FfZWN5WlN5R1luWGZxSzN5STRUQmNvQ01iODFiODRLMVJDVlg0T0pHazhjX1dSdjN5dTdqdUNFRFQ4Uk81Y2tNbWJObVJ3N2VScUxMUUtHLTNxNlExQW1CdDMzMmlpX1ZFMHJKVTB5U1E?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "RNZ",
+   "country": "US",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-10T17:22:58+00:00",
+   "fetched": "2026-12-11T02:33:53.680825+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "f946afa437bd315d",
    "src_group": "tay-nghe",
    "src_country": "US",
@@ -1880,6 +1989,31 @@
    "groups": [
     "khac"
    ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "fc20789c82111c7b",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "Zero India FTA visa applications despite NZ First's 'butter chicken tsunami' declaration - RNZ",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNc1dvVUdzN3JaLWFWdVRfUk00bjBacWZta2NYa3NudHJJbWV5QzY0VWtQNmMycllaNVhNN2NZZ1VwdjkwNDNVdWF0NVUzSWtiOXRIS1FWWnZLRnJBckhQdDU4WFhNSlNlNEtqUVQySWI4SnRDa0s1R0NkQmkyU3BHUG81RjBzdVdrU25CcEpwMDZNWktzb1VUNWJiemNma3ltaTVDU0hMaHh2WE5KVHJMMUo3U2hRS0RFQjVnbGt3eXJHTS1EZnlsMDRn?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "RNZ",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-10T16:26:13+00:00",
+   "fetched": "2026-12-11T02:33:53.680825+00:00",
+   "visas": [],
+   "groups": [],
    "lang": "en",
    "policy": false,
    "direction": null,
@@ -24368,6 +24502,33 @@
    "score": 2.5
   },
   {
+   "id": "fa462719cd5348d9",
+   "src_group": "tay-nghe",
+   "src_country": "CA",
+   "title": "Immigration program will become permanent - Claresholm Local Press",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVVg3RlFSTl9ZcFFCOEdDeENuSWloR3pkb1pRSDNNRno2U3IzNHNObzFGdEMzNkdULU84QTBVNDlXS2pvMWlmUDVwRUFTOTZEVjc3bnRmdV81QzVOVURkY2JsMkZkMGJpaGZoWlQxMnN0TWlaT0xGV2ZyQ3ZDS0YyRkpfVEdrUQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Claresholm Local Press",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-tay-nghe-2",
+   "published": "2026-12-02T17:45:50+00:00",
+   "fetched": "2026-12-11T02:33:53.680825+00:00",
+   "visas": [],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
+  {
    "id": "7948747071e6e768",
    "src_group": null,
    "src_country": "US",
@@ -35961,6 +36122,35 @@
    "score": 0.0
   },
   {
+   "id": "92ac94fff68a3604",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Congress takes up ‘Dignity Act’ that may provide green cards amid immigration reform talks - The Haitian Times",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMG9jS0I5UnFqbGxTZmt6SmItQzh0b1c4c04wUEMwYmdtd0JSSXpsUUVvbmlmU0dZXzB6eV8xWjI4Z2hVbXpRTU1zZ002VVBhOXN6U3J0U2hIbGNiRy12dE15LTRMM3NqTU5jc19FODZ6UmVMYjRqZ0Y2Sk1BZjd3WlI2SkozR25fVHhVYnQtbHZCV0tOZTBiTFNFVk9lVEJ1SjBrOUdfSzNobG0tVnozRXJrVjlXbmJrQzhYdmpGLXozUVZqOGc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Haitian Times",
+   "country": "US",
+   "type": "news",
+   "source": "us-green-card",
+   "published": "2026-11-30T08:00:00+00:00",
+   "fetched": "2026-12-11T02:33:53.680825+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
    "id": "601b573fad0f211a",
    "src_group": null,
    "src_country": "AU",
@@ -45439,6 +45629,31 @@
    "score": 3.5,
    "title_vi": "Golden Visa UAE 2026: Lộ trình dành cho nhà sáng lập doanh nghiệp",
    "ai": true
+  },
+  {
+   "id": "cbce93748a6f1cf6",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "26 November 2026 IMMIGRATION NEW ZEALAND INSTRUCTIONS: Amendment Circular No. 2026-39 AMENDMENTS TO THE IMMIGRATION NEW ZEALAND - Immigration New Zealand",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRzBwSVlTck5rTmxnSFBnYlU3TkN6R19RMkszNmZLaUl2d0FJWXdIR0NzODBqY19ERGotSWh0cnJyUEhBcldpWm5DUG95Z1dNTHlCcy1GTXJsSkpwM190NERPM2V0S1cxYm5ldXpDRUF4OHd2Mmg4M0o1RVVBTlo3cnp2T3RxSTZ4YnVtOFN3bnJKYUE1ZFEtUlFqTy1tSmVaRkR5VjBR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Immigration New Zealand",
+   "country": "NZ",
+   "type": "official",
+   "source": "nz-gov",
+   "published": "2026-11-27T02:09:49+00:00",
+   "fetched": "2026-12-11T02:33:53.680825+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "gov",
+   "programs": [],
+   "si": false,
+   "score": 5.5
   },
   {
    "id": "22f0fba650ad6f0e",
