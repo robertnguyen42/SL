@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T04:09:41.791428+00:00",
+ "updated": "2026-12-11T04:41:37.883703+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 31
+   "count": 33
   },
   {
    "id": "au-travel-vn",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 26
+   "count": 27
   },
   {
    "id": "au-du-lich-vi",
@@ -501,8 +501,8 @@
   {
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
-   "ok": true,
-   "count": 14
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-parent",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 25
+   "count": 24
   },
   {
    "id": "us-visa-bulletin",
@@ -658,7 +658,7 @@
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "us-sheet-khac-2",
@@ -718,7 +718,7 @@
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -867,8 +867,8 @@
   {
    "id": "nz-business",
    "name": "Google News – New Zealand – Doanh nhân · Business Investor",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 7
   },
   {
    "id": "nz-student",
@@ -910,7 +910,7 @@
    "id": "nz-sheet-dau-tu-1",
    "name": "Sheet – New Zealand – Đầu tư (1)",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "id": "ae-sheet-chung-1",
@@ -921,14 +921,14 @@
   {
    "id": "ae-sheet-chung-2",
    "name": "Sheet – Dubai (UAE) – Chung các loại (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 1
   },
   {
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 8
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -1058,6 +1058,33 @@
    "source": "ca-sheet-chung-1",
    "published": "2026-12-11T03:48:00+00:00",
    "fetched": "2026-12-11T04:09:41.791428+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "f84b5ec648906269",
+   "src_group": "chung",
+   "src_country": "CA",
+   "title": "Canada PR blow for Indian students: Quebec shuts down popular PEQ graduate pathway permanently after 31,0 - The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxObjRSTXd5XzNpTmJqWFVUcUJ6WHJic0k1ektGMm5jdGVORDA4TmNUTTRYaUZ3ck1DVmczMzZOVmZkNUFsd0w3bWljaHVMVUJiQnMtRVVQbzFVV1BRN04xTG8yQkRUQkxmTTVsbnhwd0hrcVdUZDUzbUp4aHc5SXJDcF9xenY4MFA2RFEyREIyYi1ySm8zQ3R3UHRaWmtQaVkwS3BheWZXRVBSRFNkcjlSWHg0SFJWV2c3YlB0QnM4TVZpVTF1X2ZNWTMtM1F4cDg4Y0VpcUQzUTh3aEp1V1pFa0x4QVZ3VEJ6REFrMkExeFE4dWhiN2liY3JxRHE5ZkhHY0RIYjNNdmgyUXlFN1FXck1rcjNseXI1WVFTYUxVdUkyWEtlWjh0eWlpa3FGRE5qbV9Mb3RHWl8yM2x0Q2VMZjVB0gHHAkFVX3lxTE02Q2kxQ00zOFplT1oxX2Q2YmgzMzRJR3VPaTdLbVpVWHRGbkxCdUdISHBWanlMN0dqQ3BSSUNzdV9lN21zdHFJWm1ldGhmSHhYQjR0Q1JzcnhpVkI1Z1kyUFAwU3lhODE5eGtYMUFxTXFHank3QnYyTFcycDVOZGd0RlFDbXVWVXFfaWVxbzl3aG1JMnpVRnVrQkFkY25JM2ZSa2hnVk5GdDVmVVJhZXUwQnA4Zmp1ZXdSbFpLMUpSSUpJNGhhNTBkS2hULXZvZDItVFNFMDdyRXNqTVJpMmZJZERrMU93T3RkTFUwU0ltc1p2c2ZhY0x4ZkVMZ0twWHVTa3dFQXBFS1U0MWNMN0o1al83aXFWaUYtZXF3XzE2UEJlX2NQSkJOcjY3MXhQeVZQaTFqNUZOQmU2N0NzV0tXU0hTQkp6SQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Times of India",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-chung-1",
+   "published": "2026-12-11T03:48:00+00:00",
+   "fetched": "2026-12-11T04:41:37.883703+00:00",
    "visas": [],
    "groups": [
     "chung"
@@ -5334,6 +5361,35 @@
    "fetched": "2026-12-10T13:37:49.420056+00:00",
    "visas": [
     "visitor"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "1622c1d04d45f380",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Indian IT companies secure fewest U.S. H-1B visas in 17 years - Nearshore Americas",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbDFoeW5uNTBqWlc0bDZFZVk0dEFfRHE2RkRKRmVURUt1SUNadExiQVJZR29DZWRqYktIWXBOVEJPQXRtam1kZXNMUWlBQnBDM19CN1gzTF9VNlA3S29sUWNpdVcxRHhkYWdpNWhOTjhvQ045U0NJSXlGRHdfMk45OUtFbDdiZm83SnBEdWxlSU9GU2FTQWc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Nearshore Americas",
+   "country": "US",
+   "type": "news",
+   "source": "us-h1b",
+   "published": "2026-12-09T13:17:44+00:00",
+   "fetched": "2026-12-11T04:41:37.883703+00:00",
+   "visas": [
+    "h1b"
    ],
    "groups": [
     "khac"
