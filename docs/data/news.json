@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T23:01:25.968331+00:00",
+ "updated": "2026-12-11T23:33:13.492319+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -339,8 +339,8 @@
   {
    "id": "au-gov-immi",
    "name": "Home Affairs Úc – Tin di trú",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 7
   },
   {
    "id": "au-gov-minister",
@@ -357,8 +357,8 @@
   {
    "id": "us-gov-state",
    "name": "Bộ Ngoại giao Mỹ – Visa Bulletin & thị thực",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "us-gov-dol",
@@ -369,14 +369,14 @@
   {
    "id": "ca-gov-canada",
    "name": "Canada.ca – Di trú",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 7
   },
   {
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 19
   },
   {
    "id": "cb-gov",
@@ -394,13 +394,13 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 36
+   "count": 37
   },
   {
    "id": "au-travel-vn",
    "name": "Google News – Du lịch AU cho công dân Việt Nam / ĐNA",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 4
   },
   {
    "id": "ca-travel-vn",
@@ -411,20 +411,20 @@
   {
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 35
   },
   {
    "id": "nz-travel-vn",
    "name": "Google News – Du lịch NZ cho công dân Việt Nam / ĐNA",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 4
   },
   {
    "id": "ae-travel-vn",
    "name": "Google News – Du lịch AE cho công dân Việt Nam / ĐNA",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 7
   },
   {
    "id": "us-du-lich-vi",
@@ -435,8 +435,8 @@
   {
    "id": "au-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch AU",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 1
   },
   {
    "id": "ca-du-lich-vi",
@@ -447,14 +447,14 @@
   {
    "id": "eu-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch EU",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 2
   },
   {
    "id": "nz-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch NZ",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "ae-du-lich-vi",
@@ -471,32 +471,32 @@
   {
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 10
   },
   {
    "id": "au-skilled",
    "name": "Google News – Úc – 189 / 190 / 491 · Tay nghề độc lập & đề cử",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 25
   },
   {
    "id": "au-student",
    "name": "Google News – Úc – 500 · Du học",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "au-graduate",
    "name": "Google News – Úc – 485 · Tốt nghiệp ở lại làm việc",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 20
   },
   {
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 33
+   "count": 37
   },
   {
    "id": "au-partner",
@@ -507,8 +507,8 @@
   {
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 23
   },
   {
    "id": "au-citizenship",
@@ -525,8 +525,8 @@
   {
    "id": "au-sheet-chung-2",
    "name": "Sheet – Úc – Chung các loại (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "au-sheet-chung-3",
@@ -537,14 +537,14 @@
   {
    "id": "au-sheet-tay-nghe-1",
    "name": "Sheet – Úc – Tay nghề (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 10
   },
   {
    "id": "au-sheet-tay-nghe-2",
    "name": "Sheet – Úc – Tay nghề (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "au-sheet-tay-nghe-3",
@@ -585,8 +585,8 @@
   {
    "id": "us-h1b",
    "name": "Google News – Mỹ – H-1B · Lao động chuyên môn",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-l1-e2",
@@ -603,8 +603,8 @@
   {
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 30
   },
   {
    "id": "us-visa-bulletin",
@@ -718,7 +718,7 @@
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 32
+   "count": 33
   },
   {
    "id": "eu-golden-visa",
@@ -765,14 +765,14 @@
   {
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 17
   },
   {
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 21
   },
   {
    "id": "eu-student",
@@ -795,8 +795,8 @@
   {
    "id": "eu-schengen",
    "name": "Google News – Châu Âu – Schengen · Du lịch, ETIAS/EES",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-uk",
@@ -807,8 +807,8 @@
   {
    "id": "eu-sheet-chung-1",
    "name": "Sheet – Châu Âu – Chung các loại (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-sheet-chung-2",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 20
+   "count": 19
   },
   {
    "id": "nz-smc",
@@ -1364,6 +1364,31 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "a6a8480ad3fceb4a",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "'Stealing from charities': Government's surging visa revenue criticised - SBS",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV18xU19ObDc4ZFVaYnRoMDBSYUZCUlhkUFpac3ZTNGtFQzRTQjBVYkc5X3ZtRnJReC1ZM09MMkhSdXQ3QjlyN2tvVFBvUHB2M3ExMVpQeXZFTHFlRW00aG9xel9SM1BzSGhka0VYRGVvTXo5RW9mdUg1c3Nad2UzR3Itc09pck1NOWRGZGphME5lTkNHYW5jTVViZzlNdEdNM2xzS3g1UXhwTVg5N2VZeGlnd21NOVFsTzFUR0tzbFdVMnhsWWFz?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "SBS",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-11T19:38:27+00:00",
+   "fetched": "2026-12-11T23:33:13.492319+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "9d0776cdf808e1ae",
@@ -5549,6 +5574,35 @@
    "score": 0.0
   },
   {
+   "id": "9440a03bec9e497b",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada names 594 health care courses that can qualify foreigners for work permit - Yen News",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS1E4WUVoaldQNzY0OTNSZHFUREJHS2I3NGV1VDNBdkpRanJwSExWaG9Qanh3bUl6S28xS2VNeEFMSHJ0QjlnS0NrZ1pGQnF6NGQ0VEFSUEFKSFB2SWVOdkNKTTU5WGtwTE1hb0c2S1oxN1lrYkRNTFpiZTRINkNUUnFkcThDMFN1eTZaNTNYWWYxeG80aUY3b2c2bml0SktvLXJaTWFUczhnQQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yen News",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-work",
+   "published": "2026-12-10T11:57:27+00:00",
+   "fetched": "2026-12-11T23:33:13.492319+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
    "id": "b9ad653afd118c4f",
    "src_group": null,
    "src_country": "EU",
@@ -5910,6 +5964,35 @@
    "score": -1.5
   },
   {
+   "id": "8b939c45a5464046",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada Releases Step-by-Step Guide for Foreign Students Applying for Work Permit After Graduation - Yen News",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX0VJeTBYWEdMMUdKVWs5cENlSnFFV1VZSE1KY1FkSE9UWjZCNVpFUzBDRDNQVEVRLTQzaW9BMW1hUkhFSFlYSEVhVi01Y0d0cHgyT0h3YXhkZzhNN0NUSFpnQW1HZnlaX1FTRlMyZFVmd1R6dnAwMTYzdFVoYVZPM0E2MTdqWUl6RWtwSTY3UXhBbWlfTDM3T1hNejJBZFIxNlNESlluN3VMc09ZR2VYUDBTcGFHUDg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yen News",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-work",
+   "published": "2026-12-10T08:55:41+00:00",
+   "fetched": "2026-12-11T23:33:13.492319+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
    "id": "a1834c85ed9babbe",
    "src_group": "chung",
    "src_country": "EU",
@@ -5997,6 +6080,35 @@
    "score": 0.0
   },
   {
+   "id": "63330dd83e708067",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada Sets Deadline for Foreign Students to Act or Lose Work Permit Chance - Yen News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPenFqV1BjbUlTSHo5U1FLNFpMb3dMTlFpM2RCYXVjLWcxZE1ISEY4Zjdzd3JreGMxejVaWGFhOEFobnJFaWVwX2ppN3A0RURqS0x2ZjY5RGF0NXBtdFhnNmJIejAyc2tMak1leDh5dl9yUlgzTnVHVlVkN3Q4VVNLbXdTenhaaktEMkpiZ1hkQUxxcC1GZ0IwY0VrTjlMclk?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yen News",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-work",
+   "published": "2026-12-10T07:36:44+00:00",
+   "fetched": "2026-12-11T23:33:13.492319+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
    "id": "e93eca11d8e2a597",
    "src_group": null,
    "src_country": "AU",
@@ -6076,6 +6188,35 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "50d6a17b74032750",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada Names 5 Must-Have Documents Foreign Graduates Need To Get Work Permit After Study - Yen News",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaHZZWHFpMmpCZU9iVW81ellFZ05aNHRjV3N5cElEX2dGbVJQTFVVbmotbVJGRWt4NDhmUUVKSkZsS2dmbGlLcTBUX29pT1R4R3NjeFI5aVBPeTdiSURvY2IzUDloSHZOcGdfX0R2NHFWTVF3Umh0dnhILV9iZW5kMnFRODQ3alZFZEtFelRmTUt5WllTTk90RA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yen News",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-work",
+   "published": "2026-12-10T07:15:47+00:00",
+   "fetched": "2026-12-11T23:33:13.492319+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
   },
   {
    "id": "d834d48775f434dc",
@@ -6671,6 +6812,35 @@
    "score": 0.0
   },
   {
+   "id": "546cbb0c9e052e43",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada Lists 5 Must-Have Documents Foreign Graduates Need To Get Work Permit After Study - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPR3AwX1FGS1F0bE1UODlTWGhFUFBZRldPT0ZreVR5OUxvSjM4NXl6dThKWjBqYUtVcHlCbTlBQ01ldG43ZGo0RzdLRjk3ODFqQzduMDAwc0tUYS1TRkw0cnB0bzJIeWhzcFVsdTNXQnBjclh0RnB5cVpoTUhoWkZLTVhiR2xkMnBuSTk4aTZEWXVhSkVDLXJjZEU0S0I?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-work",
+   "published": "2026-12-09T22:56:51+00:00",
+   "fetched": "2026-12-11T23:33:13.492319+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
    "id": "e97555ca1171351d",
    "src_group": null,
    "src_country": "AU",
@@ -6839,6 +7009,35 @@
    "score": 2.5
   },
   {
+   "id": "5807ae354dc9e3af",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada Lists 594 Health Care Courses Eligible For Work Permit For Foreign Graduates - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZnc2WHlyWGM5MERBc2ZIRmRoZnNvMG1aRXE0enhZMEZaTUZDVEQ3czdEY2ZScVRNT0c3cWxKcnJoLV9mZnhzdVczVXFfMFczZmRNYmY2VHkycFdfNEhhdmdrLUhJWEt0NDlYc3lkMWxEUkpaSXhfMl9ta0dad3M5YjUtRVE0TzhvV1YwZjJGejd3X3RCNER6QnJNSWFMbTJpa291dkk4SU1vWlIxMkhkOA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-work",
+   "published": "2026-12-09T21:40:47+00:00",
+   "fetched": "2026-12-11T23:33:13.492319+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
    "id": "f3d51e9090e455c9",
    "src_group": null,
    "src_country": "US",
@@ -6973,6 +7172,35 @@
    "programs": [],
    "si": false,
    "score": 1.0
+  },
+  {
+   "id": "5eebf931392fa09f",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada Announces Deadline For Foreign Students To Take 1 Action Or Lose Work Permit Chance - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSl9WdURVNUZzOTVsVnJGNXk5QUJPODJQQ2xqV3dBMlpheGFXLTZkV3BpWExDMDlCeW0wM2pTSkgyYzJlSmhXOWg1RWlJWVcxbjRaY041Q1AyNzFrSFBKZG80cVhMYWlUQjVGZzFvOG1ISFlMWXpnMDFhVzdXTjltbWdldVNLVXRHcmlrcWVBalFRRWxocWIxS0s3WWVEMnc5cGVFTGhIVnBLLU9TRVBMQw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-work",
+   "published": "2026-12-09T20:34:23+00:00",
+   "fetched": "2026-12-11T23:33:13.492319+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
   },
   {
    "id": "7a3f12983852479c",
@@ -8366,6 +8594,35 @@
    "ai": true
   },
   {
+   "id": "d5e022326e042625",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada Names 2 Work Permit Programmes Targeting 220,000 Foreign Workers in 2027 - Yen News",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYXo5NXV2eHljb1cwVUNtblhZaURZTlJIY3l3dFp4dXhacUZxQnNuUjlIamN5T1NCd2NOZlFiSTNXTVNkOGtjSE9RS0R3VTEyXzBQVmNTenlkdFBsMG5jcHFSdW44djhoQXdENE1ZZklRZ2ZTU2RFclM0RkJvd0VIN1Nzb0EtbmhGY1paejdLd1UwU21Nb1lzSS10ckNZZGxhdEVmZllfcHpoeEVm?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yen News",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-work",
+   "published": "2026-12-09T11:30:33+00:00",
+   "fetched": "2026-12-11T23:33:13.492319+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
+  {
    "id": "d026399a972f4e6a",
    "src_group": null,
    "src_country": "US",
@@ -8501,6 +8758,35 @@
    "score": 4.5,
    "title_vi": "Thời điểm chấm dứt chương trình CBI của Saint Lucia: Chính phủ chấp nhận mốc 2030 nhưng muốn EU hỗ trợ",
    "ai": true
+  },
+  {
+   "id": "0194322dd97af5c3",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada Names 2 Work Permit Programmes Set to Admit 220,000 Foreign Workers in 2027 - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMkt5cW0zYm1SMDB3U2h1N0ktM1pMUjVibzU1Ukg5U1p3ZHQteE4wLUlQNzlJSlJYWUNMbzJxclRSczNCS0hXQlZYdWFId0FvQ1ppd2hpSzVIaHhlWUhUZ0FkbURXMnNYWk5BYjNKX2VkYm5IcF9sZFFBZUFFSlhkUlE5azJYV1laMWRCU2FhSTgwNG00QUdiV3BvaVJDbFhZamFWOERXZlZ1LUlHay1PLVNpMXk?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-work",
+   "published": "2026-12-09T09:17:22+00:00",
+   "fetched": "2026-12-11T23:33:13.492319+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
   },
   {
    "id": "21878df1f4513f60",
@@ -10051,6 +10337,35 @@
    "score": -1.5
   },
   {
+   "id": "50423463af2e4605",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada Announces Special Work Permit Rules for 4 Countries - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMnpMZVFGVnl4REt6TnpEZVgxajR3RVhycUEyb1pEcmhQU29JVVR3TVBDQ0JWd3YwTUxfTHlBSnZxZGpfV0ZkYm9MeS1kVHY1MU5uWkdnY01LOGxWVnlpOE5Pb3JnY211UVBRUlRuRkJUZjN3RXo2bjFkVGNHYm85c0ViTGdKaXdSblFRVWJQXzF6cUpF?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-work",
+   "published": "2026-12-08T20:59:49+00:00",
+   "fetched": "2026-12-11T23:33:13.492319+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
+  {
    "id": "05ff76dcd2e9248a",
    "src_group": null,
    "src_country": "US",
@@ -10858,6 +11173,35 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "1367c46842f03940",
+   "src_group": "chung",
+   "src_country": "EU",
+   "title": "EU Visa-Free Travel for Georgia: From Suspension Threats to Visas for Diplomats and Officials - Schengen Visa Info",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeDVGa2Jzejl3RXRPdlpZdGxTcHktZHNpMnpiQzRER2NtS0xTX2lKNDdFOVFxVmtzZnVrbG9XU0xSbjZZUW8zTU1qOVR2SkpkTkpwdElEdTJvbnlQRS1xMXlLVFhzRDh5TlI5dzgwY2tpZHFMZHh6b2dVRnRPUFYyanpaVGIwTlcxeXBtaUVDNmRlV09Fd09mM1hpcEg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Schengen Visa Info",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-chung-1",
+   "published": "2026-12-08T15:49:29+00:00",
+   "fetched": "2026-12-11T23:33:13.492319+00:00",
+   "visas": [
+    "schengen"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 1.0
   },
   {
    "id": "03c5ebe7e53e0a97",
@@ -68174,6 +68518,37 @@
    "score": 4.0
   },
   {
+   "id": "b43dbc389ae3073d",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "The new Temporary Skill Shortage (TSS) Visa - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdUU3ckRFTVI3VHVPc0ZwTEZCWlRaUDFWODA2Q0RucnJpOFZmQldGUHk5c2Qtdmc1RHotbVFlVW9DV2tyY0xsR29uYURXT0N3VGIzd20zMHprM2FmeWwyX01xVU80T0NmUWE0TjdQSWVYNTVzMmpVVmd2cDZPUGJXYzJtbUxrdTBLSmhKQ2l5Z01nb3ZZRU9SaUtMOFhkT0dFUFRR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal 500",
+   "country": "AU",
+   "type": "news",
+   "source": "au-employer",
+   "published": "2026-11-21T13:10:27+00:00",
+   "fetched": "2026-12-11T23:33:13.492319+00:00",
+   "visas": [
+    "skills-in-demand"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "au-482"
+   ],
+   "si": true,
+   "score": 3.5
+  },
+  {
    "id": "975f23ab947db962",
    "src_group": null,
    "src_country": "US",
@@ -76774,6 +77149,64 @@
    "programs": [],
    "si": false,
    "score": 1.0
+  },
+  {
+   "id": "5839be15059434b0",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Another Trump effort to drive international students away - Dallas News",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNVdOUk9YdzFfNzNEUXVLUjFpZWlGNV9RWDJmcDB6OU1XX0FkRmNmczExdXFIRUlUMVFqOUZ4eUhyQUQ0dklETmFMNXlpazU3aWxya0k0bzNGaGotQ0Vad2tjd0VSTVcyRXZOaWFFcGxpb0FyM0d1ZnNNeHdwTVhEYU5FbHRqeWdnakRRRks2aVExNF9UcnV2TXBHalhOQWV3X1VMN2dvdUgwUQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Dallas News",
+   "country": "US",
+   "type": "news",
+   "source": "us-student",
+   "published": "2026-11-19T08:00:00+00:00",
+   "fetched": "2026-12-11T23:33:13.492319+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "e7471a67a98b008d",
+   "src_group": null,
+   "src_country": "US",
+   "title": "US F-1 visa update: International students can stay beyond four years without extensions - Business Today",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNlJxeVF3RXpqUTR0bU9wbnl6SklaWkFCQkE3MnBFV2FMXzJENEdtTnFtRy1LTWtnNmJJVjdYX3llQ0NNV2l1N1hXRDhWYjdQbjlDVHdGdDZ3dVFPMndyMjg1YzZVQXZoYllmbU13NnliRGl3bnpqMTlJdXZ6cE1DMk9wT1dvM3BZTGNkY1BITUFVZ0xGMVJoUlpHeExtTzAzODBSYlB1TEVRYkFlMl94d0dpa3JCXzE2SFZWRHJSWUp5WlppbkNwOW9DZDZkZFgweWxUdGZsTUdSWmhpenA4YnV2Z9IB6AFBVV95cUxQdVZZWUl5eTdSek5TQ0o1bVJtZWNrM1JhRjRLa29Rb0twSUxxZ3BrdVRKWHBHYlFsSmRjVWkwQnhNaFRJTklIblN1bC10MkU1VHRQVzdoVndPS21GTzgzSU5MS19xYlEwOFM5ZE5KVGNhWHRISGxWaTFDRzdRc3ZlRkV1NlRGeVBHOXFPNmVJczFfMzBVX3RxSjJvMlEzLUhEangwaXQ1MGNPUllDRVlEQ0xpUHFtOTBTbUlhY2ZYWFZ4X3RFY1M2THBPR3J0RExuYzA4bjlOZXUzYjRTajFFYmpXX3Jka2R4?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Business Today",
+   "country": "US",
+   "type": "news",
+   "source": "us-student",
+   "published": "2026-11-19T08:00:00+00:00",
+   "fetched": "2026-12-11T23:33:13.492319+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "828896b3f94a4051",
@@ -92473,6 +92906,31 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "36a6df12aa3613a3",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "Amendment Circular No. 2026-36 - Immigration New Zealand",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0JpQlRNRno4MUg5dzFHZTJaalpKT0NFT01OQmdqY0RZUU9lWmM3Uk1XdXNScW5fMlFhYWhNVFE1dlFQcHp2VzVBUmlJdXU1ZmotMXlnSmtjZGlqanphR0NPV1FkSHIzLWZ2TmNELUFmWm5kMnVydEtJTnJzX21oVnctd2lORWZLeHVac3k2ckFEYThDTjRjX1I1SGNWOWFFeld4NFFR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Immigration New Zealand",
+   "country": "NZ",
+   "type": "official",
+   "source": "nz-gov",
+   "published": "2026-11-16T08:00:00+00:00",
+   "fetched": "2026-12-11T23:33:13.492319+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "gov",
+   "programs": [],
+   "si": false,
+   "score": 5.5
   },
   {
    "id": "8ef05ccfc5846223",
