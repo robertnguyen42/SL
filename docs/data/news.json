@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T02:33:53.680825+00:00",
+ "updated": "2026-12-11T03:05:51.962298+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -357,8 +357,8 @@
   {
    "id": "us-gov-state",
    "name": "Bộ Ngoại giao Mỹ – Visa Bulletin & thị thực",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-gov-dol",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 26
+   "count": 27
   },
   {
    "id": "au-du-lich-vi",
@@ -466,7 +466,7 @@
    "id": "au-skills-in-demand",
    "name": "Google News – Úc – 482 · Tay nghề tạm trú (Skills in Demand)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-employer",
@@ -478,7 +478,7 @@
    "id": "au-skilled",
    "name": "Google News – Úc – 189 / 190 / 491 · Tay nghề độc lập & đề cử",
    "ok": true,
-   "count": 24
+   "count": 25
   },
   {
    "id": "au-student",
@@ -562,7 +562,7 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 34
+   "count": 35
   },
   {
    "id": "au-sheet-khac-1",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 26
+   "count": 24
   },
   {
    "id": "us-visa-bulletin",
@@ -718,7 +718,7 @@
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -838,19 +838,19 @@
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
    "ok": true,
-   "count": 11
+   "count": 9
   },
   {
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
-   "ok": true,
-   "count": 21
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-smc",
    "name": "Google News – New Zealand – Skilled Migrant · Định cư tay nghề",
    "ok": true,
-   "count": 37
+   "count": 38
   },
   {
    "id": "nz-aewv",
@@ -987,6 +987,68 @@
  ],
  "items": [
   {
+   "id": "d8d0bca60d4f3fde",
+   "src_group": "tay-nghe",
+   "src_country": "US",
+   "title": "US Labor Department Finalises Higher Prevailing Wage Rules for H-1B, H-1B1 and E-3 Visa Programmes - Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNc2pvS05qS2p6T3duMld3MGNNWm5JV3d0UTJkcmt2VVVfcDFESkkwck16SGJaQ1gxLUJ3YlhnWVdjOGlMaGZxNVNlX3lOdnQyU2t0NjVUdjZZa3Bqa1dUTmtweWp5cHhBNGZxTGR1d1BoUTlRckduVTVGVHBUazBuWUR4bXpMOGVLSWw3M3JlNGZuY2hCekd6VA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Wisevoter",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-tay-nghe-1",
+   "published": "2026-12-11T02:58:00+00:00",
+   "fetched": "2026-12-11T03:05:51.962298+00:00",
+   "visas": [
+    "h1b"
+   ],
+   "groups": [
+    "tay-nghe",
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "us-eb3"
+   ],
+   "si": true,
+   "score": 6.0
+  },
+  {
+   "id": "98d165084024dedc",
+   "src_group": "tay-nghe",
+   "src_country": "US",
+   "title": "H-1B Visa Impact: TCS, Infosys, LTM, Wipro Among IT Stocks In Focus As US Finalises Wage Hike Rule - شبكة تواصل الإخبارية",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ZbnZaRkFOOWNQSE9LcVJOTHFJaDZncWpJZmxScUVVT1dBY1BjeFFxNkJReFY1S2VhX0szX29fZkQ0NWNka25fVlo2NDYtQUtsNHhV?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "شبكة تواصل الإخبارية",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-tay-nghe-1",
+   "published": "2026-12-11T02:38:50+00:00",
+   "fetched": "2026-12-11T03:05:51.962298+00:00",
+   "visas": [
+    "h1b"
+   ],
+   "groups": [
+    "tay-nghe",
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
+  {
    "id": "797468d77c5471c2",
    "src_group": "tay-nghe",
    "src_country": "US",
@@ -1066,6 +1128,39 @@
    "lang": "en",
    "policy": true,
    "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "us-eb3"
+   ],
+   "si": true,
+   "score": 6.0
+  },
+  {
+   "id": "2a46a04c2fdc3119",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Kroger PERM Suspension: Labor Department Freezes Green Card Filings - immigration-analytics.com",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE45VHNaRVFlaDlOTl9oc01xRElqNUZBV0xQLWlTdlJ2dGNqSW54aC1zS2lUM2JzY3Vtd1FXbDNWOTdsdmw0MmJDYXhyRzNEb2dXU2t4S2RwVm83Z2ZqUUQ2eFJSRHdMT0s0WTRPUXR5SE9Bc3hma3Vn?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "immigration-analytics.com",
+   "country": "US",
+   "type": "news",
+   "source": "us-eb-work",
+   "published": "2026-12-11T00:24:49+00:00",
+   "fetched": "2026-12-11T03:05:51.962298+00:00",
+   "visas": [
+    "eb-work",
+    "green-card"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
    "prio": true,
    "tier": "press",
    "programs": [
@@ -1523,6 +1618,31 @@
    "groups": [
     "chung"
    ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "76d607706acc177d",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "‘She just wants to go home’: Sri Lankan woman stranded in Cook Islands for three years after New Zealand asylum bid and Australian transit visa refusals - The Australia Today",
+   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPemprNS02MlFwQTJLUS1wMmtKWm9Oal9CVENsOUQ3NWVJUldBZzVVYzVEZDR5N2V5dkFjcDFKUTRPdGtrSnYzOXQ2X1MxNk44OFRYNEJnclU4bUtZVkpUYmxDZTNGYW1KMC1zNl90WElvN3Z4WXRBQ3VORXE1dXQ1UVY3YVF5MGNJT0dMRjc4bjZHdFFKWk5lb0QwQ0huem9jWldmVjdjVUtVUWJ5aHZ0ZURkbGpzSUFHNG9nNmYzRGdiekV0b0Itb3hVZTNZWThuWUFrNGo4SG5XQWFXclFoU2VjZEVsc2VldV9rRGpkY1pla0p4THFpNllCX29mU254bERPV05LeklfT2s0RXUwZFlyZnliQQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Australia Today",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-10T20:46:12+00:00",
+   "fetched": "2026-12-11T03:05:51.962298+00:00",
+   "visas": [],
+   "groups": [],
    "lang": "en",
    "policy": false,
    "direction": null,
@@ -2778,6 +2898,31 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "d6d419e134c9f07d",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "The ins and outs of migration need more thoughtful policies - Inside Croydon",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeTNNdGR5QVk2NFhHT2VfWm5pbTAtSUhuR1F4dXBfY0ZFTjM0bVdoT2VHaTFKdngtbHJIbHlDOTVHU0l1aGhwTmxUbUlyRUhoT1NRMV9zcWxoeGpWNWtRYTRTNWNJMFpxOTM5NlVZVDd0M01QVGpfSkUzRktPMkRCQ2JnQnhBd1pOSDByNEswM21DY1drYVh2OVZSX3o2Z9IBowFBVV95cUxNZ3dyX3NMb3ZwUlg5Nm44V2JBOERmT3Q0WXRqOEZ3dUZ0UmFfTEVVSE1TMGZ6UDQ5cVhJVUJyR29HSk9mclJ6dlhEYkRBVmY4SURrU3RqLWx6Q1VQSmdXVWVuTXhqMUJXOUxmME00NG9NOXZOajN4dUxaTlBvMEZ1MmFYZ3pzX1AxMGJOSldndEM2ajMxRExpYWlRTVI0bFVxbm9R?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Inside Croydon",
+   "country": "AU",
+   "type": "news",
+   "source": "au-citizenship",
+   "published": "2026-12-10T11:08:05+00:00",
+   "fetched": "2026-12-11T03:05:51.962298+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "c0fd1b4830b1489e",
@@ -38635,6 +38780,35 @@
    "score": 4.5,
    "title_vi": "Chính phủ Mỹ đề xuất thay đổi một câu trong mẫu đơn visa, ảnh hưởng đến H-1B, L-1, O-1, TN, E",
    "ai": true
+  },
+  {
+   "id": "edd873efd9d5a359",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Passerell calls for action over lengthy family reunification delays - RTL Today",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMXZpSnJZRUZZQURNWVlNb0VxZHFORGl0dlB6TGUzdFVBd2RGSlpHSnlJU281Q3NzQ1dYYzcwdjZfSUVZWGcxRTl3QzRuQ1dMNEt3NVN2dm9kYnh3QlZsSWNfNkJxWTduQ0lHLWpLaDViN0ZXbUl0VlgwRVRrQUQxeGRRLW1Ja0g3ZUEtajlBN29RWHZTVHBpRUlEbWd4TnZLTEZrRkNmUFNtN0xYeUo4SkswcVI?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "RTL Today",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-family",
+   "published": "2026-11-29T08:00:00+00:00",
+   "fetched": "2026-12-11T03:05:51.962298+00:00",
+   "visas": [
+    "family"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "c93ca0a2da7365bb",
@@ -88115,6 +88289,33 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "05388aafd7c07a06",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "IRCC processing times: October check shows no monthly refresh yet - https://ircc.com/",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Mb1dVZG9qVWVtQ0RTeUNDYmRSNENuT01Xd3BTbm9KdVJIOXdUZlBEVmxaajdBNTlqT19QMEhiQ2hiVkJOODBXODdHbWhsUDFpYzhVaWdFaGtMUkFtYkQyV2ViVDlwakp3LU1JVDVOWlQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "https://ircc.com/",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-family",
+   "published": "2026-11-16T08:00:00+00:00",
+   "fetched": "2026-12-11T03:05:51.962298+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": -1.5
   },
   {
    "id": "8ef05ccfc5846223",
