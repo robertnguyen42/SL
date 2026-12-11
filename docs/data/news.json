@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T03:05:51.962298+00:00",
+ "updated": "2026-12-11T03:37:47.699160+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -357,8 +357,8 @@
   {
    "id": "us-gov-state",
    "name": "Bộ Ngoại giao Mỹ – Visa Bulletin & thị thực",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "us-gov-dol",
@@ -376,7 +376,7 @@
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
    "ok": true,
-   "count": 18
+   "count": 19
   },
   {
    "id": "cb-gov",
@@ -417,20 +417,20 @@
   {
    "id": "nz-travel-vn",
    "name": "Google News – Du lịch NZ cho công dân Việt Nam / ĐNA",
-   "ok": true,
-   "count": 4
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-travel-vn",
    "name": "Google News – Du lịch AE cho công dân Việt Nam / ĐNA",
-   "ok": true,
-   "count": 9
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 27
+   "count": 26
   },
   {
    "id": "au-du-lich-vi",
@@ -466,7 +466,7 @@
    "id": "au-skills-in-demand",
    "name": "Google News – Úc – 482 · Tay nghề tạm trú (Skills in Demand)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "au-employer",
@@ -478,7 +478,7 @@
    "id": "au-skilled",
    "name": "Google News – Úc – 189 / 190 / 491 · Tay nghề độc lập & đề cử",
    "ok": true,
-   "count": 25
+   "count": 24
   },
   {
    "id": "au-student",
@@ -556,7 +556,7 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 14
+   "count": 13
   },
   {
    "id": "au-sheet-dau-tu-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 35
+   "count": 36
   },
   {
    "id": "eu-golden-visa",
@@ -843,8 +843,8 @@
   {
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 21
   },
   {
    "id": "nz-smc",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -940,7 +940,7 @@
    "id": "ae-sheet-khac-1",
    "name": "Sheet – Dubai (UAE) – Khác (1)",
    "ok": true,
-   "count": 6
+   "count": 5
   },
   {
    "id": "ae-sheet-khac-2",
@@ -986,6 +986,38 @@
   }
  ],
  "items": [
+  {
+   "id": "89760137898a2dac",
+   "src_group": "tay-nghe",
+   "src_country": "US",
+   "title": "U.S. Labor Department Finalizes Major Wage Increase for H-1B and Green Card Programs - NepYork",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZmg2WndhNWlsOVVuVUFHME5KRElfeHRZX0x1V2daWmJRek1WSDRDTWhyVkMtNlU4Z3FsNkhwQ2xzSzduZm1raW1EN0pnZWFkOXFuZ0wyNTYzRHpTdF9Fb1NJeURoX1VQMmdNQ3V5UEgwaF94Y2hpSVZVb1lVanZBY3E3akpsTFdVWDhoejhyM2NUM1pseDhkZjlSS3NjcWhObU9wTTJPYjlZWkxaSjdyMHl0SW54Zw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "NepYork",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-tay-nghe-1",
+   "published": "2026-12-11T03:08:13+00:00",
+   "fetched": "2026-12-11T03:37:47.699160+00:00",
+   "visas": [
+    "h1b",
+    "green-card"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe",
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
   {
    "id": "d8d0bca60d4f3fde",
    "src_group": "tay-nghe",
@@ -1049,6 +1081,35 @@
    "score": 4.0
   },
   {
+   "id": "080c3fef0657ddc2",
+   "src_group": null,
+   "src_country": "US",
+   "title": "US Firms Face Higher Costs as New Rules Hike H-1B Workers’ Wages - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR0JSTVdZWnllc1JHc2lPU0VvaUNHaXQwZ2IwRDh0MEJxUGM2WGl6b2lWRmZIR1Bjc2dsdWUzcDBWOHl6OFp6eUlHV1BpUGEwZ3Fpams0cHlwb0FsVlZwS2kxdWRHZjVEWGVoeTBsRXdSQ3RJeFdldnFvMTdybndIQmZObkJKLXM2VXNNZThJWm9WU2JUWWdnaUY1Z25GUGVpQ1FpOWVkcER2VXU4RktSVVdKajA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Bloomberg.com",
+   "country": "US",
+   "type": "news",
+   "source": "us-h1b",
+   "published": "2026-12-11T02:36:00+00:00",
+   "fetched": "2026-12-11T03:37:47.699160+00:00",
+   "visas": [
+    "h1b"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
    "id": "797468d77c5471c2",
    "src_group": "tay-nghe",
    "src_country": "US",
@@ -1096,6 +1157,31 @@
    "source": "nz-smc",
    "published": "2026-12-11T01:41:10+00:00",
    "fetched": "2026-12-11T02:01:51.907379+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "1282fabcede05a30",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "NDIS changes, delayed projects and higher visa fees: What the latest budget update reveals - SBS",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaGE0UXlwT1JLa2J2RXJSRlVfeVNQUnctbWlaNEprdW1VaUJMdDBhUFBYU21Nc3Z6dHNKVlJBSWNkUHBCZWMxQmJiR1lwSTllSkxxdDBtVm5ZYUZzUUdXOV9jTE9kYnBUQVhKTmxVNDVmREZfbUZSYXRTcWdzaWUzNW9RNU9laHRwQW0zRm03Z0hkMVZrS2NBZTBoZXZOOWV4Vzg0YzdWNm54QVZDTmVYZmJGLTF1WFdrLUkwbjdQR0NsRWlaNExFZmd3?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "SBS",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-11T00:57:57+00:00",
+   "fetched": "2026-12-11T03:37:47.699160+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -1833,6 +1919,31 @@
    "groups": [
     "khac"
    ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "dbb2c3ec861bbd14",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "Zero: No applications under India FTA visa yet despite warnings of 'butter chicken tsunami' - https://awaaz.co.nz/",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMXVVM01SSTlHWnA0V0p1SlZzckdERG9RcHZoNTBuWVNrWkVRTE84bHluSG5pSmtNdlRMYmVGQThsYnRrLTFvQ0ltc2dQa1cyMmlYMWtMSzRQNVRSYnROVnRTY2FuRU5uaEctQll6b2Vva3N4SXo3SWZFUTlwUUp6T0ZLQm03ak9TOFdnd1UwbjdrTW1teDJtS1BobWJuRUxUcFM3LUk2YU1VdWZoNHRlbjdoYzFIWl9rcUotNlU0dw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "https://awaaz.co.nz/",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-10T19:27:05+00:00",
+   "fetched": "2026-12-11T03:37:47.699160+00:00",
+   "visas": [],
+   "groups": [],
    "lang": "en",
    "policy": false,
    "direction": null,
@@ -49256,6 +49367,31 @@
    "score": 6.0,
    "title_vi": "St. Kitts and Nevis đạt thỏa thuận với EU về việc chấm dứt dần chương trình CBI trước năm 2030",
    "ai": true
+  },
+  {
+   "id": "a086c34cfde30fcd",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "173 Irregular Migrants Return Home From Libya - Daily Voice Of Asia",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZWpBM3BvNE9taW9WbzVwdFVXdVlSeDUwZFh1QkNCaVNFU1N1SGIyZjd6TXgtTE1URlcxV3dEb0tsYnRkZ0ZEa3E2cDNveGVLX05Vc1dnb1gzSkZ2ZHhmd1RWODdtYzFfTjdkU19JSUI0UVlDSEM2ZnpjLWx5SmdQZEtwbw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Daily Voice Of Asia",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-work",
+   "published": "2026-11-26T08:00:00+00:00",
+   "fetched": "2026-12-11T03:37:47.699160+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "39a007df45010fcd",
