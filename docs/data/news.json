@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T03:37:47.699160+00:00",
+ "updated": "2026-12-11T04:09:41.791428+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -376,7 +376,7 @@
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
    "ok": true,
-   "count": 19
+   "count": 18
   },
   {
    "id": "cb-gov",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 32
+   "count": 31
   },
   {
    "id": "au-travel-vn",
@@ -412,19 +412,19 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "id": "nz-travel-vn",
    "name": "Google News – Du lịch NZ cho công dân Việt Nam / ĐNA",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 4
   },
   {
    "id": "ae-travel-vn",
    "name": "Google News – Du lịch AE cho công dân Việt Nam / ĐNA",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 9
   },
   {
    "id": "us-du-lich-vi",
@@ -478,7 +478,7 @@
    "id": "au-skilled",
    "name": "Google News – Úc – 189 / 190 / 491 · Tay nghề độc lập & đề cử",
    "ok": true,
-   "count": 24
+   "count": 25
   },
   {
    "id": "au-student",
@@ -502,7 +502,7 @@
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
    "ok": true,
-   "count": 13
+   "count": 14
   },
   {
    "id": "au-parent",
@@ -556,7 +556,7 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 13
+   "count": 14
   },
   {
    "id": "au-sheet-dau-tu-1",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 24
+   "count": 25
   },
   {
    "id": "us-visa-bulletin",
@@ -658,7 +658,7 @@
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "us-sheet-khac-2",
@@ -718,7 +718,7 @@
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
    "ok": true,
-   "count": 31
+   "count": 30
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 36
+   "count": 35
   },
   {
    "id": "eu-golden-visa",
@@ -838,7 +838,7 @@
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "eu-sheet-khac-3",
@@ -850,7 +850,7 @@
    "id": "nz-smc",
    "name": "Google News – New Zealand – Skilled Migrant · Định cư tay nghề",
    "ok": true,
-   "count": 38
+   "count": 37
   },
   {
    "id": "nz-aewv",
@@ -867,8 +867,8 @@
   {
    "id": "nz-business",
    "name": "Google News – New Zealand – Doanh nhân · Business Investor",
-   "ok": true,
-   "count": 7
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-student",
@@ -921,26 +921,26 @@
   {
    "id": "ae-sheet-chung-2",
    "name": "Sheet – Dubai (UAE) – Chung các loại (2)",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
-   "ok": true,
-   "count": 8
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-sheet-dau-tu-2",
    "name": "Sheet – Dubai (UAE) – Đầu tư (2)",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "id": "ae-sheet-khac-1",
    "name": "Sheet – Dubai (UAE) – Khác (1)",
    "ok": true,
-   "count": 5
+   "count": 6
   },
   {
    "id": "ae-sheet-khac-2",
@@ -986,6 +986,91 @@
   }
  ],
  "items": [
+  {
+   "id": "9ddc81885853ff68",
+   "src_group": "chung",
+   "src_country": "US",
+   "title": "US Labor Department suspends Kroger green card applications, investigates foreign hiring - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPd25JaWMxTFd0YnFTRElMOE1nYjNxN1BCRm56QjBrNkhaLUdfY092aW12R3U1TW1IaktKUHY1VEJiNG1vUTFxVXFfMVZYaFVRNnRUZkFOYzFVRjJweTV0dV9LUmF0MlI2TFN1MGpPVkdleGU1YUdZUGJvWjhLVWtpZWh6YVEtQlZEdEkxMFFpcTVTYlBsT2hfdktlbGNLZkhWOC1IdVBuUkllbFNQWGVYUFZDa1ZJZk9USGFkNGdJckFsSlRnYVhhVnZiYldqZw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Reuters",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-chung-1",
+   "published": "2026-12-11T03:58:26+00:00",
+   "fetched": "2026-12-11T04:09:41.791428+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
+  {
+   "id": "8a30c47dc64699bd",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Do I have to pay to replace a green card that never arrived? Not if USPS or USCIS lost it, under new guidance - Nacionale",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdl9TYVEzQ2g4SWZ4SUVrWkwxS1pyOGtJOG1kd3RWREFyVHZzS3plSlpsbm9iODFPLV85QU81T09CZElJWG42S2hRWmxKODVDNV9la3dBc2p3U2JMVTVucm15czMwX1hzdkU4a0ZrRmhNN2cwLVdQQ3Zjai1WVlZJOFowaGtZQ0ZTWWtWNWNlMHhQVFNEMDN3Vjl2NXRyaFFzb0FKUDNmR1VoZW9pdlpvTkJJTGVxRFBTVVhtZFJB?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Nacionale",
+   "country": "US",
+   "type": "news",
+   "source": "us-green-card",
+   "published": "2026-12-11T03:55:00+00:00",
+   "fetched": "2026-12-11T04:09:41.791428+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "be456450024d5e10",
+   "src_group": "chung",
+   "src_country": "CA",
+   "title": "Canada PR blow for Indian students: Quebec shuts down popular PEQ graduate pathway permanently after 31,000 applications overwhelm intake - The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxObjRSTXd5XzNpTmJqWFVUcUJ6WHJic0k1ektGMm5jdGVORDA4TmNUTTRYaUZ3ck1DVmczMzZOVmZkNUFsd0w3bWljaHVMVUJiQnMtRVVQbzFVV1BRN04xTG8yQkRUQkxmTTVsbnhwd0hrcVdUZDUzbUp4aHc5SXJDcF9xenY4MFA2RFEyREIyYi1ySm8zQ3R3UHRaWmtQaVkwS3BheWZXRVBSRFNkcjlSWHg0SFJWV2c3YlB0QnM4TVZpVTF1X2ZNWTMtM1F4cDg4Y0VpcUQzUTh3aEp1V1pFa0x4QVZ3VEJ6REFrMkExeFE4dWhiN2liY3JxRHE5ZkhHY0RIYjNNdmgyUXlFN1FXck1rcjNseXI1WVFTYUxVdUkyWEtlWjh0eWlpa3FGRE5qbV9Mb3RHWl8yM2x0Q2VMZjVB?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Times of India",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-chung-1",
+   "published": "2026-12-11T03:48:00+00:00",
+   "fetched": "2026-12-11T04:09:41.791428+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
   {
    "id": "89760137898a2dac",
    "src_group": "tay-nghe",
@@ -23255,6 +23340,31 @@
    "score": 0.0
   },
   {
+   "id": "48643d89e1680a83",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Who is eligible to be considered for a 10-year South Korean visa? - Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQnd5UlRRLXptMTlpLXlfODRuSE1hYkg5NTBGLUZydldETnpzSHQzdWJxZ1pMaDZWeVBNRGxkUW94NmRTNUJCbnluX0liWExNdllXbndKblJhd3RKaHY2WE5CVXU3d2RxYkJwbnAwUVBZVkpJSEg5T2ZSQThxajVfNDlpenh0V3h5cUwycg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Vietnam.vn",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-travel-vn",
+   "published": "2026-12-03T08:00:00+00:00",
+   "fetched": "2026-12-11T04:09:41.791428+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "97a8a76a6f45e0b2",
    "src_group": null,
    "src_country": "NZ",
@@ -36391,6 +36501,35 @@
    "source": "us-green-card",
    "published": "2026-11-30T08:00:00+00:00",
    "fetched": "2026-12-11T02:33:53.680825+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "2b36fc43f59764af",
+   "src_group": "chung",
+   "src_country": "US",
+   "title": "Supreme Court to Decide If Thousands of Immigrants Eligible for Green Cards - Newsweek",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQWh4ZV9ERG1CWldtdXZxVVQza1NPTnMwMVpVQkpXcjBkR1FFdFZFa1MzN0NsQ0FUdTh0UHh3T2FJMWdOYjZtRHVRcE9fcTNOY09ScHd2aGp2UTYzUVAxN2V6eEFmbVRUeXNpVDhCS3pGTmtUYURvdFVTaFNTNDBvYmZEeldYclZ6dVVwVFMzZm82eC1yWXRTOUF0U2w?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Newsweek",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-chung-1",
+   "published": "2026-11-30T08:00:00+00:00",
+   "fetched": "2026-12-11T04:09:41.791428+00:00",
    "visas": [
     "green-card"
    ],
