@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T04:41:37.883703+00:00",
+ "updated": "2026-12-11T05:13:33.665000+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -376,7 +376,7 @@
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
    "ok": true,
-   "count": 18
+   "count": 19
   },
   {
    "id": "cb-gov",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 33
+   "count": 32
   },
   {
    "id": "au-travel-vn",
@@ -466,7 +466,7 @@
    "id": "au-skills-in-demand",
    "name": "Google News – Úc – 482 · Tay nghề tạm trú (Skills in Demand)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-employer",
@@ -501,8 +501,8 @@
   {
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 13
   },
   {
    "id": "au-parent",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 24
+   "count": 26
   },
   {
    "id": "us-visa-bulletin",
@@ -718,7 +718,7 @@
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
    "ok": true,
-   "count": 31
+   "count": 30
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 35
+   "count": 34
   },
   {
    "id": "eu-golden-visa",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "cb-grenada",
@@ -986,6 +986,33 @@
   }
  ],
  "items": [
+  {
+   "id": "15659bd4e73b89d7",
+   "src_group": "khac",
+   "src_country": "EU",
+   "title": "ECB Interest Rate Decision: Key Questions Ahead of December Meeting - Global Banking & Finance Review",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3V0RkdnRnWTBjcnFwNlFXazBtWUNSbzVzUTFBajVTN0hsZnJZNDhVTkJ0dlFDZUp0VFg3d2RrSF9OWTV1M2xJWHdrUElzRk4zWEhETE5wQ1p0M0s3aGVYYTM2bUotdEExTVQ3aFdMQWJjWkJB?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Global Banking & Finance Review",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-khac-1",
+   "published": "2026-12-11T05:08:44+00:00",
+   "fetched": "2026-12-11T05:13:33.665000+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "9ddc81885853ff68",
    "src_group": "chung",
@@ -1161,6 +1188,36 @@
    ],
    "si": true,
    "score": 6.0
+  },
+  {
+   "id": "230f0067c88da520",
+   "src_group": "tay-nghe",
+   "src_country": "US",
+   "title": "US Raises H-1B Visa Wage Requirements From February 2027, Indian Applicants Impacted - Outlook India",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdUMyTDBVSWhLRmJiSVJ2eTJpVHNmRlhTVFk2cVVJS212UDBNZldOYjgzUTJiVUpuLXpKZGZWX3JrdW9GQkRjVmRqWElnT2Q0ZUVubG16M1FFMTFHN1BZc3RFTUowRmJDNEJSakNGTjY5UkNFMzNCS1lQMExrWkpGNkVHMGVqdjUwOVZZVWVuUVZrX2ozZkJVSHl6NGNGRXY10gGuAUFVX3lxTE5sR3NDSGhkRl9TVjVzLTNzQ3NiMzBfNEJ5NGFkc2ROeWFQa3JhUFpmS01UdGdwWlgtUFlNcVNhMlBiUFlDajdYUTVaMEhDWHVGMDA0eFFUVGxpc3lZQ3BXMUt6WklJXzFzTW14TndqSkM1alFndVI3ZHV3NHoxeTh0Q1FIQTdnUExmTDIzZHJUZ0lHbk9ZV0NBUWk0dmFQY3NmcUFnU1NRbzRaRzE5QQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Outlook India",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-tay-nghe-1",
+   "published": "2026-12-11T02:50:08+00:00",
+   "fetched": "2026-12-11T05:13:33.665000+00:00",
+   "visas": [
+    "h1b"
+   ],
+   "groups": [
+    "tay-nghe",
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
   },
   {
    "id": "98d165084024dedc",
@@ -5877,6 +5934,31 @@
    "programs": [],
    "si": false,
    "score": 4.0
+  },
+  {
+   "id": "928ad1682cd4269d",
+   "src_group": null,
+   "src_country": "US",
+   "title": "VP JD Vance of Ohio is wrong. The time for immigration reform is now - News From The States",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPLXJKM2lqTnhsc091QVZoalBiZkkzR0lYQk04VFZXZ0FTSVRpNXJlRVdzVzJpUFZzOFBlT0F3cjloUnNlWkFRLXlqUkxqVl9kSXcyNzlEX3hadnRUZU8xQ1p4Z0dqT291c0FkdXE3UEhicVFvWlM1SnYybENzOGJZR25sTGNYUUxSVE1LNjRQbm8zaTdGbVY4?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "News From The States",
+   "country": "US",
+   "type": "news",
+   "source": "us-family",
+   "published": "2026-12-09T08:30:19+00:00",
+   "fetched": "2026-12-11T05:13:33.665000+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "d632152de1a6274a",
@@ -10691,6 +10773,39 @@
    "programs": [],
    "si": false,
    "score": 1.5
+  },
+  {
+   "id": "ce06d359a68bf17f",
+   "src_group": null,
+   "src_country": "US",
+   "title": "DOL launches H-1B, PERM audit, raising scrutiny for thousands of Indian professionals - The American Bazaar",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ2t5NUdDeDBFLUxOckJfUEtxMkNWNW1GM1JHVFhiMnNwOV83blFEVXdTa253Tm5jN2prd0x2RWFlWUt4X0xBUUxFM1dBU1dlTldlMlJobm5CTE84NWc0OWpUVUhleFlQWkdyWkZsOEVMX28wZ25ndFZKaDJfbENQVXpNZVV1cDdBdkxHZ1FCTnp2SUd2Y0x2TTE0a2FuUzNuUGNHWXowUnBBbkwtMmNJaVN6aGs?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The American Bazaar",
+   "country": "US",
+   "type": "news",
+   "source": "us-h1b",
+   "published": "2026-12-07T16:37:20+00:00",
+   "fetched": "2026-12-11T05:13:33.665000+00:00",
+   "visas": [
+    "eb-work",
+    "h1b"
+   ],
+   "groups": [
+    "tay-nghe",
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "us-eb3"
+   ],
+   "si": true,
+   "score": 6.0
   },
   {
    "id": "557fe2a2a0adfabf",
