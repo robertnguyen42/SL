@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T19:19:06.274343+00:00",
+ "updated": "2026-12-11T19:50:52.298356+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -376,7 +376,7 @@
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
    "ok": true,
-   "count": 18
+   "count": 19
   },
   {
    "id": "cb-gov",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 34
+   "count": 35
   },
   {
    "id": "au-travel-vn",
@@ -424,7 +424,7 @@
    "id": "ae-travel-vn",
    "name": "Google News – Du lịch AE cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "id": "us-du-lich-vi",
@@ -435,8 +435,8 @@
   {
    "id": "au-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch AU",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-du-lich-vi",
@@ -466,7 +466,7 @@
    "id": "au-skills-in-demand",
    "name": "Google News – Úc – 482 · Tay nghề tạm trú (Skills in Demand)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-employer",
@@ -490,19 +490,19 @@
    "id": "au-graduate",
    "name": "Google News – Úc – 485 · Tốt nghiệp ở lại làm việc",
    "ok": true,
-   "count": 19
+   "count": 20
   },
   {
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 37
+   "count": 36
   },
   {
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
    "ok": true,
-   "count": 12
+   "count": 13
   },
   {
    "id": "au-parent",
@@ -538,7 +538,7 @@
    "id": "au-sheet-tay-nghe-1",
    "name": "Sheet – Úc – Tay nghề (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-sheet-tay-nghe-2",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 25
+   "count": 27
   },
   {
    "id": "us-visa-bulletin",
@@ -850,7 +850,7 @@
    "id": "nz-smc",
    "name": "Google News – New Zealand – Skilled Migrant · Định cư tay nghề",
    "ok": true,
-   "count": 37
+   "count": 38
   },
   {
    "id": "nz-aewv",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "id": "cb-grenada",
@@ -1292,6 +1292,35 @@
    "fetched": "2026-12-11T18:15:30.566554+00:00",
    "visas": [],
    "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "e844db10b3f77f6d",
+   "src_group": "chung",
+   "src_country": "EU",
+   "title": "Indian embassy warns nationals of Schengen Visa fraud, says several detained after illegal border crossings via Bosnia - www.indiagazette.com",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQekxSSmdzbnBIbDVNZUNsWjh5eUo0Y2tReE1zQmF6eHB3eU5XbWFobW11dXNRem9WR1BicFBnNkNsZkRLakRjbTNUOFFyczQtazkzY1REcDQ0ZGk4Zk1URzI2c0hSZjBab0N2Q2dRVG1UX2pnUG5uZUtCMDNmVG5vNDF0UWNua2NSYi1YZXRXaHlGT2l0em9lb0RzQjdYOEMzY1hzX2x3cGJwdVRhakZhTk44S0xOdWVkU3JmLVlMSmZBb3N0RDJkTkdXQkFfNzNfUXdNZ2dWX3BWTzVkd2hrTzFVc3I4QjVvYnlSeWFnQWZBVVk?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "www.indiagazette.com",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-chung-1",
+   "published": "2026-12-11T14:54:00+00:00",
+   "fetched": "2026-12-11T19:50:52.298356+00:00",
+   "visas": [
+    "schengen"
+   ],
+   "groups": [
+    "chung"
+   ],
    "lang": "en",
    "policy": false,
    "direction": null,
@@ -5837,6 +5866,31 @@
    "score": 0.0
   },
   {
+   "id": "911f0216fe909ff0",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "The Changing Face of Australian Shoppers: Visa reveals how AI, value, and trust are reshaping holiday spending - iTWire",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQXzIxNXZ3bnpsOGlkdWxjTFQzbW5HenZsY19RUG5fSzk1SU10bTE1SllRakR5M2pHRUlLMnptN3NlUTYwNUxIODdsTV9VUkc5VjNtU3dONW5TckRtdjRtV2FPOHQtSFBMLTlqTGM3NlJJbW9PVFo2TFljMUpxV3pCenp3OXEyVmUyMUcxcFBLamp1X09VZjBXZU1NcDdBeVVxbHVndzlNQ1BwRWxJZTA1YVNwc2k4QlNfMnVpRUZMNHlVNnU0dWNGVkV5NVN0ZTVabFlYMXNoM1BXYkFwWm9ka2twY1NIckxCOFJ6Rw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "iTWire",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-09T23:36:52+00:00",
+   "fetched": "2026-12-11T19:50:52.298356+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "df5c3fbdfe9f0cc8",
    "src_group": null,
    "src_country": "AU",
@@ -9147,6 +9201,35 @@
    "score": 0.0
   },
   {
+   "id": "a0486efde3bef62a",
+   "src_group": "chung",
+   "src_country": "EU",
+   "title": "Portugal Confident About Christmas Border Checks as Travel Industry Urges EU to Pause EES Biometrics - Schengen Visa Info",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOLUF5dXlUbVY5NjZJRy1TMDdYYUtwQzZfbHpDX2ItUGdzalk2NlFFRTVYeHN2MGY1YVgybWVMZGdfcG9TSk1oTU5QaGlmNTQyZ3lPRDJUdTFTeE5ZdTNRRk5MSngybWE1Zm5Lemwwdjk0MmJlelZPMWVVbWNOaGZhQlJFYzlDeHBLWmJEWTZILXVFQ3JVVS1SWFJnLUlfWnd1MXpEMkNtMVJOR2tldTgtTnpnQ3V3cTY2MGpTOG9vSGNrdXNQMHdBaUpOMENVUlR1?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Schengen Visa Info",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-chung-1",
+   "published": "2026-12-08T22:08:01+00:00",
+   "fetched": "2026-12-11T19:50:52.298356+00:00",
+   "visas": [
+    "schengen"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 1.0
+  },
+  {
    "id": "14c52b5b47134ad7",
    "src_group": null,
    "src_country": "CA",
@@ -10709,6 +10792,35 @@
    "source": "eu-student",
    "published": "2026-12-08T09:18:35+00:00",
    "fetched": "2026-12-08T20:34:09.811989+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "5fa1fd924be385fe",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Hungary Student Visa: Full List of Documents Nigerian Applicants Need - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSW5TVGJVeEZMWElqNnoySmZmX05IYzhlUmhOTnNtdHZURkpSb2dyQThNTWxlaWRKbVVLd093Z0RTQm9FMVdrWXlfcThUR2VTZVZ2Vi0wS2hrbFBvMEFoT01PSkRFUkZHdndSdGQ5NGhzQ3Q5bTA0aGxSLXd4bmI0UWx4bVYzcHNXaHJFVkpzQ3NoVlgzTW5MLUIwSWZteFV3b2Qw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-student",
+   "published": "2026-12-08T08:49:28+00:00",
+   "fetched": "2026-12-11T19:50:52.298356+00:00",
    "visas": [
     "student"
    ],
