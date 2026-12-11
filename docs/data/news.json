@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T05:45:26.550786+00:00",
+ "updated": "2026-12-11T06:17:21.701696+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -490,7 +490,7 @@
    "id": "au-graduate",
    "name": "Google News – Úc – 485 · Tốt nghiệp ở lại làm việc",
    "ok": true,
-   "count": 21
+   "count": 20
   },
   {
    "id": "au-investor",
@@ -579,8 +579,8 @@
   {
    "id": "us-eb-work",
    "name": "Google News – Mỹ – EB-1 / EB-2 / EB-3 · Định cư diện việc làm",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-h1b",
@@ -609,8 +609,8 @@
   {
    "id": "us-visa-bulletin",
    "name": "Google News – Mỹ – Visa Bulletin · Lịch chiếu khán",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-green-card",
@@ -730,7 +730,7 @@
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 17
+   "count": 18
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 21
+   "count": 22
   },
   {
    "id": "nz-smc",
@@ -1358,6 +1358,33 @@
    "fetched": "2026-12-11T02:01:51.907379+00:00",
    "visas": [],
    "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "1fbebfd0cb10b4f9",
+   "src_group": "chung",
+   "src_country": "CA",
+   "title": "How to Move to Canada from the US: Visas, Residency and Legal Pathways - Diplomacy and Law",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9rWTYxb0JuaTBLWGxodFdBajFVQ1BjZnZuM2ZaTUlQNFBuQi04cUNrOEtBRERLb3VTWmY1em03TExVQ2VXRUM2Y3IyR0c4azBOdl9kVlAwbndOM2Z2X2xMM3g0bUVoaUdMdU1CSVFJd2Jic1ZZb0ZWOE53?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Diplomacy and Law",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-chung-2",
+   "published": "2026-12-11T01:10:12+00:00",
+   "fetched": "2026-12-11T06:17:21.701696+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
    "lang": "en",
    "policy": true,
    "direction": null,
@@ -83383,6 +83410,35 @@
    "lang": "en",
    "policy": true,
    "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "901924ba67c1b178",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Hundreds of international students face uncertain future after private B.C. college ordered to shut down - Vancouver Sun",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVUpQOHBNbEh1WHhkZXBnb0tPTXNrRTJtSFFxU3U4OGRwUm0wWUU1S1JMc1U5UDd3OWlHQm43TzdEQ3VRT016SEk1bHRWNHZ1NTZ3WlBrV0MyVVRoa1ZUY0JPMUVKTzZpYlVJbllpWlpCMmdDTjlOejBKeE5QdW1UUjFiMmdBZGQ4YjVWRmZPaGU5MERNNy0zUGFyelA5TnRxSUJ2U3FMRTVrTVhxVVZwM2UtM09hS0laVTRyZGQ2UWVPQ2ZkX3ZtQkhkOHM3UQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Vancouver Sun",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-student",
+   "published": "2026-11-17T08:00:00+00:00",
+   "fetched": "2026-12-11T06:17:21.701696+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
    "prio": false,
    "tier": "press",
    "programs": [],
