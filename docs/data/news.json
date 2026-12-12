@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T10:17:19.380798+00:00",
+ "updated": "2026-12-12T10:49:04.140814+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -298,7 +298,7 @@
    "id": "us-gov",
    "name": "Federal Register – USCIS",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "us-en",
@@ -352,7 +352,7 @@
    "id": "us-gov-uscis",
    "name": "USCIS – Newsroom",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "us-gov-state",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 38
+   "count": 37
   },
   {
    "id": "au-travel-vn",
@@ -568,7 +568,7 @@
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "id": "us-eb5",
@@ -706,7 +706,7 @@
    "id": "ca-pr-citizenship",
    "name": "Google News – Canada – Thường trú (PR) – Quốc tịch",
    "ok": true,
-   "count": 38
+   "count": 36
   },
   {
    "id": "ca-sheet-chung-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 31
+   "count": 30
   },
   {
    "id": "eu-golden-visa",
@@ -784,7 +784,7 @@
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 13
+   "count": 12
   },
   {
    "id": "eu-family",
@@ -970,7 +970,7 @@
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
    "ok": true,
-   "count": 23
+   "count": 22
   },
   {
    "id": "cb-dominica",
@@ -986,6 +986,35 @@
   }
  ],
  "items": [
+  {
+   "id": "fd5fe62a64f8cf8c",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Termination of the Designation of Lebanon for Temporary Protected Status",
+   "link": "https://www.federalregister.gov/documents/2026/12/14/2026-25329/termination-of-the-designation-of-lebanon-for-temporary-protected-status",
+   "summary": "Through this notice, the Department of Homeland Security (DHS) announces that the Secretary of Homeland Security (Secretary) is terminating the designation of Lebanon for Temporary Protected Status (TPS). The designation of Lebanon is set t…",
+   "src_summary": true,
+   "publisher": "Federal Register – USCIS",
+   "country": "US",
+   "type": "official",
+   "source": "us-gov",
+   "published": "2026-12-14T05:00:00+00:00",
+   "fetched": "2026-12-12T10:49:04.140814+00:00",
+   "visas": [
+    "asylum"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "gov",
+   "programs": [],
+   "si": false,
+   "score": 5.5
+  },
   {
    "id": "9360399f69c82f40",
    "src_group": null,
@@ -1010,6 +1039,31 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "8a0c4798aa0cb193",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "European island nation commits $656,000 to speed up citizenship applications for non-EU nationals, including Africans - Business Insider Africa",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQN0ZhRjFtcGpCTGlmRjlMaTVEd19IZTVjRk9uWUNwb1ZWQTY2QmtLNVAxX0kzZjRGMDY3Qkxwd1hab3BFbUYwSmNtZkdlN0dYZGtqRU1jYWRJNUZvaTFFNmJBNnRoREdyTVJuV2RjaWtMRjlKVU4wbUhkeElPVGF5SHNmR2dpZF9STll0amkxODFBWVdNVHdNZEc0ZTdMcjlTZGxlVTBXdzNJY0lteTVhT01pNW02Q3dBVlV1V1o2YWUwbnlVOGRZYjZyOUFkUHBZa182a2pxVHdxTlU?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Business Insider Africa",
+   "country": "EU",
+   "type": "news",
+   "source": "au-citizenship",
+   "published": "2026-12-12T09:02:54+00:00",
+   "fetched": "2026-12-12T10:49:04.140814+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "d7110aa920573736",
@@ -1055,6 +1109,35 @@
    ],
    "groups": [
     "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "868184ff199479f1",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Qatar Releases List of 33 Countries Whose Citizens are Eligible for Common Tourist Visa - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNWZvTWk0SE5leDFodkctTWpHRk8tT3RFVUlXZWtBRFVmaENQMjlDUkpOYmQzRk5GNHk1MkVud0Y2eW1tYXg5TjdRaUpkRUpKTWJiMGhJME1nVEJjQ1hJaF9ORDFkQ3R2bndKZERWRUdaWnBOazQ0N1I4ZENuMGdhd3NzZmdvTDFQSjBMcUN1bU1nWEE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "US",
+   "type": "news",
+   "source": "us-visitor",
+   "published": "2026-12-12T08:12:59+00:00",
+   "fetched": "2026-12-12T10:49:04.140814+00:00",
+   "visas": [
+    "visitor"
+   ],
+   "groups": [
+    "khac"
    ],
    "lang": "en",
    "policy": false,
@@ -5427,6 +5510,31 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "fa3c7936d5d168c4",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada: Fewer Migrants, More Vulnerability - Mexico Solidarity Media",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5uX0UzOFpRMk5hQThRR3NialZRcTQwcjc1Z1hMdXk2NVlrVW9leEZJR2xuTG1tN2RmcFZjbDk4NDVEVHdST2hXM2taMlI1cEphTTMzbmMtR2lmME5pUVUwNzFSZDNtOW5OZEZCQ2FKOHR2S0NGSEtkZkZR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Mexico Solidarity Media",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-pr-citizenship",
+   "published": "2026-12-10T16:00:00+00:00",
+   "fetched": "2026-12-12T10:49:04.140814+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "af2d482102e088b6",
@@ -50119,6 +50227,35 @@
    ],
    "si": true,
    "score": 4.5
+  },
+  {
+   "id": "bab6c3e373cd695a",
+   "src_group": null,
+   "src_country": "US",
+   "title": "More than 400 international students at KU could lose access to program that allows them to work in the U.S. - Lawrence Journal-World",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPekFGV212c3piaThhYXMzWnhQVjQ1SHMtc2VLRnpHYlkzdmxhMWR6RkdiUFJmdFkwbGpISDE3NzZnYTNRekZDNU02Z2VjRy1OSFVZR013QmVIWElZZ2tOeHpWTS00ZkFwTWNpbTgxYkpvQzdfT0NOckZVeXdZZVQwLWVETWdVSkxVNW1wLTM3VXFBU3I0U1VmM19MUWx4MnJMSk5mUHI2NFNWOXQ1YjEtQzg3UThfQW5QaXlianFxZy1UUEVBeEZuM3dKS3pHSDNjanp1VjFnYVhwN19aNXJqYjdxZjN6RDNY?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Lawrence Journal-World",
+   "country": "US",
+   "type": "news",
+   "source": "us-student",
+   "published": "2026-11-27T08:00:00+00:00",
+   "fetched": "2026-12-12T10:49:04.140814+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "294b05dcf9ef831b",
