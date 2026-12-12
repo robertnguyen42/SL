@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T12:56:11.159983+00:00",
+ "updated": "2026-12-12T13:27:56.018860+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 27
+   "count": 26
   },
   {
    "id": "au-du-lich-vi",
@@ -466,7 +466,7 @@
    "id": "au-skills-in-demand",
    "name": "Google News – Úc – 482 · Tay nghề tạm trú (Skills in Demand)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "au-employer",
@@ -508,7 +508,7 @@
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
    "ok": true,
-   "count": 23
+   "count": 22
   },
   {
    "id": "au-citizenship",
@@ -568,7 +568,7 @@
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 34
+   "count": 33
   },
   {
    "id": "us-eb5",
@@ -706,7 +706,7 @@
    "id": "ca-pr-citizenship",
    "name": "Google News – Canada – Thường trú (PR) – Quốc tịch",
    "ok": true,
-   "count": 36
+   "count": 35
   },
   {
    "id": "ca-sheet-chung-1",
@@ -729,8 +729,8 @@
   {
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 17
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -766,7 +766,7 @@
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
    "ok": true,
-   "count": 16
+   "count": 15
   },
   {
    "id": "eu-work",
@@ -837,8 +837,8 @@
   {
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
-   "ok": true,
-   "count": 11
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-sheet-khac-3",
@@ -2496,6 +2496,35 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "196cdca06a0995e8",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada Study Permit Cap 2027: Who Can Still Apply and Who Is Exempt - Diplomacy and Law",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MSXhiYkxHZ19tUTZJVHFaVXZWc0UtVGlWSVNlQmw5eHVETThPbDNOXzBHR0NvOGI1cUFURU5NNGJsTGh1bm9uOEZsSEIySHFydFo3WTN6NjBhdlpIX29vc3hiOHM2dHFPX0JLcnVoWWR0QUU?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Diplomacy and Law",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-student",
+   "published": "2026-12-11T14:59:37+00:00",
+   "fetched": "2026-12-12T13:27:56.018860+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "e844db10b3f77f6d",
