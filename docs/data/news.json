@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T13:59:42.380787+00:00",
+ "updated": "2026-12-12T14:31:31.931557+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -303,8 +303,8 @@
   {
    "id": "us-en",
    "name": "Google News – US Immigration",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-gov",
@@ -327,14 +327,14 @@
   {
    "id": "nz-gov",
    "name": "Immigration New Zealand",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-en",
    "name": "Google News – NZ Immigration",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-gov-immi",
@@ -351,8 +351,8 @@
   {
    "id": "us-gov-uscis",
    "name": "USCIS – Newsroom",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-gov-state",
@@ -441,8 +441,8 @@
   {
    "id": "ca-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch CA",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-du-lich-vi",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 37
+   "count": 35
   },
   {
    "id": "au-partner",
@@ -507,8 +507,8 @@
   {
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 22
   },
   {
    "id": "au-citizenship",
@@ -531,8 +531,8 @@
   {
    "id": "au-sheet-chung-3",
    "name": "Sheet – Úc – Chung các loại (3)",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-tay-nghe-1",
@@ -573,8 +573,8 @@
   {
    "id": "us-eb5",
    "name": "Google News – Mỹ – EB-5 · Đầu tư định cư",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-eb-work",
@@ -585,8 +585,8 @@
   {
    "id": "us-h1b",
    "name": "Google News – Mỹ – H-1B · Lao động chuyên môn",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-l1-e2",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 35
+   "count": 36
   },
   {
    "id": "us-visa-bulletin",
@@ -682,7 +682,7 @@
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
    "ok": true,
-   "count": 17
+   "count": 18
   },
   {
    "id": "ca-student",
@@ -706,7 +706,7 @@
    "id": "ca-pr-citizenship",
    "name": "Google News – Canada – Thường trú (PR) – Quốc tịch",
    "ok": true,
-   "count": 37
+   "count": 35
   },
   {
    "id": "ca-sheet-chung-1",
@@ -718,7 +718,7 @@
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -867,8 +867,8 @@
   {
    "id": "nz-business",
    "name": "Google News – New Zealand – Doanh nhân · Business Investor",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 9
   },
   {
    "id": "nz-student",
@@ -879,14 +879,14 @@
   {
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "nz-family",
    "name": "Google News – New Zealand – Bảo lãnh gia đình · Parent Boost",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 4
   },
   {
    "id": "nz-residence",
@@ -927,14 +927,14 @@
   {
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 9
   },
   {
    "id": "ae-sheet-dau-tu-2",
    "name": "Sheet – Dubai (UAE) – Đầu tư (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 1
   },
   {
    "id": "ae-sheet-khac-1",
@@ -945,8 +945,8 @@
   {
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 7
   },
   {
    "id": "cb-grenada",
@@ -969,8 +969,8 @@
   {
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 22
   },
   {
    "id": "cb-dominica",
@@ -1324,6 +1324,33 @@
    ],
    "si": true,
    "score": 2.0
+  },
+  {
+   "id": "3e03117e396abc6e",
+   "src_group": "chung",
+   "src_country": "AE",
+   "title": "A UAE family of 4 misses Mangaluru-Muscat flight over visa rule change later disputed by Omani authoritie - The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxPQ2pucTQxdy1fNEVFNjk4Qzc4aVVaeFQzOGtMMVVqbXF2UENibmRzU3RvalF2UmZQU253dXJEU3JDWTJ3eU4tUzlXTUIteHBNdE5kb1pFYS1yVkdEVnJVX1FjQXR5M1ZyX0k2bjhtclhxSmxCN0dKeVFXd0U4cTRGd2JTYTlKVHJ5Q19ybmVEblZ3VTBPOThVWjVlRE1DQkY2bkVZRkl6RFJrNlhrNC1oQ19fd3l6ZDdvYUZZMEp4ZjVDMFdhZ1JybF9lRm51V3d6SVJkeG5yWktJZWhBemUyaGFhWjJ5b2NfZUpZUXJKdHVNZTZvM0FiWWZXNExYNTVhTHRzT3FuNUV0RjNuMHpXbWFYYTJLOUZqMXFJTm1OUmtiYnlvR1BuNlFxRDV0bnJ4SEp0ZlVoRm1WdlVaNU9kMXB3RkZ3bE1kZ2VSRVZPNEJoNVE1eUJJZ1NWS1paNDBZc0FGMFFaR0gzVVpORWpweUVSUFVtaTk5V1JUeXF30gGDA0FVX3lxTE04clVTbDVjclNQS2xLSHR2cXBQMjZQWDVLZEllb3phSzJhSG43OU9sR1ZNTkxUMzQ0a29HRFdneV94cV9LWUxfTFZLcE9vbjI5UDI4d2s0MEI5REEyUUcxYjZ2TU1lcUhIbnBCOGRGTmlfcEZMR0VVMWF2R2lRRHdfM3hQODRsdXZlT3pEREF6OXR1MGw1bEU3WEd4Y19VVGs4MUZsd0xEZFE4ZkoxQkVVbS1xcHVZQnVQY05VMzhvcVhaQ0RCZ2ZqSWtjV2loM1Nyb3BwMWhvWWRkelo3NUt6bU82MmxaekQ4WjhWRGoyal91SlZTRzNZRmtrWXZEcXVPWXY2ZHB6VWhWd0lwalZJSGVFcDNWS1dSRG4tZkxtaHBWbVZibFJNc0Y4UWppOHkwakhHRFo2S0Y2eXU1VWlpaHJELUNTbl9iNDQ5ZDNYZWNBS1dXRlExZ2JUWEhDOF9pQTBHR1BSWWo2YS1KNkM1TmoxQVVBQ3VGa0JySFBqazRDOA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Times of India",
+   "country": "AE",
+   "type": "news",
+   "source": "ae-sheet-chung-1",
+   "published": "2026-12-12T07:02:00+00:00",
+   "fetched": "2026-12-12T14:31:31.931557+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "0c257449eadf92fe",
@@ -9816,6 +9843,33 @@
    "fetched": "2026-12-11T05:13:33.665000+00:00",
    "visas": [],
    "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "4e2f9f1d81aaf266",
+   "src_group": "khac",
+   "src_country": "EU",
+   "title": "Europe Housing Crisis: 21% Delay Kids - Daily Beirut",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPX0cxX2dsZ0tUaVhDVUpkTFlmYmI2Tnhjcjl0QWtubTFlc1BPXzZKSGhwNXFxbmpIblZPSW9xUWVGbjUzempyQ1pZX0Z0YmtsdGE3LUVrdm9pcHRFT1hONHZMODBIM25nXzlKNzBpUGkyYzNDd2pMRS02MFRrN3FIVHppbzdlLU5jX09qVWtMMFBHeVJUNXZZbkpQRVhneGxrTUoxV3V0akpBcDZzMmV5eUl6OVJNZnZDeUVnU0J2aw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Daily Beirut",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-khac-1",
+   "published": "2026-12-09T08:28:17+00:00",
+   "fetched": "2026-12-12T14:31:31.931557+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
    "lang": "en",
    "policy": false,
    "direction": null,
