@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T12:24:24.562338+00:00",
+ "updated": "2026-12-12T12:56:11.159983+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -466,13 +466,13 @@
    "id": "au-skills-in-demand",
    "name": "Google News – Úc – 482 · Tay nghề tạm trú (Skills in Demand)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "au-skilled",
@@ -562,7 +562,7 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 38
+   "count": 37
   },
   {
    "id": "au-sheet-khac-1",
@@ -718,7 +718,7 @@
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
    "ok": true,
-   "count": 31
+   "count": 30
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -729,8 +729,8 @@
   {
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
-   "ok": true,
-   "count": 17
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 29
+   "count": 28
   },
   {
    "id": "eu-golden-visa",
@@ -1014,6 +1014,36 @@
    "programs": [],
    "si": false,
    "score": 5.5
+  },
+  {
+   "id": "7f7621f7e5608cc3",
+   "src_group": "tay-nghe",
+   "src_country": "CA",
+   "title": "Head waiters and emergency response call-takers stand to gain another route to permanent residence through Canada’s job classification update - CIC News",
+   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOeVZST3R5SzF6MDdVVWpUR1NhNDFfTTFpbUQtU3VsaXhxWWhHclJMbUJfckljRGhfYVNZaXduVHhYQUZXTnk5ZDAzTV9KSlpRd2dqdlJYX09IR0RoT3h4UTVXZnIzUVllTVQtb2pSdVpKTEJDRFJLUXIydEY3RUJkSUplQUlEQkNqSy1MSkIyUVl1X0Q5bE5CMkN6VFExTHBlcDc2SzVYVkZwMU10c0JrMHBHSUozN2lSb1F6QnRwVWlhVnRpSk9lQTFqb283SUZGMVlrN0JqVWVtNlIwYmRjM3BFWEZTMGZRNXBRSEd5bTJXZXlESmo2VHJ5SEFoWEFHREowWGN4UnhxQjFhRUZSbGdVUdIBmAJBVV95cUxOZU9rWVh6UlRKbnJoLVFRWEFNQUt1X1dneThNVU1HMlhObEQ1UG5FTTdIMjYxc3k0Uy1iQVp3RlFVMENfRnZ3Y1NUUlZNRnZfX2gwa0JpNG83T013cWZOaXdBWHVpSWU2QW1jV3dFZDlJVFA2SVRZMENTNzJXUzhEUDUyUDdwb3VXTkQ0SXRZQ3BDSk5BWkFWN2pKSS01V19KSW4teTdrOU1qdFhqMTd2SmZ6RC1IaXZnZXlSX1VKTGYwcHl1bTFXSndNUkpuSVdPbDlKcXhreTlwcTBvdkhsSGtDVi03aWxJbUp5UGJUbWViQmdmOVhtaTNCa3l4RnFFYXRKb05mRmZNSmgzZXpqZTJhYVBmRzF4?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "CIC News",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-tay-nghe-1",
+   "published": "2026-12-12T12:03:09+00:00",
+   "fetched": "2026-12-12T12:56:11.159983+00:00",
+   "visas": [
+    "pr-citizenship"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "33417af6fcd86031",
@@ -12671,6 +12701,35 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "65e2cff04a4bcccb",
+   "src_group": "chung",
+   "src_country": "EU",
+   "title": "EU Preparing to Extend Visa Requirement for Georgian Officials Until 2029 - Schengen Visa Info",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbU5UUDV5Q0xubURSa2hTbk9lWEc3dFhfTWkwNmMycVI5T2hTLUFDd1J2MGVjN2dSZ2M0WWJOV0RfU3NnVVdGaFFBbFM4b2FPSEFYazUyYzNJWmtiNC1nRHU0NjlRaTRwcWZZenoyMlFXejF3M2VOTHJ6TWpZYWJMNEZGWnRDSXZRV2JDS0FVOVdfRUdPRVF6N3FPOUh0eUNpRW9yZnRONXA1WlNj?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Schengen Visa Info",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-chung-1",
+   "published": "2026-12-08T09:27:20+00:00",
+   "fetched": "2026-12-12T12:56:11.159983+00:00",
+   "visas": [
+    "schengen"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": -1.5
   },
   {
    "id": "297d870992d5717d",
