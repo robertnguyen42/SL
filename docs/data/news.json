@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T09:45:32.706038+00:00",
+ "updated": "2026-12-12T10:17:19.380798+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 31
+   "count": 32
   },
   {
    "id": "nz-travel-vn",
@@ -466,7 +466,7 @@
    "id": "au-skills-in-demand",
    "name": "Google News – Úc – 482 · Tay nghề tạm trú (Skills in Demand)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "au-employer",
@@ -483,8 +483,8 @@
   {
    "id": "au-student",
    "name": "Google News – Úc – 500 · Du học",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "au-graduate",
@@ -496,13 +496,13 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 36
+   "count": 37
   },
   {
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 12
   },
   {
    "id": "au-parent",
@@ -531,8 +531,8 @@
   {
    "id": "au-sheet-chung-3",
    "name": "Sheet – Úc – Chung các loại (3)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 2
   },
   {
    "id": "au-sheet-tay-nghe-1",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 32
+   "count": 33
   },
   {
    "id": "us-visa-bulletin",
@@ -706,7 +706,7 @@
    "id": "ca-pr-citizenship",
    "name": "Google News – Canada – Thường trú (PR) – Quốc tịch",
    "ok": true,
-   "count": 35
+   "count": 38
   },
   {
    "id": "ca-sheet-chung-1",
@@ -986,6 +986,56 @@
   }
  ],
  "items": [
+  {
+   "id": "9360399f69c82f40",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "60 days to leave: US ends family reunification programmes for 7 nations - Tuko News",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZEN4NF9NS1JScndHUU5GYUFPTWJRLU0tZXN5UGtHUHdBMUhNR2ZQOThaRm16YnpGRTlpQlBQRlRqT0hkTlQ0UzRWQ1ZYTU9wR1oweHVXUG5vSVFqWFFRYnFqOUFrZXlWVlA3R3Bwc0ItcUVtNXVNQ3hKWFdkUi0xT2V2aFI1XzJ3ZGNVSUpvd1I1VmVadGxjNlR3ZDNHN0V4REdISVZTRmFueDhveFROV2U1aGFMcXg0dUFsbG5BcVZVT3M?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Tuko News",
+   "country": "US",
+   "type": "news",
+   "source": "eu-family",
+   "published": "2026-12-12T10:14:10+00:00",
+   "fetched": "2026-12-12T10:17:19.380798+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "d7110aa920573736",
+   "src_group": null,
+   "src_country": "US",
+   "title": "USCIS Work Permit Fees: What Changed in 2026 and What Applicants Pay - Diplomacy and Law",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40YnI5Zi1ZSjFVY01MSFdOWGlERElKVGxIbURwbng0MDd5U2FrUmtwbkxCSGJFU0lXaHVOQlk2bFRSeThDMWZjREU5SDdnOGo2NUpvS1YwdEdmelJNWGY5MjRfNUM?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Diplomacy and Law",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-12T09:00:31+00:00",
+   "fetched": "2026-12-12T10:17:19.380798+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
   {
    "id": "fc1e0c13707f2279",
    "src_group": "chung",
@@ -7748,6 +7798,35 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "94027b202f884765",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Matchmaking program introduces international students to local holiday traditions - CTV News",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNXlmVmhzQS1aNzg4c3UzOUsxQ0NIQXRBdDdaOVNDR18xYmNEbXlzNXVxRmktYlhxdl9JczFpT0ZSZXJ3Vld1RW9kWVBsS2ZkckZMTVl1UHhNS1lxa0ozU1dWYlRjWnJKNG0yclJlLWNrWWhrMjRuMVd1aWFFNjBkNzhkOXVqcnRZOXpQMERpNFN6X0x2OUNaNUwtUWZmSDh6Q2RtcERZSFZmR254a2t2UndwbHlEOUt4eUNSQkhhbw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "CTV News",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-student",
+   "published": "2026-12-09T20:23:29+00:00",
+   "fetched": "2026-12-12T10:17:19.380798+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "8a0238e954583992",
@@ -50009,6 +50088,37 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "eda605b8a79d2366",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Parliament Votes on Liberal Immigration Levels Plan - Substack",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5tUE40RGtrejZrTkpUQ1E0dXp0VkphaTZRTkpCSnJuT3lKQ0U3SHZhWXVHRkI3YUtTMVhFcmNnS2NMNVFTX19BOGlmQ3dUSXZEVGRTUlFfUDF2Q1FhNndlUFd5OHZJVlhDSzdiTWZITW9vbmRJcHl4NzU4OA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Substack",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-pr-citizenship",
+   "published": "2026-11-27T08:00:00+00:00",
+   "fetched": "2026-12-12T10:17:19.380798+00:00",
+   "visas": [
+    "pr-citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [
+    "ca-levels-plan"
+   ],
+   "si": true,
+   "score": 4.5
   },
   {
    "id": "294b05dcf9ef831b",
