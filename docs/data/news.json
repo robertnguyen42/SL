@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T18:14:49.635817+00:00",
+ "updated": "2026-12-13T18:46:40.420352+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -291,8 +291,8 @@
   {
    "id": "au-en",
    "name": "Google News – Australia Immigration",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-gov",
@@ -352,7 +352,7 @@
    "id": "us-gov-uscis",
    "name": "USCIS – Newsroom",
    "ok": true,
-   "count": 12
+   "count": 11
   },
   {
    "id": "us-gov-state",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 30
+   "count": 28
   },
   {
    "id": "au-travel-vn",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 31
+   "count": 30
   },
   {
    "id": "nz-travel-vn",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 25
+   "count": 24
   },
   {
    "id": "au-du-lich-vi",
@@ -472,7 +472,7 @@
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "au-skilled",
@@ -490,7 +490,7 @@
    "id": "au-graduate",
    "name": "Google News – Úc – 485 · Tốt nghiệp ở lại làm việc",
    "ok": true,
-   "count": 16
+   "count": 15
   },
   {
    "id": "au-investor",
@@ -556,7 +556,7 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 15
+   "count": 17
   },
   {
    "id": "au-sheet-dau-tu-1",
@@ -568,7 +568,7 @@
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 40
+   "count": 38
   },
   {
    "id": "us-eb5",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 25
+   "count": 26
   },
   {
    "id": "eu-golden-visa",
@@ -766,13 +766,13 @@
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 20
+   "count": 19
   },
   {
    "id": "eu-student",
@@ -844,19 +844,19 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 19
+   "count": 18
   },
   {
    "id": "nz-smc",
    "name": "Google News – New Zealand – Skilled Migrant · Định cư tay nghề",
    "ok": true,
-   "count": 36
+   "count": 37
   },
   {
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 11
   },
   {
    "id": "nz-investor",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 10
+   "count": 11
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -969,20 +969,20 @@
   {
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 21
   },
   {
    "id": "cb-dominica",
    "name": "Google News – Caribe – Dominica · CBI",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "cb-regional",
    "name": "Google News – Caribe – Quy định chung CBI Caribe (ECCB, OECS, EU/Mỹ)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   }
  ],
  "items": [
@@ -2073,6 +2073,31 @@
    "source": "us-en",
    "published": "2026-12-12T09:00:31+00:00",
    "fetched": "2026-12-12T10:17:19.380798+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "c07c0ae5fd35990b",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "New Zealand Announces Visa for Foreign Domestic Workers, Explains Who They Can Work For - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdGdiQXhkN3p0NUFKNXRleGxxSG9pa0dVaW1HLVA1Nm01TDU5SUVrS2RpcnRNdDR2ZjdkT1JmTy15OWlXNnVkWGNlamFZU2R0REFVNWhJN0lGS3lCM0JfY3hOa251a2hRd251LUJNTFhvdV9BWjBCUkEzOEFyVVBSVjZaOURiTENkZzc5VlgyRUU2a185YnEzQU5QOXUwSGxJemJQN1NTN2c?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-12T08:50:06+00:00",
+   "fetched": "2026-12-13T18:46:40.420352+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -5805,6 +5830,33 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "a3b4bf8df8d2278d",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Venezuela warns Guyana over exploration restart in disputed offshore block - Upstream Online",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWDBmbFVEWV82Z1E3b1RpRkRyeVZsSUtKRUJDTnpjTlVpcFZrYjM0QWt2OWZBREFrMDQ1S1RPcnRsSWREczRSQ2ZMOFB3U1VzellSbGp1ajlqSFFDUGFuVXItU0RpQTdWYk1QZGV6VG5SMDdnN2d4T3ExeHlMTEF5dVZKYVgtVDFOanZCLVNDc2RpcGowWlJoRFVHajJ2dmprTG84aUNIVjlobTdUUVhPcWtjX1c1VkVtWVNyYmlyYl9HRl9x?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Upstream Online",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-1",
+   "published": "2026-12-11T00:53:07+00:00",
+   "fetched": "2026-12-13T18:46:40.420352+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "cb400451a381b55b",
@@ -65499,6 +65551,33 @@
    ],
    "si": true,
    "score": 4.5
+  },
+  {
+   "id": "44d525a94f672282",
+   "src_group": null,
+   "src_country": "CB",
+   "title": "11 Cheapest Citizenship by Investment Countries in 2026: Costs Before Agent Fees Compared - IMI Daily",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObW1lV1RKYUJKWnFKYWZJM0dFN0RwREdHejdINWl2R1paaVNRV01NNVZyd1J5RklKTnBUckVkZ0RibWw5eDdtNWVUbGhJcEZjNDloQnNYeE5hSmR3TUhjN0NwUEI5MDBVekRhdnFIVi1vNzRXa003M1JoYV9ETUxUT3R2T2QwQTFieG4zandkQ1BtTEcyTjFWMmJCRjlBTGNKNUxCUkY1NWdfdDNhV0Q3bG9mcXcybUdhN0tEZjdaSkdRdnVWZTJObkR2U1o?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "IMI Daily",
+   "country": "CB",
+   "type": "news",
+   "source": "cb-st-lucia",
+   "published": "2026-11-24T08:00:00+00:00",
+   "fetched": "2026-12-13T18:46:40.420352+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [
+    "cb-cbi"
+   ],
+   "si": true,
+   "score": 3.0
   },
   {
    "id": "083c428e070bee1f",
