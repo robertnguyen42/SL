@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T15:35:36.051116+00:00",
+ "updated": "2026-12-13T16:07:26.092738+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -352,7 +352,7 @@
    "id": "us-gov-uscis",
    "name": "USCIS – Newsroom",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "id": "us-gov-state",
@@ -490,7 +490,7 @@
    "id": "au-graduate",
    "name": "Google News – Úc – 485 · Tốt nghiệp ở lại làm việc",
    "ok": true,
-   "count": 16
+   "count": 15
   },
   {
    "id": "au-investor",
@@ -525,8 +525,8 @@
   {
    "id": "au-sheet-chung-2",
    "name": "Sheet – Úc – Chung các loại (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "au-sheet-chung-3",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 28
+   "count": 26
   },
   {
    "id": "eu-golden-visa",
@@ -784,7 +784,7 @@
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 13
+   "count": 12
   },
   {
    "id": "eu-family",
@@ -838,7 +838,7 @@
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "eu-sheet-khac-3",
@@ -904,7 +904,7 @@
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -4814,6 +4814,37 @@
    "programs": [],
    "si": false,
    "score": 4.0
+  },
+  {
+   "id": "f494cc6e27fca462",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Home Office Introduces New “Single Protection Interview” Process For Certain Asylum Claims - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZVJqdkZxU0FhRVluYkZzaV9rZXFzdHR1NlNGQnJxUy0wczhSQXdJM1JVanlDTlRXUFJjOG9PSFJsYWVRamFfRE5VN09VNlFCX1drN1Z1Y3ZkWmpnUGxjaV9Gby1OWnd3X2ZPc2J0YlZoX1RrRWdXZEFHWEM2MlNwUVRQc0hMcEtKNmFtaW55TDVJWlc4eExGbHg4cjA1b3VUc042a3Y2dFl4a3hVMnVGS2Uzd0FHNVE2TkhmYlFfZW9uQUR5Y0N6aS0zT3ptcFYxRnJRdjY2VjE0RlRQVWtCQkFQRjRUdTNr?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal 500",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-uk",
+   "published": "2026-12-11T08:24:19+00:00",
+   "fetched": "2026-12-13T16:07:26.092738+00:00",
+   "visas": [
+    "uk",
+    "asylum-policy"
+   ],
+   "groups": [
+    "chung",
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "36e19170a92b9698",
@@ -14119,6 +14150,35 @@
    "programs": [],
    "si": false,
    "score": -1.5
+  },
+  {
+   "id": "578da391a22cc0bc",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "UK raises monthly living-cost requirement for international students - The Financial Express",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPU1hhdEtmbmh2ZU1ad2hsRG44SFA2UERHa3Y0d09TdG5RT1VraHNQcEVuTllzUmxkbEVVNVpnbjhmNXZnbE9BSk9POUhINkZkMk5FWUNXdjF4bUMwV3M0Y05XRkN1Y0toaDdrUWxyWWtZM3JYeDhQX2lyaU51UnJKXzNUT24yMG1oUUVCQTF5cDdGY1ZTNUFRTjk3ZF85b0tuNHRxUU40blpua1pEeVk1d0NxVW1yTVlLR1NwVlVNVmbSAccBQVVfeXFMTzVaSlY4Wjh4b3VieXRiUEEzSHprdjZOWGs5TWFMRUVMbHJRU0NBMWdma21oMy1JRGQ2VDRldGxVRjIwU2NkUVUxRnBqbFJPbmFGaGoySEl4a1Z5TS1rU21hMmN2WWRyTzNkLXRGcVJub3FiYm13X1U3bElPSkxJbk92VWo0NUhONy1YWVJKNDRmblVwblRZUTBocEx0QlNSREhzVV9fZlNHY29aSnNCRlVHVTdoZnBUM0hNTG01TVBSYlVDVzJVRQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Financial Express",
+   "country": "EU",
+   "type": "news",
+   "source": "nz-student",
+   "published": "2026-12-08T13:59:58+00:00",
+   "fetched": "2026-12-13T16:07:26.092738+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "b757369c6af9c57f",
