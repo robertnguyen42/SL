@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T05:19:47.538804+00:00",
+ "updated": "2026-12-13T05:51:36.848435+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -394,13 +394,13 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "id": "au-travel-vn",
    "name": "Google News – Du lịch AU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 6
+   "count": 7
   },
   {
    "id": "ca-travel-vn",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 25
+   "count": 24
   },
   {
    "id": "au-du-lich-vi",
@@ -472,7 +472,7 @@
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "au-skilled",
@@ -843,8 +843,8 @@
   {
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 19
   },
   {
    "id": "nz-smc",
@@ -5667,6 +5667,35 @@
    "score": 5.5
   },
   {
+   "id": "338f85be7139b34b",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "IRS sued over new citizenship question on federal tax form - NewsNation",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdXF3SjhsZFVXczR0LWZLVFFLbmZnWjRPNGFXQUNLN292dlBJU0xKRzdxZWVlZmRHaHlyWUI4U2haakV4TjJIYzV6S0NTTEY5QXRLTGJxY1h2UHB6empONHkyN1lxZGRNRGJhbFp1LWgtT19VeUYtVW1Zbk1jSzVEeEZ4TlFLQ0YxZjk1MzlBdFNleE3SAZgBQVVfeXFMTkVOY3F2YVUtc1Z5Q3JaNGhiVlcweEQ3ZlZia2hEQ0toZ1FmdllUT0RfcWxGeTA4eW03TkNlTm9EN09HZm90NTBkclhtbTZ5b244NENubTByZ0JuNzNkcTZORWIzc2VkWjd5Rm9XOEdQN2NfSFQyVHRRcnp3TDVYeGMtLWFxYjNSVUFVQ25NRGFpaVBGM0RvaGM?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "NewsNation",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-residence",
+   "published": "2026-12-10T21:19:27+00:00",
+   "fetched": "2026-12-13T05:51:36.848435+00:00",
+   "visas": [
+    "residence"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "7e59f57834878e40",
    "src_group": null,
    "src_country": "US",
@@ -8463,6 +8492,35 @@
    "score": 2.5
   },
   {
+   "id": "df3098b5d32fa863",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "ETIAS 2026: Europe lists 59 countries whose citizens need travel authorisation - Yen News",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWkR1dDFGNjZ6ek9Fc2hfRkI2TEE3Zkkzd3JVMEJIZHlRN3BwTlNlWXBETllIOHh1X2JqQUM1azhDZTE0UUlaZ2JxZ19KWFhrcFc1a3VPZldLN2FHVFg4OENDTG5CTnRzUEh5YkVHVWE2bVZuUThxVXByaHA1TllDSGZra0ktWkR3Z3dRWDVmanRoclRMWWttcDBUSWpUVlExRmJBZTJhZw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yen News",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-schengen",
+   "published": "2026-12-09T22:20:22+00:00",
+   "fetched": "2026-12-13T05:51:36.848435+00:00",
+   "visas": [
+    "schengen"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "2843c847e47b4560",
    "src_group": null,
    "src_country": "AU",
@@ -8988,6 +9046,35 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "3fa02f4eb703f72f",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Europe Releases List of 59 Countries Whose Citizens Must Obtain ETIAS Travel Authorisation - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcTRVdWFzTlVYbVhRb19CYnRjY1VRVzExSUpzZFM4enpSaWtmZTZvMlJqdWxfNzFSd3gwcDRubTFtUjNlZ2x0R1EwQ3Z0VkVLYUNKLTJ6dWZ2U3lheHdTemtCS2VlYmxiSU1qOHY1M0N6ZGxZMm1TR0Jyb0tOTHNoRHBjZkNKcmFiRFdyX1kxOVpoMlZodTk4WjlZVXlBMEhLY0xNd0dCRQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-schengen",
+   "published": "2026-12-09T19:22:44+00:00",
+   "fetched": "2026-12-13T05:51:36.848435+00:00",
+   "visas": [
+    "schengen"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "d7cfdf66872f9c7c",
@@ -11018,6 +11105,31 @@
    "programs": [],
    "si": false,
    "score": 1.5
+  },
+  {
+   "id": "231a9a28961bed77",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "New Zealand Opens Working Holiday Visa to Citizens of 32 Countries, Including Ghana - Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWUlvR0lxWDJrV1diSktaRjNnMm5wZk5TOGtjZENGUnJidk82YjhBazQwZGc4Tjc5WVR2RF83TmRzeG9JLXk1YU1GZ3JENWZiLS1uOHYzSnFHTHh5b09ISHZ5SmMwdVYtNnJZZ3k0dzRCbV84MElwZTZ3WExIU0RJWEN3bWVHUUtWdkN1MA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Wisevoter",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-09T07:53:00+00:00",
+   "fetched": "2026-12-13T05:51:36.848435+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "0c9a77b6b3f037c4",
@@ -13174,6 +13286,31 @@
    "source": "nz-smc",
    "published": "2026-12-08T14:48:18+00:00",
    "fetched": "2026-12-08T20:34:09.811989+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "1110bd404b5ea42b",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "EMEA Immigration Updates: November 2026 - Clark Hill",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZmFqWFkycXRva1JZbGpqV21ndUR6MWxMYnRQQUVpeVN3T1ZKSnJhbFNaaGVBaVlKZk5tN2RMdGY5S2d4bGk4MHBjcHlzZ2FEa0JfSTl0bHJ6cjNFV2xreFJZRUNiNmR4ZFc3X0h6OWVOTmhTa0RoMWxNVTk4eFJVRFZ0U3dyWVpwMmd2bHFpVVZsem5NeDBCTWNVT3Y5VDUycC04NHZGMTRKbTBuVHc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Clark Hill",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-family",
+   "published": "2026-12-08T14:48:18+00:00",
+   "fetched": "2026-12-13T05:51:36.848435+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -30858,6 +30995,31 @@
    "programs": [],
    "si": false,
    "score": 4.0
+  },
+  {
+   "id": "5a2c1eda2779ec62",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Denmark has stopped issuing residence permits to Ukrainians from 14 regions - LIGA.net",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYlEwZFJJdjdjQV9YcXVwRzFvejZmVnZuWWlacUYta2kyWnJoTUFObnFHWDQ4aWtoRTJuV0ZCLU02NHlxNThoT2R3bGFjNTFiYWVjZEJBMjhoTnMzV0hSNTg4dF9HX2NUajY5bVNVVVh3LUNyck54Rk5uQ05xMjNWYmhkamkzRDhnSjFrNnQ2NTgtRDVZc3o0QXpITGdEUnV5djFieU1jNGFUWl9wcDVVcUg2cw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "LIGA.net",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-family",
+   "published": "2026-12-02T17:08:53+00:00",
+   "fetched": "2026-12-13T05:51:36.848435+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "7948747071e6e768",
