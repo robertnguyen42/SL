@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T18:46:40.420352+00:00",
+ "updated": "2026-12-13T19:18:29.184151+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -291,8 +291,8 @@
   {
    "id": "au-en",
    "name": "Google News – Australia Immigration",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-gov",
@@ -352,7 +352,7 @@
    "id": "us-gov-uscis",
    "name": "USCIS – Newsroom",
    "ok": true,
-   "count": 11
+   "count": 12
   },
   {
    "id": "us-gov-state",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "id": "au-travel-vn",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "id": "nz-travel-vn",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 24
+   "count": 25
   },
   {
    "id": "au-du-lich-vi",
@@ -466,7 +466,7 @@
    "id": "au-skills-in-demand",
    "name": "Google News – Úc – 482 · Tay nghề tạm trú (Skills in Demand)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "au-employer",
@@ -556,19 +556,19 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 17
+   "count": 16
   },
   {
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 36
+   "count": 37
   },
   {
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 38
+   "count": 37
   },
   {
    "id": "us-eb5",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 36
+   "count": 37
   },
   {
    "id": "us-visa-bulletin",
@@ -682,7 +682,7 @@
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
    "ok": true,
-   "count": 16
+   "count": 17
   },
   {
    "id": "ca-student",
@@ -730,7 +730,7 @@
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 16
+   "count": 17
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 18
+   "count": 19
   },
   {
    "id": "nz-smc",
@@ -970,7 +970,7 @@
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
    "ok": true,
-   "count": 21
+   "count": 22
   },
   {
    "id": "cb-dominica",
@@ -3747,6 +3747,35 @@
    "visas": [],
    "groups": [
     "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "2fdb083fb1ae8dfe",
+   "src_group": null,
+   "src_country": "US",
+   "title": "H-1B Approvals Fell 31% at Universities in FY2026, NFAP Analysis Finds - immigration-analytics.com",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTmE2TExSQjNmSWpPTTl3bEJHSzMyYVZMd2QtNjlzMW5kUGFfU1pTdnVCaS1BcU9YamtMa2trRlNNTFFsSWQ0RXZNajc4c3ZPVVlWYlBBMHpOSEFzQmpNRmN1TUlfeTlYcEZQcnpZQ2YzUkhObV85aDQ4S3NickVzUUNXWmFISUE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "immigration-analytics.com",
+   "country": "US",
+   "type": "news",
+   "source": "us-h1b",
+   "published": "2026-12-11T14:30:21+00:00",
+   "fetched": "2026-12-13T19:18:29.184151+00:00",
+   "visas": [
+    "h1b"
+   ],
+   "groups": [
+    "khac"
    ],
    "lang": "en",
    "policy": false,
@@ -7824,6 +7853,35 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "f01521eae43b9b2d",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "5 UK visas that offer skilled professionals a route to work and settle - The Financial Express",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcTJDMXJHckFrRVhvUUxaM2J3R3hmSVlhbU1zUDBkNEQyTW9PbmFKNC05MTdMUW1ubUc1Y2NZbUFSU2R3cDVGQ2prMUFHRTgwS2V3Q2w4bjBTY2RMVE5tMHQyMnNrMnFPQXlxeGdCaVFiNm4teExZdnNUVWtiWFpCNDY0cE1OQTZtMlpucnFDbjhaUWFNY21wZ3RrSU1qN3JZbEZRcDFTeG9WWnVqVW5aTFlWTXU3S1RS0gG_AUFVX3lxTE9ET1lOMFZsNlRiSFZXTEg4VVpGSW02d1NYY0laTmNqMS1NcmRoZ3VzWjhreW54SzZqNHZtNV93QURxZUQ1R0lVNG9ONThzWEdQN2RkeTdhVzNMSFItVmdrcFltU0F0cjVSRTRBdU1BZFpFcG92UkR0aXFzSlprUi1VQnZiMGdIUVV5T1owLUJ2VEVXYklhOGV0RUoxZWZ5LU04dzZia3VZRWRiVUdHbjRjWDRIbHdKaFRDTm1pWWxN?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Financial Express",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-uk",
+   "published": "2026-12-10T12:47:36+00:00",
+   "fetched": "2026-12-13T19:18:29.184151+00:00",
+   "visas": [
+    "uk"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "a6f50d9631c7ed2e",
@@ -20743,6 +20801,35 @@
    "visas": [],
    "groups": [
     "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "eb51c07a3d44ba29",
+   "src_group": "chung",
+   "src_country": "CA",
+   "title": "Petition · Delays in Citizenship Oath Taking in Windsor and Its Environs - Windsor, Canada - Change.org",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcGc5THVSM2RqZXZjbzVUTXVlS1NsRXlVLThKUkRVWUhRSGZoal9uVFNlNVZGNkVfbDVNTTNoNzQzOTBhNUtLM0ZFVXdqTTAxdldkN3lNanA4VkZHckNJckZOZnlTYndScW5ZWWhMNlAxYm9XQk5BQVZ1UGgzQVFsS1ZVdDR0TVkxSFBRUW1YWQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Change.org",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-chung-2",
+   "published": "2026-12-06T08:00:00+00:00",
+   "fetched": "2026-12-13T19:18:29.184151+00:00",
+   "visas": [
+    "pr-citizenship"
+   ],
+   "groups": [
+    "chung"
    ],
    "lang": "en",
    "policy": false,
