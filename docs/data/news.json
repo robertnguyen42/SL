@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T15:03:45.043664+00:00",
+ "updated": "2026-12-13T15:35:36.051116+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 25
+   "count": 24
   },
   {
    "id": "au-du-lich-vi",
@@ -472,7 +472,7 @@
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "au-skilled",
@@ -490,7 +490,7 @@
    "id": "au-graduate",
    "name": "Google News – Úc – 485 · Tốt nghiệp ở lại làm việc",
    "ok": true,
-   "count": 15
+   "count": 16
   },
   {
    "id": "au-investor",
@@ -502,7 +502,7 @@
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
    "ok": true,
-   "count": 14
+   "count": 13
   },
   {
    "id": "au-parent",
@@ -525,8 +525,8 @@
   {
    "id": "au-sheet-chung-2",
    "name": "Sheet – Úc – Chung các loại (2)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-chung-3",
@@ -562,7 +562,7 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 36
+   "count": 37
   },
   {
    "id": "au-sheet-khac-1",
@@ -682,7 +682,7 @@
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
    "ok": true,
-   "count": 17
+   "count": 16
   },
   {
    "id": "ca-student",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 27
+   "count": 28
   },
   {
    "id": "eu-golden-visa",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 19
+   "count": 20
   },
   {
    "id": "eu-student",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -1014,6 +1014,33 @@
    "programs": [],
    "si": false,
    "score": 5.5
+  },
+  {
+   "id": "92b689a2578bd5dc",
+   "src_group": "chung",
+   "src_country": "CA",
+   "title": "This Syrian family came to Canada as refugees. Medical bills are creating impossible choices - Toronto Star",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOMW5kT29EZ0FneFJrNm9EN3h6Zk9rckFlSEI2ekdUVXEyQ3dsd0ZjV2lXSlpxVG4tVjF3M1NvSWNTdmpmNldvMWhiMEV4SmpqbTJON0N2RmpHWlViemlwSUt0aV9PdnhEY3FLNDZTMG5ZNVhsdWpMOEk4enVTUkpLLWJVdXB2ajV1UmgtOW5ieHgtWTBxSEF3WHk4SGxiU2ZIc3RWeW1SVGtyU2E1S0J0NFV4M3kzZUNPdFR3RmRfcHptazZ0czZJMXlnaGprb3d0S0k3bGpJQi1xSlZwZnFDTVBrYVhoSHFBaEI0dGdYeUh6VnlGbW1BUVBuOUVDODlDRnNoR2F1UQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Toronto Star",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-chung-2",
+   "published": "2026-12-13T14:32:50+00:00",
+   "fetched": "2026-12-13T15:35:36.051116+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "e92ad3e2fce2d0f5",
@@ -1451,6 +1478,33 @@
    "lang": "en",
    "policy": true,
    "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "6c74a9cf1364ee73",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "Travel ban issued on NUB chairman Prof Abu Yousuf Abdullah - New Age BD",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTmlkTmFRY245aDFsTVEyMTZhdXV0YkxwazlCcE1YNVRQY3RaemdxZnpkSE9idXc0WTFYNkYxZ0hYMHk0LUJ0ZzJ3c0M2ZW1JdmtTX1kxSmRrdzd2bEI0NDFTQVl4ODVpVVN4UXk5T0Q5U2ljeUoxQ1FKTlR0bmNoVEdjN1VQQkM4TExVbjZ3aWxSQQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "New Age BD",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-12T22:10:19+00:00",
+   "fetched": "2026-12-13T15:35:36.051116+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
    "prio": false,
    "tier": "press",
    "programs": [],
@@ -2090,6 +2144,31 @@
    ],
    "si": true,
    "score": 2.0
+  },
+  {
+   "id": "47a146ea9ff416b1",
+   "src_group": null,
+   "src_country": "US",
+   "title": "DETAILS: Why the US Slashed Ugandan Visa Validity From 2 Years to Just 3 Months - UG Diplomat",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOFZwSTBFSy1xR3BGWHVibnE5TENMWHZYanJPWUF5WEQ0TFYzRktlOUxuWGJ6bUltZFF2Uy1QQk96c043Vnh6NGVPOVVqLUNTWEdqY2Z2LWNSTXA4UVE2TFdEVnUzUk94NmRZbXdwcDFhMjlQN0dsR1ZtMGlrZnkybDR2d3QwMG14dW9wZEhuM3VoQjBYcjVJWFNlZjZlcXUxRkRfVHhRbTRKVlhDYmtJVmdR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "UG Diplomat",
+   "country": "US",
+   "type": "news",
+   "source": "us-visitor",
+   "published": "2026-12-12T07:38:49+00:00",
+   "fetched": "2026-12-13T15:35:36.051116+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "aa8b26721f72ee41",
@@ -15582,6 +15661,31 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "8c90c9567ff2b373",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Immigrant Visa Interview Pause: Lawmakers Set Dec. 11 Deadline - immigration-analytics.com",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOY1B4Z0l4VEpRMFNuYm14VTdUQkl2WUtKdXVjSnB3dHdYM1p6OUFwZG5YbS1tWUs5RTd1aHJOY2c2MjVkX0ZkNUdYbDA3S1JGVzJ2RUZrRTlqQ0N3dnVVZEZvNlF2TDhqcmFpM1pXSzBRbXZPOXpSeFZUVEtBak1nUWZNaWw4OURiOThjUzJR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "immigration-analytics.com",
+   "country": "US",
+   "type": "news",
+   "source": "us-visa-bulletin",
+   "published": "2026-12-08T01:41:46+00:00",
+   "fetched": "2026-12-13T15:35:36.051116+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "86ef854ffdf49733",
@@ -91281,6 +91385,31 @@
    "programs": [],
    "si": false,
    "score": 1.0
+  },
+  {
+   "id": "2aa2293ec7df0b02",
+   "src_group": null,
+   "src_country": "US",
+   "title": "US federal court strikes down Trump plan to cap duration of student, exchange visas - Telegraph India",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOa3V1elFWTUg3czIzdTR3c3dpX1ZqNTM1cVNYeG1jVTF1cmE5UWZ6bnhBbk9lc3BnTk1USXRaZlgwZEpfbTVuUnc2Wkk1TldDMmpNanRIc2xkVzlEVUpQTFVrQmxoSGFlUzFrVDhDdk9yTkFtY0QtUk93aVAtTTh0VlhGS1NKU056dERZdEJ5VHFIM3J6Yi04R2tpUG1ieldMVURScTlEdGhEVllyYk44UUVFOGJuU0s2cFJ6Z2ZMTTRvcEhabkJQUVpPONIB0AFBVV95cUxQSW53bnZvc2tVZl9TZHM1b0F3WEpwVXI2dW43dVg4YkZyVjVaNjJDXzdxdG92ZWI3SnJEdDRhS0E3TXl2aDZvYlpaVURBd2x5UldleVA1OGZwVmZ6TzUzZEExaUpnQzFLTzFjejMyU1NGRHJTY0xKZlROVHJOX29qWm84R1lUYm5NYUNZbFpVR1NBMHllYlRWZFB1WE5WV01sS0xqVnZkNEREWlhzQzV1WklZcnZuWkFRWDlJcUt3QXliSEJnUWlkZm9VZkVkMXBX?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Telegraph India",
+   "country": "US",
+   "type": "news",
+   "source": "us-student",
+   "published": "2026-11-17T08:00:00+00:00",
+   "fetched": "2026-12-13T15:35:36.051116+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "9daac4af10fc983d",
