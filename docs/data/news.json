@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T04:47:58.506581+00:00",
+ "updated": "2026-12-13T05:19:47.538804+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -394,13 +394,13 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 34
+   "count": 33
   },
   {
    "id": "au-travel-vn",
    "name": "Google News – Du lịch AU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 7
+   "count": 6
   },
   {
    "id": "ca-travel-vn",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 24
+   "count": 25
   },
   {
    "id": "au-du-lich-vi",
@@ -472,7 +472,7 @@
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-skilled",
@@ -490,7 +490,7 @@
    "id": "au-graduate",
    "name": "Google News – Úc – 485 · Tốt nghiệp ở lại làm việc",
    "ok": true,
-   "count": 18
+   "count": 19
   },
   {
    "id": "au-investor",
@@ -508,7 +508,7 @@
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
    "ok": true,
-   "count": 22
+   "count": 21
   },
   {
    "id": "au-citizenship",
@@ -562,7 +562,7 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 38
+   "count": 39
   },
   {
    "id": "au-sheet-khac-1",
@@ -682,7 +682,7 @@
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
    "ok": true,
-   "count": 16
+   "count": 17
   },
   {
    "id": "ca-student",
@@ -766,13 +766,13 @@
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 18
+   "count": 19
   },
   {
    "id": "eu-student",
@@ -843,8 +843,8 @@
   {
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
-   "ok": true,
-   "count": 19
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-smc",
@@ -1014,6 +1014,35 @@
    "programs": [],
    "si": false,
    "score": 5.5
+  },
+  {
+   "id": "14417aaae7599b93",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Miss US biometrics appointment and risk Green Card denial, USCIS warns applicants - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOekxGTXN3cmlhOW5jQk1EZFptNkZBSzZlR19uWjlJVVZxbGVfS3cyVHlPeTF2czNZM2d2b2d6Z3FsYW45UUsyVEZfYjZCVWtqODVBQi1BUUc1RVA2MWM1cjdid0dqQ3dTZDVmdmtJelZBcUxadE5IQmhSampvYm5ZSU9mUENSb3JnbHgxTEJPcF9jTW1Gd1U4b2Zxc2c2dlBaTE1seWo4TDlVcGN6NUFaa2xUZHl4TEVrSl9HeUJmZ3EwRHJiMEpnWk1Ec3VDdGVVMk5zVUJmd2IzWXVmRXdkUzdzalByYVVQ0gHuAUFVX3lxTE15ZWpGRkhiMnlqNk11SXBJZm9QUktqTkxfWWhPZHp3VjBpR3NOajhnbXZpcjFfT1pGUGE0UjdSVkt1aFJBNThtcGtGQ3RfQUJSX2c3SDFpZmo2QnBDTHE1SENxX0hjVW1xdHpTbFhIc01sdTZlUFNnRW43dWljZTFRV3ZJdE80WFRwV2tDMWNDS01iQ0RENHFRSXVWQzJhcWkwcFIwRHRUcHFrWmp5UG92NFc2VzdiRm9zS1VONFoweENsbDlEdTdjdV95QzZqUk1SRGZscmd3ZHIyN1Zfbk0wSU9uZmRJR0R3cTMta3c?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Economic Times",
+   "country": "US",
+   "type": "news",
+   "source": "us-family",
+   "published": "2026-12-13T04:56:01+00:00",
+   "fetched": "2026-12-13T05:19:47.538804+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
   },
   {
    "id": "fd511e3a7a7c6536",
