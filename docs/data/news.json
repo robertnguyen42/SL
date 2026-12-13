@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T16:39:15.748376+00:00",
+ "updated": "2026-12-13T17:11:09.579437+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -406,19 +406,19 @@
    "id": "ca-travel-vn",
    "name": "Google News – Du lịch CA cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 4
+   "count": 3
   },
   {
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "id": "nz-travel-vn",
    "name": "Google News – Du lịch NZ cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 2
+   "count": 1
   },
   {
    "id": "ae-travel-vn",
@@ -466,13 +466,13 @@
    "id": "au-skills-in-demand",
    "name": "Google News – Úc – 482 · Tay nghề tạm trú (Skills in Demand)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "au-skilled",
@@ -490,13 +490,13 @@
    "id": "au-graduate",
    "name": "Google News – Úc – 485 · Tốt nghiệp ở lại làm việc",
    "ok": true,
-   "count": 15
+   "count": 16
   },
   {
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 35
+   "count": 34
   },
   {
    "id": "au-partner",
@@ -556,7 +556,7 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 16
+   "count": 15
   },
   {
    "id": "au-sheet-dau-tu-1",
@@ -706,7 +706,7 @@
    "id": "ca-pr-citizenship",
    "name": "Google News – Canada – Thường trú (PR) – Quốc tịch",
    "ok": true,
-   "count": 36
+   "count": 37
   },
   {
    "id": "ca-sheet-chung-1",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 20
+   "count": 19
   },
   {
    "id": "eu-student",
@@ -783,8 +783,8 @@
   {
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
-   "ok": true,
-   "count": 13
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-family",
@@ -838,7 +838,7 @@
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "eu-sheet-khac-3",
@@ -970,7 +970,7 @@
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
    "ok": true,
-   "count": 21
+   "count": 22
   },
   {
    "id": "cb-dominica",
@@ -1101,6 +1101,33 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "70e42aeb51f5a466",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "Court imposes travel ban on Hasina, 16 others - New Age BD",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5pRC1VdVdqUTExNG9nZjhXb013N3V5ZDVuMTBIdUJqZkU0eHZuTU0xUnlsVEYwNzVmV2phU1dFb002N1B0YzAtV2x6ZUItUVNYVDNra2dRb196bFBpQ3kwSmt4T3llbnctNWM0N3hDRE1vYm1ZTTVnVDk0cDk?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "New Age BD",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-13T11:33:52+00:00",
+   "fetched": "2026-12-13T17:11:09.579437+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "88dfd82f35e35921",
@@ -5097,6 +5124,36 @@
    "score": 2.5
   },
   {
+   "id": "78e122b8fcc06c61",
+   "src_group": "tay-nghe",
+   "src_country": "US",
+   "title": "US raises H-1B visa wage thresholds: impact on Indian tech workers - Mathrubhumi English",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUnBMT3NUSkQ3ckE5YXR1OG9YOWlHT1dSU2ZUaHpGTW5BOUNQSGpoTHJ5U19xby1zakZiak1kMzZyOGhKc0I0SC05OUNVVnlFRmFRZEgyaHZMZkllNlJrWERmUnVfbVZyREpTOXNzVjdSQ2lLYVBUTHNYVnNSUWFFTGV2RnJxVUV3YnA0ZG5EREVTUFRzcndJYnhKRUs5NGZyNjlkTGRfN0RiNnMzaWM4Q0JIS3pNSjhD0gG4AUFVX3lxTFBScExPc1RKRDdyQTlhdHU4b1g5aUdPV1JTZlRoekZNbkE5Q1BIamhMcnlTX3FvLXNqRmJqTWQzNnI4aEpzQjRILTk5Q1VWeUVGYVFkSDJodkxmSWU2UmtYRGZSdV9tVnJESlM5c3NWN1JDaUthUFRMc1hWc1JRYUVMZXZGcnFVRXdicDRkbkRERVNQVHNyd0lieEpFSzk0ZnI2OWRMZF83RGI2czNpYzhDQkhLek1KOEM?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Mathrubhumi English",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-tay-nghe-1",
+   "published": "2026-12-11T05:39:14+00:00",
+   "fetched": "2026-12-13T17:11:09.579437+00:00",
+   "visas": [
+    "h1b"
+   ],
+   "groups": [
+    "tay-nghe",
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
+  {
    "id": "15659bd4e73b89d7",
    "src_group": "khac",
    "src_country": "EU",
@@ -6091,6 +6148,35 @@
    "source": "us-h1b",
    "published": "2026-12-10T21:31:00+00:00",
    "fetched": "2026-12-11T02:01:51.907379+00:00",
+   "visas": [
+    "h1b"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "6a435a9b81c97e8e",
+   "src_group": null,
+   "src_country": "US",
+   "title": "H-1B Worker Pay Hiked by Tens of Thousands in Final DOL Rule - Bloomberg Law News",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaUJlU0t3YjI0RkpPeUJhb2o2S2hqamlEZXY4aFI2YTYzQ0lLMDRaeThpMGV1cVNSY1pVakxqVmRRckt3SkJHZUtTa2ZZY1NPbkNGSktNcHBLbXZxVi1MdjdrWUQxa0o2ZTdZNVFZT25JM1BxUzJvVHRxMDBYSUw5UkNnQWUtLVFYTHdUbjhJN2N3NzViYUFFSy1BYUtUUQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Bloomberg Law News",
+   "country": "US",
+   "type": "news",
+   "source": "us-h1b",
+   "published": "2026-12-10T21:31:00+00:00",
+   "fetched": "2026-12-13T17:11:09.579437+00:00",
    "visas": [
     "h1b"
    ],
