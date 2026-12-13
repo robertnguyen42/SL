@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T17:11:09.579437+00:00",
+ "updated": "2026-12-13T17:43:00.283747+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 24
+   "count": 25
   },
   {
    "id": "au-du-lich-vi",
@@ -472,7 +472,7 @@
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "au-skilled",
@@ -502,7 +502,7 @@
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
    "ok": true,
-   "count": 13
+   "count": 14
   },
   {
    "id": "au-parent",
@@ -556,13 +556,13 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 15
+   "count": 17
   },
   {
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 37
+   "count": 36
   },
   {
    "id": "au-sheet-khac-1",
@@ -658,7 +658,7 @@
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "us-sheet-khac-2",
@@ -706,7 +706,7 @@
    "id": "ca-pr-citizenship",
    "name": "Google News – Canada – Thường trú (PR) – Quốc tịch",
    "ok": true,
-   "count": 37
+   "count": 36
   },
   {
    "id": "ca-sheet-chung-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 26
+   "count": 25
   },
   {
    "id": "eu-golden-visa",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 19
+   "count": 20
   },
   {
    "id": "eu-student",
@@ -783,8 +783,8 @@
   {
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 13
   },
   {
    "id": "eu-family",
@@ -838,7 +838,7 @@
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "eu-sheet-khac-3",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 10
+   "count": 11
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -940,7 +940,7 @@
    "id": "ae-sheet-khac-1",
    "name": "Sheet – Dubai (UAE) – Khác (1)",
    "ok": true,
-   "count": 6
+   "count": 5
   },
   {
    "id": "ae-sheet-khac-2",
@@ -1014,6 +1014,33 @@
    "programs": [],
    "si": false,
    "score": 5.5
+  },
+  {
+   "id": "530923f293875d23",
+   "src_group": "chung",
+   "src_country": "CA",
+   "title": "Canadian Citizen Abroad Challenges Residence Rule for Voting in Court - Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNLTFKd2pjeEdickVnMHVWQzRKTkl5YVV4a0xNdFFHTTRFRW5NaDA2YjViVWtDajZaR3ZEaGNxdHoyRnZNc3FmSDljVU1mWFRDbDFKZ2t4THdrMnVBczJxekIzeVFvLVdxcGJWbmVkSHMwdWlHd05rOTZieTc5NWEySmJsU09BRTZ3ZmZpalVsUQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Wisevoter",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-chung-2",
+   "published": "2026-12-13T17:28:00+00:00",
+   "fetched": "2026-12-13T17:43:00.283747+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "92b689a2578bd5dc",
@@ -34298,6 +34325,35 @@
    "visas": [],
    "groups": [
     "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "686e90a9e7355a3e",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia Lists 5 Benefits of Permanent Residency Visa for Foreigners With Specific Family Ties - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSFFpNU9uWXlMMEdZWDNZOUJOeHotem5oWDFLRzB0Vnl5VG1lbXNSY1h0NFZaYzBrQlB2blpVR242ZzEzOGtDdEhKZmVlb2xkRDUwb2JUUE42N19VdzFwVnhNNjRmS2hzUDhEMDU3SW5PZk9IcVR1eFZieXM4MnpOci0yZFZRYmZnX214NzBqUnFYcnR5ZTVJZC1mdEd3Z2FWdnFpVTZUMmlsMDVB?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "AU",
+   "type": "news",
+   "source": "au-citizenship",
+   "published": "2026-12-02T08:00:00+00:00",
+   "fetched": "2026-12-13T17:43:00.283747+00:00",
+   "visas": [
+    "citizenship"
+   ],
+   "groups": [
+    "chung"
    ],
    "lang": "en",
    "policy": false,
