@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T02:08:50.667044+00:00",
+ "updated": "2026-12-13T02:40:40.471552+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 34
+   "count": 33
   },
   {
    "id": "au-travel-vn",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 26
+   "count": 24
   },
   {
    "id": "au-du-lich-vi",
@@ -472,7 +472,7 @@
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "au-skilled",
@@ -490,7 +490,7 @@
    "id": "au-graduate",
    "name": "Google News – Úc – 485 · Tốt nghiệp ở lại làm việc",
    "ok": true,
-   "count": 17
+   "count": 18
   },
   {
    "id": "au-investor",
@@ -502,7 +502,7 @@
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
    "ok": true,
-   "count": 13
+   "count": 14
   },
   {
    "id": "au-parent",
@@ -531,8 +531,8 @@
   {
    "id": "au-sheet-chung-3",
    "name": "Sheet – Úc – Chung các loại (3)",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-tay-nghe-1",
@@ -550,7 +550,7 @@
    "id": "au-sheet-tay-nghe-3",
    "name": "Sheet – Úc – Tay nghề (3)",
    "ok": true,
-   "count": 4
+   "count": 3
   },
   {
    "id": "au-sheet-tay-nghe-4",
@@ -562,13 +562,13 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 35
+   "count": 36
   },
   {
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
-   "ok": true,
-   "count": 32
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-eb5",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 37
+   "count": 36
   },
   {
    "id": "us-visa-bulletin",
@@ -706,7 +706,7 @@
    "id": "ca-pr-citizenship",
    "name": "Google News – Canada – Thường trú (PR) – Quốc tịch",
    "ok": true,
-   "count": 37
+   "count": 36
   },
   {
    "id": "ca-sheet-chung-1",
@@ -718,7 +718,7 @@
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
    "ok": true,
-   "count": 31
+   "count": 30
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -856,7 +856,7 @@
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
    "ok": true,
-   "count": 12
+   "count": 13
   },
   {
    "id": "nz-investor",
@@ -1014,6 +1014,64 @@
    "programs": [],
    "si": false,
    "score": 5.5
+  },
+  {
+   "id": "a861f3b230c04b97",
+   "src_group": "chung",
+   "src_country": "EU",
+   "title": "Indian Embassy in Budapest Warns Against Agents Selling Schengen Visas and Jobs - Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbkhXUE1iSmxhWlFuM1REbnJpSzV1eEN6MWNtbllHZEQ0UXEyVG42T1AycmE5TDlGSjE3Nm5OMmxGNEVham85dlRXZWtsQ2lHTEYyN2hMZElfSWFERzBUeGhkdXh6XzA3czVjVGZmOXZkdnJsWWY0YnZMX2lCZGlxWi1yZXk0Zk1rOS1Reg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Wisevoter",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-chung-1",
+   "published": "2026-12-13T02:20:00+00:00",
+   "fetched": "2026-12-13T02:40:40.471552+00:00",
+   "visas": [
+    "schengen"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "861778bd260cb36d",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Indian Embassy warns of Schengen visa fraud through Bosnia, says several nationals detained | Hindustan Times - Hindustan Times",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOX1VLMndfMkNuWEh6a0oyS2FpbTZDaU1IRkZpbndUc1ZEanZsOFFMbGw5YmZwaDJBbmtEcjlnRFVmS2Q5TTFKQ1lRQllZelB1RC1panlDeDFkdWpmLUNsQkpQTU1uSFZ5MlprazUwVExFTVNpTGQwaW9FcHFRVm5mUjRaXzFudkVpYUk4MENLOVRGRE4wOEhoZFFpS2JYOW4xOExCckZDNTBnblZoM2szQ213NkNoWjlRTDBaYmkzOS1BU1hIN0FkNkdMZnN1YjMxalU4dEpvQURMSjdPM2ow0gHkAUFVX3lxTFBCZm1Sb3phcmEyNElLcWYxUlJvS2FvbGpISDdxTndkcHRZdzk0ZXE4cGI1M3Zlemx4YkZqWUxoR0VsRGpBblF0dTNITVZaMVFNb1UwRHN4clBaeEpXSHVCejVQd0Z3QjhLaWtUazlJUE5zOUl3RENNbUlFMlVuUjI1NmhfSFhDaDZzZ2t3Q2R2dzRUMWRZbGQ4eWZ3SGdyVmdLYlUzUC1sOEtoQTdMSGdvRE5hMzRwa2dQcUZiQnFRbXhYZjBtVnR4UzZzYkJRQXBidlRPV19PYUM0V0FUWGp3Q0pfTg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Hindustan Times",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-schengen",
+   "published": "2026-12-13T02:00:52+00:00",
+   "fetched": "2026-12-13T02:40:40.471552+00:00",
+   "visas": [
+    "schengen"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "4dc4c09171e0e251",
@@ -1894,6 +1952,35 @@
    "programs": [],
    "si": false,
    "score": 1.5
+  },
+  {
+   "id": "fd548aa0d15ffa9d",
+   "src_group": "chung",
+   "src_country": "CA",
+   "title": "Canada Cuts Citizenship Certificate Wait Time To Only 5 Months For 2 Categories Of People - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdUkyOU5fZFlCenM5bzNyVThjVGNtVEFLZTBUMFpLVlQ5cmt5dmswRzdWdUVNd1BuM2U2Z3M0ZVRQdUNUX3RXbC1vNHN6X0RBV2IxbGlZZzZ4YjFoakJMX0tQSFV6QWtiNnZNazdCeElGWFlKbUpXQ0taclVwekJSWnNwUFFxdU8xU2Jv?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-chung-1",
+   "published": "2026-12-11T22:57:47+00:00",
+   "fetched": "2026-12-13T02:40:40.471552+00:00",
+   "visas": [
+    "pr-citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "687a076cdb9ae698",
@@ -10518,6 +10605,35 @@
    "fetched": "2026-12-13T01:36:59.593098+00:00",
    "visas": [],
    "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": -1.5
+  },
+  {
+   "id": "5ad1817c588c9ff7",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "ETIAS for U.S. Citizens: Europe Travel Authorization Explained - Boundless Immigration",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5vTlJUcW4tTGxqME0xUk5jUG1wT1dka2x0Z3RUQldVb0lGMUNPNDBMNUJJeXpjTjBUaGl2V05MZmN4NnpKY1cxaEpKV1NoMkNVOTV5NE5ZSVJPZF9ocXlGV01FTDE4VlBGa1h5TmlmdXR1alk?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Boundless Immigration",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-schengen",
+   "published": "2026-12-09T08:00:00+00:00",
+   "fetched": "2026-12-13T02:40:40.471552+00:00",
+   "visas": [
+    "schengen"
+   ],
+   "groups": [
+    "chung"
+   ],
    "lang": "en",
    "policy": false,
    "direction": null,
@@ -42303,6 +42419,33 @@
    "visas": [],
    "groups": [
     "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "de8e5a17c5ccbe63",
+   "src_group": "chung",
+   "src_country": "AE",
+   "title": "UAE President orders release of 3,943 inmates on 55th Eid Al Etihad - Emirates 24|7",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTGRKUEhUQllsT2Z3OVJDZkNQN0Y5TVVvbVJ3a3pJYWV3SHhnOFcxVVFvZ3NIaWJobW1FeE1zd05ndTBHVWx4azFEbFlxbFFXMGRObFBLWGxHNjFMZUtldWZBcGJvTlp5T3hobzFFTElVbEFhZ2JzODNJa3hQX2VsVVI3U2dSN0tlbzlVbE1yRHVwajNENEZzQ2VsN3dJNS1oaVUycC1R0gHAAUFVX3lxTFB3dl9QN0pKSDVTeEtkT2JZWVRUb3hDbmFCdUJMX092NlFFSUtrVUtBRE82MkNuczhYZGJNRkdudS1PZUxDMTdLM29Oc2JIOFVhQTRPWW1yQ2cxOURlT3hfQTAyNE1VVVcxOUVxR0hwdUJFY2U2QkNSOE1wWlkzd3NGU0RJSHFsOTB3aENhNWYxV19sRUZWSU5FVjdfWk5EakFCRTM3aDVGSE9tNGtLejVVQ0ZpaEZkXzFBLXFrMkZsZQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Emirates 24|7",
+   "country": "AE",
+   "type": "news",
+   "source": "ae-sheet-chung-1",
+   "published": "2026-11-30T07:41:00+00:00",
+   "fetched": "2026-12-13T02:40:40.471552+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
    ],
    "lang": "en",
    "policy": false,
