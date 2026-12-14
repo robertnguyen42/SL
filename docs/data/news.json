@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:27:58.471582+00:00",
+ "updated": "2026-12-14T10:59:44.374355+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 34
+   "count": 33
   },
   {
    "id": "au-travel-vn",
@@ -447,8 +447,8 @@
   {
    "id": "eu-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch EU",
-   "ok": true,
-   "count": 3
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-du-lich-vi",
@@ -466,7 +466,7 @@
    "id": "au-skills-in-demand",
    "name": "Google News – Úc – 482 · Tay nghề tạm trú (Skills in Demand)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-employer",
@@ -501,8 +501,8 @@
   {
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
-   "ok": true,
-   "count": 12
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-parent",
@@ -525,8 +525,8 @@
   {
    "id": "au-sheet-chung-2",
    "name": "Sheet – Úc – Chung các loại (2)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-chung-3",
@@ -537,8 +537,8 @@
   {
    "id": "au-sheet-tay-nghe-1",
    "name": "Sheet – Úc – Tay nghề (1)",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-tay-nghe-2",
@@ -706,7 +706,7 @@
    "id": "ca-pr-citizenship",
    "name": "Google News – Canada – Thường trú (PR) – Quốc tịch",
    "ok": true,
-   "count": 34
+   "count": 36
   },
   {
    "id": "ca-sheet-chung-1",
@@ -766,7 +766,7 @@
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "id": "eu-work",
@@ -783,8 +783,8 @@
   {
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 13
   },
   {
    "id": "eu-family",
@@ -867,14 +867,14 @@
   {
    "id": "nz-business",
    "name": "Google News – New Zealand – Doanh nhân · Business Investor",
-   "ok": true,
-   "count": 7
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-student",
    "name": "Google News – New Zealand – Du học NZ",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-post-study",
@@ -904,7 +904,7 @@
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -933,8 +933,8 @@
   {
    "id": "ae-sheet-dau-tu-2",
    "name": "Sheet – Dubai (UAE) – Đầu tư (2)",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-sheet-khac-1",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "id": "cb-grenada",
@@ -986,6 +986,31 @@
   }
  ],
  "items": [
+  {
+   "id": "f1c8c70ae5dc1a65",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "PM Modi, Carney sign 5 deals on student, worker access as Canada cuts down on study visas - The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRVI3M2FlMmZRSFF0T2l3cC1iRTF6LXJYQmdjdnFMMEZpYTg4SW42R0tjODFYak9SSkE0c1pPd3JlRWwycWpELXVtWWo5YVA1TWdTV09Zc0stdXp2RXg0bEdyN0djNWc4S2hZYUd4Y1VmWnZQQ3JqellNUnlYR0QxRkxaWXI4S05sX1FFM1YzLUxuV1gyYU5TOTlxQkRyc05aQU82OE13TGlZZmR3ekxIR0NDYnVlWHZVc2xlS3lpY29uMkNwMGI1cmp1QjVmRWhmbWpFc2hpcjJtYWk4YmgxSVZVMNIB6gFBVV95cUxOUkFQNzg1bGdhTGEteklWX1BSaXdvaW5nbUxnNXBhVkcweHROQmVkRG9xY1ZjamRDS05qNjdDWTBRM1N2UVVqLVFjcFp5ZXI2bzRmdXVTTmhNQUU3M1UxRVBYQUZZb2xCb1VLTXlCdFBESjVualRjVEpwekVZLV9aNExKT3IydGpLRThIc3JoMzRtYXNINVcyOTctRUNCV25VQzlycXFLMnVEUlVBbEpiVVYwM20xQWEtNlNmd01LQmpEd0pIQjFESmd4R3BNWkNDU1FWNVBEZ3BDMlpUTzVyUjZwaE1DaUpBUUE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Indian Express",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-student",
+   "published": "2026-12-14T10:09:10+00:00",
+   "fetched": "2026-12-14T10:59:44.374355+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
   {
    "id": "602f31d03fd4c884",
    "src_group": "khac",
@@ -7848,6 +7873,33 @@
    "lang": "en",
    "policy": true,
    "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "53b86d9e211ea382",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Offshore expansion to boost Brazil's government oil output share in 2027 - Baird Maritime",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOGJvVG12M2FlQnpoMDFfdXJhWHE4RXJuNlY5V0RnMnpwaVFYQUY5S29OczZmV2tvdGEtbjN2cmUxM2hRVEhzVWxtNUNQdWw5YUVfdXRvZjVlYWpOSWpSMXpBclZCQVRlbEdXSHJOLWtvTTJ6Vnc0blk5Y1ZyVU5SNENhc0QzOVRNbUdqYWRKMGxFQjMtSEVzQm5jbkc3aGxMa25hWC1xQU9hYUh4MVlqZm1DUkpVM3dkZllITDdtYWNEdTlUUUg3VHRB0gHXAUFVX3lxTFBneEVuY2c3Vjl0UHp0VDdQRktxSWplUlowTmJnaGsxaXZwbHZIQjJOUTZaVG9DenNEWVFMNEdXZXh6dWxIdkl4NGtSUnV4SzhsZ01zdmJfaXA5RUxRSy1xUFhodW1IcDdPb0cwNGtmVjc2NWpBeFU0TG1OZnlfYWlqX2VjcmlFeXNjQXd5UEtQY3IwakJUWk5NMU1FVU13UzF3dUd1Z1hqSmVTUHJRbTg2bndFT1Fac3MxY2JRb0RJbjRZSXNfdHlPUlBKZjNwQ3RkOTEzaXI0?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Baird Maritime",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-1",
+   "published": "2026-12-10T17:53:32+00:00",
+   "fetched": "2026-12-14T10:59:44.374355+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
    "prio": false,
    "tier": "press",
    "programs": [],
@@ -67194,6 +67246,31 @@
    "source": "ca-pr-citizenship",
    "published": "2026-11-24T08:00:00+00:00",
    "fetched": "2026-12-14T08:20:52.143872+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "45f5488fea0b4bfa",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Bloc joins Conservatives to oppose immigration plan, but for different reasons - iPolitics",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRDM3cHVoWXZlNmM5c3hPMjRYVjFJR2EwVWZOa05Qd3NwV2FMbXhaOVVGWlZxU0tEb3R2aFE5VDdlMmM2dFVvbjI0WEhveDA5bTZnR0R2ZHc3andiZmI5TEpvSmE4NXEydXJWNzRhaUtpWWNROW5Nb1Vka05oeEhPZ1dFM2ZzV29tZ2Q4bFZEZ211LVhoUEdLaXdGOFJ5QjFzVTVjR2ZJbzQ1X1M3eE81em5wSFI?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "iPolitics",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-pr-citizenship",
+   "published": "2026-11-24T08:00:00+00:00",
+   "fetched": "2026-12-14T10:59:44.374355+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
