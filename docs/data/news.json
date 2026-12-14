@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T20:22:10.046050+00:00",
+ "updated": "2026-12-14T05:41:52.603653+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -340,13 +340,13 @@
    "id": "au-gov-immi",
    "name": "Home Affairs Úc – Tin di trú",
    "ok": true,
-   "count": 6
+   "count": 7
   },
   {
    "id": "au-gov-minister",
    "name": "Bộ trưởng Nội vụ / Di trú Úc",
    "ok": true,
-   "count": 5
+   "count": 6
   },
   {
    "id": "us-gov-uscis",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 29
+   "count": 31
   },
   {
    "id": "au-travel-vn",
@@ -406,7 +406,7 @@
    "id": "ca-travel-vn",
    "name": "Google News – Du lịch CA cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   {
    "id": "eu-travel-vn",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 24
+   "count": 25
   },
   {
    "id": "au-du-lich-vi",
@@ -466,13 +466,13 @@
    "id": "au-skills-in-demand",
    "name": "Google News – Úc – 482 · Tay nghề tạm trú (Skills in Demand)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "au-skilled",
@@ -496,19 +496,19 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 35
+   "count": 33
   },
   {
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
    "ok": true,
-   "count": 13
+   "count": 12
   },
   {
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
    "ok": true,
-   "count": 21
+   "count": 22
   },
   {
    "id": "au-citizenship",
@@ -538,7 +538,7 @@
    "id": "au-sheet-tay-nghe-1",
    "name": "Sheet – Úc – Tay nghề (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-sheet-tay-nghe-2",
@@ -556,19 +556,19 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 16
+   "count": 13
   },
   {
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 36
+   "count": 34
   },
   {
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 36
+   "count": 33
   },
   {
    "id": "us-eb5",
@@ -592,7 +592,7 @@
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
    "ok": true,
-   "count": 11
+   "count": 12
   },
   {
    "id": "us-student",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 37
+   "count": 35
   },
   {
    "id": "us-visa-bulletin",
@@ -652,13 +652,13 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 7
+   "count": 6
   },
   {
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "us-sheet-khac-2",
@@ -682,7 +682,7 @@
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
    "ok": true,
-   "count": 16
+   "count": 17
   },
   {
    "id": "ca-student",
@@ -706,7 +706,7 @@
    "id": "ca-pr-citizenship",
    "name": "Google News – Canada – Thường trú (PR) – Quốc tịch",
    "ok": true,
-   "count": 37
+   "count": 33
   },
   {
    "id": "ca-sheet-chung-1",
@@ -729,8 +729,8 @@
   {
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
-   "ok": true,
-   "count": 17
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 26
+   "count": 23
   },
   {
    "id": "eu-golden-visa",
@@ -789,8 +789,8 @@
   {
    "id": "eu-family",
    "name": "Google News – Châu Âu – Đoàn tụ gia đình",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-schengen",
@@ -856,7 +856,7 @@
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
    "ok": true,
-   "count": 11
+   "count": 12
   },
   {
    "id": "nz-investor",
@@ -886,7 +886,7 @@
    "id": "nz-family",
    "name": "Google News – New Zealand – Bảo lãnh gia đình · Parent Boost",
    "ok": true,
-   "count": 6
+   "count": 7
   },
   {
    "id": "nz-residence",
@@ -904,7 +904,7 @@
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 11
+   "count": 9
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "id": "cb-grenada",
@@ -970,7 +970,7 @@
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
    "ok": true,
-   "count": 22
+   "count": 23
   },
   {
    "id": "cb-dominica",
@@ -1006,6 +1006,189 @@
    "groups": [
     "khac"
    ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "gov",
+   "programs": [],
+   "si": false,
+   "score": 5.5
+  },
+  {
+   "id": "d6006d78ce91e480",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Mohammed Abduba Dida Reveals How He Changed His US Visa Status as He Narrates Shocking Gym Arrest - Pulse Kenya",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVkY2QjFsRmZ0NjFnNkpUaUhHYUFuZWdCdElSazFQdlo3ZldCY19lNVVtV0R6VXJUd2N5amtXRE9oVzkyY29wckQzRU5KMG1hV0lYYXdtWlJQTkpfV0dQV3p0VkNOa04wYVMxaHZ4THJRSWQzc0J6REpyanN1blBfUW9panFQbzZ3ZWVqZEpBMW84NWdCaFRqNGxUZ05iZ2lSX1NqRXBfUzhpa0Z1aTlsbC1oU0hOQWhHRHI5LTFlT1c3Q096REdidGFhbHRhcE01V2p3T2dlNTFrMTZ2Y0w3Vg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Pulse Kenya",
+   "country": "US",
+   "type": "news",
+   "source": "us-visitor",
+   "published": "2026-12-14T04:35:53+00:00",
+   "fetched": "2026-12-14T05:41:52.603653+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "2acb430d2991f3c7",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Visa delays hamper Korea-US shipbuilding cooperation center - Chosunbiz",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbXEwOWdjYTh4NndLdFd0ZVRkY0Y5OFVNalg3U2FhOWlGbzBYRmNOUi14a05oeklGUWI4bkJMRWVsNDNKU0JfTUVNV2JBc2htZTZhMElSVzNMVXNfSUFIdWc1dzVCZWdvM21RRVd0b2dFZG9yN0g2TEVNWG5mQ1ZBcVJ30gGWAUFVX3lxTFBQVXYzSTgzT3J1ZkdqRlhLNW8xSXNGSG95Nk9fUWhzMGFwQXdhNFYzdGE3N3cxaUdJUUhyNEJOQnA4Ull6akxmcVF1M19sbDlhTHRDWE5IN0pXUi1KYng0QUtrX0o5dFo2VW9PVEZGWTNLMnU4VTZnU25WWHpBYWhyaXpESFVzV3BCR0Qxa1dybnUyZG1KQQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Chosunbiz",
+   "country": "US",
+   "type": "news",
+   "source": "us-l1-e2",
+   "published": "2026-12-14T04:28:00+00:00",
+   "fetched": "2026-12-14T05:41:52.603653+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "affa0006342b1800",
+   "src_group": "khac",
+   "src_country": "EU",
+   "title": "ECB Interest Rate Decisions: Impact on the Euro and Markets - IG",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNWJJVE9FX0FDbERUY00yMUwyZk9BeDdjR2RPRWcxSkVNUGY2VDQ5S0NWajFNTVdKMElfdkQ5ZURZMVNkaXA1TkV6SklnVExLVFVFV29TWHdpMy1keGpGYmxKLUFjOTNzY0hBMW9BS2lmUkxpaUo0ZGZxbWxoRmxvVW85eFVFSkx2NUVXUWU5QlpTRGNiN1RSZEFRMldvd3c?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "IG",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-khac-1",
+   "published": "2026-12-13T22:44:11+00:00",
+   "fetched": "2026-12-14T05:41:52.603653+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "be0aeb692a235a82",
+   "src_group": "chung",
+   "src_country": "CA",
+   "title": "Ontario’s immigrant newspapers are free to search, and they could unlock your Canadian citizenship by descent claim - CIC News",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPelhCeXhKYXNnTWlVUmJDOG5qcWhWbUcxd3VEU2hXMl9VOU9JSmNqeXczMzB5MlJ2cEZXTW81amNlRU1hSmZQUHN4Zjg3dWt1eVpiWUlwcFNiTVZ5VVB5Y3puY0tMRjVhNFlqdmxWa3NxRlRhaGxwNHJtUDZVOWEtMU1mVlE5MWd1bFppRlM5d0pQTld3Nk8tT2NYdTh1U1hLNFNCSU14V09rdktCNGE5NXltajVOeTVPOWtRdVJvaXljamNnbHhlbUtvQi1wZUI0alFOSnpBTGdVYzhJRTN0ZHN6NkFVZHdZbTFaVVZBY9IB9AFBVV95cUxOQ1loc3pCS014SS1hTmF4ZENzUDE4NGlZUm1tOW5pMDdfZUp6MVVvVUN2YU1kWE9SbHVoM29WdUFvalI3dlAwOVZPb0RnanJ4SlZEMVZjeWoxYkpOeXJJTDNXM1NEZEpfa2NVRFN5N2ZtLVZlN19jYkRWOXR1dmZLb053UFctcGd1YWxXZWdwUWlFVkluc2t3a19XbUpFeURGNndxRXI5LUp6REg1UXh2RWw4eFB1dElfRnp6dlFqVGh6M2p1b0dCa2JtSEg3VjdPbmVLYVlsZ2JiWlludUY2Q1hzcnNoVFRocHJCSEdXS2Z2WEFq?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "CIC News",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-chung-2",
+   "published": "2026-12-13T22:24:11+00:00",
+   "fetched": "2026-12-14T05:41:52.603653+00:00",
+   "visas": [
+    "pr-citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": -1.5
+  },
+  {
+   "id": "d3afdbb8be5ef251",
+   "src_group": "chung",
+   "src_country": "CA",
+   "title": "IRCC Access Card Cyberattack Hits 18,000 Staff (Dec 2026) - ImmigCanada Immigration Consulting Services",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWnFoR2xtZHpQX2tscnZYTHFCcTRMYWhNNUFkc0hfZXJuWGtUMGFsVGlVdjdfcWtSaHJ0aFBUcVdySFBLdC1hd3RNUV9wRDg1TERZUHVXaDlVVkRuZk5UWU4taFJLVEVjazNneGtiWmRkWUotenp3Ull5MVBfUnBmc3JwXzNXSFRlQWx3MlpRV0l1c0ZH?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "ImmigCanada Immigration Consulting Services",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-chung-1",
+   "published": "2026-12-13T21:47:34+00:00",
+   "fetched": "2026-12-14T05:41:52.603653+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": -1.5
+  },
+  {
+   "id": "49871e5e6a456e68",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "$800,000 exploitation case backfires on four migrants at Wellington pizza shop - https://awaaz.co.nz/",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNjJHbkktQ3hieHg2VXZOQWFtSV90VlBfQlpueEFwa2ttdThxUkRqNW40ZUlyZ3dObmYwT3c2ajVRUUJ0WGRjV0lXeFU3RDhRWTBpd00xbU1naDBUUDhzSGtkNTVhOElZTmRiRVppLUd4eUNqenQ5QThqUXVyeHA3a0tCSFdmRGV0M2l0OG4yWjdYd1dvdHdyMHR1RWdpeGZIRlRObnVVdmRVakc1aUVuV1NoZw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "https://awaaz.co.nz/",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-13T21:33:40+00:00",
+   "fetched": "2026-12-14T05:41:52.603653+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "0914fa35a177b15f",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "Change to crew visa applications next month - Immigration New Zealand",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdkpNTHQzbzZ5dTk1a2hyakR4U1JTM2RPUzFXVkRJM1dPWDNvTEEzZFgwY1RWVm9QY1R1QUtJVENmaEpUZktfMjJUbHRoVkk4YWFybFlyRFdfOFhJbXE3Vnc0RUlEaVp3RXQtRDgyNzlMS2RuSzlBOHdUbVpLUDItRmprUlRPMTFFNDhFN1BleTJHRjVVNkhuQ0dIUHEyZw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Immigration New Zealand",
+   "country": "NZ",
+   "type": "official",
+   "source": "nz-gov",
+   "published": "2026-12-13T20:58:50+00:00",
+   "fetched": "2026-12-14T05:41:52.603653+00:00",
+   "visas": [],
+   "groups": [],
    "lang": "en",
    "policy": true,
    "direction": null,
@@ -1144,6 +1327,31 @@
    "visas": [
     "student"
    ],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "022030b705b8ff61",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australians can travel visa-free to 168 destinations – here's how our passport ranks among the world's best - Time Out Worldwide",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNemxxS05sTlc2UnYwRFlrVjl0MDlVVmxiZTNhQ3hQQWprVmRCVzY0TXpSQlBfQWdYVHJHU2FuVkVhVm9GVEZyVUtGMnQxZEctQmlLS3lyM0lNY0w5ZXQ2U01FNWs3YzRMV3kyMld0VC1tSDBmSlF2dVd6UFh1UTNPYlB6VkI2aVN0eGpNTHBJdzlja2pfTG1ISUxZWHc0LURNYUdBeDdtZVJTOUtzdi1nVWMtN3l3QkNyejdPSUhDYVNzWG9zT29FY1AyRVBGbS1HVlA0MDZZb1FIeGhlV0dRX1pmcw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Time Out Worldwide",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-13T15:56:00+00:00",
+   "fetched": "2026-12-14T05:41:52.603653+00:00",
+   "visas": [],
    "groups": [],
    "lang": "en",
    "policy": false,
@@ -4606,6 +4814,33 @@
    "score": 0.0
   },
   {
+   "id": "b450c6d2e3ef35d6",
+   "src_group": "chung",
+   "src_country": "EU",
+   "title": "EU Digital Travel App Agreed Dec. 1 to Speed Border Access - deeparrival.com",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOGhfZ1BQMUU4NlJnZ1VaTzFDLWdmT2FCTVNFY0FlWXJBdTBPRUYycTdabEFXYzBKSWU5aS1VcVNlZl9VSVA4cF9hS2l0c3hSQnZzQW41dk5tdk50QzN2OTNBNDdRZUR4QktuUUJJVjNWRnNvVGUzMWRtb1NEaTlpQTg4VHFpTFNfUEd0ZjBn?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "deeparrival.com",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-chung-1",
+   "published": "2026-12-11T11:34:14+00:00",
+   "fetched": "2026-12-14T05:41:52.603653+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "2e6e056a1d153d37",
    "src_group": null,
    "src_country": "CA",
@@ -5117,6 +5352,31 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "72e290ae98a410d6",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "Employer fires visa worker over coffee before her first shift - Human Resources Director",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQekZxdGRxallueTR0ZWtDZU9mNkd1T3NVcFgzaFQyYmNaUjFFZURWTjVYMGE4YnN1STZvNXVkcVB2eXl0bGNQeW5wSnpuNThocHFlellNMmVDYU5mZXljNlBXdkk0TnpuQy1SY0FyZlo5WndHY2NPdGlxN0JsSUFSLUNLSmpvdkJrUGM4MTh6OC03SkhEOHRObDl1c3NBbTdkNWNpMXl1ajRwdG1qLUFiZWNwNjZvc0VWYV9YdWtKZl9sQQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Human Resources Director",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-11T08:00:00+00:00",
+   "fetched": "2026-12-14T05:41:52.603653+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "eeb8ee42c4961fc1",
@@ -6118,6 +6378,35 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "1b51688c274d09ac",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Canberra backs discounted student visa plan for NT - NT News",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPRjhxZG1td2V1SHR3RjI0MTVFZzhYc3VwclJlZkdaaVVPWndRTFJ5UjVKXzBvSGxJU2d6QmNxSnU2dEprU25UcEJWWmhXaWN5Yy1ic1VUa0RGNFlkZFBBQTlIcVFYV3NPNVFEd0ZrWm9aaEtJLW5JaG9GLWdzN1NDNzBDLTRBWV82WEkwRG1kT29fU2ZyenF5djZFTDg0S3BLdk0yQ3IwYzc5Q284WHdNZTFkVnBnbEF1LXIzTWFNMjVpaHFhS2hYbGRSdUtTMGpsaWREVFFrcDhHX0JsN2VqcEJlaUhSNnVQRk9VbUNodjlFMHRXMi04d0FabmQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "NT News",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-student",
+   "published": "2026-12-11T00:03:00+00:00",
+   "fetched": "2026-12-14T05:41:52.603653+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "71c64c3d858460b4",
@@ -13030,6 +13319,37 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "0bcef8cd36d05ac6",
+   "src_group": "chung",
+   "src_country": "US",
+   "title": "DACA Green Card Approved for Mother Deported Within a Day in February - immigration-analytics.com",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQLVYzV2ZSbUVSbU5QcWhZRldsNnpMclpuMGdOMnhrR2lRTnRTM3p2aFp4RUVPUF9rd25zWXkxUVJkOW5KenMxcjB4SmNMaDU0VlJMQ0NSSFEwZGU5bnhrMTdEamY4bXdyWEVMLTMyb3pXNHNPRUZ4aXNrRmplSmpUREFn?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "immigration-analytics.com",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-chung-1",
+   "published": "2026-12-09T01:55:33+00:00",
+   "fetched": "2026-12-14T05:41:52.603653+00:00",
+   "visas": [
+    "green-card",
+    "asylum"
+   ],
+   "groups": [
+    "chung",
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
   },
   {
    "id": "81218469f1c9c4d9",
