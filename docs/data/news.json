@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T08:52:39.601594+00:00",
+ "updated": "2026-12-14T09:24:26.104977+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -537,8 +537,8 @@
   {
    "id": "au-sheet-tay-nghe-1",
    "name": "Sheet – Úc – Tay nghề (1)",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-tay-nghe-2",
@@ -706,7 +706,7 @@
    "id": "ca-pr-citizenship",
    "name": "Google News – Canada – Thường trú (PR) – Quốc tịch",
    "ok": true,
-   "count": 35
+   "count": 34
   },
   {
    "id": "ca-sheet-chung-1",
@@ -904,7 +904,7 @@
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "id": "cb-grenada",
@@ -981,8 +981,8 @@
   {
    "id": "cb-regional",
    "name": "Google News – Caribe – Quy định chung CBI Caribe (ECCB, OECS, EU/Mỹ)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   }
  ],
  "items": [
@@ -1780,6 +1780,33 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "dc88447aa89bbb78",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "Fiorentina to have only about 150 fans at Parma as away-travel ban takes effect - 懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE16MDlwRjNyajJMbnBwOEQ4SWJXeFlKNXpGNmtGaTVta2ktQS12V1NmR2hHcFFleUVWb2tNT2dBb0REVy1pMU1rSGlLZWthX1E?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "懂球帝",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-13T08:20:00+00:00",
+   "fetched": "2026-12-14T09:24:26.104977+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "9bdeddc53a05f0e8",
