@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T05:41:52.603653+00:00",
+ "updated": "2026-12-14T06:13:42.350497+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -346,7 +346,7 @@
    "id": "au-gov-minister",
    "name": "Bộ trưởng Nội vụ / Di trú Úc",
    "ok": true,
-   "count": 6
+   "count": 5
   },
   {
    "id": "us-gov-uscis",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 25
+   "count": 26
   },
   {
    "id": "au-du-lich-vi",
@@ -477,8 +477,8 @@
   {
    "id": "au-skilled",
    "name": "Google News – Úc – 189 / 190 / 491 · Tay nghề độc lập & đề cử",
-   "ok": true,
-   "count": 26
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-student",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 35
+   "count": 34
   },
   {
    "id": "us-visa-bulletin",
@@ -658,7 +658,7 @@
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "us-sheet-khac-2",
@@ -706,7 +706,7 @@
    "id": "ca-pr-citizenship",
    "name": "Google News – Canada – Thường trú (PR) – Quốc tịch",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "id": "ca-sheet-chung-1",
@@ -729,8 +729,8 @@
   {
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 16
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -789,8 +789,8 @@
   {
    "id": "eu-family",
    "name": "Google News – Châu Âu – Đoàn tụ gia đình",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-schengen",
@@ -850,7 +850,7 @@
    "id": "nz-smc",
    "name": "Google News – New Zealand – Skilled Migrant · Định cư tay nghề",
    "ok": true,
-   "count": 37
+   "count": 36
   },
   {
    "id": "nz-aewv",
@@ -916,13 +916,13 @@
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 40
+   "count": 39
   },
   {
    "id": "ae-sheet-chung-2",
    "name": "Sheet – Dubai (UAE) – Chung các loại (2)",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-sheet-dau-tu-1",
@@ -933,8 +933,8 @@
   {
    "id": "ae-sheet-dau-tu-2",
    "name": "Sheet – Dubai (UAE) – Đầu tư (2)",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-sheet-khac-1",
@@ -986,6 +986,63 @@
   }
  ],
  "items": [
+  {
+   "id": "97b0f0d47b5ce9d1",
+   "src_group": "tay-nghe",
+   "src_country": "US",
+   "title": "U.S. Labor Department Revises Prevailing Wage Rules for H-1B Visas - Construction Owners",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMFJheGl3ZFBPNmlWLW9HOVI3WkZlcUxOYTdUdnZCMUVZZ2hzUlVyTlA5LS1ua2ZYTktTWU0xSEtBTnRzRHlkRjIzSjRheXF1M1AtRF9BWVp0dDltWlNub3RHQ3R1ZVhOcGhkOGotT1huN1lDWjdQTVVlNG9PeUJrU0Nyd0ViQ3lfZlc3RGlyeXFGUk1lRkRuUUh0ZExvQnVrVFFHZXB6emNKS1VLdkFhenhld1pnQzZfUjZJV2hVWEh2ZF9kMkZadEl5OE16OVhLRHY0NVNR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Construction Owners",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-tay-nghe-1",
+   "published": "2026-12-14T06:06:52+00:00",
+   "fetched": "2026-12-14T06:13:42.350497+00:00",
+   "visas": [
+    "h1b"
+   ],
+   "groups": [
+    "tay-nghe",
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "us-eb3"
+   ],
+   "si": true,
+   "score": 6.0
+  },
+  {
+   "id": "ea79e10de58b5716",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Majority of migrant health workers would consider leaving Ireland over new citizenship rules - The Irish Times",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOOXFZaUZGUjhxa0FuS3NjWTVpOEtCcFlZQmtwZU5aQ2I0elBPUjJ2ZFlfSllKa2ttejRwcmw2UUZHZkRRdzFsdHNQdmdiclVhZjIyOTZVRklyM2t5SWlxQjdPU3dnNk5NbEdHZGQwMmdOS0VHUHFOZldIMWNsR3ZXR3NQV1hNeXBfZXJKRGtlRHV6U1hwYzd6ejN0dWRQbWQwNDBJSXlnOEpUbnZ4VVhwandJQXRPZWJ2aTh2SXRpUVN2aGRnNkQ0MTkyNFpacTR6M3hVNTRpaE1IUmpzb29FblJsbTc0SHBuQ1E?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Irish Times",
+   "country": "EU",
+   "type": "news",
+   "source": "au-citizenship",
+   "published": "2026-12-14T06:03:28+00:00",
+   "fetched": "2026-12-14T06:13:42.350497+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
   {
    "id": "fd5fe62a64f8cf8c",
    "src_group": null,
@@ -1039,6 +1096,36 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "887950749b5874d8",
+   "src_group": "tay-nghe",
+   "src_country": "CA",
+   "title": "6 requirements to meet: Canada opens permanent residence route in 14 communities - Tuko News",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUU5VUktqWlJrZF9ZSU5EN3pEaVBqV1RDMWN0X3lpZEpvWjB2ejJFQ3pwdmdFdDJoNWczVWVTMEdDYU0zVTNVRVRGUm9Yd2cyV2otQlNSS29rem40Vjg2YWVSeDF6elRxWVllWmVSM21weUUxX05kUkFWUzdfeGVzWGJ2LXNSZlBZUXlaNVl0LXZoN2xoRmM0VFNCNVlRQ1lhempmYXdDWERyQ0lsSzB0YmpYU3prSDVJbEhJeg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Tuko News",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-tay-nghe-2",
+   "published": "2026-12-14T04:31:44+00:00",
+   "fetched": "2026-12-14T06:13:42.350497+00:00",
+   "visas": [
+    "pr-citizenship"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
   },
   {
    "id": "2acb430d2991f3c7",
@@ -5377,6 +5464,35 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "b7abbba48fa6fd5f",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "How to apply for temporary protection or refugee status in the EU: rules and application procedure - Visit Ukraine.Today",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMkxZNzdHN0dxaFFiYUR6dS11MVhmX0l1eUt2UHpEMVk4Qmx3QWhTNlVpaFp0WG56UnIwak93M2Y5R19zVzR1SHdNNXhfMkFfelZNZld0a0JVeFRueEk0RFIzWVdkLUNzaWo5eW43SFY3YkJMV2hTMjF3NHc3ZWtGa1JHZXgzSjU3RzVzb3NwTHJVN29wYmFWRWtzZ2VTTWpxRS10aElpTFJjcktRaS1mVQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Visit Ukraine.Today",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-family",
+   "published": "2026-12-11T08:00:00+00:00",
+   "fetched": "2026-12-14T06:13:42.350497+00:00",
+   "visas": [
+    "asylum-policy"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "eeb8ee42c4961fc1",
@@ -17515,6 +17631,31 @@
    "groups": [
     "chung"
    ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "c126829c0d9cdb4b",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "Man arraigned over alleged N6.3m visa fraud - Chronicle NG",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSU1OY1VwWFJzT2NUMDZEZXR0dDdQMlNPb0tQQnlLOVhzWDlONmpYamh3SEpCTHZOcmlsUTVQem8wV0JnZmZkYXhZMDB0RG5XYTYyMWVuVjB0OE5IQ3pGcEs1dmJOUlZxcVB5SlI4b1dDdFlla1g3eE5VSVFqdl91REYtSWtNMnBuam4wWkVhV1NTbmJQbXZLbXAwdVc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Chronicle NG",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-07T18:59:57+00:00",
+   "fetched": "2026-12-14T06:13:42.350497+00:00",
+   "visas": [],
+   "groups": [],
    "lang": "en",
    "policy": false,
    "direction": null,
