@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T09:24:26.104977+00:00",
+ "updated": "2026-12-14T09:56:12.587724+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -346,7 +346,7 @@
    "id": "au-gov-minister",
    "name": "Bộ trưởng Nội vụ / Di trú Úc",
    "ok": true,
-   "count": 5
+   "count": 6
   },
   {
    "id": "us-gov-uscis",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 32
+   "count": 33
   },
   {
    "id": "au-travel-vn",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 25
+   "count": 26
   },
   {
    "id": "au-du-lich-vi",
@@ -466,7 +466,7 @@
    "id": "au-skills-in-demand",
    "name": "Google News – Úc – 482 · Tay nghề tạm trú (Skills in Demand)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "au-employer",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "au-partner",
@@ -537,8 +537,8 @@
   {
    "id": "au-sheet-tay-nghe-1",
    "name": "Sheet – Úc – Tay nghề (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 10
   },
   {
    "id": "au-sheet-tay-nghe-2",
@@ -550,19 +550,19 @@
    "id": "au-sheet-tay-nghe-3",
    "name": "Sheet – Úc – Tay nghề (3)",
    "ok": true,
-   "count": 2
+   "count": 1
   },
   {
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 14
+   "count": 13
   },
   {
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 34
+   "count": 33
   },
   {
    "id": "au-sheet-khac-1",
@@ -904,19 +904,19 @@
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "nz-sheet-dau-tu-1",
    "name": "Sheet – New Zealand – Đầu tư (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 37
+   "count": 38
   },
   {
    "id": "ae-sheet-chung-2",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "id": "cb-grenada",
@@ -981,8 +981,8 @@
   {
    "id": "cb-regional",
    "name": "Google News – Caribe – Quy định chung CBI Caribe (ECCB, OECS, EU/Mỹ)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   }
  ],
  "items": [
@@ -6298,6 +6298,35 @@
    "programs": [],
    "si": false,
    "score": 1.5
+  },
+  {
+   "id": "dc17f1b6cdc0ebdc",
+   "src_group": "chung",
+   "src_country": "EU",
+   "title": "Spain Schengen visa from Nigeria: fees, documents and process - Financial Watch",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNX3pqRnFqQ2FCQjFJU0tnNFBjMUE4Y3I4RFpzZFlNcWVyWWtDVVlfYW5oTHJuejFRREVkSDdkbVZrckNSbk92SzVHSzlpRFJVb20yM2w2cUdVVTRxUFBjTmJ6cThmZTVRODN6eFViX2hXbmd1Z1lDeGxDNDJ5X1dDOG5JREhEVEg1akhRaURVYkQxZnRURzIw0gGfAUFVX3lxTFBDSDBOd3RFZzN5RzdFY2hQX2pRV0lpeVcxMFVuQ1hYUEdtNk05TWRCcTlPZWRTVWtBUUpDdS10aUktRlYwQVRPUEVtZXFLbW4zbGFDeENvSnowQmtPY3dvNGd4N2VnZnk0NUlyT3RsNWQ0aUE1bjBOdS1tTkRROWthUEZGYXd1UjJGSXpZQ1JZVFZETEhUNEJSQ1A3d0xEZw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Financial Watch",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-chung-1",
+   "published": "2026-12-11T03:54:07+00:00",
+   "fetched": "2026-12-14T09:56:12.587724+00:00",
+   "visas": [
+    "schengen"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "be456450024d5e10",
