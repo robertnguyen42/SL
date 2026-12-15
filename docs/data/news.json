@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T01:38:59.699916+00:00",
+ "updated": "2026-12-15T02:10:54.665879+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -351,8 +351,8 @@
   {
    "id": "us-gov-uscis",
    "name": "USCIS – Newsroom",
-   "ok": true,
-   "count": 11
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-gov-state",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 32
+   "count": 33
   },
   {
    "id": "au-travel-vn",
@@ -424,7 +424,7 @@
    "id": "ae-travel-vn",
    "name": "Google News – Du lịch AE cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 6
+   "count": 7
   },
   {
    "id": "us-du-lich-vi",
@@ -556,13 +556,13 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 11
+   "count": 13
   },
   {
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 34
+   "count": 33
   },
   {
    "id": "au-sheet-khac-1",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 4
+   "count": 5
   },
   {
    "id": "us-sheet-khac-1",
@@ -663,8 +663,8 @@
   {
    "id": "us-sheet-khac-2",
    "name": "Sheet – Mỹ – Khác (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-express-entry",
@@ -706,7 +706,7 @@
    "id": "ca-pr-citizenship",
    "name": "Google News – Canada – Thường trú (PR) – Quốc tịch",
    "ok": true,
-   "count": 34
+   "count": 33
   },
   {
    "id": "ca-sheet-chung-1",
@@ -904,7 +904,7 @@
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -986,6 +986,35 @@
   }
  ],
  "items": [
+  {
+   "id": "1559fe51efb0e0d9",
+   "src_group": "tay-nghe",
+   "src_country": "US",
+   "title": "The New DOL Prevailing Wage Rule: What Employers Need to Know Before February 2027 - Hinshaw & Culbertson LLP",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOazBHdFBoalUyYjJEMmt0aEJ5Ylh0Z2tRODNJYzdIaDN1OUJtRGZxenJDMkJEamFqdmhoUEd2TmVoWXlZMFphTkItQUF4aXc0YjZici1TNjdnVzVZS1FRN29SUWxDU0FRZUZ4SWgwSTFjRXhFOUtMQ0dZaTRlV0pPTlpnM3FCcDNQaHMyUnpzZl9vbkhPaGk0M2lLOF9nSHJrRGVoUXEyVkFlT0VMVHU1ejZIdEE1Y0x2MHFkakgwYXBKRDJoaHR6TzM3Q3VqOU5paWhGaUlPVVNNUTh0Yl9YNWRNLXc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Hinshaw & Culbertson LLP",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-tay-nghe-1",
+   "published": "2026-12-15T00:57:07+00:00",
+   "fetched": "2026-12-15T02:10:54.665879+00:00",
+   "visas": [],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [
+    "us-eb3"
+   ],
+   "si": true,
+   "score": 4.5
+  },
   {
    "id": "0379ed4a2c7036ae",
    "src_group": null,
@@ -43372,6 +43401,31 @@
    "score": 1.0
   },
   {
+   "id": "9446921aeeaf8a55",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Pregnant and uninsured: Migrant workers face steep bills, 'birth tourism' stigma - CBC",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVkJQUTMzUmJvOURZYlpKOTZSVzJpMm9tMzJaMW1XTUZfTkZ6VUVtUVRnb1N0NmpDRGtZTUtCVmp0MUFZUVVoSkdlQ3N2SnlsLTNZTGRybDJpR1Z4bGJBYmg1THRtZVM3Q0RpN25EdHVDSTFhTFNmbGdCM0ZFMWhuczZ3UV9XZzdPa1RSSVBpcjN1cDd6amk0bW1IY3pFak5FcnM0TG93cER4Ul9FQUN0bGNVV1g2dmtvSWdwalRDS2l2Q3d6UFlaZA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "CBC",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-work",
+   "published": "2026-12-01T08:00:00+00:00",
+   "fetched": "2026-12-15T02:10:54.665879+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "31659c946adfef6e",
    "src_group": null,
    "src_country": "AU",
@@ -61539,6 +61593,31 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "a148562e281a5785",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Corker, former Chattanooga mayor, role-played U.S. president in mock China war exercise - Chattanooga Times Free Press",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUkJxbnRRVEhlQVhGU0ZYSXotclFLTkVPTGpSMHc4LTRMYW1ablhMX2hIZkhfTV9OcHVXTk1wUjdDVzd2dFJKRHpSUjg4RUQxbnY5RFBPUnlzeGFZWTUtT21Pc09WNHBxUWlxNTVQbnM3TGM1Yk1telMyQmtJbXd3UGh6cUk3Y2pTeldUaEhIR245c0hiNGdaMkFobmV1NldjQ2RtSXVR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Chattanooga Times Free Press",
+   "country": "US",
+   "type": "news",
+   "source": "us-student",
+   "published": "2026-11-26T08:00:00+00:00",
+   "fetched": "2026-12-15T02:10:54.665879+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "39a007df45010fcd",
