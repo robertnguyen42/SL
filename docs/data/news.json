@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T20:15:31.290930+00:00",
+ "updated": "2026-12-15T20:47:26.969786+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 34
+   "count": 36
   },
   {
    "id": "au-travel-vn",
@@ -424,7 +424,7 @@
    "id": "ae-travel-vn",
    "name": "Google News – Du lịch AE cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 6
+   "count": 5
   },
   {
    "id": "us-du-lich-vi",
@@ -466,19 +466,19 @@
    "id": "au-skills-in-demand",
    "name": "Google News – Úc – 482 · Tay nghề tạm trú (Skills in Demand)",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "au-skilled",
    "name": "Google News – Úc – 189 / 190 / 491 · Tay nghề độc lập & đề cử",
    "ok": true,
-   "count": 33
+   "count": 32
   },
   {
    "id": "au-student",
@@ -562,7 +562,7 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 36
+   "count": 37
   },
   {
    "id": "au-sheet-khac-1",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 30
+   "count": 34
   },
   {
    "id": "us-visa-bulletin",
@@ -645,8 +645,8 @@
   {
    "id": "us-sheet-dau-tu-1",
    "name": "Sheet – Mỹ – Đầu tư (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "us-sheet-dau-tu-2",
@@ -657,14 +657,14 @@
   {
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 10
   },
   {
    "id": "us-sheet-khac-2",
    "name": "Sheet – Mỹ – Khác (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-express-entry",
@@ -681,8 +681,8 @@
   {
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 16
   },
   {
    "id": "ca-student",
@@ -717,8 +717,8 @@
   {
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -735,8 +735,8 @@
   {
    "id": "ca-sheet-dau-tu-1",
    "name": "Sheet – Canada – Đầu tư (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "ca-sheet-dau-tu-2",
@@ -748,13 +748,13 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 24
+   "count": 23
   },
   {
    "id": "eu-golden-visa",
    "name": "Google News – Châu Âu – Golden Visa · Đầu tư cư trú",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-citizenship-investment",
@@ -777,8 +777,8 @@
   {
    "id": "eu-student",
    "name": "Google News – Châu Âu – Du học châu Âu",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-digital-nomad",
@@ -856,7 +856,7 @@
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "id": "nz-investor",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "cb-grenada",
@@ -970,7 +970,7 @@
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
    "ok": true,
-   "count": 23
+   "count": 24
   },
   {
    "id": "cb-dominica",
@@ -1004,6 +1004,31 @@
    "groups": [
     "chung"
    ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": -1.5
+  },
+  {
+   "id": "f0d0e5a14557b030",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia: Shorter Bridging Visa B Validity Periods Expected - WR Immigration",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcVYyS01INU1WOXNobmRabFIzLVdlN19OYnZ2R1lpT1k2RkZKb2hycHUxY3ZvM3dudk9UWnN4TTNNYzBURGFjbnh6OWF6SFdZZHk2RTF6NXJHd2ZSQlZMdFcyNTlEMXhSZTNwVF9IYVlkdElfZzVaZGF1RUhrWnJoMmk4VGtVN0NCX3c?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "WR Immigration",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-15T19:52:21+00:00",
+   "fetched": "2026-12-15T20:47:26.969786+00:00",
+   "visas": [],
+   "groups": [],
    "lang": "en",
    "policy": false,
    "direction": null,
@@ -1124,6 +1149,33 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "3ff009bec5d8ce73",
+   "src_group": null,
+   "src_country": "CB",
+   "title": "Walker Demands Audit of More Than EC$1.5 Billion in Citizenship Programme Revenue - Antigua News",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNemVSWV9HRVAtazBobWNyNDdCTkpiRm1zTVdjSUNsbUlGVk5NcktFNFFlMnVjUTZiRkZqTWtMTXBMc19BWEJHcnhFbW1OZ0UzWVl1MEpDQW96ZHBkbzF5ajBmT1ozS3Z3ckNMMXdxX0FyX3p2YnpLZ0NtTVBtSGxhMUE5TUxKWnlrenhnSVR3Zk03SlhZTGZOTmd0Ry1oRWRWLTNCYTVYcGRBOV9HYVZ3V1h3S3Rodw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Antigua News",
+   "country": "CB",
+   "type": "news",
+   "source": "cb-antigua",
+   "published": "2026-12-15T18:08:15+00:00",
+   "fetched": "2026-12-15T20:47:26.969786+00:00",
+   "visas": [
+    "antigua"
+   ],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
   },
   {
    "id": "24731734a8402bb4",
@@ -1865,6 +1917,35 @@
    "programs": [],
    "si": false,
    "score": -1.5
+  },
+  {
+   "id": "bf817e6003464225",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Taoiseach says changes to citizenship rules will not have 'significant impact' on workforce issues - The Journal",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1XaE1NakpMQ21tb3lwbDI2MmdmRFB0d1dYVThDUWhWRmZZLVJRUC1UQUJvblI1RDQtR05uZk1NLWxrdGlUMkxKcW1EcWdlOG9wTWtTUlUxR2FSd2Z1TDlUWXdNOUdaYlBaSG94THUxbVg3SFJEbTZ2Q2ZjMWE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Journal",
+   "country": "AU",
+   "type": "news",
+   "source": "au-citizenship",
+   "published": "2026-12-15T09:53:00+00:00",
+   "fetched": "2026-12-15T20:47:26.969786+00:00",
+   "visas": [
+    "citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "c9c20b834e375797",
@@ -99584,6 +99665,35 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "4f99c0949a876f7e",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Following CPT work authorization suspension, some international students face new career challenges - Brown Daily Herald",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNOHlBQ1I1SEEzVGV5MnVLNkJLQWNqUFhFVjY3d0h6TVpCd3FjZjl1ZHNSVU1kZ0dkSXZORzJKTC1qVGE1WV82OFF5WWNGM1BfTVpJdzdheHdSN0p0cHd3cUl3WDhhcDdTQVZFbkEtajBYZjNYc0JtU0VRUVRJaWJTOUNBbVBvQWtFUjVmUkVHS2lILW5lV3BxMFAzb25odFk4SVFOT2VKODQ5UXdySXliMXNZYlJrd0pqaTBtRnRad2xBWVVSQTNhU3d1OHFqck5mLWZQMWZSa2hoTm9LWUx6bFNR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Brown Daily Herald",
+   "country": "US",
+   "type": "news",
+   "source": "us-student",
+   "published": "2026-11-17T08:00:00+00:00",
+   "fetched": "2026-12-15T20:47:26.969786+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "9daac4af10fc983d",
