@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T17:04:08.540933+00:00",
+ "updated": "2026-12-15T17:36:02.732471+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -375,8 +375,8 @@
   {
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
-   "ok": true,
-   "count": 19
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "cb-gov",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 30
+   "count": 28
   },
   {
    "id": "au-du-lich-vi",
@@ -466,7 +466,7 @@
    "id": "au-skills-in-demand",
    "name": "Google News – Úc – 482 · Tay nghề tạm trú (Skills in Demand)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-employer",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 37
+   "count": 36
   },
   {
    "id": "au-partner",
@@ -556,7 +556,7 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 10
+   "count": 11
   },
   {
    "id": "au-sheet-dau-tu-1",
@@ -568,7 +568,7 @@
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 27
+   "count": 26
   },
   {
    "id": "us-eb5",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 35
+   "count": 32
   },
   {
    "id": "us-visa-bulletin",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 5
+   "count": 4
   },
   {
    "id": "us-sheet-khac-1",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 26
+   "count": 27
   },
   {
    "id": "eu-student",
@@ -838,7 +838,7 @@
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "id": "eu-sheet-khac-3",
@@ -916,7 +916,7 @@
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 33
+   "count": 32
   },
   {
    "id": "ae-sheet-chung-2",
@@ -970,7 +970,7 @@
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
    "ok": true,
-   "count": 22
+   "count": 23
   },
   {
    "id": "cb-dominica",
@@ -1039,6 +1039,35 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "74fee135cc3a61d2",
+   "src_group": "chung",
+   "src_country": "US",
+   "title": "Green Card Lottery To Reopen This Month as Judge Sets Visa Deadlines - Newsweek",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMmc3bVE2OWI5U0MtcDRDdFVldUoycy01NFdpRmZocGc1YzgzY25nWkYxUkdGZmM4endvVlZEa251UGNnMC15ejlRV2RJRUExT2xXWDR2RkpuLWp5T0JJZW1laG9nZkRHTDFiMm1tNlp0MHBGaGN1TkQ5dmFSLXRYc2Q1QWdXVlhZUFM4VUdMNThjVDF5WUV4YV9aeGg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Newsweek",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-chung-1",
+   "published": "2026-12-15T15:57:00+00:00",
+   "fetched": "2026-12-15T17:36:02.732471+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
   },
   {
    "id": "91253f8167898f5e",
@@ -1237,6 +1266,33 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "ef924cc572b6e924",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Offshore gambling brands account for 52% of Australia's online gambling revenue - Yogonet",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSER4bGhLS3E5THo4MTRYMHFKWmp5aTZfektKT0h5Z0l4dy1aNzlrVjdiYW5Edl9FWFVKUUdERzc4WURkLTR4cXhXWnBGa004T04tX1dBZ3lfRnZEeVg0WThaMzFNOVcydjZKQktrajFfTlJZQzlEVk8tSnplTmR4cnN6c1FrWjFCZG51TGViNVlsZzF2aTNocl9FT1d0ZXNUaU4xcnV3dmxhcXdxZTk4d29RcWVOWGtXWkhtTlZFLXNmQnJZS1hYdVpZYVpIcm9DNnJNdzQxOHg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yogonet",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-1",
+   "published": "2026-12-15T11:00:01+00:00",
+   "fetched": "2026-12-15T17:36:02.732471+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "f7390ef799359cf8",
@@ -3333,6 +3389,31 @@
    "score": 4.0
   },
   {
+   "id": "13e373031026e2de",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "34,000 foreign care workers may leave UK as govt tightens residency rules - Vanguard News",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVmE2LUs4ZFhpTzN1VHlub2taUlZuUllUeHFYeGxkYmlIOGFGcEZWOUpmRVc5U3Vtc056Xy1GcVphVWVXUG9xY25kbm5XZDlyaHV6TUJ4M2JqUGtZVnlHUG55STVTWHY1Tkl6MVNGMjJXWlRFemF6ekZaaEJBSkNrTXhpaXNnTDA0a29ycEpMV3RBMThuTlFnY05fa01FZXRPN2hDbDdrMGRrWno4SVHSAbMBQVVfeXFMT2FZZmM1TFpOeXpMYXZ4YnBYYkUtd0pRbEFEeTZ3aUt5dDMyNEhOeWVYeTlQZkg0eGhZYXlWQ29RNk9NdHVkSE5OeGFkMlBhZW01NWFSeHJLWklETHJDMGUwNTIwUVJrb1dINUhNd1pNRWF3R2xCQTZNV2dDdmlEV3lwc0JhN2VYM1VpdjY2WC1vejRCLXlEbnJwdFZqN1FCcDdreW9LSDFIMFc3Uzg2ZmIxNVU?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Vanguard News",
+   "country": "EU",
+   "type": "news",
+   "source": "au-citizenship",
+   "published": "2026-12-14T16:41:02+00:00",
+   "fetched": "2026-12-15T17:36:02.732471+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
    "id": "e8d6c1be2b6410c1",
    "src_group": null,
    "src_country": "US",
@@ -4978,6 +5059,33 @@
    "score": 2.5
   },
   {
+   "id": "c497926f01272ddf",
+   "src_group": null,
+   "src_country": "CB",
+   "title": "Antigua and Barbuda anticipates rush for citizenship before investment programme closes - Antigua News Room",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNS0pKTkEyR1NhSHVnYTVWSUJHdG50VzdxcHZZWEVJYTRLeHNLOHFJYWRaUjdSYjVqdVJLY2VZMnduLUxhcF9yaXpTT19DNk9hX0Nma3cxUWthRmV4WWJSeXdoQWlNZ09rOU5JN1h6SXpyRXl1ZDU4bklIVUZNaHNVMVdzSTVaUFZpQko0bHFQSmRzV2wzOHN4ZTVkRlhLUjZWZjFGM1g5ai1ORDZpYTVmRktqOWFVUzQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Antigua News Room",
+   "country": "CB",
+   "type": "news",
+   "source": "cb-antigua",
+   "published": "2026-12-13T17:23:51+00:00",
+   "fetched": "2026-12-15T17:36:02.732471+00:00",
+   "visas": [
+    "antigua"
+   ],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
+  {
    "id": "1ceb8d7dc8f9a022",
    "src_group": null,
    "src_country": "NZ",
@@ -5445,6 +5553,35 @@
    "programs": [],
    "si": false,
    "score": 1.5
+  },
+  {
+   "id": "3d52e7df099f890f",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "US ends family reunification parole for seven countries, revokes work permits from affected migrants - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQOEI0am56SnB5cHlXeW9wM0hkMi16cEwwM0tub0JESnkzdkh5cVNLb0dDU2RkZTZicFlTcUFzUDg2c1c3dTMybkhORTMzVXE3c0Rmd2p5b3BMYnJWVjhrT2MybTlBbm1nYXA5ME5mbVQzNU9KUjhKZmNiRW1fak96UkNxTlhzRzZSc04yaXlEanZxMHp0cURpWFVXazNCRW5ZVlRnUGdJaVZZd2xxUUh1MnVYTnNKWUpPS1ZFelFxZ1dELVdOeko3NTYxeGxJcko1em1Qd1pTQ3RjTXViTlBQYWZpYms2YVNucnR4ZkthRVBFUEdwX2pDYi1ia28xZGItM2fSAYcCQVVfeXFMUGx3enFNdGM4U2NxRmhQOFdqTm9ZUXNjTXNPSVBUc1RaUUhQZ21KbF9udFM2R0hRaEJwN0RCWHV3TzRuUnJPdUFMWDBQa2xWUnlXT0kwUVFjb0J6bWlTc0JkOVFRa2l0anFobGVxSURSdE8tUUppTEl4WnExdi1XVE1FNTNmRTUzOWpxOGlCR0VldEtsdzVvTnFmWDQzOWRZZWs2LWdNMnNlbmRPMC1BbWxVOW5BUmdxamVPVWlWbG9IX0Vidl9zM3Q5cjJWRXB6bFhfNU51VUtfVXVjVTdGUUtDN1dRemZZYWx3R1I0bWdxbk16cjBnMWRDdlFrT054OUE3OUd3YTA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Economic Times",
+   "country": "US",
+   "type": "news",
+   "source": "eu-family",
+   "published": "2026-12-13T04:40:33+00:00",
+   "fetched": "2026-12-15T17:36:02.732471+00:00",
+   "visas": [
+    "asylum"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "fd511e3a7a7c6536",
@@ -5989,6 +6126,33 @@
     "tay-nghe",
     "khac"
    ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "b890194081421890",
+   "src_group": null,
+   "src_country": "CB",
+   "title": "Antigua and Barbuda expects $180 million in citizenship investment receipts in 2027 - Antigua News Room",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxON1FQVk1USlFqWU1lXzgxcnBjVHNPX0RLZWxobmwxTE8xQXI3dnY1cVJNX1E5aHJhX2ZUVmxnb0ZJekZVRGNHSDZMTVFScVRMV3VSS0xZZHd3bkFCc3VETTdKZVVFZTQ1OHAyaUl4blNCTTBteG9tYjJLT3RVbHdhTDI1VHJ2b0FmVXNuYVFRQkhiMnRGZmtvcUFqTGlPdzJESFVHY3diYUUwTnZ4REZ5Mg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Antigua News Room",
+   "country": "CB",
+   "type": "news",
+   "source": "cb-en",
+   "published": "2026-12-12T10:39:23+00:00",
+   "fetched": "2026-12-15T17:36:02.732471+00:00",
+   "visas": [
+    "antigua"
+   ],
+   "groups": [],
    "lang": "en",
    "policy": false,
    "direction": null,
@@ -7554,6 +7718,33 @@
    "score": 6.0
   },
   {
+   "id": "8fc57b9388fd1279",
+   "src_group": null,
+   "src_country": "CB",
+   "title": "Antigua and Barbuda to seek EU assistance to offset loss of citizenship investment revenue - Antigua News Room",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRy1vNFRhYkhaT3gyN1N2YmROXzRLbTdKeTFsUkdUMUNnNWxXNEZBS25aM0hVOER4WXpnMjM3UHA0cUFLZnVzNDNycmozcG0wUEZUdmc3TU5IdFhpODNLSzFybEV4YmVhQTUwU0lXRmVHdTJwVjBIajY5ajZ5cjlnb1JWRUZPYWxycUhiaXliTWJpX1h4X2JNcUFpeDdoZjVwck9QUktyYnJ2a1JEYzlXcEhZdzY0LW1lQW5N?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Antigua News Room",
+   "country": "CB",
+   "type": "news",
+   "source": "cb-antigua",
+   "published": "2026-12-11T17:13:54+00:00",
+   "fetched": "2026-12-15T17:36:02.732471+00:00",
+   "visas": [
+    "antigua"
+   ],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
    "id": "9554cf2204ce5c6d",
    "src_group": null,
    "src_country": "US",
@@ -7828,6 +8019,35 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "32baa58fd0cab554",
+   "src_group": "tay-nghe",
+   "src_country": "US",
+   "title": "United States: DOL Prevailing Wage Increase to Take Effect on February 9, 2027 - Fragomen",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTjYzMjgwSmlFMGU2aTNxYVp4cWxzbEtQYlljZnJONGMwYjR3ZmF3dGJsd2VYSEJSVms1UUtlR1pkekctdnRqSGgwSk5pMDZ0M1RQNVBqa1p5bUw4NkRPN3BYMGlKQ0diMTlUWWRrMjNtSndKZ2dIVFRNLVBrcXFKNFQ3SWpPTmtrOFdsVXBhRkFidjRBbWFOYVBha3JqNzBacldZZXdxNEUxVGJLRmFWS2ttSUNMQQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Fragomen",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-tay-nghe-1",
+   "published": "2026-12-11T15:33:26+00:00",
+   "fetched": "2026-12-15T17:36:02.732471+00:00",
+   "visas": [],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [
+    "us-eb3"
+   ],
+   "si": true,
+   "score": 2.0
   },
   {
    "id": "a6cc08d7f9d35aa4",
@@ -19577,6 +19797,35 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "756a6c63899971ae",
+   "src_group": null,
+   "src_country": "CB",
+   "title": "Prime Minister Remains Hopeful Citizenship by Investment Programme Will Survive Beyond 2030 - Antigua News Room",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbm5fdVpqcVVpME44bjktZnNuMjBjMDZwZFpYZWhkYzJxZGVJcFoxTlNuTTJFdEtkd1dxZHhCVFFDVy1qb1l1akxwTy1Hc0RiWENrT1lVMUZpbk51WFQxTDRXOFh5MVhNczJnVGtqbVRheG5rZXJDVlJyNlQydmdCSGgtSldGVmVHdlZncU5pX0ZhNGxKc0xkaHAyeUhXclJyMWRpZ0NpOEc1blV1QkNmZTJhQVhhV05BQlNtUw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Antigua News Room",
+   "country": "CB",
+   "type": "news",
+   "source": "cb-antigua",
+   "published": "2026-12-08T12:20:11+00:00",
+   "fetched": "2026-12-15T17:36:02.732471+00:00",
+   "visas": [
+    "antigua"
+   ],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "cb-cbi"
+   ],
+   "si": true,
+   "score": 6.0
   },
   {
    "id": "62bd6d9e2d10264a",
@@ -92188,6 +92437,31 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "3ee6b354058f6e0a",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "How we resisted Immigration Enforcement and police live facial recognition - Joint Council for the Welfare of Immigrants",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPV0pGc3liUEtMak1nTEhfOTktRGhwaF9ucEwwa01NS0dlNHRkNmdpZEFsbGx5VHRuWWd6ZDN6QWhTaXdQVGxfSzRla1RDbUNLaEUzRHNPU0VtZWY1QnhQVEczMkN0bFlGcjE1WldScS05b0F3OGhSNFFvVy1UaTAydWVwWU1yX0ZtMHpKR25nM3NLX3BYc2ZwYXg2cHJpeUdIZktKNEdKVHpleC1ySEsyRllIUGs2WThud0tmUE40UkctWFU4RlgyOXJFXzRjTHdiaVE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Joint Council for the Welfare of Immigrants",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-uk",
+   "published": "2026-11-18T08:00:00+00:00",
+   "fetched": "2026-12-15T17:36:02.732471+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "db13f6a697297f3a",
