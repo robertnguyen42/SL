@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T21:51:11.095137+00:00",
+ "updated": "2026-12-15T22:23:07.014603+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -376,7 +376,7 @@
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
    "ok": true,
-   "count": 19
+   "count": 20
   },
   {
    "id": "cb-gov",
@@ -424,7 +424,7 @@
    "id": "ae-travel-vn",
    "name": "Google News – Du lịch AE cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 5
+   "count": 6
   },
   {
    "id": "us-du-lich-vi",
@@ -472,13 +472,13 @@
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "au-skilled",
    "name": "Google News – Úc – 189 / 190 / 491 · Tay nghề độc lập & đề cử",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "id": "au-student",
@@ -502,7 +502,7 @@
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
    "ok": true,
-   "count": 12
+   "count": 13
   },
   {
    "id": "au-parent",
@@ -628,7 +628,7 @@
    "id": "us-visitor",
    "name": "Google News – Mỹ – B1/B2 · Du lịch – Công tác",
    "ok": true,
-   "count": 0
+   "count": 40
   },
   {
    "id": "us-sheet-chung-1",
@@ -682,7 +682,7 @@
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
    "ok": true,
-   "count": 16
+   "count": 15
   },
   {
    "id": "ca-student",
@@ -693,8 +693,8 @@
   {
    "id": "ca-work",
    "name": "Google News – Canada – Work Permit · Lao động",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-family",
@@ -706,7 +706,7 @@
    "id": "ca-pr-citizenship",
    "name": "Google News – Canada – Thường trú (PR) – Quốc tịch",
    "ok": true,
-   "count": 37
+   "count": 35
   },
   {
    "id": "ca-sheet-chung-1",
@@ -856,7 +856,7 @@
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
    "ok": true,
-   "count": 10
+   "count": 11
   },
   {
    "id": "nz-investor",
@@ -916,7 +916,7 @@
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 32
+   "count": 31
   },
   {
    "id": "ae-sheet-chung-2",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "cb-grenada",
@@ -970,7 +970,7 @@
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
    "ok": true,
-   "count": 25
+   "count": 23
   },
   {
    "id": "cb-dominica",
@@ -986,6 +986,66 @@
   }
  ],
  "items": [
+  {
+   "id": "e61e6d5ae1c56650",
+   "src_group": "chung",
+   "src_country": "US",
+   "title": "Green Card Fast Lane Could Slow Down: DHS Proposes Doubling Premium Processing Wait for EB-1A, EB-1B Petitions - Latin Times",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRU1lT0llLVlIakNpU2JWalBZMGFYN3pPNkkwUV9UNlBUMDlHdnRGSkgyRUZzTmYtQjRiNHhMdHhlX0ZsdHp5emN0SEF6Q1YwREFMblc5amdyQTIyMXloWHhIN0tSQS1Ca3J1Vm1UaFloNkY4dHhyTEg3Y0Z4eUFTNUJxYXJMWG5mZE01WDhUWWZyREp2RU9Tb2MyOXFGZURlbTRLMTh3TnJMQmhtN01VT0hndk5nYTl1Y1J1NUZBVUJVM3NvWWxN?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Latin Times",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-chung-1",
+   "published": "2026-12-15T21:47:15+00:00",
+   "fetched": "2026-12-15T22:23:07.014603+00:00",
+   "visas": [
+    "eb-work",
+    "green-card"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "18407599343dfe7b",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Wait times for LMIAs grow longer - CIC News",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORDdzdVdPSE50SVNmQk9yTjlHU1NCZUJjVmlJeG9qeExQVXktVHVYekpUdGJlV09WQUJYZHhjRFIyY0NiY3hXbEV5ZC1TTnoxcW5YaXlZN1VTV3lmN2tncTlEUmVYaG0wb1lxRFVlazFONVJYMVA5eXVjQkxCM25UZzZaY9IBiAFBVV95cUxQUGI0c1U5ZXVrMjZRYWlmZks1VWxscW9uXzFmS2NWOWlzTVN2ZGh1OGRTeklWaWpLaklYbUZNQU5HQzNCT29PVnB3WnRSRUdOSHFJMEJ3T0tDRW5xOU40N2tiSi1uNmhyX0pCZUJnMjVZMXJvdHJoYjhWd1h6dUdJM2FzT2IxMW5E?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "CIC News",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-work",
+   "published": "2026-12-15T21:36:46+00:00",
+   "fetched": "2026-12-15T22:23:07.014603+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "68ca6db9a1026b10",
    "src_group": "khac",
@@ -1004,6 +1064,31 @@
    "groups": [
     "khac"
    ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "1102ed7ec218bd32",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "New Zealand ties diplomats’ domestic workers’ visas to official postings - 5050 Markets",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE54SDFIeENwbDIweXNSWGRIODFScTliQ21HV0N1XzNVbzRHZjhGOTg5N3M0TVpTd2dzRUs3ZTlOT3Z2UmZDd3dvb0twMlFsb3ltMmp6MGxPSHFJeTBHdFRQajZGbFFXZXdsTm85bXB4dWNDN1ZSd1psb2p1bEFKQQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "5050 Markets",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-15T21:18:59+00:00",
+   "fetched": "2026-12-15T22:23:07.014603+00:00",
+   "visas": [],
+   "groups": [],
    "lang": "en",
    "policy": false,
    "direction": null,
@@ -4970,6 +5055,35 @@
    "published": "2026-12-14T12:26:06+00:00",
    "fetched": "2026-12-14T23:31:21.794911+00:00",
    "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "e083e163f80ba2b1",
+   "src_group": null,
+   "src_country": "US",
+   "title": "USCIS Completes The H-1B Cap Random Selection Process For FY 2017 - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQQVhtT0JCbFo2clZTUnJiZ1FwbHNpRUFxWUR4MWtFM0NRSGxwbDJlbnh0N0FIME5ocFgyZ2FWRUVCSDVDYThWM0tjU1RPQVFRT2RQZTYxc0t4Tkp2enFXZWNCNmNQaThVMFh6RHRJQlJyNmw5c0k4OHBkU19GLXFUQU9Sc0UtWklQQWlKZ0dKTWQ1Vk5KNWFVaUx0X0NGZUI3ci1yNEdVQWdzekRRektweEFzS05zVkpsTEl0dnU5bnY0T1JINllpSUtDelNiVTZOM1k1UjcwRE1TM3FKdjd2QlV3?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal 500",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-14T12:26:02+00:00",
+   "fetched": "2026-12-15T22:23:07.014603+00:00",
+   "visas": [
+    "h1b"
+   ],
    "groups": [
     "khac"
    ],
