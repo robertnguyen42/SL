@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T19:43:38.747737+00:00",
+ "updated": "2026-12-15T20:15:31.290930+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -466,7 +466,7 @@
    "id": "au-skills-in-demand",
    "name": "Google News – Úc – 482 · Tay nghề tạm trú (Skills in Demand)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "au-employer",
@@ -502,13 +502,13 @@
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
    "ok": true,
-   "count": 11
+   "count": 12
   },
   {
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
    "ok": true,
-   "count": 24
+   "count": 23
   },
   {
    "id": "au-citizenship",
@@ -556,13 +556,13 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 37
+   "count": 36
   },
   {
    "id": "au-sheet-khac-1",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 32
+   "count": 30
   },
   {
    "id": "us-visa-bulletin",
@@ -645,8 +645,8 @@
   {
    "id": "us-sheet-dau-tu-1",
    "name": "Sheet – Mỹ – Đầu tư (1)",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-sheet-dau-tu-2",
@@ -657,14 +657,14 @@
   {
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-sheet-khac-2",
    "name": "Sheet – Mỹ – Khác (2)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-express-entry",
@@ -681,8 +681,8 @@
   {
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
-   "ok": true,
-   "count": 16
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-student",
@@ -706,7 +706,7 @@
    "id": "ca-pr-citizenship",
    "name": "Google News – Canada – Thường trú (PR) – Quốc tịch",
    "ok": true,
-   "count": 36
+   "count": 35
   },
   {
    "id": "ca-sheet-chung-1",
@@ -717,8 +717,8 @@
   {
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -735,8 +735,8 @@
   {
    "id": "ca-sheet-dau-tu-1",
    "name": "Sheet – Canada – Đầu tư (1)",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-sheet-dau-tu-2",
@@ -753,8 +753,8 @@
   {
    "id": "eu-golden-visa",
    "name": "Google News – Châu Âu – Golden Visa · Đầu tư cư trú",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-citizenship-investment",
@@ -777,8 +777,8 @@
   {
    "id": "eu-student",
    "name": "Google News – Châu Âu – Du học châu Âu",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-digital-nomad",
@@ -856,7 +856,7 @@
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
    "ok": true,
-   "count": 10
+   "count": 11
   },
   {
    "id": "nz-investor",
@@ -916,7 +916,7 @@
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 32
+   "count": 31
   },
   {
    "id": "ae-sheet-chung-2",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -970,7 +970,7 @@
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
    "ok": true,
-   "count": 24
+   "count": 23
   },
   {
    "id": "cb-dominica",
@@ -986,6 +986,33 @@
   }
  ],
  "items": [
+  {
+   "id": "5404e9ee5f849f99",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia: New AUD 1,500 Charge for Onshore Visa Applications - WR Immigration",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbDc4T3JMZ2pTMWl6d2ROWXNZbUNBcWRzdHBXMDV0SWgxaFN5NDYzaVRKSzRkNGtHeGFmalJTUFFTYTMxNzY4bVFENkJxcVAxd2JBQTVuS2pJNExzdzVHakZGWTc2YUQyMG80VEZHT01YQWF3dVFTRUVwOGI0S0Y3Q2pWOTVQbDVtdmc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "WR Immigration",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-15T19:57:40+00:00",
+   "fetched": "2026-12-15T20:15:31.290930+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": -1.5
+  },
   {
    "id": "bd86214cc3671451",
    "src_group": null,
@@ -2684,6 +2711,35 @@
    ],
    "si": true,
    "score": 3.5
+  },
+  {
+   "id": "1f22dc210dc0b6ef",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Is Your H-1B Extension Petition Subject To The Cap? - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTmZyRlB0eUh2V3ZzRnBIaWJZTktkemllVjlrVGszZHF0eEZySm51WHUtRmFqekVKT3hjbjE1OGNiWmc1eTdBU0Y3eXp0anoyT1pfM3NLckcwakhQVTBFLVNKWjdYQXZsNmtvV2ctdmVaM3o5VFlBRGZpbzlOZzBSandSbk5EeTNUak1vSXFIME4xQWFwUDUtMFhmMXBILV9BZHhSTk01OFFBZU5veXk1LTN0TUg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal 500",
+   "country": "US",
+   "type": "news",
+   "source": "us-h1b",
+   "published": "2026-12-15T01:18:50+00:00",
+   "fetched": "2026-12-15T20:15:31.290930+00:00",
+   "visas": [
+    "h1b"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "49239690227b6662",
@@ -64762,6 +64818,31 @@
    "source": "us-student",
    "published": "2026-11-26T08:00:00+00:00",
    "fetched": "2026-12-15T02:10:54.665879+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "b7f173a9a895930c",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "85,000 Indians exit UK in 12 months, topping all nationalities as net migration falls - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRFY3RWVwMFZRU19lNjNKWm1HWGttenAtMjNEQk92ZVBNNHZmTkgxdkRvM3dvYkoySFpxOEd4ZWNoWFZ4Y0NnOHVsUl95WlJvZkhHZnBMWW1hYUZza1hqMU4xWTAzRW5BQlIybUhPS0hVcUhrMkppVklZT3FwRTRxQk9pRVk2TVFVeDh5WUJpZUJNS2hURzVINnJYZ3VFd2NpLUFyWGV4VlYta1VseEpPbk1kTTNidVFpRFo4UlFUUENaTDR3RFp6dWpzS0lvLUQyOE1aSkNReE8zTFdZejlVWtIB5gFBVV95cUxNbEVmOUNvQ0RpNnZ2WlAzMFBtMmNjSDZDaU1EeDFLOG1nTDVZMGpadTMyTmJCRHhReTVjSXhqd2k3RW1tMzJhUE1HMEdrS3h2aGFnSWE0SFRXY2xxTG1pNmJPeEQ1cGRfd2k3aFFLWV9iclQtXzNNeVdPTlVZZkJieEFxQXJ0RVZ3eXp2YXlGVjRSREhPeDVXclE5YjhBSkZ0ZFBxV2VvckZZb0dCVDlYRjVLaUlMSU55ZmlCNnFpY3EzaGNlc0phTnpvU0ZtdV9ZQkE2dHd6Wnp4bFVqbldQUHUzaVdkUQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Economic Times",
+   "country": "EU",
+   "type": "news",
+   "source": "nz-post-study",
+   "published": "2026-11-26T08:00:00+00:00",
+   "fetched": "2026-12-15T20:15:31.290930+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
