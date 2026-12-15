@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T04:18:32.132202+00:00",
+ "updated": "2026-12-15T04:50:25.316543+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 26
+   "count": 28
   },
   {
    "id": "au-du-lich-vi",
@@ -478,7 +478,7 @@
    "id": "au-skilled",
    "name": "Google News – Úc – 189 / 190 / 491 · Tay nghề độc lập & đề cử",
    "ok": true,
-   "count": 29
+   "count": 31
   },
   {
    "id": "au-student",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 33
+   "count": 31
   },
   {
    "id": "au-partner",
@@ -531,8 +531,8 @@
   {
    "id": "au-sheet-chung-3",
    "name": "Sheet – Úc – Chung các loại (3)",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-tay-nghe-1",
@@ -543,8 +543,8 @@
   {
    "id": "au-sheet-tay-nghe-2",
    "name": "Sheet – Úc – Tay nghề (2)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-tay-nghe-3",
@@ -555,14 +555,14 @@
   {
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 12
   },
   {
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 31
+   "count": 32
   },
   {
    "id": "au-sheet-khac-1",
@@ -585,8 +585,8 @@
   {
    "id": "us-h1b",
    "name": "Google News – Mỹ – H-1B · Lao động chuyên môn",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-l1-e2",
@@ -603,8 +603,8 @@
   {
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
-   "ok": true,
-   "count": 37
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-visa-bulletin",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 4
+   "count": 3
   },
   {
    "id": "us-sheet-khac-1",
@@ -879,14 +879,14 @@
   {
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-family",
    "name": "Google News – New Zealand – Bảo lãnh gia đình · Parent Boost",
    "ok": true,
-   "count": 6
+   "count": 7
   },
   {
    "id": "nz-residence",
@@ -927,8 +927,8 @@
   {
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 10
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -970,7 +970,7 @@
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
    "ok": true,
-   "count": 22
+   "count": 21
   },
   {
    "id": "cb-dominica",
@@ -986,6 +986,60 @@
   }
  ],
  "items": [
+  {
+   "id": "895207d2b960f1a8",
+   "src_group": "khac",
+   "src_country": "EU",
+   "title": "Costa Rica's digital nomad visa offers a low application fee and tax benefits—but no path to residency - Latin Times",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQ3I4Y1ZuZXptQ2p1TFBDZDRPUDVRZXlwbElSbTRMa1dZc3RoU0RreUxmdVhqelV5NWNBSS1RRi1qaU1YTFJ6OFE0RnBvMUc2bDQ3OGtsYjVYOG5aLXRaNzA5NlhZVW9UYWg0THk1cUtWdlV0YjhCZzJuR1ZaejlGdFk2OXgxcWk2dWdj?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Latin Times",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-khac-3",
+   "published": "2026-12-15T04:46:49+00:00",
+   "fetched": "2026-12-15T04:50:25.316543+00:00",
+   "visas": [
+    "digital-nomad"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "f7071917176c5a55",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia Prioritises Construction Workers in Visa Reform - www.suaralandak.co.id",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBmN2ZVdXlkZDBUNVE5c2xkNTVaMjE4SHRsdVVCSWxxbGttaS1hT1hWZzYyVzhDNkQ4UXQ0ZDFuN2xLZzR1NjRldnFKdG1QZDU1MXpCc2R1U2VPYTVyd1pOTnlVZEl3SmU0RVJITWsyRQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "www.suaralandak.co.id",
+   "country": "AU",
+   "type": "news",
+   "source": "au-skilled",
+   "published": "2026-12-15T04:35:48+00:00",
+   "fetched": "2026-12-15T04:50:25.316543+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "55085b09cd5ccede",
    "src_group": null,
@@ -7914,6 +7968,37 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "d0431442a3c506d5",
+   "src_group": "chung",
+   "src_country": "US",
+   "title": "New US wage rule raises salary thresholds for H-1B and green card applicants - Free Press Kashmir",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQWhHaWR2aUFWN2g0eXA1QkMzTVVwZTVxZldfazFjS0pGZl9FRzN3cmVJQ0hobVJHbXhMdTlwOEM2dndYMXRkTmxPb0JXeDVmbVdyc0l3bW9OTGNNYVI1ZFYwREk1WVJiMEtGQVA0ZmhQanZPTUlRTGViUjExLXZ0ZUVBWm1PM0xrblVweHA3YkdDMUxFNE5ydHlqRkpZWE9mZEZqLVpZblRQLWJnZUU1enlwTVE3TmFQZnfSAb8BQVVfeXFMTkhIbVRkS3ZWWjdwN0RuSktFSnJuSzdrX204OGg2aUdmSHZldENaU1JnUE04RTdMYTlIX0lYcXJwc1U1bEFFQS1wMk9udnh6NXlJaEYzQWEtd0diRGNRdF94X1A5RFVXWTZOS1RzRlozY0Qwb1lEdEpqcF9ycFl5UV9jd2c3SlA3NEtybThoTHlOMEM0enhPYmd4NXVoUV9UVkNmU3NKRmNrY2JqXy05SmVVa3dRcEpEV2Mxbm9ydzA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Free Press Kashmir",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-chung-1",
+   "published": "2026-12-11T10:41:48+00:00",
+   "fetched": "2026-12-15T04:50:25.316543+00:00",
+   "visas": [
+    "h1b",
+    "green-card"
+   ],
+   "groups": [
+    "chung",
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
   },
   {
    "id": "045c50b3482fd525",
