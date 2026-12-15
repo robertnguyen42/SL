@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T18:07:59.136978+00:00",
+ "updated": "2026-12-15T18:39:51.534569+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 27
+   "count": 26
   },
   {
    "id": "nz-travel-vn",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 30
+   "count": 28
   },
   {
    "id": "au-du-lich-vi",
@@ -472,7 +472,7 @@
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "id": "au-skilled",
@@ -501,14 +501,14 @@
   {
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
-   "ok": true,
-   "count": 11
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
    "ok": true,
-   "count": 23
+   "count": 24
   },
   {
    "id": "au-citizenship",
@@ -556,7 +556,7 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 12
+   "count": 10
   },
   {
    "id": "au-sheet-dau-tu-1",
@@ -706,7 +706,7 @@
    "id": "ca-pr-citizenship",
    "name": "Google News – Canada – Thường trú (PR) – Quốc tịch",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "id": "ca-sheet-chung-1",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 27
+   "count": 28
   },
   {
    "id": "eu-student",
@@ -784,7 +784,7 @@
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 13
+   "count": 12
   },
   {
    "id": "eu-family",
@@ -850,7 +850,7 @@
    "id": "nz-smc",
    "name": "Google News – New Zealand – Skilled Migrant · Định cư tay nghề",
    "ok": true,
-   "count": 37
+   "count": 38
   },
   {
    "id": "nz-aewv",
@@ -915,14 +915,14 @@
   {
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
-   "ok": true,
-   "count": 32
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-sheet-chung-2",
    "name": "Sheet – Dubai (UAE) – Chung các loại (2)",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-sheet-dau-tu-1",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "cb-grenada",
@@ -986,6 +986,35 @@
   }
  ],
  "items": [
+  {
+   "id": "46adc56875987f57",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada sees another massive drop in foreign workers and international students - Daily Hive",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWkxSYTlyZmx6djYxM2F1WFdmeF9GcjRTdlZvWHgxZi1jVVNIN3ExVWtZOTRhdjZYcGxla0NwYkpodU1DQmw0a3kzcVNOSm4wMGh2LUNTd0FmU3c5S3M4Q0ViQWV4X2JCSUlqT3N3TUs1V3BnNGVDbkNMOUE3dWFkNEx6YjdndExKbEE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Daily Hive",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-student",
+   "published": "2026-12-15T18:22:00+00:00",
+   "fetched": "2026-12-15T18:39:51.534569+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "005c3a0a1dc6eb47",
    "src_group": null,
@@ -1196,6 +1225,35 @@
    "score": 0.0
   },
   {
+   "id": "7da642b3f528d06a",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Germany to Reduce Work Visa Allocation for 6 Countries From January 2027 - Yen News",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUlVYUWNXQnBHaVVaMkJCd3M0ZnBBR2ZWdWNtQmkydXJTWkpyTWVnenNZVlh0Q09uMUdqcThGYjBrUWJGb1ZFbEJ2UU45SHhGSDhBR0dBX1Uzblk1bHAxcmlEUEI5LW9RMHF3ZDN5M2phVVlGLWF1ZU5qSXN0OG9CLWF3QlNxSWZZZVRVbmMyMHlyMXdBcTFkMg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yen News",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-work",
+   "published": "2026-12-15T16:14:39+00:00",
+   "fetched": "2026-12-15T18:39:51.534569+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
    "id": "9c643a590e57ba91",
    "src_group": null,
    "src_country": "US",
@@ -1333,6 +1391,33 @@
    "direction": null,
    "prio": true,
    "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "ca9dce1af93abeb1",
+   "src_group": "khac",
+   "src_country": "EU",
+   "title": "Euro exchange rate hits new historic low - www.cna.al",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZVo5cTlqZEtHbWxla3EtLWItMmxjN0dzbHJXNUwxSFBiUXBMb0xwSDZlZk02QTNnaTZXSDA1T2VmT0R0QjZldzItM0RaWkdIcnJxSHJPQ3UtOTFvZzJNaEw1VlpaVDI0UDdldnZTS3dlZHd2NzRvamo3WC1vNTZoc3RCbHhBZGxXUGJ3bXFfR0g3QVVGN2xXTDdmekpkUQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "www.cna.al",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-khac-1",
+   "published": "2026-12-15T14:33:00+00:00",
+   "fetched": "2026-12-15T18:39:51.534569+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
    "programs": [],
    "si": false,
    "score": 0.0
@@ -1873,6 +1958,37 @@
    ],
    "si": true,
    "score": 3.5
+  },
+  {
+   "id": "0a1f93e72b9ce61a",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia’s New Skilled Migration Points Test: Major Changes From 1 July 2027 - Ethos Migration Lawyers",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBSQjFHNVp2RWtickxsMUI3Y2czRGIwRk5CR3dEa1djWjV1Ymo3NldoaGhhY1BwNUt5Y0xsV3hCcnhrXzRmdThoWDloczBCVE0zVGRqMXNTcF8yQTlpR0JQTDVNM3g4TmJfOTNMSHJGYjdHXzZNRmg4Tk5ZbVpqZw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Ethos Migration Lawyers",
+   "country": "AU",
+   "type": "news",
+   "source": "au-skilled",
+   "published": "2026-12-15T06:39:21+00:00",
+   "fetched": "2026-12-15T18:39:51.534569+00:00",
+   "visas": [
+    "skilled"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [
+    "au-migration-program"
+   ],
+   "si": true,
+   "score": 2.0
   },
   {
    "id": "292c083ed1a3252b",
@@ -3080,6 +3196,33 @@
    ],
    "si": true,
    "score": 6.0
+  },
+  {
+   "id": "ee02ebb54d755152",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "The Final Rule Expanding The Definition Of \"Public Charge\" And Its Impact On Legal Immigration - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcGo4Nkx0Qnpob0xVb292RXVXdXJZRjFXejZldnpMRjNnYWtwQmg0YkFtZFRJeGlja1ZUdlJHeWR2cTdKZXJ3SFNkSW1DVW5YeDd0bVlsak5sdUFIMzNOTnFpS3FIUnlCYks1MFJNc2F5UHYwQUFUeV9GWndsd29TdzhNZUMxUGl0aHMyTllpb2JpcTE1TzZUMzcyV092Z2UwbVY5Z1Z6S3EtdGVsSGJzZThDVkRRaGpDdUlaVlU5UWdnQ0pjYzJxYXlZTDJHZmF6NUhuRFp5QkJPZ2ZBMzVFcWZiT0Y1cnYxNnlWdQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal 500",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-14T21:29:40+00:00",
+   "fetched": "2026-12-15T18:39:51.534569+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "7f7be6e4a443fcdc",
@@ -32522,6 +32665,31 @@
    "score": 2.0
   },
   {
+   "id": "0573068e4c79953c",
+   "src_group": null,
+   "src_country": "US",
+   "title": "US Visa Wait Times In India: How Long Applicants In Delhi, Mumbai And Bengaluru May Have To Wait | Travel News - News18",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQN2Z5OHUtbmNNcVdHNm02dW12TlNyWG44Wl9BNElDNVlsLWhvMk1yNXc1NFIzNkFQd21JNEs0Y0JVbDMwa282UUQzUVBkbFJJM0hpX0xBMWF1aG1MSjlPbFpSenNJWk1YNzJGQ3NwbzlSSnFuQVM0Yk1UVno0VkJ3b0x3SUM5WmVHOFRVRlRmdlJrbGVqRTFmY2NZc09WRURsSXc2Yko2eGY3TU1yUVliV1JXeEFoRVk4a1NXLVZ3ZFg3NHlKR21ISkRlaEg2M01uTWxWdHhjbU9OVGM3cVZiU0lyaF84S2wt?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "News18",
+   "country": "US",
+   "type": "news",
+   "source": "us-visitor",
+   "published": "2026-12-04T08:00:00+00:00",
+   "fetched": "2026-12-15T18:39:51.534569+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "f7ca8963b1d6eecf",
    "src_group": null,
    "src_country": "EU",
@@ -36677,6 +36845,35 @@
    "score": 2.5
   },
   {
+   "id": "6363974e31e7b003",
+   "src_group": null,
+   "src_country": "US",
+   "title": "US Senate votes 46–52 against taking up bid to overturn fixed-stay student visa rule: Why Indian F-1 stud - The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQNjZzbTVJaDNGdUs1bm8xS2xnQktYX3ozM0J2NEhwX2V2WHZKckJNb1FhQlNyenpKSkhQZHYySERGSDJMa3FwOS1CWGdYckZvRUJUc0Q3UV80VUtvSjZBNlBqUjUzaVdMTzhhYm51U0VkQ3luVVA1UUMtLVY2SEdrUUxHdnctenlxbmM3VzlTQmVWcGttaFRrM2VRQWNGQTJObUpQUUNqNlRYblJER0dlYnV5YnZINFNuaHhwY1dfd1BEVEtabzhpX2doNFNQTXV5dE93Zk1PQmxCdGhoaEg4Y0htd2dNeERBTlFJZ0VmOWlmSm9lV3RHbFlEUHRITDFQSUVWX0gzTnEybkMtQ2ViUmRTeWlBQ1FrS2ZET1MtUGU2aGFYSUI5cy1DT3BYQm9CcTNJTFQ0N3A3Y1ViTVVrNXlNS05xWm12SWJnQjI1OGFCRlhC0gHaAkFVX3lxTFBXS3ZkY2FueG4wZTVaUGN2WUlLeG5fZFRJYjJ5NUcwNWhTUHpFc0E2bHFoaURxUnpiRVRmQ3htMzB3LXFWTk1Fdml0MVNwR3lTaGJWQW1nUVJCeWo4V3Eya3pUVTFBcmo3SVd6N1pIOC1GcnVVa2hzdnlLcENLbVVXYXpPcG1sUXF3djBVRDlmbW1Kdm9pNFpvbEpMcDVrZE5iWkFMTmRid3hvTmV3bUZ1LWJPZ3NDc3lSamM1UVo1cGRGRE5TRjBpOGJRczlKV3ptZGJyLWRyWUdLaUNjWFp5d3hEZl9qYjBINE9xa2Qwc0pIeVAwUi0yc19oNlhHbWhTcVA2eTF1NkUtNkJQVUt1eVFmT3hZeVh3M2NrQmwzdm1sUmtpOTV4ZzZ4Z3c3NnNqay0waEF1b3NDemcybXpWb2Y1RHlCY3BhbG1tcEs4SWdpcWp6TUsyTHc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Times of India",
+   "country": "US",
+   "type": "news",
+   "source": "us-student",
+   "published": "2026-12-03T08:00:00+00:00",
+   "fetched": "2026-12-15T18:39:51.534569+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
    "id": "97a8a76a6f45e0b2",
    "src_group": null,
    "src_country": "NZ",
@@ -40527,6 +40724,33 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "86a21aef09afbb14",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Australia exempts UK residence from working holiday visa application rules - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcXhFZnB3ZUVMUFI0TTQ1WU5xc3dqUHMyVHJaU2Y1WGh1cTdnOFp5R1FUQzFQcS1NUUI2ZmxQSE14TVZ6dnpSZlY3NnJsNUhpcldBaHYzWmx6bERkTmdMVlJ5eUpFOG9fY1c0Umd4N1NBYXo4eDVtVVBZR2VUd2dpbXJTc3dRal9GenRuLWY3Z1BtX1JxdDJJ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-2",
+   "published": "2026-12-02T08:00:00+00:00",
+   "fetched": "2026-12-15T18:39:51.534569+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "964503d4125d57ad",
