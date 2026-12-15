@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T01:07:06.477019+00:00",
+ "updated": "2026-12-15T01:38:59.699916+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 34
+   "count": 32
   },
   {
    "id": "au-travel-vn",
@@ -556,13 +556,13 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 13
+   "count": 11
   },
   {
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 35
+   "count": 34
   },
   {
    "id": "au-sheet-khac-1",
@@ -639,8 +639,8 @@
   {
    "id": "us-sheet-tay-nghe-1",
    "name": "Sheet – Mỹ – Tay nghề (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-sheet-dau-tu-1",
@@ -651,8 +651,8 @@
   {
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 4
   },
   {
    "id": "us-sheet-khac-1",
@@ -856,7 +856,7 @@
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
    "ok": true,
-   "count": 12
+   "count": 11
   },
   {
    "id": "nz-investor",
@@ -868,7 +868,7 @@
    "id": "nz-business",
    "name": "Google News – New Zealand – Doanh nhân · Business Investor",
    "ok": true,
-   "count": 5
+   "count": 4
   },
   {
    "id": "nz-student",
@@ -17392,6 +17392,35 @@
    "ai": true
   },
   {
+   "id": "97727be026969c07",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "Two private credit funds dropped from golden visa investment list - BusinessDesk",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRjRXYzZsWmxqampHYjB2MXpXeEhMOHFUa2ZMcWZuT1FtRGlDdHFFdlVBZ1o2bDhqdW1RV3dEbjB6aGdkU0xrQUN1UmpENFF0N29zUDBtUEZlRnJKTmoxU3BJZGVVa21ZWVR5UkJmNWhXWUYwcS1GbnZkbGdNaVhtSWR0UGtqdWhHTHEydDRPeVpDU1ZKM2FUWjhZZGJZT3d2c0d1aEhWcjVwRHV6MFJZd3U1WU44SjdaR1JyTE1rS2ZWbUwzd2tpcm5rNmdvOVVXcjhhZ0xLaWRBdThsNjlueFgzZDQ2LUNSajVmYmR1TDA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "BusinessDesk",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-08T16:05:35+00:00",
+   "fetched": "2026-12-15T01:38:59.699916+00:00",
+   "visas": [
+    "investor"
+   ],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
    "id": "682dcbe493e82183",
    "src_group": "tay-nghe",
    "src_country": "AU",
@@ -18075,6 +18104,37 @@
    "score": 2.0,
    "title_vi": "Số ứng viên trong BC PNP đạt 7.041 người (phân bổ điểm tháng 12/2026)",
    "ai": true
+  },
+  {
+   "id": "108e21302c91d732",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "US govt shutdown: How H-1B visas & green card processing could be disrupted - Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSkdpUmdNQkNuUVhESzdtNHRKellFUWRobUhwNWZUUnhleGlTZGdGMGRyLW5MZDhvQjRfRHlsejc3OHZ0azczVDB4V1JwalZnSXctbnNKVmVVTVZyaDlrU0xiSS16VHFDbzRKV2d5clFTRm5mLWIzS01wV2xaM0lIVzBqQ2tOb0ZZc2M5VU13X2ZKMjZOTzRZUi1GaS0xRGlPMlhBS2p0NkQ1ME1tcHVMSDFqWTFONkdDY19uU0VpRXl4WHdPTXQwZnJIclg4eEZWQW0tYdIB2gFBVV95cUxNRGdBT0hScTZqVjljR1YxbTZqeVI3aHhOSVBkbG1FaHlIelRuTHdFODJZTE5zUUsyb1FkZlZRcVMtakVwOHR3YXFWczItT3o1akY5TGRPZ2pkak1udHE2U3FWSmo4cThPZ1V3a1lGQ3ppeTBJNlVWR2xoYUcwdndHaFBwalZ5NDhOT3lvUnY1WlcxeDdwNllwVDZPdXlTTm11NFlXYU5XdnFjdGRCckNudFU5eWVUX2pybXhSbFh5YjljV194R0dBOXNjNVctQmZBQVlfZldPWklwdw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Business Standard",
+   "country": "US",
+   "type": "news",
+   "source": "nz-investor",
+   "published": "2026-12-08T11:11:42+00:00",
+   "fetched": "2026-12-15T01:38:59.699916+00:00",
+   "visas": [
+    "h1b",
+    "green-card"
+   ],
+   "groups": [
+    "chung",
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
   },
   {
    "id": "bbe50160e2768891",
@@ -61450,6 +61510,35 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "79f9dff001c625b9",
+   "src_group": null,
+   "src_country": "US",
+   "title": "US student visa rule struck down: Relief for Indians, but what next? - Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbTNadjIzZGI5NXpnaU1XODN3Ulg1RG5VQXNVbExlVVVzNDFydGNuYVg0LVB6eU5qS29JY05rdEFzS0NTSThraXhxUjc1ZFRjaTQ0OEs0aXVpVUVfMjIzNHVzc0xCTUFGQlRraTJSQTBxaWItbHpfSTVkZXN2aExTSlVFUUszWVZXbXdzUGxZTnE0OXU4azlnN0VWZURhMjhELTZxczhEaUUyZlh6cnFIYUlvckduSnM1UWNUaUF4T2lXYkRFU3RNQ2lRONIB0AFBVV95cUxPM0dQbHNGYzE3MjN6RG9kMUdCS0F0UWd6VXpPSkhhV2c2RnBkMVNEWEFmR3ZaSWtmQTU1SVF1OXNUdE1qcGIxX0g2aGoxLTY0WTFUVy1POUFfRnJLTmQ3d184SjNUZE1raVV2c19RRV9iUmZrU0VCRzFValdXVlZxb3dBYl9waFZCSXlhaVYxbk1fOXdlUDluZUVyVzVTWnQwUmtoUkR2bTdiVWw0eWpLVE1XeWt5OE9sV3BFcWJxZE5odWJKckxsNmtYS1hVM0pw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Business Standard",
+   "country": "US",
+   "type": "news",
+   "source": "us-student",
+   "published": "2026-11-26T08:00:00+00:00",
+   "fetched": "2026-12-15T01:38:59.699916+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "39a007df45010fcd",
