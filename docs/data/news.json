@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T03:14:44.513785+00:00",
+ "updated": "2026-12-15T03:46:38.954717+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -346,7 +346,7 @@
    "id": "au-gov-minister",
    "name": "Bộ trưởng Nội vụ / Di trú Úc",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "id": "us-gov-uscis",
@@ -399,8 +399,8 @@
   {
    "id": "au-travel-vn",
    "name": "Google News – Du lịch AU cho công dân Việt Nam / ĐNA",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 6
   },
   {
    "id": "ca-travel-vn",
@@ -424,7 +424,7 @@
    "id": "ae-travel-vn",
    "name": "Google News – Du lịch AE cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 7
+   "count": 6
   },
   {
    "id": "us-du-lich-vi",
@@ -466,7 +466,7 @@
    "id": "au-skills-in-demand",
    "name": "Google News – Úc – 482 · Tay nghề tạm trú (Skills in Demand)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "au-employer",
@@ -478,7 +478,7 @@
    "id": "au-skilled",
    "name": "Google News – Úc – 189 / 190 / 491 · Tay nghề độc lập & đề cử",
    "ok": true,
-   "count": 25
+   "count": 26
   },
   {
    "id": "au-student",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 31
+   "count": 33
   },
   {
    "id": "au-partner",
@@ -592,7 +592,7 @@
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
    "ok": true,
-   "count": 12
+   "count": 13
   },
   {
    "id": "us-student",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 38
+   "count": 37
   },
   {
    "id": "us-visa-bulletin",
@@ -682,7 +682,7 @@
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
    "ok": true,
-   "count": 15
+   "count": 16
   },
   {
    "id": "ca-student",
@@ -706,7 +706,7 @@
    "id": "ca-pr-citizenship",
    "name": "Google News – Canada – Thường trú (PR) – Quốc tịch",
    "ok": true,
-   "count": 34
+   "count": 33
   },
   {
    "id": "ca-sheet-chung-1",
@@ -777,8 +777,8 @@
   {
    "id": "eu-student",
    "name": "Google News – Châu Âu – Du học châu Âu",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-digital-nomad",
@@ -819,8 +819,8 @@
   {
    "id": "eu-sheet-dau-tu-1",
    "name": "Sheet – Châu Âu – Đầu tư (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-sheet-dau-tu-2",
@@ -843,8 +843,8 @@
   {
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 20
   },
   {
    "id": "nz-smc",
@@ -879,8 +879,8 @@
   {
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "nz-family",
@@ -927,8 +927,8 @@
   {
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 10
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -986,6 +986,87 @@
   }
  ],
  "items": [
+  {
+   "id": "a75c4ff428391566",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "What's Actually Changing in Australia's Visa System in 2026, and What It Means for South Asian Applicants - South Asian Herald",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYnpBT2dOTXVVZ0hXa25lZzVFY0d5djlLUVBGYmtsaUxMamFZbjgtVkdMZFc5WHBCM2tlTWtJLTlYQjE2dnpUR2xFaUljSHFPTy10NWtOZ3F4TTZOVGxJamJXd29jZ0o4TW5MNm41RGh6RUxXZ3JNcmxteFFSUTJzODJkMjhrV25GNnZaWG9WQWlnbDQyVmhucndwMnlwcUV0bHo5Sko2eXBNdl81Rkd5blJqZlQ5YnZkeWlCekZmbkVnbUt4anZpVEFPWWY?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "South Asian Herald",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-15T03:38:15+00:00",
+   "fetched": "2026-12-15T03:46:38.954717+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "bbee192a50e10cba",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Skilled Migration Reforms Boost Home Building - Mirage News",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNDc4WVlVdW9iOFNoNTVVUDdBZm1jeV9SMXY5TlZ3UmRsS3pCOEJWOWNCNllKZjE2OFhrNVhpNHd0ZzUxUU1OX0I3Znp2dkgtZlR0UEZKdGZlRUQ0SEFzdkR0Z181dVhYTnZodEJVTDJwNGk1Zmt2R2E4WnVlZTN4N0dEbWhfejFB?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Mirage News",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-15T03:26:00+00:00",
+   "fetched": "2026-12-15T03:46:38.954717+00:00",
+   "visas": [
+    "skilled"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "au-migration-program"
+   ],
+   "si": true,
+   "score": 6.0
+  },
+  {
+   "id": "ba4b585eebd3defc",
+   "src_group": null,
+   "src_country": "US",
+   "title": "AMCHAM seminar highlights visa strategies for Korean firms in US - The Korea Times",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZ0U4eEV2YTNXSVZMVk5lcmdQQzBHNnUtUzc0WU9RYWdlME52dWl4aHlOVU42TXZQdTdhZW12V2d6MF9jckVwdkJ5SDdiVUhJWjJmYm1uSW95SzQ2U2NTTTFfWkE5bGpPWWxlVXVVTEk4SmQzMUJ5SFpDVG4yNk81SExKNXlhV2FkUUl2LXd5UjVBcEs5NERHdllHblh0UzliVW5GQUtTZ09lRDJvQmRDZktGUkxQOGJQeXI1LTNR0gHDAUFVX3lxTFBOT2JSc0FJZ0o4WUVDc2JyNjcwMjlnODFZZ2pCTUd5ZmhGRlNvMUR0UkxIbGg5UXdyaWt4d3RacVFyc3U5ZXZTY0p6bUd5VDZoa0RobVBLaUtiWjhNaEt0V2x4eVhiXzFpMVRUQ0ZrWG1OTFZpZko3TTRLeXNwM3FDWm9TTE5ndWJzTnRPcVRGSEQxQ0JaeEtGTUZNbkxjQ2FsNENPYUNNdUdJQURuU3RVYVV2TXBUZGplM1NOZkFXTHF3MA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Korea Times",
+   "country": "US",
+   "type": "news",
+   "source": "us-l1-e2",
+   "published": "2026-12-15T03:19:03+00:00",
+   "fetched": "2026-12-15T03:46:38.954717+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "6b7fd5036d219536",
    "src_group": "chung",
@@ -1068,6 +1149,35 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "0c9e93269af1c1ed",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "Skilled Migrant Residence: Don't Let Your Work Experience Expire Before You Apply - www.pathwaysnz.com",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNndHUDgyUmNvM0IwRklXd2lseUV5WklpUGxUaXJHNDMwYVlJbVBKLWx6TE1kWnZTdHFYbXNXRTlyQ1dTQXd6M1haaFNlOTMwNk5USzgtVjBZYlE1MVh2ZlExUnliSlNkSi1lSHJTSHRmVzZwNG0zdXM0b2dhejFjdURKUEV2dXBtcFo2ODdibDgwbEtRSzUzN2VvZjhhOEZlVDVrVTJBRTFUdlNSMDBEYw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "www.pathwaysnz.com",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-residence",
+   "published": "2026-12-15T01:56:27+00:00",
+   "fetched": "2026-12-15T03:46:38.954717+00:00",
+   "visas": [
+    "smc"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
   },
   {
    "id": "1ebe13c54e15e4a0",
@@ -74249,6 +74359,31 @@
    "groups": [
     "khac"
    ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "f3d9c0c45d8694e4",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "Denmark: Supreme Court backs hardline immigration law against 'non-Westerners' - DW.com",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcjAtbklTYkxzVEtoQVk0YWVLdXVoeGE2OWdmejFkcUYwajUyQW91QTlFUHhCY0hEeWk4am1rWDVPN2xweldfUHZodU1LUkNCQ096SFNHeVFjM1cwQmNiU0F6b2ZzVklKdU14OXhmaDV4YWdtUWpEeWFzVFRtQ0xldHVRNUxXR2toZlluaHdyLUQ3Z9IBkgFBVV95cUxQcHZLS0E1LVBLNzkzWTBCLTdpZ1NhZlBfNTNKckttX05QaVVUQnlDWnkzVTZwUVZ6NDFkN21vZG9aRC0wd3pUdnBZckp4dW1Ta01FS2U1cEotSUtfZHRpVzd1bFFsUDdVY2xDUjZWcDhyeERVWU9IeG1QbGFLR0tYR2x2VE52bDZSMlFreEVQb0xjdw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "DW.com",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-residence",
+   "published": "2026-11-23T08:00:00+00:00",
+   "fetched": "2026-12-15T03:46:38.954717+00:00",
+   "visas": [],
+   "groups": [],
    "lang": "en",
    "policy": true,
    "direction": null,
