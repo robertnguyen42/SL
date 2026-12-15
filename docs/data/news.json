@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T03:46:38.954717+00:00",
+ "updated": "2026-12-15T04:18:32.132202+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "id": "nz-travel-vn",
@@ -478,7 +478,7 @@
    "id": "au-skilled",
    "name": "Google News – Úc – 189 / 190 / 491 · Tay nghề độc lập & đề cử",
    "ok": true,
-   "count": 26
+   "count": 29
   },
   {
    "id": "au-student",
@@ -555,8 +555,8 @@
   {
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
-   "ok": true,
-   "count": 12
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-dau-tu-1",
@@ -682,7 +682,7 @@
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
    "ok": true,
-   "count": 16
+   "count": 15
   },
   {
    "id": "ca-student",
@@ -849,8 +849,8 @@
   {
    "id": "nz-smc",
    "name": "Google News – New Zealand – Skilled Migrant · Định cư tay nghề",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 37
   },
   {
    "id": "nz-aewv",
@@ -886,7 +886,7 @@
    "id": "nz-family",
    "name": "Google News – New Zealand – Bảo lãnh gia đình · Parent Boost",
    "ok": true,
-   "count": 7
+   "count": 6
   },
   {
    "id": "nz-residence",
@@ -904,7 +904,7 @@
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -927,8 +927,8 @@
   {
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "id": "cb-grenada",
@@ -986,6 +986,58 @@
   }
  ],
  "items": [
+  {
+   "id": "55085b09cd5ccede",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia's busiest airport welcomes new Chinese airline as tourists enjoy visa-free travel - Yahoo News Australia",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeU13Zm9WUjBCR2QyOVRsM0cxVm1haU5QZEpVQ2M0bWZYeldYUFFQZ3psNFYzVllSWUxISHY2NzY0QW5pendWbEJNRUdQZjBUcnNJaEtMRkN0X0FSYmpHcjVnODVCTXZkbGwwZ1JhWHVfY2J4NWNnV0kzREhGMGpIaVpCWHFsU3JZUExxWEd0MmVveXkwcG9MUEF2S01udm1fajRQSkJ3UEZ5RFZHRE9TajQ0TDIxWElhQTBhNnZ3Zmp4VVpZSnFQVXhXd3NUNV9xTFQ4WG1nenY?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yahoo News Australia",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-15T04:04:00+00:00",
+   "fetched": "2026-12-15T04:18:32.132202+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "33ae3c05bfb5806e",
+   "src_group": "tay-nghe",
+   "src_country": "AU",
+   "title": "Bridging Visa B: 6 Costly Mistakes Before You Fly to India - NRI Affairs",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5LeTU2QnNpT0tycVVaYlVZelVNTF82ZGRyamduMzctdGxLbTVSeHZoOTc2Mi0yeWFwd2hZWG9RaVl6S2libi1rblNJZEVjd3owamlpdUdVN0lYaVlzbkZzQ3ZONmk3VTQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "NRI Affairs",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-tay-nghe-1",
+   "published": "2026-12-15T04:00:00+00:00",
+   "fetched": "2026-12-15T04:18:32.132202+00:00",
+   "visas": [],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
   {
    "id": "a75c4ff428391566",
    "src_group": null,
@@ -1124,6 +1176,31 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "5aa63f22b3b7edb3",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "VAC service fee increases in January 2027 - Immigration New Zealand",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSmRkRkhpTXozSUJCaDhCMnZQVkE3SmtjN181R1BZN0FNZFkyeHpyaWo5eWd3b2gzbkVnMHY5V2ZHTDQxWUl6bEdSTlZPbUxxUndYMHhLWVF3aGxlOUFRMmU2ZzVldHpLMEYtMGFPQXQ2QmwwS3Fvcm92bTNlWUQ1a00yaGY0TURIOXE5MjZxRGw5ai1xdG5UOGpfUQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Immigration New Zealand",
+   "country": "NZ",
+   "type": "official",
+   "source": "nz-gov",
+   "published": "2026-12-15T02:23:22+00:00",
+   "fetched": "2026-12-15T04:18:32.132202+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "gov",
+   "programs": [],
+   "si": false,
+   "score": 5.5
   },
   {
    "id": "aedfcc77204fa799",
@@ -1423,6 +1500,37 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "8cc47b159c363f02",
+   "src_group": null,
+   "src_country": "US",
+   "title": "H-1B And L-1 Petition Fees For Certain Petitioners Increase Significantly - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVnNOWHgxRGlZeEt2SFhLYkxHdHpoRXNBdW02alJfbHlCenkwLUsyaTlNRU1hY1F5YzJBMVdmcEhVQ09kZFpDRXJZVlBZRENKRG0zOUdFazVBM2dBcmpNQjd3QS15eEVlSFJyZFhrZm1GenRzVkhrUXJaVDF2S2MzdFlaRXUxb0JXRWktWS1xQUE5Nk52bEsySXhqZ1JZOGlET1RmU3JhX2lTQWhycTVBS0xkaWlJRVR0a3FTY3l5M0xFeEJYcHBXcTVQcTEyb1pYbENz?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal 500",
+   "country": "US",
+   "type": "news",
+   "source": "us-h1b",
+   "published": "2026-12-14T23:34:45+00:00",
+   "fetched": "2026-12-15T04:18:32.132202+00:00",
+   "visas": [
+    "h1b"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [
+    "us-l1"
+   ],
+   "si": true,
+   "score": 4.5
   },
   {
    "id": "656457b581e9fe35",
@@ -2424,6 +2532,35 @@
    "fetched": "2026-12-15T00:35:11.988214+00:00",
    "visas": [
     "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "2163070598417ebb",
+   "src_group": null,
+   "src_country": "US",
+   "title": "H-1B Visa Cap: USCIS Received 172,500 Petitions; Random Selection/Lottery Complete - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVmJCb2xCWExnRjhnaU11b1RXQ29yS2QyYVJKTmVoLXcxUV9rWndPSmhqNTU2dWw5VXZnaDdaMS1qZ19lZ2xtcmdZNnNqd0RkWDg3Q0oxYUIwLW42XzM0YmVjbzF6eXRKMTJZU0FPU05jRHNuYUZNTGRITnNGc3UtaXl5bUdKU0pYWXQ3WVEzNmhCaTZlZkZ5ekRtU1lCMTI5cmdIOGZ3bmpRZmVTdnNDeTJEMzA3enByam1EcktoWm1UTkhlUEJkZ0xndlpjcTVIN3FxS1BfeWdnUlpE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal 500",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-14T15:47:13+00:00",
+   "fetched": "2026-12-15T04:18:32.132202+00:00",
+   "visas": [
+    "h1b"
    ],
    "groups": [
     "khac"
@@ -3529,6 +3666,31 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "84171a0620dcb3d4",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada, India sign agreement to streamline visas. What does it mean for Canada’s immigration cap? - CP24",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcEhOUXFuTFowUHA2WnM0NjUtSHNyaHlMRUozZGtQZVlhNzNObW9UUkcxU0pUanI5eTZwZHFfeFpDN3FtYXFlcTExNjQxdlVac0V2a2R2ZndfazVpeWFKcDk0OHJwRUk0QzlhMmxnZ3hJNF82TlhCRDlSM3J0Ql9RY0xwajJkZUFzTmhRSnhGWE1QNnk4QWdiUkFtSXBhVkVESEZCVy1ZSDUxMnI5TzgtTDNwckFHeTk2VkYyeURiSV9GeHJHSEgxYzAxOHRWdmYxWjBuTQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "CP24",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-student",
+   "published": "2026-12-14T01:55:00+00:00",
+   "fetched": "2026-12-15T04:18:32.132202+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "affa0006342b1800",
@@ -34807,6 +34969,35 @@
    "score": 0.0
   },
   {
+   "id": "2a589c724b47e89d",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Breaking: UK Home Office revokes Buckinghamshire New University’s student sponsor licence - The PIE News",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMmw1QmhSNnB1a2N5VXJWeFhmdWhIbFltWW8xSmhYRW9HcnUxM0syamNDWTN6YnlpSE9YaExkektsWlNXbC1GSXlxMDA0MlpUc3RWU3JjQ0VaVVhJNkNqclc2WkxlamJVVlhwZFJIWWZmdm9ta1A4UG9abFcxN3lmRGN4bWFiMzdoZVdxLWRrS25YdnpjZmJJcFF1N3hVczdya2hoYmNURkdyZFJtd09BVg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The PIE News",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-uk",
+   "published": "2026-12-03T08:00:00+00:00",
+   "fetched": "2026-12-15T04:18:32.132202+00:00",
+   "visas": [
+    "uk"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
    "id": "97a8a76a6f45e0b2",
    "src_group": null,
    "src_country": "NZ",
@@ -43845,6 +44036,35 @@
    "score": 0.0
   },
   {
+   "id": "fa5969a656e02dd0",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "2027 provincial and territorial allocations under the international student cap - Canada.ca",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUjVaTk1NTEh3ZnYyM1hnQW43eEFSbjVxeUNiZnRqY3hHdUdnWFdVb2Zmd3JTY2RZUHB4aUtjSUxRclViTXpsSlhXRFY5TFRBQ0R2dmJQSGZGYndhbF95eUViOG96WWZiUGota0YzcTk5b1RLM1Q3MHpUV0JpSF9nSEZReG5DcjZkdUFDckZhWG1CdkpxRVBRT3dnelB6Tl9nbDB0TDZpR3UxZXFzQ0JHenBzbkJCRktLLUUwMmtabi1LSjNyVDl2TnFKUkxPOGRNakhTSW5fYk0?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Canada.ca",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-student",
+   "published": "2026-12-01T08:00:00+00:00",
+   "fetched": "2026-12-15T04:18:32.132202+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "gov",
+   "programs": [],
+   "si": false,
+   "score": 5.5
+  },
+  {
    "id": "31659c946adfef6e",
    "src_group": null,
    "src_country": "AU",
@@ -51205,6 +51425,35 @@
    "direction": null,
    "prio": false,
    "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "65b5ddb039f9b317",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "British Columbia immigration holds largest draw of 2026, selecting 784 workers - CIC News",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZXFyWG9WZDMyN3c4QUY1T21JcWR0ODdPVndQZk4ycTJOMkpGTHVnd3M2U0wyUjNjalp2dGd0OFRYYTZya0tLeGNDdjhQakJ6bEJvN0M3OUxkM3BJaFB1RmNSY2l6ektKTVM2MHFaVElHV0dhR3VfRFRGMXdrZ3J4MHk0dFYtM1JHVjhvTmI4ME84MDFjSndKSkJQNHU4MndXUFk5ejB4cDA2OFNGVE9GWU1MMVBFYll3QzFZRUJLa9IBxAFBVV95cUxQM3d1VXpyQTJESVNKakRURjlFakh1TmR5UVdBTUVhOFlBTUtRQ0dMN19BbEFaeHhwZUo1UTNIdkRsWXlvWmV4Y290N0std2EtVjdobmZmMkpLbHd4eVRNeHhKejR1SDQwSEhGTUdTcTZLWmRHQ0FUZ183Q0ZJRGNrS0xyRkNiQ3pvaGl2Z1pwSElDd3JMYm1pcU1yX1hEdFRXb1RDQnpwTlp4THc4SDRNMHJqanVUXzFabkpseXBsVy16VXZP?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "CIC News",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-pnp",
+   "published": "2026-11-29T08:00:00+00:00",
+   "fetched": "2026-12-15T04:18:32.132202+00:00",
+   "visas": [
+    "express-entry"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
    "programs": [],
    "si": false,
    "score": 2.5
@@ -96610,6 +96859,31 @@
    ],
    "si": true,
    "score": 4.5
+  },
+  {
+   "id": "53dd2ed646fcf26b",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "India proposes free tourist e-visas for citizens of 11 Southeast Asian countries - Newswire",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObXQyVnZfSkVzTVJzNGlpazlKWnpzVmRWeGUxOTYxVWhsekhFRzdfcnhLVGtZR3Y0Nk1RN2FESXJoUUVBclFJQk1XTnc0TnJDZ25NTVJwZHlINDRfeVVyZS1kRl9Wb2NxTGtwZEo1b1Z2RTBhazhHZjZ1OWdNMGpLak54WEs4WWEwUlNjcmd2MDJCZ2RQMzlLTHRRbWFOdjFKZDdsZTVjaG9rTTJZSXlZRVRJZlF0MWc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Newswire",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-travel-vn",
+   "published": "2026-11-17T08:00:00+00:00",
+   "fetched": "2026-12-15T04:18:32.132202+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "9daac4af10fc983d",
