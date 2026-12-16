@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T09:40:06.439760+00:00",
+ "updated": "2026-12-16T10:11:50.299151+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -363,8 +363,8 @@
   {
    "id": "us-gov-dol",
    "name": "Bộ Lao động Mỹ – H-1B / PERM",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-gov-canada",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 35
+   "count": 36
   },
   {
    "id": "au-travel-vn",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 26
+   "count": 25
   },
   {
    "id": "nz-travel-vn",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 35
+   "count": 38
   },
   {
    "id": "au-partner",
@@ -562,7 +562,7 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 39
+   "count": 38
   },
   {
    "id": "au-sheet-khac-1",
@@ -651,14 +651,14 @@
   {
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 4
   },
   {
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "us-sheet-khac-2",
@@ -705,8 +705,8 @@
   {
    "id": "ca-pr-citizenship",
    "name": "Google News – Canada – Thường trú (PR) – Quốc tịch",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-sheet-chung-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 22
+   "count": 23
   },
   {
    "id": "eu-golden-visa",
@@ -759,8 +759,8 @@
   {
    "id": "eu-citizenship-investment",
    "name": "Google News – Châu Âu – Quốc tịch đầu tư (Malta…)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-blue-card",
@@ -831,8 +831,8 @@
   {
    "id": "eu-sheet-khac-1",
    "name": "Sheet – Châu Âu – Khác (1)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-sheet-khac-2",
@@ -856,7 +856,7 @@
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "id": "nz-investor",
@@ -916,7 +916,7 @@
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 27
+   "count": 28
   },
   {
    "id": "ae-sheet-chung-2",
@@ -970,7 +970,7 @@
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
    "ok": true,
-   "count": 24
+   "count": 22
   },
   {
    "id": "cb-dominica",
@@ -986,6 +986,33 @@
   }
  ],
  "items": [
+  {
+   "id": "7ad7230108015a81",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "Born abroad, Canadian passport? What to expect at the U.S. border in 2027 - CTV News",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdnNVbTB2ZTBQZkRJRXpyeVZlTFlERFZhYnVXWjZicDBXaTVFcTBSYU4xdFM4dTlNTkhqWUs3aGdlZWR1dHBwUmg2UWlaNDQ2T3YzbkFMZU9yQmxKVXg4cjJPU3BRQmtHTXhKRHNNaG84cko2QUFnbXN5YzM0QzJNQTNHYWRUak5mYVhCMzFycFhzVDF6VENLWVM5WWlSbWpjVzBkRF94X0hmRXNH?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "CTV News",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-16T10:00:00+00:00",
+   "fetched": "2026-12-16T10:11:50.299151+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "de4dcf5f6f6e68b0",
    "src_group": "khac",
@@ -1041,6 +1068,33 @@
    ],
    "si": true,
    "score": 3.5
+  },
+  {
+   "id": "8095b0368b2250ea",
+   "src_group": "chung",
+   "src_country": "EU",
+   "title": "EU Praises Armenia’s Visa-Free Progress as Yerevan Targets 2027 for First Phase - SchengenVisaInfo",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaHdqVVlja0RObW9ER1ZYV2RESGVmUldudDg1UlFiUHZJU1F5b19RTEdKUnJsMlI3aElxX19LZDRZdDhXTGVhUFRYNVhKTk42WHhRaF8yUGdPdWJSVmRTLTYxbXA0Yzd2eWN6MGtJQlR3aV81Yk9oTTA4TWNXQ0V5aVZkTkJmZDlKZzJEeTZtQjYwWC00dmFiUGFibVphVm4wbFB6T2J6Sk9IYl9GcndyVTJQOA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "SchengenVisaInfo",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-chung-1",
+   "published": "2026-12-16T08:57:07+00:00",
+   "fetched": "2026-12-16T10:11:50.299151+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": -1.5
   },
   {
    "id": "373c1c791ef282b5",
@@ -7176,6 +7230,31 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "1ab9c7679957904c",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "India-Canada trade deal: Easier visa processing for students, new opportunities for tech professionals - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOdEhXWXZIQmpfbHlfTzFidWNkbS1ucXdXNTY2TW5PVUhnMFQzS0ZFQ0VCa0lScWZVMlJiSVJkVERQdzVReGkwMkVvRHUyZW9XcFozR1lmckdKSGNxd0Q2bFFhQUVCV0ZTTnU2bXdfQ0huX08wWUpmRWZpc1N5YlJnMmZOUUViTHpvN0E4V2Z3TmV1X2xKdTRBbkRteGJBdkdrUHJOd1B6cUJSSW1VamlOQUVfNHhWZHVjdzhnNUpSX1lQNXUyZjlmRzROTFczbjY1YUlWejJxRVVZa1lqUklzTU5MTm41eHF2MW52UV93TmdueGNUUUHSAfsBQVVfeXFMTWxPRm9WVklzY29FbjlnYlhqRjE3elVpRGlYdFF4eHQ3cTB2MEFZZ3hFRTVtdkMxSzY2cmlSZzVLY0h1Si05SDljc21mYzNDbjI5bi1VR0R5RUxycGZMMzJNYnYydUk1Ulp2M3FrZ2x1VWFQc3djSlh1YW1oTzBQRHRQLUgtRTQ2Wm5raUxmeXlTc1VLd3VxWmxwamM5WXdzVzdRX1NvMnBUeXpxRnJ1WWYtU2lFXzdsUE5pYWVqbEpfS0tCa1IzOFRFdloyX1dXV1hUSjVlZEp1dDhuMlAzMXFCcW5HSjhSeFBESzB2cGlfeDQyZEc1ZnVHVW8?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Economic Times",
+   "country": "CA",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-13T19:11:39+00:00",
+   "fetched": "2026-12-16T10:11:50.299151+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "d6fb9bb980c61ea5",
