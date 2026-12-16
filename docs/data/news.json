@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:05:07.558305+00:00",
+ "updated": "2026-12-16T21:36:55.462956+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -340,7 +340,7 @@
    "id": "au-gov-immi",
    "name": "Home Affairs Úc – Tin di trú",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "au-gov-minister",
@@ -490,13 +490,13 @@
    "id": "au-graduate",
    "name": "Google News – Úc – 485 · Tốt nghiệp ở lại làm việc",
    "ok": true,
-   "count": 13
+   "count": 12
   },
   {
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 35
+   "count": 36
   },
   {
    "id": "au-partner",
@@ -508,7 +508,7 @@
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
    "ok": true,
-   "count": 25
+   "count": 24
   },
   {
    "id": "au-citizenship",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 32
+   "count": 31
   },
   {
    "id": "us-visa-bulletin",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 28
+   "count": 26
   },
   {
    "id": "eu-golden-visa",
@@ -766,7 +766,7 @@
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
    "ok": true,
-   "count": 19
+   "count": 20
   },
   {
    "id": "eu-work",
@@ -784,13 +784,13 @@
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 10
+   "count": 11
   },
   {
    "id": "eu-family",
    "name": "Google News – Châu Âu – Đoàn tụ gia đình",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-schengen",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 32
+   "count": 31
   },
   {
    "id": "nz-family",
@@ -916,7 +916,7 @@
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 27
+   "count": 26
   },
   {
    "id": "ae-sheet-chung-2",
@@ -986,6 +986,60 @@
   }
  ],
  "items": [
+  {
+   "id": "78b06a8c3dec3bef",
+   "src_group": "chung",
+   "src_country": "US",
+   "title": "ICE Held in Contempt Over Withheld Green Card in Colorado Case - immigration-analytics.com",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQ3lrV0hLeTJxRVVhZzE3TEdCTFRSY0xIYmlKSkx4NHM3MU5hWU5PVWxvQVJwVU1ITWxIM0tvOWhXbUhseWtRY1BMQ0NGeGhQd0FQeG5Wd2lJRTBSM0NYWVZkdl92c1lydXl0eXZwejlzUXo2MTlSTlZ4LWhMSTlxUW13d1M5MjRSSkVVcEt2WThhS3VZR0FFOFZFTE1Ub1E3ZEZpYVlvQkN3OWl4?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "immigration-analytics.com",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-chung-1",
+   "published": "2026-12-16T21:25:27+00:00",
+   "fetched": "2026-12-16T21:36:55.462956+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "46aad5071b1c49ad",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Moved? Tell USCIS Within 10 Days: Updated Change-of-Address Guidance Takes Effect Jan. 8, 2027 - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNV3hQeVpBaHRYcnFKelVxSzR2SXMzUVpKcnhlUnRVRXM2a1pIOEpEU2dsb3B6UnZkV3Vqa3QwTVJTaUo1T2JncEgzdnBIOTdKU3UxQWNuZTZwNzF3Q3FieFdMSzRza0pVU09GZ1VKMG5WRXpoWlZvU1V1N1cyQTkzcXREemhDUHV6OW1nNnlKQjRXMFY1TGNfSTZUSEVPRkJ4U0ROZFlpNm1GcVhhUElBRmplT0FIeXppQTB0M3MyMnVJa2hrdHlVbWw4SW1xbjFCQmVHem5Hd2lTSFZHZ25LaDRTc0tuWHBGMFE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal 500",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-16T21:15:35+00:00",
+   "fetched": "2026-12-16T21:36:55.462956+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "1ac23277859ee08a",
    "src_group": "khac",
@@ -1131,6 +1185,35 @@
    "programs": [],
    "si": false,
    "score": 1.5
+  },
+  {
+   "id": "e177ff79938835f2",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "B.C. leads Canada in net interprovincial migration for first time since 2022, but a falling number of non-permanent residents keeps yearly growth near zero - thinkpol.ca",
+   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOY2FsMWpNLWtRNEJJMXJ5V2gxZE1tWXUtc29RWUd5d0FwaU04dlhrc3FDNUUtT2V0LUM0YWVBTkZyNXpVZmc3Wjd3SVNqaFYzbVNSVDRnQUlEc0N2RmFZeHlBU0c5TGR1T1A0U2E3S3N3RHRtaWtmakFMVnU1V0hadFRQTzYtRkNjZXoxTnd4TUJsSXkwZHhpRmxXRGRVNDBuSzd0OTFBZHJfZ19mVU42TTJzZG8taGZDS05tSzg1Zjk4bjhNR0VoSHZEZS0ySEJLWDFwRllzVlJGbWZQSWdYQTQ3MTY2RkRNN3ZDbEFvbS1JSjl6LWFPa1BMSTNGTjRad1RUc1Nud21zUVFDQXp1OWg0RQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "thinkpol.ca",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-pr-citizenship",
+   "published": "2026-12-16T19:46:24+00:00",
+   "fetched": "2026-12-16T21:36:55.462956+00:00",
+   "visas": [
+    "pr-citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "d0c78bbbe9e0e22c",
@@ -1417,6 +1500,58 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "44481be9a3ec9206",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "ESTA Dec 2026 72.500 call (ESTA261218C00072500) stock price, news, quote and history - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE13LV94cEFCSEVDTHNBTTM3VWR6UUFkcHlDTUpRcHFhT3czVy1EbzY3N0dVOFpvWkljMGZOWDJiT0MzcU0zU3J3Y2xIblJ2OWpHMjFGbjV5OTBFM3RZN2hKSm55V0V5UQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yahoo Finance UK",
+   "country": "EU",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-16T16:08:39+00:00",
+   "fetched": "2026-12-16T21:36:55.462956+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "9d797533b7b6ca12",
+   "src_group": "chung",
+   "src_country": "EU",
+   "title": "Denmark Wants One-Country Visas for Russian Tourists as EPP Vice-Chair Urges Full Ban - SchengenVisaInfo",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRnN5cnBjRlE4OVh4Y0lrQVZ5X25POU1CRGE1cmVFTDBHNld4eUN0VXp6U2JSUDkzSS1HejN2cWt6UjZXR29vWjNxbXRYVlVIOFRmX2x5ME5ZanA2WTAxM3Z3NjJRbDF2Mmlad08ydE81ZjA0cXUwWnhuQWQzcVJvZ1lpT2dPci1jVHBfWFFkVzFPRmhwaXUtek0ySUtqdk9RRmFSQ0YwOGk3cWVLV1ZtS0FSeHI4Q1lnSmJOTQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "SchengenVisaInfo",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-chung-1",
+   "published": "2026-12-16T15:48:42+00:00",
+   "fetched": "2026-12-16T21:36:55.462956+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 1.0
   },
   {
    "id": "75eb3daddac2d45d",
@@ -1891,6 +2026,35 @@
    "programs": [],
    "si": false,
    "score": -1.5
+  },
+  {
+   "id": "83c8d1d0942283e2",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "American Dream and Promise Act puts green card pathway back on Democrats’ agenda - The Financial Express",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRnJxNV9NZzdJQXZYZmFoejRmaDlKMFYtSzRxSTcxeTJ4NWlFUGQ2NkRtdGF4eXdLNTRBaFR4Nk9GbV9BZkdoc3dnWS1mc0Z4UjNpTFRTc0hUcTF5WjA3S0duU19RaG52eHZrR1RjSkp3a2IyN2M1OGFobEVsX2JWTFZiaFVOSkcyMTBKT1k5aW95N18xNUtIc3p2cnBLYVR6RS02UVZ6V1JGQnNjNHU0UTRBQk5wZ3laaFFQNnEzbWtieDIwVE1WajhUYTMwUdIB1AFBVV95cUxPamJfM2s0ZTRnUHF2ZTduM1lkN1l2UzRlNEMwTE9DUTY2ZEs2R0VtelF5NDNaWFg2TVVSeUVGY2w3ZTFtSElCUHkwanZ6R0RHazU1YkRFVHlGZ2p0Uk9RbUtrRGR2bDVtNlNUOHd0Z1lIbHQ5TWhpTjFyeGFSODkyUVRPMkJTc29XcVVBa1hTQnlJNWVzMUdfV1lnQ2RReERwUEZQeGpaZXJZR05hRGpmNngwY2RSemJBM0tKMUdCRUJUR0g2MXh3R2hhRHVWOFNJM29Gbg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Financial Express",
+   "country": "US",
+   "type": "news",
+   "source": "nz-residence",
+   "published": "2026-12-16T14:32:08+00:00",
+   "fetched": "2026-12-16T21:36:55.462956+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
   },
   {
    "id": "8716ae542e684b13",
