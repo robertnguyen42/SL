@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T08:04:45.847262+00:00",
+ "updated": "2026-12-16T08:36:33.564390+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 35
+   "count": 36
   },
   {
    "id": "au-travel-vn",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 26
+   "count": 25
   },
   {
    "id": "nz-travel-vn",
@@ -424,7 +424,7 @@
    "id": "ae-travel-vn",
    "name": "Google News – Du lịch AE cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 6
+   "count": 5
   },
   {
    "id": "us-du-lich-vi",
@@ -447,8 +447,8 @@
   {
    "id": "eu-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch EU",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 2
   },
   {
    "id": "nz-du-lich-vi",
@@ -466,7 +466,7 @@
    "id": "au-skills-in-demand",
    "name": "Google News – Úc – 482 · Tay nghề tạm trú (Skills in Demand)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "au-employer",
@@ -478,7 +478,7 @@
    "id": "au-skilled",
    "name": "Google News – Úc – 189 / 190 / 491 · Tay nghề độc lập & đề cử",
    "ok": true,
-   "count": 35
+   "count": 36
   },
   {
    "id": "au-student",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 37
+   "count": 35
   },
   {
    "id": "au-partner",
@@ -561,8 +561,8 @@
   {
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
-   "ok": true,
-   "count": 39
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-khac-1",
@@ -658,7 +658,7 @@
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "us-sheet-khac-2",
@@ -730,7 +730,7 @@
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 17
+   "count": 16
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 25
+   "count": 26
   },
   {
    "id": "eu-student",
@@ -784,7 +784,7 @@
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 10
+   "count": 11
   },
   {
    "id": "eu-family",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 24
+   "count": 25
   },
   {
    "id": "nz-smc",
@@ -867,8 +867,8 @@
   {
    "id": "nz-business",
    "name": "Google News – New Zealand – Doanh nhân · Business Investor",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 5
   },
   {
    "id": "nz-student",
@@ -879,14 +879,14 @@
   {
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 31
   },
   {
    "id": "nz-family",
    "name": "Google News – New Zealand – Bảo lãnh gia đình · Parent Boost",
    "ok": true,
-   "count": 6
+   "count": 7
   },
   {
    "id": "nz-residence",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "cb-grenada",
@@ -970,7 +970,7 @@
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
    "ok": true,
-   "count": 22
+   "count": 23
   },
   {
    "id": "cb-dominica",
@@ -1211,6 +1211,35 @@
    "score": 0.0
   },
   {
+   "id": "3e67d8040cc4acec",
+   "src_group": "chung",
+   "src_country": "US",
+   "title": "UK foosball champ ordered from US despite green card hope - BBC",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWNDNvMkl2QXJLbzZRWUkyNXpJSXkzNE1Ya2lGSV9tX0x6Zzh1QnY3bTVKVEoxWEVxczlKRi02OVAwNVZvRi1DTTZOb3JPQi1HMjZ0anIySEMtZFE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "BBC",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-chung-1",
+   "published": "2026-12-16T06:20:58+00:00",
+   "fetched": "2026-12-16T08:36:33.564390+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
    "id": "cace5db42e7cc232",
    "src_group": null,
    "src_country": "NZ",
@@ -1323,6 +1352,69 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "4a61f4e136530dc7",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Advancement In EB-2 And EB-3 Dates For China And India – June 2015 Visa Bulletin - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSGdLTEJXcFdEREJIQUpwTWRHOEQ3R08tclIwc2g3VE9zb0xFZnlSdmExc3J4MEc3eVdCWFRySmROV1lONzlVTDNQY2w0aFpyekt6YmZPWDU2c2xXejFvbmlFOUlRUnNZRVFxcDh0dEdxejA5eEgtZkwwZ0hYOFZ3cTVBYmFqNnNiYnJBdWx6VVAtcnlxcW9BeURvMXdpNGJrUUVfcXJTVGNRLXJUdWQtenFldkl0ZlMxdS1ubGtSZ0ZnN3Fra25mSVVtQ1VxbG0tNjI4MWpzd0JodllYZDFQMW5zQ3JZeGM?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal 500",
+   "country": "US",
+   "type": "news",
+   "source": "us-visa-bulletin",
+   "published": "2026-12-16T03:58:02+00:00",
+   "fetched": "2026-12-16T08:36:33.564390+00:00",
+   "visas": [
+    "eb-work",
+    "visa-bulletin"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "us-eb3",
+    "us-visa-bulletin"
+   ],
+   "si": true,
+   "score": 6.0
+  },
+  {
+   "id": "5b2463f7c8193a43",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "With limited options, Ottawa’s international students make do when they can’t afford go home for the holidays - Capital Current",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPS3ltd2ZQNUM5SFJDN0M0bHZSdzR6bEhid3djQXY1SWMtUEZfTUJKYXNEODhWaVBNM1U3aWpBOHRGR2RYbW13cmtiS21EZnB2YWJad3RFSzd3c1dkNzVGRExkaVc1WWJVd05VY1dJOXU2cnlwRlJ3dzNEYWJ6X3ZEbk5HZTdsR2xNQ0RDbk1EMFBqNzg0dWJ2cHczTzctUkx3VkhwYlg2RHZkXzl3YzAtT0VDei1mT1V2S2pvWjl0V0ZqOHR5LThEUG9fajB5QQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Capital Current",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-student",
+   "published": "2026-12-16T01:04:30+00:00",
+   "fetched": "2026-12-16T08:36:33.564390+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "94156e4592aa327c",
@@ -1643,6 +1735,31 @@
    "score": 0.0
   },
   {
+   "id": "87564c99a703415d",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Automatic Draft Registration Starts Dec. 18, With High Stakes for Immigrants - immigration-analytics.com",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPczd6RThOeS1YanlRSXd4WEpwZVYxTmFCcnZHdnFsaEdBRU53MGwtY1hKd0x6d3p1WUhWUkxDcWdXUkN5N0VJVDF1dGZhQ19JcDZDUUMxT0k2TXF1LUpJU2IwZEVSTUJscFUzMG44eEI2WnR6QnVIUGs0Y0VQd3o3SkJHeVpVQU8zTkU5aFZScHprbkNWN1lpOXdrWHhOY1NBeXV6T3VFUGg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "immigration-analytics.com",
+   "country": "US",
+   "type": "news",
+   "source": "us-citizenship",
+   "published": "2026-12-15T21:19:58+00:00",
+   "fetched": "2026-12-16T08:36:33.564390+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "1102ed7ec218bd32",
    "src_group": null,
    "src_country": "NZ",
@@ -1757,6 +1874,31 @@
    ],
    "si": true,
    "score": 6.0
+  },
+  {
+   "id": "87fa8f140a209a98",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Moved? Tell USCIS Within 10 Days- Updated Change-of-Address Guidance Takes Effect Jan. 8, 2027 - The National Law Review",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMG5RZ0NQS2R5TGN4SXlRS0FCaE5YV2VaTjN5S2pEWWJoem1IZ3VLTUZIX28xNjFUZDRIblN0YmJLeXN0cWRJRDdvc3oxYzZ5VlVreWNtaXdsQ1FnQU02SDhtejJNRDd4aVBKWEZneG9xQ0ZsSkRpRGZkWnlsanhfTW1GbG5CMENmbnFqSUZESGo3b3RfMDFIUjhNUWlReVZ0Z053UTBMWHBIVU9CMWl5WDBhNHYxUdIBuwFBVV95cUxPdTVIVzE0NzJNVzYwY1IxdFoyZWV5Q1VYZHZJT3ZzRURzM3lDaXRGQTdfYlZWZldTNE5LZXpvVXhQLXlFRjN0cWRJbHc2UEdZal9iRWp3RzhEYWlNWHB0MHZvWkNfZXpZZXBiODNUdHJhMTRRdUs1ckk5NF9GUDJ4ODZiQWNPRjlaVjNURThIdmZ4UHAtY1FFbU9ZeFpIX3dLZl9YZmtjRXpWSkFSTFEwdl90RFJ3TlRCNDU4?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The National Law Review",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-15T20:05:42+00:00",
+   "fetched": "2026-12-16T08:36:33.564390+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "5404e9ee5f849f99",
@@ -28943,6 +29085,31 @@
    "score": 6.0
   },
   {
+   "id": "1dae203793b3298a",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "UK Tightens Immigration Rules, Impacting Students and Workers - Ratopati",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOa3hyMWNUcU84WWctcFVUUDlaSlBjWG9oZnVOZF9nV2UwTG5ENXJBQXpxbk9zSXJkSjJoVjJBQXJ3Z21haDhuZW4zTW1IcjZkd3hMZFYyNlhhVmZrcjhTLXR0Rjg5Y1Mxb0xYdzdCRE1FbzlPSEI2bGdFbnRnNGVzMjBRdk5yN2dLNGNLM19DajdnRzN2cFo1TVFyWGhNTXJhajdZMXd5bnZFUzZlVDRWeA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Ratopati",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-uk",
+   "published": "2026-12-06T00:56:21+00:00",
+   "fetched": "2026-12-16T08:36:33.564390+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
    "id": "d6b4140d9bda1ef5",
    "src_group": null,
    "src_country": "AU",
@@ -41591,6 +41758,35 @@
    "score": 0.0
   },
   {
+   "id": "7679121e0cd52331",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Permanent residency not a guarantee but Canada \"needs and wants talent\" - The PIE News",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOajk2eWZuQ2U4LUt1MHR4SkVsUnlSQlhvRzFxMjZOZ3NUaVBwYXVRMzBJNEdyRGlabmVlQTZ6NWJZZEN0T1ZMY3dCUVUtWmhMSFNBWkdCaW5Uejlldld5b0pETWpTUkM4eE9YODEtWWEtbGo4cGZVS0U3UlJMZExBLXVXZnRURkFkOWZjV0N2VnhjSFZRWU5XLQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The PIE News",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-student",
+   "published": "2026-12-02T09:33:08+00:00",
+   "fetched": "2026-12-16T08:36:33.564390+00:00",
+   "visas": [
+    "pr-citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "3a35447175a30760",
    "src_group": "chung",
    "src_country": "AE",
@@ -52562,6 +52758,31 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "e393ec6e8079fd94",
+   "src_group": null,
+   "src_country": "US",
+   "title": "US visa appointments: Indians face up to 10.5-month wait for visitor interviews across 5 cities, student slots vary | Hindustan Times - Hindustan Times",
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOc3JET3AyNFY3OGNUTE9kRVZKTVVHMmJrT0o2TDNrT2xIckpqRV9XeVRLaVduZE81YmNkRGRuMHMtanRGeDVCbTZMaFJod0xfZWpOYnhxaThweDNRQk0wQzRkdVNmWHQ2NEg5dFlRTEFRcXUyZlgzVFVhWlFyT2xZdFdKUWVjUm9WUEU3Y2Jzd1NsRWo1RXFGX1NESTJNV2lKTkxGSk0wMl9VWnlBc2xBakhKQmtvVGZWb1Jwa3JMcUw3bF8yVU1sVnFWeG9MMVpid01QZVFVSDRuekthaGxvUV9NZjQ5NHM5dzRwbTg2UzhwNERJU19RSmNLWS1PeGZMMXNJWFNEcVZ1NUhhUnE0MlJn0gGXAkFVX3lxTE1aOVMyWnVRbTlfMjB5V3l0MnhQcnhhMzVnR2RNcXB2UVRiaEY0bGRleWIyT3B6QTJBY284bFgwVlB6bDJDdWk5RC1FSVMwN3NrMWhmbnUtQVZ0VmVWTlVSRTl4RWdGbVl5dkVGVXUwdjA4bVBlbUZzMEFXWmxxajlkZkxaekxPMG9uVm82M3JyM3JEWHREVkRIVWcxYTBiMnVPb0Y1NlZHdkdWY04yRVE2MGh4ZERuejRiV1RSYVhKS1JmTWhvWUVzbHlQdkRqaXJFY1Y0dDJ6a1dwb2dFTWdxSExOT0FxaHFKQ1pqdGxLdFY2a3pFYTV2R0I0WkpWT0p2a3BYd016RVdxMWIybU9RZzBrOHl0UQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Hindustan Times",
+   "country": "US",
+   "type": "news",
+   "source": "us-travel-vn",
+   "published": "2026-11-30T08:00:00+00:00",
+   "fetched": "2026-12-16T08:36:33.564390+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "601b573fad0f211a",
