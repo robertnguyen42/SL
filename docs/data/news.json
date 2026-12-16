@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T10:43:35.318241+00:00",
+ "updated": "2026-12-16T11:15:19.901621+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -513,8 +513,8 @@
   {
    "id": "au-citizenship",
    "name": "Google News – Úc – Quốc tịch – Thường trú (PR)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "au-sheet-chung-1",
@@ -579,8 +579,8 @@
   {
    "id": "us-eb-work",
    "name": "Google News – Mỹ – EB-1 / EB-2 / EB-3 · Định cư diện việc làm",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-h1b",
@@ -615,8 +615,8 @@
   {
    "id": "us-green-card",
    "name": "Google News – Mỹ – Thẻ xanh – Điều chỉnh tình trạng",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-citizenship",
@@ -639,8 +639,8 @@
   {
    "id": "us-sheet-tay-nghe-1",
    "name": "Sheet – Mỹ – Tay nghề (1)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-sheet-dau-tu-1",
@@ -675,8 +675,8 @@
   {
    "id": "ca-pnp",
    "name": "Google News – Canada – PNP · Đề cử tỉnh bang",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-startup",
@@ -939,8 +939,8 @@
   {
    "id": "ae-sheet-khac-1",
    "name": "Sheet – Dubai (UAE) – Khác (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 6
   },
   {
    "id": "ae-sheet-khac-2",
@@ -986,6 +986,116 @@
   }
  ],
  "items": [
+  {
+   "id": "6738f3f9d1c0894b",
+   "src_group": "chung",
+   "src_country": "CA",
+   "title": "Born abroad since December 15, 2025? When Canada’s three-year rule doesn’t apply for citizenship by descent - CIC News",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPenlPTnpxdEdEYWVxSWZoSXN5TFpLb0FNSGFkRzN6WlNpN0NMSTNJYTJlLVB2aFNXbjU1UnNxOTdRbVprV29hWjZVbXJuSE1HNmYzTnhwaUdMN01JdU9zcWJtOEJONjcxTVFIcDVybTlPSmlZNHRpektCZldPUUt2YUlDV1FTZFpzVlN4MXM3Wk5JZHdEdWIxeV9zNVllSGZDUHphcnR5MUZRY1hZUVBLTmVmMjBVOE05Y25yZHh3d195QkFOdS1US1paRjE0ZWxLN281MzBwV0lHU0M4MzdwdlNR0gHnAUFVX3lxTE9DZ3hxYklVTDQxSm45Yng4a0VHRG5QUHJJU0JMT3RhQXIzUWtTWExndHQxOUE5MVZmRUlYVEJGTElsTTMtMnRHUGJlOVlCYUVjQmx2RzR0LU8zT1VIb0k5YkNnRmZfWWdaLVBzNkljYzV3V1ZTV2RzR3JDT1lsNDJRd1N2enJ6anBFNHBkLWY0Tm4yMGN4bkpXU1V5VDJtRk9iYzA4RUxiZUFMc3ZOaVV6cW55OXNGVDdHbHMtcXBfZVVrd08yZ1Z6R1NteVl5b0FWLUdUdTJoa24yc3JWT1dZdUJkNHNIRQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "CIC News",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-chung-2",
+   "published": "2026-12-16T11:03:35+00:00",
+   "fetched": "2026-12-16T11:15:19.901621+00:00",
+   "visas": [
+    "pr-citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 1.0
+  },
+  {
+   "id": "ad4d315e55972ed0",
+   "src_group": "chung",
+   "src_country": "CA",
+   "title": "Get immigration back to a skills focus - Financial Post",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdmJVbGp1SVFJaE1fRXRNcUs5RExfUjAtVWlneDBMT0dHVjdmVWJzVTE0SE0xRVhHSWxTSHVQalZwbDVycG1WZEduVGhHOXVzcFEwbS10bklXNWo5QzBnLTVBS1E3alpMdmotT1hvMHJVU24tNXRsREZnOS1KVUZuX3Ywc3h6SzltX0FnYQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Financial Post",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-chung-2",
+   "published": "2026-12-16T11:00:00+00:00",
+   "fetched": "2026-12-16T11:15:19.901621+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "cbed74dec23b75fa",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "India-Canada deal: Easier student visas, 14-day business visa decisions - Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNX2FMUkJzQ0Q5UW9RMHdTQ0RZeGdWUGhxRmtXeG4xeGJsS2RSaDJPVlNkZlNHNUgzU1R0M0xLdjR2bHAtMHZrVTFLVVQzLVRzUy1RWTBISVdkWnNEV1JmSFRFSmdVOHZHNzBKYXFyQkNfTWExeEhBaVFlWEs2MnN4TGJrWEl3cmxBbC0xVkZCNGptMjk5cmh5SXNTZUg5SGhRUmtZQ28zVlpjNktXaDFUR2pwS2RYT2d0Vk4wNzJsR3NId2FUR1lIMU51UUVhNDll0gHWAUFVX3lxTFA0OW1jZWRPdlJoME56NzNKN1psSGZWVmxTbWVXRFpkMzI1UDI5Z2NGTHRFMHlEUHd5UC1KQldnOFFHc213Vmt0a0tXM3RDS2hiZ0hFNTVudmxzX1E5OWRvUFNFdGphaVQzMkRYRkZTWVNETlVyLXhRVFZFcEZwaXhzOTYzMjVLZ2phWXpuRlRxbWdOdHpmNGZHa01KSjF3ZEx1c2czWFVKV0hScG5XVEFVZzFCVmE1V1FVYlUtU3ZiZENiWWJLa0Z6eUVlQ01sTHAwcVRwV0E?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Business Standard",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-student",
+   "published": "2026-12-16T10:47:42+00:00",
+   "fetched": "2026-12-16T11:15:19.901621+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "21c4fd9260bd90c8",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Nearly 55,000 Malaysians give up citizenship to make ties with Singapore permanent - The Straits Times",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYzBYU3BnVjlJR3h2aWlFOTVZM21lREtxelJoSG9POWFWX2VMbC1FbFhvRF9iQUgyXzlYMTVsbTZOS3NBNHF6dEVhVVo1UGtwb1p3WlJuZXFrS043WlN1cXYwLWMzb3R5ek5TeHUtQ3UwSFpBdzlVZWpLUHhvaDVabTZySDQzYWRua1hTOVRhcnFEUEVVN18xcl9CZVkwMFdxYU5vZzF6eFQ1WGk4T2xXR2twX3BEWGZ2QTZteEtzcmM?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Straits Times",
+   "country": "AU",
+   "type": "news",
+   "source": "au-citizenship",
+   "published": "2026-12-16T10:40:00+00:00",
+   "fetched": "2026-12-16T11:15:19.901621+00:00",
+   "visas": [
+    "citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "7ad7230108015a81",
    "src_group": "khac",
@@ -3918,6 +4028,31 @@
    "programs": [],
    "si": false,
    "score": 1.5
+  },
+  {
+   "id": "41bcb647bf2e05c9",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Inside Track: Immigration - In the media, In practice and courts, and Cases - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPeGF2Z3FQemdQeEQtOXRKOHJXSFZKRHZ3TF9rY0tya19ydTNaT2NxZEFvVzZWQWdHdVlUQWE4U1BLQ0ptWS04VVRIRUM2T1VFNmpDVFA0UTBFc1gwcGl0R1UxLWVOUEIwMkhsWFNTRXZjTkxleWZJXzhPeHBkWVlGQi1vSGpuSGlxN0QzR05DSEwyNzBkQmFHZjlFVV9CUkowbFNxTXM5QVJWX0kwblVxZnlyUHZxd0dCZzNiNGVRUFNPZnJNaWNXeGVn?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal 500",
+   "country": "AU",
+   "type": "news",
+   "source": "au-citizenship",
+   "published": "2026-12-15T03:46:00+00:00",
+   "fetched": "2026-12-16T11:15:19.901621+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "a75c4ff428391566",
@@ -53627,6 +53762,33 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "5b2de6c34b42afdc",
+   "src_group": null,
+   "src_country": "CB",
+   "title": "Antigua and Barbuda government banking on tourism investments to offset potential decline in citizenship revenue - Antigua News Room",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYkFOZml1NFlQTFF4ZzBLUVJQS0FnUzJaa2RhdWt0M0JCbTBTcVowWm1iT29vc2MtblZWQ2E3YnJ0MnA2aVhCTHpQMFRCR3o2OHprQkZHTEsyY2Q3RW1udEh4VkdpTGRqRGdabEFJcWxhdldHbkx4cWxrWmhNbkppYXF3cHdrbTRjMjVyZ3JXcnZDRk5fVjFYZF9LNUp3RllZQ1FBYXlneXRKSUUwbWNoazJXT3JHSlFXX2h6X3dDOXNFY2h0b3lxdkNSZERJV1oydUloUjJDTjg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Antigua News Room",
+   "country": "CB",
+   "type": "news",
+   "source": "cb-antigua",
+   "published": "2026-11-30T05:41:00+00:00",
+   "fetched": "2026-12-16T11:15:19.901621+00:00",
+   "visas": [
+    "antigua"
+   ],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
   },
   {
    "id": "485cd4d6a40247f2",
