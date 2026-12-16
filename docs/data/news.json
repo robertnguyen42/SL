@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T10:11:50.299151+00:00",
+ "updated": "2026-12-16T10:43:35.318241+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -363,8 +363,8 @@
   {
    "id": "us-gov-dol",
    "name": "Bộ Lao động Mỹ – H-1B / PERM",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "ca-gov-canada",
@@ -376,7 +376,7 @@
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
    "ok": true,
-   "count": 20
+   "count": 21
   },
   {
    "id": "cb-gov",
@@ -472,7 +472,7 @@
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "au-skilled",
@@ -513,8 +513,8 @@
   {
    "id": "au-citizenship",
    "name": "Google News – Úc – Quốc tịch – Thường trú (PR)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-chung-1",
@@ -556,13 +556,13 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 38
+   "count": 39
   },
   {
    "id": "au-sheet-khac-1",
@@ -658,7 +658,7 @@
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "us-sheet-khac-2",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 23
+   "count": 24
   },
   {
    "id": "eu-golden-visa",
@@ -759,8 +759,8 @@
   {
    "id": "eu-citizenship-investment",
    "name": "Google News – Châu Âu – Quốc tịch đầu tư (Malta…)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-blue-card",
@@ -831,8 +831,8 @@
   {
    "id": "eu-sheet-khac-1",
    "name": "Sheet – Châu Âu – Khác (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-sheet-khac-2",
@@ -916,7 +916,7 @@
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 28
+   "count": 27
   },
   {
    "id": "ae-sheet-chung-2",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -939,8 +939,8 @@
   {
    "id": "ae-sheet-khac-1",
    "name": "Sheet – Dubai (UAE) – Khác (1)",
-   "ok": true,
-   "count": 6
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-sheet-khac-2",
@@ -970,7 +970,7 @@
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
    "ok": true,
-   "count": 22
+   "count": 23
   },
   {
    "id": "cb-dominica",
@@ -1001,6 +1001,35 @@
    "published": "2026-12-16T10:00:00+00:00",
    "fetched": "2026-12-16T10:11:50.299151+00:00",
    "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "6ab8130a0ca5086b",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "Angelholm Helsingborg (AGH) (ESTA) passenger reviews - Flightradar24",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSVd6R2QteUp4bmRjZHFXeFV5cnJRY2RJUVNYU2R2QmZXMGdFVnhGaXo3NThDNFh6bzFJNS14ZTFiUVVxd0pqTkxaR2JMMzZySHJ2YUlRXzBVNy0xQUpqRmpaUnhVdnBQYXZWbXNuamxobHp6MFFSWW00cU1xOUdpb25vVHBXaUhaWEFyVw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Flightradar24",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-16T09:34:12+00:00",
+   "fetched": "2026-12-16T10:43:35.318241+00:00",
+   "visas": [
+    "visitor"
+   ],
    "groups": [
     "khac"
    ],
@@ -1095,6 +1124,33 @@
    "programs": [],
    "si": false,
    "score": -1.5
+  },
+  {
+   "id": "3aead41d565bd4fd",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Turkey Moves to Revoke 1,268 More Citizenships in Third CBI Sham-Sale Wave - IMI Daily",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ09Mb0VqQmk4N2wxbDdqVEVJcUxNMFJmX3ZNd1E0VXljTEFILUFuLS16Ukl6anpoeFdTUVpyLXJnU1ZOOS11RG51M0l1eUFYem1KTW81ckRtaDBXakp1ZnlRdDk0OTZLQUxtZEpzYm93M09SZmtNSU1jYmxkMUgwSWVhTzJCdFNOaEhCSg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "IMI Daily",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-citizenship-investment",
+   "published": "2026-12-16T08:56:22+00:00",
+   "fetched": "2026-12-16T10:43:35.318241+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "agency",
+   "programs": [
+    "eu-cbi"
+   ],
+   "si": true,
+   "score": 3.0
   },
   {
    "id": "373c1c791ef282b5",
@@ -1480,6 +1536,33 @@
    "lang": "en",
    "policy": true,
    "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "9b7dccdc54580a07",
+   "src_group": "chung",
+   "src_country": "CA",
+   "title": "Canada plans 14-day fast-track visa processing for select Indian business visitors - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQ3JOblF0aTJlRUdfNGIzR3pIOUhCUUJua2I0UDhtcWdrZnVKREVjZllPeWF0WUFrVHBKU1pUdXBiRURSTmtKQ0k1Znc4RVBDNDFTVFhWRGpYQ1ByRWstYWRUUFhfVk8wZlMxSm9BSk1GNzFwOHp2bkY3TDJBcmF6a3NTZ2dOLVYxMUhhbDF2NUdTODE3X1l6MEVacmxWcC16WVRsNjJrOVY2Y0FUT0ZPd1JOVXJPb2YxNnhHeXdHRnJnc1dRZEVSTjF1ZUxHZF9VZmpSSEpTQ000c2txR2fSAeMBQVVfeXFMTUs2QkdDekZzM3hzTEliUGRSakpUMUpTdEdxSmhGVTd5SDliUWpGS2hVSnhobi1xLXlqX0pITUZxNzBCUHhvR1owNkZldmo2Q2d5SkxyTWg3NDRRUU9EVTNSWm53V0lqcFdiMnBDbHZHczFpbmZRWURRUTgxc1A2eC0xUXFiUDNuMFBUWE5IZjY5SVRVWUQxczFMTk1fWXFZMVVwRFRKeFl0YkhsbFU0SU9KelNaX1lCOVc4ZjRSNkxEeEJwSG9laHZuUVdqSWFjdVJnSWQ2YTRCSTBnOXN4ZDJOeVU?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Economic Times",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-chung-1",
+   "published": "2026-12-16T05:22:41+00:00",
+   "fetched": "2026-12-16T10:43:35.318241+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
    "prio": false,
    "tier": "press",
    "programs": [],
@@ -87344,6 +87427,35 @@
    "programs": [],
    "si": false,
    "score": 1.0
+  },
+  {
+   "id": "09131c9474022a21",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Court Vacates DHS F-1/J-1 Duration of Status Rule Nationwide - Clark Hill",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQU81WFdQN0RQMGVDODRLb0VFUkh2b1VwV054VkFfSXIwWDY5MEF0b1ExekEtQUZ1OWZka2l6TUdqU0M3eEZyTGlzYk52LXU4bHF4R2xkODhkYWRxVW16TXVVWDgxOGJySXQ2d00yV2tIcXBjZ1h0bTh6TVV4YTJ0RTV6dWUyRHcyUDdhRVk4VVM?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Clark Hill",
+   "country": "US",
+   "type": "news",
+   "source": "us-student",
+   "published": "2026-11-20T08:00:00+00:00",
+   "fetched": "2026-12-16T10:43:35.318241+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "60a86460f8e583d1",
