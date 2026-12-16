@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T08:36:33.564390+00:00",
+ "updated": "2026-12-16T09:08:21.514200+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -298,7 +298,7 @@
    "id": "us-gov",
    "name": "Federal Register – USCIS",
    "ok": true,
-   "count": 11
+   "count": 14
   },
   {
    "id": "us-en",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 25
+   "count": 26
   },
   {
    "id": "nz-travel-vn",
@@ -478,7 +478,7 @@
    "id": "au-skilled",
    "name": "Google News – Úc – 189 / 190 / 491 · Tay nghề độc lập & đề cử",
    "ok": true,
-   "count": 36
+   "count": 37
   },
   {
    "id": "au-student",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 35
+   "count": 37
   },
   {
    "id": "au-partner",
@@ -508,7 +508,7 @@
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
    "ok": true,
-   "count": 22
+   "count": 23
   },
   {
    "id": "au-citizenship",
@@ -561,8 +561,8 @@
   {
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 39
   },
   {
    "id": "au-sheet-khac-1",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 32
+   "count": 31
   },
   {
    "id": "us-visa-bulletin",
@@ -730,7 +730,7 @@
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 16
+   "count": 17
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "cb-grenada",
@@ -970,7 +970,7 @@
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
    "ok": true,
-   "count": 23
+   "count": 22
   },
   {
    "id": "cb-dominica",
@@ -986,6 +986,58 @@
   }
  ],
  "items": [
+  {
+   "id": "373c1c791ef282b5",
+   "src_group": null,
+   "src_country": "CB",
+   "title": "Where Is Investment Migration Heading in 2027? - CEOWORLD magazine",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQanpVTXdua1BTcS1aSWMyQjVfWWZUeTRpZ2NsZ2RTYjJFb1htX2xQbDkxbGo1YmZUVEthMW1NVTZZYnFVamxGVkxDWE1JUXByaE1lT05lYTE5VEkxZG9Nb2dQSnQ0YzFEeTF0RDlqUktTemw3OU1KMkNLNnBDTEItSmg2SXo?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "CEOWORLD magazine",
+   "country": "CB",
+   "type": "news",
+   "source": "cb-en",
+   "published": "2026-12-16T08:54:07+00:00",
+   "fetched": "2026-12-16T09:08:21.514200+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "05c5477f7ce4ed6f",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "US issued 12 million visas without in-person interviews under Biden: Report - Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUEJpZGVCWGQ2cm9heThEdXRQZ1BtNlFtU3c2TE8tU0FCY1dGZjB6ZXRvVVhUSXNWYlhVaWNhVVpvY1drdE5zclZDejZiMkNUcWFsT2VvSTMzUGNXNE1TcVVRLXVTM0pMTzdzR0V2dWJpZTFXcXZWcUxFUjB0MDJaa3ZGWDhJb0d2LTcyOUxQNmJrb09VMWI3UXo5Mjk3VHRBX0t6X2NyaVFReDhFTk9RS0xNcFhTTmppd2FOQ2JELU5WdEJNZ1E5M3JnWGYzRnVKUDl0NkUyUdIB3AFBVV95cUxQX0J0MzVQdXlmM29vN0tMQWwtZHVsZHEzYTBiYml6amtXcUM0aWhTMUxPaGpUN250WXRyNHkybEJGV3c4cXYzUlFTUlRubUFiOE5pcVBCd1NPRWlGTDFHOWhmdENTdERlNUlmSm9BcDVFX09kTm1GY29XMlZ0Q0poOUcteHRqNk9acjkxTXlmU19ZbkJ3ZVBMTUw2blJWb05OeHhlcEw4amZJQlZxMGQ4OTVNdG4xckdtdktpLXFWLUFIY3NGYlNubDFRQkZVeUk5amRCLUVnRGtPQ29X?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Business Standard",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-khac-1",
+   "published": "2026-12-16T08:35:12+00:00",
+   "fetched": "2026-12-16T09:08:21.514200+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "f62f9969a55d25cc",
    "src_group": null,
@@ -1323,6 +1375,85 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "1862c3a6c13eb190",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Agency Information Collection Activities; Revision of a Currently Approved Collection: Petition for Alien Relative",
+   "link": "https://www.federalregister.gov/documents/2026/12/16/2026-25582/agency-information-collection-activities-revision-of-a-currently-approved-collection-petition-for",
+   "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance…",
+   "src_summary": true,
+   "publisher": "Federal Register – USCIS",
+   "country": "US",
+   "type": "official",
+   "source": "us-gov",
+   "published": "2026-12-16T05:00:00+00:00",
+   "fetched": "2026-12-16T09:08:21.514200+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "gov",
+   "programs": [],
+   "si": false,
+   "score": 5.5
+  },
+  {
+   "id": "d117b78d6d914cf5",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Agency Information Collection Activities; Revision of a Currently Approved Collection: Request for Cancellation of Public Charge Bond",
+   "link": "https://www.federalregister.gov/documents/2026/12/16/2026-25542/agency-information-collection-activities-revision-of-a-currently-approved-collection-request-for",
+   "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) invites the general public and other Federal agencies to comment upon this proposed revision of a currently approved collection of information. In …",
+   "src_summary": true,
+   "publisher": "Federal Register – USCIS",
+   "country": "US",
+   "type": "official",
+   "source": "us-gov",
+   "published": "2026-12-16T05:00:00+00:00",
+   "fetched": "2026-12-16T09:08:21.514200+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "gov",
+   "programs": [],
+   "si": false,
+   "score": 5.5
+  },
+  {
+   "id": "427d8419a1530481",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Agency Information Collection Activities; Revision of a Currently Approved Collection: Immigration Public Charge Bond",
+   "link": "https://www.federalregister.gov/documents/2026/12/16/2026-25540/agency-information-collection-activities-revision-of-a-currently-approved-collection-immigration",
+   "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) invites the general public and other Federal agencies to comment upon this proposed revision of a currently approved collection of information. In …",
+   "src_summary": true,
+   "publisher": "Federal Register – USCIS",
+   "country": "US",
+   "type": "official",
+   "source": "us-gov",
+   "published": "2026-12-16T05:00:00+00:00",
+   "fetched": "2026-12-16T09:08:21.514200+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "gov",
+   "programs": [],
+   "si": false,
+   "score": 5.5
   },
   {
    "id": "6dafb2c58bd43fbe",
@@ -2357,6 +2488,37 @@
    "score": 4.0
   },
   {
+   "id": "c7e3b851c4dcf949",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia Points Test Reform: New Skilled Migration Rules for 2027 - Diplomacy and Law",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvUWdwV3hhZWhlTFFTQnRLNkh6eTVGUzNnZVAwWlpRVlFYU1RxNThmT0hvUXpsU2dEbndwUm5LbHlDaF9mMjcyVDF3S1prMU1uRE1ScEN5UzZydDNUaDlnMEx0clZRVXZFOWc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Diplomacy and Law",
+   "country": "AU",
+   "type": "news",
+   "source": "au-skilled",
+   "published": "2026-12-15T17:09:16+00:00",
+   "fetched": "2026-12-16T09:08:21.514200+00:00",
+   "visas": [
+    "skilled"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "au-migration-program"
+   ],
+   "si": true,
+   "score": 6.0
+  },
+  {
    "id": "f93a57749a43ad6c",
    "src_group": null,
    "src_country": "AU",
@@ -2380,6 +2542,31 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "3a0a082d47b441d5",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Ilabaca & Ravinet Law Extends Detention Defense From Bond to Immigration Court - The Courier-Journal",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcE9wbmliUENXUjlvXzVJUWxpLU0zSEhCZmxtRVFuWTdrT00zOTFRSkxDZTJISjFGcTJZdTQtN2pVYkYzdXZpVTZHeklvbEVwcWdBbFJrSllKWFhpbmpreEpxVnlNVTdvaDBOMnA1dzN5d3JhR1ZYWWNGQjdjbGU1U0ZRaU1MdTZLZkQzSURjdWVoN1pLTzBfbFZ4SXZ3ZGhPRDNnbnRIY0RYcnF6djNudjlyZDBlSVdWdzkwTHhaVnNiYzFXem12a1dFMnU0MHI2M2c?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Courier-Journal",
+   "country": "US",
+   "type": "news",
+   "source": "us-family",
+   "published": "2026-12-15T16:43:16+00:00",
+   "fetched": "2026-12-16T09:08:21.514200+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "c5ef3eb83161eb17",
@@ -4177,6 +4364,39 @@
    ],
    "si": true,
    "score": 3.5
+  },
+  {
+   "id": "fae07a4b71d5d6dc",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Higher Prevailing Wages for H-1B and PERM Cases Take Effect February 9, 2027 - Chugh, LLP - Attorneys & CPAs",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV0ZUUXRZcEZnZVpPSEVnV21tV0k0WnNjUDd5Y1BWdkZqRVQwem5URnZEa01WYVNqMVpDaUxwbVNuWDdQNlQyVFNIVEpHWDJnYmJNYV8tMDRrd0x6RDFZdy1sQ0l0VGNicjBFczU3TXRralFrVWRWQk1BREZvV2pERFRjX25sem9BMzJEY3BteU9hVUFmV1B0aVZnXzJud3podDZxVQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Chugh, LLP - Attorneys & CPAs",
+   "country": "US",
+   "type": "news",
+   "source": "us-h1b",
+   "published": "2026-12-14T22:53:08+00:00",
+   "fetched": "2026-12-16T09:08:21.514200+00:00",
+   "visas": [
+    "eb-work",
+    "h1b"
+   ],
+   "groups": [
+    "tay-nghe",
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [
+    "us-eb3"
+   ],
+   "si": true,
+   "score": 2.0
   },
   {
    "id": "105d961c2bc45a4a",
@@ -81011,6 +81231,31 @@
    "score": 1.5
   },
   {
+   "id": "b6518ccd9a3b308a",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Why some immigrants in Halifax are learning French to score points for applications - CBC",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPT3hKZ0QtS3l1UzBZUHUyVlpOVTNSME9YQ3h0VjlhY3d6MXZWZEgtZHhqa3NVQkRzSnFobU56WkNCOVE3WEZZMmlRYmJiUFlIY3VNTTFObUlBRTNGa1QtT3gwVUVfVFctTGFFR0tiNEFIQ29WemtRVEpqMUFoMEFHYlctdXNoVm94YnNZUTI4Nk0?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "CBC",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-pr-citizenship",
+   "published": "2026-11-22T08:00:00+00:00",
+   "fetched": "2026-12-16T09:08:21.514200+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "fa94391069af127e",
    "src_group": null,
    "src_country": "US",
@@ -95203,6 +95448,35 @@
    ],
    "groups": [
     "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "ff5fa2522a4ca7cc",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Federal court strikes down DHS student visa restrictions, but uncertainty persists for Georgetown’s international students - The Georgetown Voice",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNNWxjdGt5YW5XNGptSzlmTS0xdldvLTYwbHd0X0NMWEVURi0yOVhvYkltX3hRU1c4OUlrMk9abkZYY3hXS0tDS3VnVVhfQVNyUjVOeU5feUdaenpMaE5kLVJSUnBycWd5UUZaN0ZZXzk3bmVJQ09JaTJWZHQxUldfVFFNSWpIbFI1eDAzZU14N3VoTGhNWm00OHNwT3pTSTJLalNaMEwweEx6NEZ2Mk16S1Jmc3otR3lZZFhiMVVyZkxCSFNBTmlPbG5vZWdMR05lYUdVM0ZkUjFNV0VCSjdSWV9TNW12LVZBVDVKYnZNeldXZw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Georgetown Voice",
+   "country": "US",
+   "type": "news",
+   "source": "us-student",
+   "published": "2026-11-18T08:00:00+00:00",
+   "fetched": "2026-12-16T09:08:21.514200+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
    ],
    "lang": "en",
    "policy": true,
