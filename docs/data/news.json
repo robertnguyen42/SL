@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T11:47:04.890749+00:00",
+ "updated": "2026-12-16T12:18:49.505580+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -472,7 +472,7 @@
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "au-skilled",
@@ -556,7 +556,7 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "au-sheet-dau-tu-1",
@@ -856,7 +856,7 @@
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
    "ok": true,
-   "count": 10
+   "count": 11
   },
   {
    "id": "nz-investor",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 31
+   "count": 32
   },
   {
    "id": "nz-family",
@@ -891,8 +891,8 @@
   {
    "id": "nz-residence",
    "name": "Google News – New Zealand – Thường trú – Quốc tịch",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-sheet-chung-1",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -987,6 +987,36 @@
  ],
  "items": [
   {
+   "id": "42a18532b321db97",
+   "src_group": "chung",
+   "src_country": "CA",
+   "title": "Canada's 14-Day Business Visitor Visa Processing in 2027 - IndianEagle",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNjgyUVZxdmNiVDJ0VW5vTVYwaS1wN3p2b0x3QW1HQWQ1Ny1SM1RrUE1VWUgwVEZDanhXczFTVENpZ0RrNElxMGFpXzQ4QzlaLUtzcDNrQzdUMFllbkRxbWxtY0JyV040UlIzS0JMd1Zza1gxUk5XaVpHUi13MHA1b2hnbHZzM3c?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "IndianEagle",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-chung-1",
+   "published": "2026-12-16T11:58:05+00:00",
+   "fetched": "2026-12-16T12:18:49.505580+00:00",
+   "visas": [
+    "visitor"
+   ],
+   "groups": [
+    "chung",
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "af76dfafe0294f5e",
    "src_group": null,
    "src_country": "AU",
@@ -1014,6 +1044,36 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "f3155283dd90acdd",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Australia 2027 points system for skilled visas revealed: Subclass 189, 190 and 491 - Pakistan Observer",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdlJ5QTdVS241Z01zUmx1MXBRQmoxWmlnempzZ293eXNNYTFSY0RaOUY1OFdJU1JYZktYOVA5ODEzUVVRU3JETG14VTNESDlCcFVjcGNTaWozWFVoUXZZTzVUYm5tQTBmNW54VjNJWHJpanVmMFJNY1RiMVJrek9MbGRkTU0tV2x5Q3FzQmNVRzhJUUMybXlhMldSMmhJcWhfNGpwUzBmR3A?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Pakistan Observer",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-2",
+   "published": "2026-12-16T11:12:17+00:00",
+   "fetched": "2026-12-16T12:18:49.505580+00:00",
+   "visas": [
+    "skilled"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
   },
   {
    "id": "6738f3f9d1c0894b",
@@ -1124,6 +1184,35 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "3b665be1b40185d9",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Working in Germany in 2027: what salary is needed for the EU Blue Card - Inkorr",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPLXhmeWtMZ0ptZXp2eGtXazZWWVZmcXhXMmtZLXJQc2lrZlZZTlExYkpoaW5fenN4MlF0emVqZEl6NzE1aE9YaTdBVGUxM1lkdjhXWjk0RnlTOWtJZFpRekpYR0tocVlNOWpqUU0zNXVTMTcxRkNNWU5IcmhmTVduQ19vVFBUZGs3NnhBcjlNRVlCWC1NdEVHQ1RGWU1iNnFrOUlWNVVfNNIBrAFBVV95cUxOaDVDZlNsd1U2WEswT2QxVXo3d1kzS2xxSHRxamZzUFNuZ3k0ZVU3eTRkSUd1QUN0WGtIWEdGYTRkQUpiM2xHSENMTjZXTnAtOHUyWWV2bnptUWJlUkFkWTRkdG45c0tUVGtxZXRtaTYyLVEzdWdSakZOUHJpWmhwV2tPSlVlaGVqdlNWNVc1VmNTazROOGo5ZnpIb3hXUnFteUNFOHd5Q0swT25h?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Inkorr",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-blue-card",
+   "published": "2026-12-16T10:18:06+00:00",
+   "fetched": "2026-12-16T12:18:49.505580+00:00",
+   "visas": [
+    "blue-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
   },
   {
    "id": "7ad7230108015a81",
@@ -6964,6 +7053,35 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "73c8ff2e78e11dbe",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "New Zealand Work Visa Process for Indians 2027: Requirements, Fees & Steps - Shiksha.com",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWE9GS1V3OV83LTFPcDlWWUdlQ01zNjExVE5GSHlsOXd2djliVjJsU3NaeDNiTmpXQlU0S0lqNHNwX0JYaE1fMk9LRUhjQ2YtS0JaV0ZwV3BRRXhsYkhCTUN3MkJwb3hLVmt0YjIwaDVLSThVVGYtYnM5WmUtLWVUWnRKcTN3SHJ5NzVPTHlsb1lRRFVs?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Shiksha.com",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-14T08:00:00+00:00",
+   "fetched": "2026-12-16T12:18:49.505580+00:00",
+   "visas": [
+    "aewv"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
   },
   {
    "id": "602f31d03fd4c884",
@@ -35145,6 +35263,31 @@
    "programs": [],
    "si": false,
    "score": 4.0
+  },
+  {
+   "id": "f419f40cff3775e1",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Top Business Awards US Names Cruz Gold & Associates The Best Immigration Lawyer in Houston for 2026 - The Clarion-Ledger",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQWFBFMEtYaEhKRFRfWUYxY1N2aWRUSWRicWZWR0p6YnJFUklXc3NGLXg3bFNOUWhsaGhIQ3ZWVS0xWC15YjNhWnU3QTRGZ1duNkdjYlVOeXhOYTJaS3NSV19nRW9Wcm9ZSm1RS0lyRjc3TFYzWDVST1BDWEVwMU9JN2FmQ05SalVsTlE3R2c0cWJTZklWZnQzRGZDamFsZ29RNU1XNzk5QlJsSmVWdW1uLS01SlljNFQ0NlVSV1RzT1BKcm4wZW85Y0IxWmJVRG0tTWJtV1hKMkY4OTktcldpRUpVakh1elVNNUJn?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Clarion-Ledger",
+   "country": "US",
+   "type": "news",
+   "source": "us-family",
+   "published": "2026-12-04T08:00:00+00:00",
+   "fetched": "2026-12-16T12:18:49.505580+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "f7ca8963b1d6eecf",
