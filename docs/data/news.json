@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T22:40:29.037601+00:00",
+ "updated": "2026-12-16T23:12:15.625522+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 35
+   "count": 36
   },
   {
    "id": "au-travel-vn",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 25
+   "count": 26
   },
   {
    "id": "au-du-lich-vi",
@@ -490,7 +490,7 @@
    "id": "au-graduate",
    "name": "Google News – Úc – 485 · Tốt nghiệp ở lại làm việc",
    "ok": true,
-   "count": 12
+   "count": 13
   },
   {
    "id": "au-investor",
@@ -508,7 +508,7 @@
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
    "ok": true,
-   "count": 24
+   "count": 25
   },
   {
    "id": "au-citizenship",
@@ -519,8 +519,8 @@
   {
    "id": "au-sheet-chung-1",
    "name": "Sheet – Úc – Chung các loại (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "au-sheet-chung-2",
@@ -562,7 +562,7 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 38
+   "count": 37
   },
   {
    "id": "au-sheet-khac-1",
@@ -585,8 +585,8 @@
   {
    "id": "us-h1b",
    "name": "Google News – Mỹ – H-1B · Lao động chuyên môn",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-l1-e2",
@@ -621,14 +621,14 @@
   {
    "id": "us-citizenship",
    "name": "Google News – Mỹ – Nhập tịch – Quốc tịch",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-visitor",
    "name": "Google News – Mỹ – B1/B2 · Du lịch – Công tác",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-sheet-chung-1",
@@ -652,13 +652,13 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 4
+   "count": 5
   },
   {
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "us-sheet-khac-2",
@@ -730,7 +730,7 @@
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 17
+   "count": 18
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 25
+   "count": 24
   },
   {
    "id": "eu-golden-visa",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 25
+   "count": 26
   },
   {
    "id": "eu-student",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 27
+   "count": 28
   },
   {
    "id": "nz-smc",
@@ -904,7 +904,7 @@
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -986,6 +986,31 @@
   }
  ],
  "items": [
+  {
+   "id": "20146444071bfcaa",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australians trust Visa for AI payments, survey finds - ChannelLife Australia",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNd0l1djczcTRWUzl5a0lNMmw2MzRFVUw0QzVscTNQcTgzU001M0RoUXQ5SGpvZXJfWnVRcFBvYmh1ck82YVBnVUlnTTdQRnA0eG1HdVkyc3RGQi0xSWJ6bXZnWDd0UzlaLW02ck9DYnpqdGpXa2VtVFp6WjNocmZmZ3QzdDJQV1dNSlY0ZA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "ChannelLife Australia",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-16T22:50:00+00:00",
+   "fetched": "2026-12-16T23:12:15.625522+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "d6183a78e5e7e1ce",
    "src_group": null,
@@ -2254,6 +2279,37 @@
    "score": 4.5
   },
   {
+   "id": "d557400170d11475",
+   "src_group": null,
+   "src_country": "US",
+   "title": "USCIS Publishes Draft EB-5 Policy Memorandum For Public Comment - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObE94SDM3dVRiZFpRT3VLSnJqTHhWVFAzSkJhUG1XcTE3b2owSDZPeW1tLU5wWTA5OGRibGZtTlNaNkN4QXFCTW5sMXlOM2NpQVVvTmFSd1dvS20tRXlZZlBUeXU2Ujc0N28zY0p6RHFpazFlODNLNUlQOWU4LXV0NUdRYVBoSVVUazhhSWpzZU9aUklJcHlLOEFLVTBMN0VVUHVmcTM1b2twcWo2a1Y3RVBESXpOSUU3V3A5TElsNXl1YlpjTGc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal 500",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-16T14:05:39+00:00",
+   "fetched": "2026-12-16T23:12:15.625522+00:00",
+   "visas": [
+    "eb5"
+   ],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "us-eb5"
+   ],
+   "si": true,
+   "score": 6.0
+  },
+  {
    "id": "6383b8c3ef9afed9",
    "src_group": null,
    "src_country": "AU",
@@ -2521,6 +2577,31 @@
    "groups": [
     "chung"
    ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "f5170c386177f865",
+   "src_group": null,
+   "src_country": "US",
+   "title": "USCIS Finally Releases New Form I-9 - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOY182aVd1a1hSYmNwZnpiYjVGSFFQdjdMcWpTVWZlSllqZkhkTzhzM2VmSmNGU0dJbnlja25odXZCYlFwbGx5UE9UdkZDcmh3YTdYQzhNUFpHU3A0RHY5UjlVNXYyX3RFNWduNEVENW15cUFFSDUwQWFzMTNZcm1TeXlvNVhpQ3JTNjB6QWNvcm80Z0ZoQXI3SnBXSUNGRUdh?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal 500",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-16T12:59:16+00:00",
+   "fetched": "2026-12-16T23:12:15.625522+00:00",
+   "visas": [],
+   "groups": [],
    "lang": "en",
    "policy": false,
    "direction": null,
@@ -5735,6 +5816,35 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "5d69a333d5fe5a2b",
+   "src_group": "chung",
+   "src_country": "EU",
+   "title": "Jordan Revamps Citizenship-by-Investment Scheme to Attract Higher-Value Investments, Minister Says - وكالة الانباء الاردنية",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbkU1NC16ZjlqNEdaZi0zaXNhaXVuRGVBTlluN3pfT3hTV0drQzM2WE5HcjRvR1ZfRmVJbDY0bU5fNjJuRjhDUzlkbWw5bHpUQ0hDVjQ5YU9nMUEwSGRzWXFWMHZaVk90QVNNZDFRRGNuSE9BMWx3ZFdrcWx1VGVYQTViem9hRnM5UVJIRFo3ekluaS1QWTk2T0tqZTcwT2NmSUYxR0diRVpPX29IZXVWTDVYSi12WGtMVHF5N0JmM2Q1Y094c2tKaTlQS0cyVnZwZmpHaHhn?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "وكالة الانباء الاردنية",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-chung-2",
+   "published": "2026-12-15T07:17:14+00:00",
+   "fetched": "2026-12-16T23:12:15.625522+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [
+    "eu-cbi"
+   ],
+   "si": true,
+   "score": 2.0
   },
   {
    "id": "a41484dbcb90a327",
@@ -14456,6 +14566,35 @@
    "score": 4.0
   },
   {
+   "id": "f8dfe2837e586c28",
+   "src_group": "chung",
+   "src_country": "US",
+   "title": "US government bans one of America's oldest retail chains from Green Card programme; Read Department of La - The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQWm9fRnlvZ0RvZVJTUUZ0OHJoS0t5bUxoTjdDWWhjRkk5Y3NWblRWOXBwYUdZZUtZNC1yV3FVbmVRdVJNSTd6LUlra2wxYV8teGI5VkVmY3ZFWE1yNzRYSVo5ZGJCc01UMElfMGFBTEU2bVQyT2VIcDMwQjlwaFdCeXJFa2JuN2d3YmppWEF6QThIdnJScUJnS3pfU3NpcjQ4VmdPeFZVOVVFb21LYlVMcnpPS0VaODlZTXNQQUxlYXRyeFlJNjkxOFRlNkJrNHg1Q3ZNVjRGbjVPVndhMlA2TUVCOEVKWVFkNFNBSkJQTXhpdnlBUU5vcG1LZHRoZVg3UGJBSVBVUzFBMWMyd1J0TjFhNFpjSlkybmhDMkpzSjRXeHZR0gGqAkFVX3lxTE9WNl9qb29HNktuQzRLeXZnVXlvMWJlYk1ZR2ZubnZuU3c0NXh3Y0s3SmZZekRKeHdoQXV0dlhYSkd3TmkyMGtpU2E0RXlSRTZBbTI1ZHE4TkpmZUdHVkNvcXUya1dVS29Jd3RFdlRiNGhFQlVIYS0xcmROUmotRlU5aHVUYVp4dEZJVkFRdklrRVdiNjdYUHFzUmJLU0tWRUloQlFZcHI0WjhEVlhENGE3Mk1vS2JhTGpXalpqWWdyWFZYMVoxQ1RwTlc5QXp5Wi1XZTBiZ3NCdWE2cGM3aTgydXdwTDgzTGY2Z1F5N0Y0Z01lSnhaeVRubzJuTWMxbUlJckEwamlSemwxekt1cWxpVjVFb0VDRmNjaUlZNjJrYnNtMlpZM3ZBWEE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Times of India",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-chung-1",
+   "published": "2026-12-11T06:51:00+00:00",
+   "fetched": "2026-12-16T23:12:15.625522+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
+  {
    "id": "90155d27339b3132",
    "src_group": null,
    "src_country": "AU",
@@ -20820,6 +20959,38 @@
    "score": 3.5,
    "title_vi": "Hướng dẫn đầu tư chiến lược cổ phiếu PNP (PNP:CA)",
    "ai": true
+  },
+  {
+   "id": "9f991d796534ee36",
+   "src_group": null,
+   "src_country": "US",
+   "title": "US Releases December 2026 Visa Bulletin: 5 Key Updates Green Card Applicants Should Know - Yen News",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQY2xsT2lyNXdJb0RNMFg5a3ppTWl2TmtHT0staEM0bGtPSnZta3oyZldXTkFfUzI0ZjZVVm0zMkZYTlVNakNrS0xpNmRBZTRIak95bC1nRmN2Zm5lWVhxdGZGVWhwczBtS2lQZlptcWo5WTFfRzJUczJUZ25YN3N1NVUtWXJiWHB6Z1BtUGxuZjJTT3VsT0lFam5EV1g5SjF3ZWpn?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yen News",
+   "country": "US",
+   "type": "news",
+   "source": "us-visa-bulletin",
+   "published": "2026-12-09T13:51:33+00:00",
+   "fetched": "2026-12-16T23:12:15.625522+00:00",
+   "visas": [
+    "visa-bulletin",
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "us-visa-bulletin"
+   ],
+   "si": true,
+   "score": 6.0
   },
   {
    "id": "c449eb439ae01399",
@@ -37547,6 +37718,35 @@
    ],
    "si": true,
    "score": 3.5
+  },
+  {
+   "id": "c6fc0024d5d8c989",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada Open Work Permit for US H-1B Holders (Closed) - Y-Axis Overseas Careers",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBBTTlKZGw5MWtxOWEyU0NpQ1pPeXFtQ1ZQWnVhZlRsbkhDdjluNFdONlM1d3dETmtGWXQtLW9QUWQ3d0JYNUpXNW9pSFVHdmxvZmZfc25QeTBHdG15YnFIXzZsQQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Y-Axis Overseas Careers",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-work",
+   "published": "2026-12-04T08:00:00+00:00",
+   "fetched": "2026-12-16T23:12:15.625522+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "f7ca8963b1d6eecf",
