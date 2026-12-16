@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T12:50:33.874768+00:00",
+ "updated": "2026-12-16T13:22:21.790608+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -495,8 +495,8 @@
   {
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 38
   },
   {
    "id": "au-partner",
@@ -525,8 +525,8 @@
   {
    "id": "au-sheet-chung-2",
    "name": "Sheet – Úc – Chung các loại (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "au-sheet-chung-3",
@@ -555,14 +555,14 @@
   {
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 8
   },
   {
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 39
+   "count": 38
   },
   {
    "id": "au-sheet-khac-1",
@@ -591,8 +591,8 @@
   {
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 13
   },
   {
    "id": "us-student",
@@ -604,13 +604,13 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 32
+   "count": 31
   },
   {
    "id": "us-visa-bulletin",
    "name": "Google News – Mỹ – Visa Bulletin · Lịch chiếu khán",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-green-card",
@@ -633,8 +633,8 @@
   {
    "id": "us-sheet-chung-1",
    "name": "Sheet – Mỹ – Chung các loại (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-sheet-tay-nghe-1",
@@ -645,14 +645,14 @@
   {
    "id": "us-sheet-dau-tu-1",
    "name": "Sheet – Mỹ – Đầu tư (1)",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 4
   },
   {
    "id": "us-sheet-khac-1",
@@ -730,7 +730,7 @@
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 16
+   "count": 15
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 24
+   "count": 23
   },
   {
    "id": "eu-golden-visa",
@@ -766,7 +766,7 @@
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
    "ok": true,
-   "count": 19
+   "count": 20
   },
   {
    "id": "eu-work",
@@ -850,7 +850,7 @@
    "id": "nz-smc",
    "name": "Google News – New Zealand – Skilled Migrant · Định cư tay nghề",
    "ok": true,
-   "count": 38
+   "count": 39
   },
   {
    "id": "nz-aewv",
@@ -928,13 +928,13 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "ae-sheet-dau-tu-2",
    "name": "Sheet – Dubai (UAE) – Đầu tư (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 1
   },
   {
    "id": "ae-sheet-khac-1",
@@ -963,8 +963,8 @@
   {
    "id": "cb-antigua",
    "name": "Google News – Caribe – Antigua & Barbuda · CBI",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "cb-st-lucia",
@@ -986,6 +986,83 @@
   }
  ],
  "items": [
+  {
+   "id": "8654642918e37c26",
+   "src_group": "chung",
+   "src_country": "CA",
+   "title": "Let my father come live with us, Syrian Montrealer begs. IRCC says no... for 10 years - TheSuburban.com",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNVk4xTWczdDJ1OVZ2X1VvcnZ6Y0RUXzhIbTlqdTRXVm5QQzBOeEtzU0xraXk1OFRfTl9fSE1PNlIzQXBHUkh5SlR3UDAwdnY5OVd3cUJhV0FqNEZYc0I4N3hYLTFwQ1JQd0UwOVRabUtxZWlSTmpheGE0NmZpSFR2SXlHcVBhV3VHaUpDVFNKZEM2WjNEeTdsMnRqOVpXVmlhQlZFUEdWVnhrSXhVUktIUjFVcmwzOUJPRndja0xLYjc2WmtjaGlkV2lzaGVBdG5MSGU1aVRRQW5YaWEzVlI0Tm52R3NNNnJ5ZkFxVzN2NWJndlIxcms2X3FSUQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "TheSuburban.com",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-chung-1",
+   "published": "2026-12-16T13:00:00+00:00",
+   "fetched": "2026-12-16T13:22:21.790608+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "1ba175b8c89f7834",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "The crucial immigration issues being debated by Swiss lawmakers this week - The Local Switzerland",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMTZyX3B3SlBDMktiS2tqM1NveFdyalR3Q25MOF9YbS1OTW5mekF0dWJEODd0bVV1Q1QtWGpvRHdyUzFScEtPMUdGbzFWS3pzeFBiVWJHMU51UG1rV01xMXBwSUlrVHk0OVMwal9XX29XRmVpeS1ad0JiakhuUlNLbWVkNVJqaEdYWWxiMnVSUGFCTjVOeF9FOGhkSGdQUGN0SkJxYU1mX2ZFQQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Local Switzerland",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-family",
+   "published": "2026-12-16T12:57:55+00:00",
+   "fetched": "2026-12-16T13:22:21.790608+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "a0d9c198c9323eb1",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Top aide to NYC socialist Darializa Avila Chevalier was an ‘undocumented’ migrant - New York Post",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWVFGdHdDblkxZXZQV1F0aWJIa2ZLc0w1SVdXTVRHUFUxYkxzRktOaGRsRGNDQ3ItQVVpUzU2bmttUVNyTXpncldNRXZyMm9CUnY5SG5XVU9mWVZrR2RFdE1nOHBrSE1rMFFWZkl6Ry0zWk9TdmpWSmRzZFU4bFNQU0lscS1qUldHZ2tGaFBXWW05eDFod0p5VXpTaDQteUNfbHByTHNyOWc2Q1J1Zkpic3BmdEVoMlpFQWc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "New York Post",
+   "country": "US",
+   "type": "news",
+   "source": "us-citizenship",
+   "published": "2026-12-16T12:39:00+00:00",
+   "fetched": "2026-12-16T13:22:21.790608+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "42a18532b321db97",
    "src_group": "chung",
@@ -1015,6 +1092,33 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "ef7c35da41800dba",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Latham Advises Britoil Offshore Services on Its Acquisition of SEACOR Marine - Latham & Watkins LLP",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdGtMWFVCZjNpUHF1YkJRRHZQR3gzcGVQclpEUDN5V1U5VnJTVE96b1ZsbGRSZGxXRHNCWHR2cXctV0dFbEgzNDJTU2xqTHJHcWVzOUhLajJ6eDhfMjZqODI5TTdUekNLYW9zdlRESHdzZ1NNUU5uYlVybVNTaV80RHJDczR6bFJSQVFUSUppajdkZFBCMW0tSlFKc1I1dXNiZTk5dlhIRzRFazFhb3F6Vg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Latham & Watkins LLP",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-1",
+   "published": "2026-12-16T11:44:57+00:00",
+   "fetched": "2026-12-16T13:22:21.790608+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": -1.5
   },
   {
    "id": "af76dfafe0294f5e",
@@ -3831,6 +3935,38 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "6951f6056913c569",
+   "src_group": "chung",
+   "src_country": "CA",
+   "title": "Canada PR hopefuls: Express Entry pool has 2,225 fewer candidates scoring 501–600 - The Filipino Times",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNmRQRXpuQUduU0JKLTF4Wnh3YUd4MjA3T1B2dUJGVFlVY2hxOUxfRElrQi1UYmMyWUVUOUU2TEFkRm9RX3docWc1NGc3Q1pKMTN2dEllNTFTQ1V1SHRHZEk5UUo1dlFGTDh2aUhMUGw0MXU4YXUxWV9pdjcteGtBU3V6WUVkdDFXb0U3Y0xSemRmMmQ0ZlB1QzRuZGVzVE1TaUdQSjBCNUVvZ0RMVjcxUDBCTmdWQm1HVEhBSHRoWkVWN3hPbTJMQQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Filipino Times",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-chung-1",
+   "published": "2026-12-15T08:00:00+00:00",
+   "fetched": "2026-12-16T13:22:21.790608+00:00",
+   "visas": [
+    "express-entry"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "ca-express-entry"
+   ],
+   "si": true,
+   "score": 3.5
   },
   {
    "id": "b89b92806c3c48ad",
@@ -53643,6 +53779,35 @@
    "score": 0.0
   },
   {
+   "id": "db907c4ad5489e28",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "More aid, higher tuition proposed for international students - The Ubyssey",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTU9OZ1hTM3EwVnpuWExSYjlmQVl1bVQ5MWlqOFRibDhGY2VhV3VhS2RDMXdIeFF5Q2hSQ0l1Vko0amVEYjk3RzFBOW5BVUZ2WXhRb1R2TmlYdVV1NU9PaGUwZVpOaGdOcVhfU2NyVHF1eVE3LU92V28xUFVrcVhvVXdtN0J5RHdh?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Ubyssey",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-student",
+   "published": "2026-11-30T08:00:00+00:00",
+   "fetched": "2026-12-16T13:22:21.790608+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "601b573fad0f211a",
    "src_group": null,
    "src_country": "AU",
@@ -58940,6 +59105,35 @@
    "fetched": "2026-12-08T08:15:14.196044+00:00",
    "visas": [
     "visitor"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "8f0f506a6dbc011b",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Visa uncertainty leaves AU international students rethinking their futures - thewash.org",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPT093cFh6RVVsZktPeURBUjgyVGRsSkpUdHlURDJLRFpXNVJKTk9qYnZXYjZBQWxybW4wSUJxNjMzUDdZQWZyU2JMMUcwSDV6QUltaG94LXhYTTRTazVvVnNheloxenhVSmlOMU9kVzJXSE80dzA5Y3ZLV3o3RzNtckV6cEhSdTJWMXFYUW1kamNiY3ZsVDdRU0Y1N0RlOTEzZjFYX3g2RURjdw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "thewash.org",
+   "country": "US",
+   "type": "news",
+   "source": "us-student",
+   "published": "2026-11-28T08:00:00+00:00",
+   "fetched": "2026-12-16T13:22:21.790608+00:00",
+   "visas": [
+    "student"
    ],
    "groups": [
     "khac"
