@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:57:49.089383+00:00",
+ "updated": "2026-12-16T19:29:38.241361+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -340,7 +340,7 @@
    "id": "au-gov-immi",
    "name": "Home Affairs Úc – Tin di trú",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "au-gov-minister",
@@ -472,13 +472,13 @@
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "au-skilled",
    "name": "Google News – Úc – 189 / 190 / 491 · Tay nghề độc lập & đề cử",
    "ok": true,
-   "count": 39
+   "count": 40
   },
   {
    "id": "au-student",
@@ -490,7 +490,7 @@
    "id": "au-graduate",
    "name": "Google News – Úc – 485 · Tốt nghiệp ở lại làm việc",
    "ok": true,
-   "count": 12
+   "count": 13
   },
   {
    "id": "au-investor",
@@ -508,7 +508,7 @@
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
    "ok": true,
-   "count": 24
+   "count": 25
   },
   {
    "id": "au-citizenship",
@@ -568,7 +568,7 @@
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 26
+   "count": 25
   },
   {
    "id": "us-eb5",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "us-visa-bulletin",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 25
+   "count": 26
   },
   {
    "id": "eu-golden-visa",
@@ -837,14 +837,14 @@
   {
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
-   "ok": true,
-   "count": 8
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 26
+   "count": 27
   },
   {
    "id": "nz-smc",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 31
+   "count": 32
   },
   {
    "id": "nz-family",
@@ -897,8 +897,8 @@
   {
    "id": "nz-sheet-chung-1",
    "name": "Sheet – New Zealand – Chung các loại (1)",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-sheet-tay-nghe-1",
@@ -915,14 +915,14 @@
   {
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
-   "ok": true,
-   "count": 27
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-sheet-chung-2",
    "name": "Sheet – Dubai (UAE) – Chung các loại (2)",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-sheet-dau-tu-1",
@@ -933,8 +933,8 @@
   {
    "id": "ae-sheet-dau-tu-2",
    "name": "Sheet – Dubai (UAE) – Đầu tư (2)",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-sheet-khac-1",
@@ -970,7 +970,7 @@
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
    "ok": true,
-   "count": 24
+   "count": 25
   },
   {
    "id": "cb-dominica",
@@ -981,11 +981,40 @@
   {
    "id": "cb-regional",
    "name": "Google News – Caribe – Quy định chung CBI Caribe (ECCB, OECS, EU/Mỹ)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   }
  ],
  "items": [
+  {
+   "id": "d0c78bbbe9e0e22c",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada Holds 2027 Immigration Targets Steady at 380,000 New Permanent Residents - PR Newswire Canada",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYUY1djl3eVdSb1lVbU4waGhGc005cHFwQVlPY0h5WHV0c1IyVWdmMEZsWnpHY1FyOTZUV003SU41cGE2c1hSWUFVVHJIbWVFZTBXbzd4X1Z5ZTFPaHhET3p4YUFjVmh1MlJ4UWtOYTFIMURDZkxwem9BalBKU2JmSXM0cnI3emhWUzUyeG9NZ2RNS0lxZ0NhTG9KUkRNcFpjRVBrdFh3cHNGS3RzOTFLbEVpZjlNSXVYbjM0WENTaktac1ZHbGduSkZvQmM?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "PR Newswire Canada",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-pr-citizenship",
+   "published": "2026-12-16T18:55:00+00:00",
+   "fetched": "2026-12-16T19:29:38.241361+00:00",
+   "visas": [
+    "pr-citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "c389b3cd499e652f",
    "src_group": "chung",
@@ -1306,6 +1335,31 @@
    "score": 6.0
   },
   {
+   "id": "c823b08e3079ecbe",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Callum Oakes Removal Order: What the 10-Year Bar Means - immigration-analytics.com",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRmFkelg0VjR6WHg0V1ZnZExhb2h2YlBkd2JwNWFleGtReFRDdGtzVVBjRWNDbkZrMkZsV0NMNV9tMnNOa3dxRjNKMG5jeXdlejJ2ZkRQVzBaR3dWVGdXRzZXNERnWW1OLVRZdTVGdVRDMlJMRFFlWWVBWTEzMlYxNTF5TXpNRGV1eDdLbQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "immigration-analytics.com",
+   "country": "US",
+   "type": "news",
+   "source": "us-family",
+   "published": "2026-12-16T15:15:20+00:00",
+   "fetched": "2026-12-16T19:29:38.241361+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "9ab358636e47af02",
    "src_group": "tay-nghe",
    "src_country": "US",
@@ -1383,6 +1437,62 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "323853cf90795729",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities - SpaceNews",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPR241MkJpeENSbGdXRGZ3bmZ1Y1pnN1VTMlR4M0VaTzJjRXZ4ZUVUOHFobUlLWUxwRVBsVXhLTHF3bzdnanFpWWdYSDVxUTVLS2dNWmktZ1ZwamR2Vk95ODZzVlB0eTZOOXFLOUk3QkxpWlVlTVlHLXBic0VEYTBaYUNjaUwwYXJiQmctbEFtNHdVWUtzRzk4?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "SpaceNews",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-1",
+   "published": "2026-12-16T15:07:03+00:00",
+   "fetched": "2026-12-16T19:29:38.241361+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "fdb135c9ae16cedb",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Manitoba opens next targeted immigration opportunity for eligible work permit holders - The Filipino Times",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMzVlUjc4Z2RZMF9BQkJSZkxXbGtzS25qaktCUE9NUUZ6dGlaMmpWdDQ0ZVpOMFVNNlNxc05jeWo5eGhOWXlSTXc5RTBXTjNMQjZ1U1ZYX0V4UUpPX2ZST2d4Y085QTNERmZobm5NX0lrRU1BZ2NxTmpHQlRRdWhkZDJ1ZXl2UFFIa3RMT1lNRFAzYk1WV05US2xldzNLZk9SZTYtMVNoanhybGRZTlNSdmM5SFh4YkhZTFAzZzBwV193Z3M3SGF3MU5VRWtZTHph?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Filipino Times",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-work",
+   "published": "2026-12-16T15:00:42+00:00",
+   "fetched": "2026-12-16T19:29:38.241361+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
   },
   {
    "id": "8ab4de136fc42ae5",
@@ -1667,6 +1777,35 @@
    "lang": "en",
    "policy": true,
    "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "ca081158c754d2bd",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "UK Lists 8 Financial Rules For Nigerians Seeking Student Visa - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLTMzZGFIYndjTzlEcjgwOUJiLWdFeUJXYmdsQVd1cFU4a3Z1YmhvT0pNUHlGZkdST1lkWlNFUmxLS2ZzZm1Zb1dNanVsc1pKVFpLVkhXUXNjVEZPT3V6a3BfUUVadGd2M3VudkNxSG14RW5ZVWt5cmVWOFFYYzc5WUFZRG9MRE9VNGY4R09kZEpNWll6aXRDNQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-student",
+   "published": "2026-12-16T13:04:00+00:00",
+   "fetched": "2026-12-16T19:29:38.241361+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
    "prio": false,
    "tier": "press",
    "programs": [],
@@ -103666,6 +103805,60 @@
    "score": 2.5
   },
   {
+   "id": "7d72055f80c6925e",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Parents of migrants to be booted under One Nation plan - Yahoo News Australia",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9fbFVRTVZicGFpZUMzejJ4dVYxdzFrNXVad19veUtId0JtbjJ1X05LWU1nQjAxLWZrbVJZcEdrYmdHUkxYVm16MW9tODV4MUhjeWtJUHVVQnRfMGtncnlGV0toU3Q3b19zRUF4S2dBNk81YzVEZmxNdjY1QkwtWDg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yahoo News Australia",
+   "country": "AU",
+   "type": "news",
+   "source": "au-parent",
+   "published": "2026-11-17T08:00:00+00:00",
+   "fetched": "2026-12-16T19:29:38.241361+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "eba680295c0aa3bd",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Finland Allows International Students to Work 30 Hours Per Week During Studies - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQ24yaC1DWDB6OG5hNEN4RUY1bTFBSXRjaUh4Mkx6aDhoQWtONzFUTmNIR21SeUl5V1dUMlJ3U1oyQ1pIcVNFUTl3eXNGWERwRmR6bG9XcEczQUpfc2hpNlFhSEs3N1hiajlyekJobF83RUM3dTFZTWlycFhkU0lLMHFJTFNCc2tINEdURjhLUnQwNW02bEZBeg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-student",
+   "published": "2026-11-17T08:00:00+00:00",
+   "fetched": "2026-12-16T19:29:38.241361+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "9daac4af10fc983d",
    "src_group": null,
    "src_country": "US",
@@ -188784,6 +188977,35 @@
    "tier": "press",
    "programs": [],
    "si": false
+  },
+  {
+   "id": "42b88c48fb17cb7c",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "English language requirements for Specific Purpose Work Visa independent professionals - Immigration New Zealand",
+   "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxNTGppU0JtUExULXkxYXo2ZXpDbUFwYU5meC1SeEdXcXRzR3VNU2NwQzhVenNIaWFKQ21JYlBXNGpvcms5Nmt5bUlzOEd3aTlRMWxob2VnX0VNZlVKUHAtVlNYRlVSZVNya0NjcHAxeDI3RWo3NDJwWlFLaVpxS0w3NVd0V2VxT015UWNleEtpNExFWDhXY3M4TTAxaGZIUFJGZ3JuRjVpUm5GbmkzYzFFeUltM0NmM2NMM0NRVHZKbTV0MjlqX0MwN2Q5U3JoVTBYQk13MXYwY25qWXBPaDBYcnQ1LTF6cm9qRUFQOW55YnRSaHc2Q2k3VWRJZ0RkVUEwLXp0YU1CS3Z4TWE4R2pDcjZNN1Y1Wlh0QTktV2FQM2hncjdsakt2UmJ5czg4Q29RMm8wZ1hDcW55R2x1Y01uaFVCUWtKX0E1RW5UVmNUNEUtN05ESGxSSkJ0N1dXTkRsT0I2dWF0VHNvYUo0?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Immigration New Zealand",
+   "country": "NZ",
+   "type": "official",
+   "source": "nz-gov",
+   "published": "2026-10-21T19:36:44+00:00",
+   "fetched": "2026-12-16T19:29:38.241361+00:00",
+   "visas": [
+    "aewv"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "gov",
+   "programs": [],
+   "si": false,
+   "score": 7.0
   },
   {
    "id": "92c98f3894efaef9",
