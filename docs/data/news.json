@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T20:33:20.614617+00:00",
+ "updated": "2026-12-16T21:05:07.558305+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -472,7 +472,7 @@
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "au-skilled",
@@ -490,13 +490,13 @@
    "id": "au-graduate",
    "name": "Google News – Úc – 485 · Tốt nghiệp ở lại làm việc",
    "ok": true,
-   "count": 12
+   "count": 13
   },
   {
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 36
+   "count": 35
   },
   {
    "id": "au-partner",
@@ -508,7 +508,7 @@
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
    "ok": true,
-   "count": 24
+   "count": 25
   },
   {
    "id": "au-citizenship",
@@ -568,7 +568,7 @@
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 25
+   "count": 26
   },
   {
    "id": "us-eb5",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 30
+   "count": 32
   },
   {
    "id": "us-visa-bulletin",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 27
+   "count": 28
   },
   {
    "id": "eu-golden-visa",
@@ -766,7 +766,7 @@
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
    "ok": true,
-   "count": 20
+   "count": 19
   },
   {
    "id": "eu-work",
@@ -784,13 +784,13 @@
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "id": "eu-family",
    "name": "Google News – Châu Âu – Đoàn tụ gia đình",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-schengen",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 31
+   "count": 32
   },
   {
    "id": "nz-family",
@@ -916,7 +916,7 @@
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 26
+   "count": 27
   },
   {
    "id": "ae-sheet-chung-2",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -986,6 +986,58 @@
   }
  ],
  "items": [
+  {
+   "id": "1ac23277859ee08a",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "Can naturalized Canadians travel to the US under the travel ban? Yes, on a Canadian passport - Nacionale",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMFhSbnBoSy1fdmtoQ05ZUlMyQVdsSzR4Sy1TbGhYOTVkNEJLX0FnYlhTRHZiMElUM2NfS3Jmak5MMVpRVzk0LXFpaTQyVUtEZWdPTGJSZ2ZacWRsVEdSR1BtcU5yaFpfc3h4T19HU0pGSmhwS3lzaURrRFN2Nll0TzRLZjVadjk0RTUtMTMzc0tKbFZHd0xkbnV0dmwta1FKTmxINEtoRWs4RFBsUUcwVzNWaDl2TFpoa0ZySQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Nacionale",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-16T20:49:44+00:00",
+   "fetched": "2026-12-16T21:05:07.558305+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "d0cdc813bcae8cda",
+   "src_group": null,
+   "src_country": "US",
+   "title": "How The Rent-A-Womb Loophole Is Breaking Trump’s Immigration Wall - The Daily Wire",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPd05icUtNZHpGeXdRckNMVENXQ1dJZGJBNE5keXlOQ0w5LWtCak9SSlI2TFNnVzFmUUx4TEFvNktILTBXdnEwRzVpZld5M3pFOTBEWkZDOExpbWFSRll5NWd5YVg0YXNpMUhKbXpic2xRQUhSSDBiOGFYWEI5RTA5NmNQLXNTWTE3OEVSZVQ2SjFyZ0FsaVJoang1TQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Daily Wire",
+   "country": "US",
+   "type": "news",
+   "source": "us-family",
+   "published": "2026-12-16T20:47:56+00:00",
+   "fetched": "2026-12-16T21:05:07.558305+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "6a3cc8642624292d",
    "src_group": null,
@@ -1139,6 +1191,35 @@
    "score": 3.5
   },
   {
+   "id": "46ba751b8ee3e02b",
+   "src_group": "tay-nghe",
+   "src_country": "US",
+   "title": "Pay The Prevailing Wage Or Forfeit The Tax Abatement? - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVlR0aUswNHE1YVdsdnE1Z1pqZERFMUMyR0VUOVY3d1dGX3UxaDNoVHFzNVVOaDY5OXJmSGtXQXVrZHBGazNxdGxQUHQ0M2JjWlhmWlFFTHFjU3Z3SldXV1RWRlF5MXBic3pQendmWV9rNm9MQnppcnJLZkpFdEoxUkZqNVZEejRZaUd3ZFNoQV9LQmVJMjJaTS1IY2ljSlJuUkp3Ri1tSXVJczhGeWN4QlpBTWQxaFdGQ1RkRlJGLW4wUW95VDFSU21udDVOdw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal 500",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-tay-nghe-1",
+   "published": "2026-12-16T18:27:25+00:00",
+   "fetched": "2026-12-16T21:05:07.558305+00:00",
+   "visas": [],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "us-eb3"
+   ],
+   "si": true,
+   "score": 3.5
+  },
+  {
    "id": "c389b3cd499e652f",
    "src_group": "chung",
    "src_country": "US",
@@ -1166,6 +1247,33 @@
    "programs": [],
    "si": false,
    "score": 1.5
+  },
+  {
+   "id": "0f024dc913e31d30",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "McDermott Removes Harriet Alpha Platform Offshore Western Australia - Ocean News & Technology",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRmFHRDlEMHVJVjcxa2VqMUkxLUtLeFFFR3k3WlFUNHhJNHk4bWs3MWNYS1pNSzFZb2VZRVg5UndLbFVsWXZ4Sk1QTGtKR2k0OVVSczJUTF9HcGpZY25lVU4xcmlJSi1YSkozM2xPYXg5TUE5eV84alFYWk9rakw1VFFUZDkwRGk3SmR6dXE0eTBiSmJnR1JBdktnUTNoZ05CdjBFYg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Ocean News & Technology",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-1",
+   "published": "2026-12-16T17:11:02+00:00",
+   "fetched": "2026-12-16T21:05:07.558305+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "551f6c54a5932a5b",
@@ -1304,6 +1412,33 @@
    "lang": "en",
    "policy": true,
    "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "75eb3daddac2d45d",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "Supreme Court Partially Revives President's Travel Ban, But Imposes Limitations - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZkxCakJ4Q3Q3NmNHc1hpSVBRRERHcUw3SmhuRU5GYnBvbVlHMC1xMFZVWHFCdWJzM2F2V0Nsc2ZIVjRiM09aYkpWTTBvazRGeElsaHE3eHh4U29RU1c3ekc5cGlTajgyeGd3YXhsdkpHdFVWVEJmTUY3SGNNY2lIWEhhX3N1WGpnbjdWZW4ya1dLU1FuenlrLUozUFhCY0tmTEhxSDN2ck1FUHcyTFNvYTFha3I2bmlMdU43ZnFjTDk1V0ZqYkludlZDemw1VkZobXdfZ0tWZjNvdEdDeDlYNndR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal 500",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-16T15:40:03+00:00",
+   "fetched": "2026-12-16T21:05:07.558305+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
    "prio": false,
    "tier": "press",
    "programs": [],
@@ -1727,6 +1862,35 @@
    "programs": [],
    "si": false,
    "score": 1.5
+  },
+  {
+   "id": "674cbc96e7adff16",
+   "src_group": "chung",
+   "src_country": "CA",
+   "title": "IRCC Splits Citizenship by Descent Wait: 5 vs 35 Months - ImmigCanada Immigration Consulting Services",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRWg5ZlBiN19OQWZ5a0o5b1BiOG1SQVBkZ3lTY2U5VGlnamlObjBHNEtGVWhISjhVemc1dklmTGJabkFLVjJjN2NrdXZaUlh1WFlMYUNJTVdxenlDMFV6ZTJKRVJRS0Q0UjhyakdMTUdkTmVaM1FINE1WTnlybC1IVkpKWlh5MmxMNUQtOUFUbTNlNVUxMzU5Q1VPWmZoZGd3bXIxSy1iWnQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "ImmigCanada Immigration Consulting Services",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-chung-1",
+   "published": "2026-12-16T14:33:13+00:00",
+   "fetched": "2026-12-16T21:05:07.558305+00:00",
+   "visas": [
+    "pr-citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": -1.5
   },
   {
    "id": "8716ae542e684b13",
@@ -21035,6 +21199,31 @@
    "score": 4.0
   },
   {
+   "id": "2f6ebae5c83b753c",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Wednesday, Dec. 11: Aged immigrants seen as unfair burden - Vancouver Sun",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMlpwZUJ4X0ZNVUI2WWxBb2J5RVFOeFF2WU1hdGF0VU1lTkZzOWhGYUlMTXY3bjYzYXJyU3NwNVBfQ0xYZDZ0UnIzRHRJR0VQREozQ3VLTkF4TFFPckVOZnRIR2pYdHpJN2FNOHdsTVRrNVlrLUl6cjZVd2dxVFRiN3JoYXdDOWVudzFXb0hkaUFJdW1tZDFPeXNkZjVOZw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Vancouver Sun",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-family",
+   "published": "2026-12-09T08:31:41+00:00",
+   "fetched": "2026-12-16T21:05:07.558305+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "928ad1682cd4269d",
    "src_group": null,
    "src_country": "US",
@@ -29027,6 +29216,31 @@
    "direction": null,
    "prio": true,
    "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "82b6e1fcd7a51d81",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Migrants in Spain fear future as right prepares to take power - France 24",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQmJiTlBHR3d2a1NCY2ptZllWVWUtX01pN3huRkk5aFh3ZnRBNXlrekZ1ZGlRZlBBVDhudlZZdDdrMVZtQVh0aU5uT18tNmFPTm50b3R3QTRhYl9lMWplX2IycWttV0N5RDIyYk9HLW5vbzF5eW9vMkpqUTdxQmtlcERlOU45Y0k4WXdDcTZPNkNzRm42T2ZFUTIzS1VTRjh4M0pzR2Y3SUhIZ2FR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "France 24",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-work",
+   "published": "2026-12-07T07:11:23+00:00",
+   "fetched": "2026-12-16T21:05:07.558305+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
    "programs": [],
    "si": false,
    "score": 0.0
