@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T10:31:50.112819+00:00",
+ "updated": "2026-12-17T11:03:44.189721+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -327,8 +327,8 @@
   {
    "id": "nz-gov",
    "name": "Immigration New Zealand",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "nz-en",
@@ -340,7 +340,7 @@
    "id": "au-gov-immi",
    "name": "Home Affairs Úc – Tin di trú",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "au-gov-minister",
@@ -369,14 +369,14 @@
   {
    "id": "ca-gov-canada",
    "name": "Canada.ca – Di trú",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 4
   },
   {
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 21
   },
   {
    "id": "cb-gov",
@@ -453,8 +453,8 @@
   {
    "id": "nz-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch NZ",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-du-lich-vi",
@@ -466,7 +466,7 @@
    "id": "au-skills-in-demand",
    "name": "Google News – Úc – 482 · Tay nghề tạm trú (Skills in Demand)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "au-employer",
@@ -483,8 +483,8 @@
   {
    "id": "au-student",
    "name": "Google News – Úc – 500 · Du học",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-graduate",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "us-visa-bulletin",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 22
+   "count": 21
   },
   {
    "id": "eu-golden-visa",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 27
+   "count": 26
   },
   {
    "id": "nz-smc",
@@ -879,8 +879,8 @@
   {
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
-   "ok": true,
-   "count": 30
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-family",
@@ -897,8 +897,8 @@
   {
    "id": "nz-sheet-chung-1",
    "name": "Sheet – New Zealand – Chung các loại (1)",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-sheet-tay-nghe-1",
@@ -927,8 +927,8 @@
   {
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
-   "ok": true,
-   "count": 8
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -987,6 +987,66 @@
  ],
  "items": [
   {
+   "id": "e06b9fa9bee583e3",
+   "src_group": "tay-nghe",
+   "src_country": "CA",
+   "title": "Canada Invites 3,000 Foreigners for Permanent Residency, Releases Minimum CRS Score - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTThaTWY2UEE5Q0IyU19Ybm8zTDM2RlBacHhXMlBERWlWRzZxREdJY3JlS0J6bERmUDFnNDY4SHp1dFdpSmxLc2o4TE84UElLWDM5Rk56ek93cmFOUjRDTk5XT1BrcFZWSkRsXzhmNm1oQ01EcWpYbkNWQ25zSFk5Tjd0anBzXy1sU1h1RkVTZE8xRFgzMU1JaUU4UVRhOTRYUjk5YnBJV2xaMzZLUUxrRll5OA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-tay-nghe-1",
+   "published": "2026-12-17T10:41:34+00:00",
+   "fetched": "2026-12-17T11:03:44.189721+00:00",
+   "visas": [
+    "express-entry",
+    "pr-citizenship"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "ca-express-entry"
+   ],
+   "si": true,
+   "score": 3.5
+  },
+  {
+   "id": "0286c9ece13d62cf",
+   "src_group": "chung",
+   "src_country": "EU",
+   "title": "Christmas travellers warned of missed flights over EU border system chaos - The Independent",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWC1waElZbHpWT01rc1d5Q1hSaXZvYjV4QlFFckRKajM2c2NmdDc5cjR2ck1qNVVRYXdtbVhiZkMxX1VieXlBb2V4UF9ic2RlenhSOU1Tc3N5SUJFMlVRVW5RWWVMbnFVcFMza3FWLUFmRnRuQ0JLdG8zWEZPZ2luZ3lLODN5SFRVYjhwbk9PR2xpczhMRnM3aXc4TjY?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Independent",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-chung-1",
+   "published": "2026-12-17T10:37:00+00:00",
+   "fetched": "2026-12-17T11:03:44.189721+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "94e40aa628bac7bd",
    "src_group": "tay-nghe",
    "src_country": "AU",
@@ -1041,6 +1101,35 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "d0f7add67896abce",
+   "src_group": null,
+   "src_country": "CB",
+   "title": "Saint Lucia CIP Applications Fall 77% to 692 in 2025/26 - IMI Daily",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYnZoajBQLU1BVHptdTNCejhya1JNY09JdWVObHB6SDVlMFpHNzV2VTRXb0EtR29NWlJtTW9jSk9JaW00SXpDdDcteHRmdFBJYmVDOHJfYjZNZUwwSDZ1OFFGY2xET2J1Y3kyYXhDMjFsVkhQa0NqR2pDMlFacmlNWg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "IMI Daily",
+   "country": "CB",
+   "type": "news",
+   "source": "cb-st-lucia",
+   "published": "2026-12-17T09:58:53+00:00",
+   "fetched": "2026-12-17T11:03:44.189721+00:00",
+   "visas": [
+    "st-lucia"
+   ],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [
+    "cb-cbi"
+   ],
+   "si": true,
+   "score": 2.0
   },
   {
    "id": "e53a0c27b0fe7506",
@@ -7364,6 +7453,31 @@
    ],
    "si": true,
    "score": 2.0
+  },
+  {
+   "id": "7259588b58a2d394",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Net migration to the UK - Migration Observatory",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ0JIUXJUYThrZnFYYmJ1OWh1b291QVYycXFQQnJXY19Zcnk5RnFDZUpXbHZVQ2FpWFNzbU9DVU1YZWlOaHlTdFE2aUpnQXZ2Qzd0SjhVMnR4N0g0Uk81X1c0eFpCXzV5RmlHMlByem05MmZqaWQwOF9EcHpuWF83V05tY1N2ajdaVTJBV1dZeFF2QzQ2SzhZMVhhSWhzR3VOZVZHT3V1MjJqaERHT09tS0JNSndSVkRE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Migration Observatory",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-student",
+   "published": "2026-12-15T08:00:00+00:00",
+   "fetched": "2026-12-17T11:03:44.189721+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "b89b92806c3c48ad",
