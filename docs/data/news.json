@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:03:44.189721+00:00",
+ "updated": "2026-12-17T11:35:34.075504+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 33
+   "count": 32
   },
   {
    "id": "au-travel-vn",
@@ -453,8 +453,8 @@
   {
    "id": "nz-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch NZ",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "ae-du-lich-vi",
@@ -483,8 +483,8 @@
   {
    "id": "au-student",
    "name": "Google News – Úc – 500 · Du học",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "au-graduate",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 39
+   "count": 40
   },
   {
    "id": "au-partner",
@@ -508,7 +508,7 @@
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
    "ok": true,
-   "count": 20
+   "count": 21
   },
   {
    "id": "au-citizenship",
@@ -549,8 +549,8 @@
   {
    "id": "au-sheet-tay-nghe-3",
    "name": "Sheet – Úc – Tay nghề (3)",
-   "ok": true,
-   "count": 3
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-tay-nghe-4",
@@ -562,13 +562,13 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 36
+   "count": 35
   },
   {
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "us-eb5",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 30
+   "count": 27
   },
   {
    "id": "us-visa-bulletin",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 26
+   "count": 28
   },
   {
    "id": "nz-smc",
@@ -879,8 +879,8 @@
   {
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 29
   },
   {
    "id": "nz-family",
@@ -897,14 +897,14 @@
   {
    "id": "nz-sheet-chung-1",
    "name": "Sheet – New Zealand – Chung các loại (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
-   "ok": true,
-   "count": 9
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -922,13 +922,13 @@
    "id": "ae-sheet-chung-2",
    "name": "Sheet – Dubai (UAE) – Chung các loại (2)",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 8
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -975,8 +975,8 @@
   {
    "id": "cb-dominica",
    "name": "Google News – Caribe – Dominica · CBI",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "cb-regional",
@@ -986,6 +986,62 @@
   }
  ],
  "items": [
+  {
+   "id": "720c51387c354b29",
+   "src_group": "chung",
+   "src_country": "EU",
+   "title": "EU airport queues blamed on border system Cyprus will test - Philenews",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVVM2Y0NHU0d5SzhZVlJhcjZkU0gzMHBZOVRyOTN0Mnc2ZlJMMXd4Z3gwNDhCU2w2N2pldjJtUWswSC13TGphV0dzcUxqdDMxWEhRaWtaVGpLY3hIeUFTcEQ1bTZfT25xMjM5UV9yWlNmQ1JrUFYwbFRjbWdwQkwzQ3h6RnJndEFRUm5iQWlZVDM5MXNMOE56bi1IRQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Philenews",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-chung-1",
+   "published": "2026-12-17T11:12:36+00:00",
+   "fetched": "2026-12-17T11:35:34.075504+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "9ad826e4deb97b22",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Educator in Ontario town needing teachers faces deportation after Ottawa rejects work permit extension - CBC",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUWxSNW83WHF0Vk1kaUpCUE82OU1qSzl5LXpiYVltUmxJSjBXbUVMTzFIZlhDby15eEtpUElNc0p5SHZ5WHBlTVB3NVlUODlUU2FLLTAzbTVHSXk2ZzFDdGVHUzNqR0hSbHd4X3dXazVtV3g3eUVESEpFOHpfTExJZ0tyRkZQNzN6anBhbG9kTFhOTkg5SU10TFJn?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "CBC",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-work",
+   "published": "2026-12-17T11:04:31+00:00",
+   "fetched": "2026-12-17T11:35:34.075504+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
   {
    "id": "e06b9fa9bee583e3",
    "src_group": "tay-nghe",
@@ -1240,6 +1296,31 @@
    "score": 0.0
   },
   {
+   "id": "f73d80cf3754188a",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia Introduces New Visa Rules Benefiting PhD Holders in 2027 - The CSR Journal",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTW50WW95dEN6ZjBTY2ltOWhSZmZucE1TSlprTUtiSC1YNFFYQlVneFlzdUdoYmY4ekFTWEtpMGw5MjJ4YjN1d214UFpna016ZjUtbzdKQ2RMNndUMUJsSVBYcWlBaFdLSkRuSjNnY0FqOEZpY2VWSkpMQ0Z4UlUtQmliaEZwSmV1Y0dPV0lfRFRfSTNqbDN2clVlTzE1RmtVbnFqSWZKZ2xoS0R4RUp3OVV1NldnZHFBR3ZGbU8wYnZPa3FENTd6bkxwTlZGdw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The CSR Journal",
+   "country": "AU",
+   "type": "news",
+   "source": "au-skilled",
+   "published": "2026-12-17T08:26:15+00:00",
+   "fetched": "2026-12-17T11:35:34.075504+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
    "id": "58a6d78dbfdbdde7",
    "src_group": null,
    "src_country": "CB",
@@ -1338,6 +1419,31 @@
    "groups": [
     "khac"
    ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "878585331d7f8279",
+   "src_group": null,
+   "src_country": "US",
+   "title": "USCIS Clarifies 10-Day Address Change Reporting Requirements for Foreign Nationals - Homeland Security Today",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUDJEX1dORkpjbzIyTFpUN3hkUnBUbDZKWUpqN3Q5YWM1TGhKZGhNLXdia0FyZHBhZy1YaDFpZ0VPVlg4enFKSXJOUi1wZEh2ZU5qeVhpc1dIWGN2UlZ1ZGV6MDJMZlctOEVCcmVWT3ZNQWFNb0FleFJGOV9rZi1Xa2xDcjVMOVI5bTdaZml1dGx3WS12dDRsU3VUWEl3UlJhZFB5QmFMeG9odmZ5VTBHX0wyd01RMGhMMHg5MlVqTFRBWkF0aWF5RFVSOHBmVFZ3d1ZONmRnSVV3R2lhR3g5SA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Homeland Security Today",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-17T07:42:06+00:00",
+   "fetched": "2026-12-17T11:35:34.075504+00:00",
+   "visas": [],
+   "groups": [],
    "lang": "en",
    "policy": false,
    "direction": null,
@@ -6122,6 +6228,35 @@
    "score": 2.5
   },
   {
+   "id": "fef06dd7c61a2014",
+   "src_group": null,
+   "src_country": "US",
+   "title": "USCIS says it | The United States will reject permanent resident applicants who miss these two appointments - El Cronista",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPc3NmVkhQX0ptU2QtYUtoV3hnQmZrcFMxc09KQnpIS1dOdU9SM0p0TUV1ekpCQ2ZabUwwRnEtVmw2azVXck1JZ0txRGlNbmxxaVZ5Y2dSRkFfZXZfb1pWdzVDdXMxeU9mMDV1VDNPQnY2MjBBZW93RUVJaFFqWXNaLWlETnlFVV9CT0hWZGJNTXNkOHQ1bkNNMUVWZlh0cG5kXzRQalFBMU5KQUNKNE5uNlFESE13RnJsLUNPWHFCQTRDYWo2OVVFNWJyVjJNWHZxNzl0YTJsRTdJTVVKUUZ3?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "El Cronista",
+   "country": "US",
+   "type": "news",
+   "source": "us-green-card",
+   "published": "2026-12-15T19:14:04+00:00",
+   "fetched": "2026-12-17T11:35:34.075504+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
    "id": "bbc7b04250e0e9ac",
    "src_group": null,
    "src_country": "NZ",
@@ -8710,6 +8845,31 @@
    "programs": [],
    "si": false,
    "score": 1.5
+  },
+  {
+   "id": "ba842e37e66b51da",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "California Attorney General sues Trump admin, RWE over North Coast Offshore lease - Times-Standard",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOG55N29OeFkweVlzbU4wTHhLX2lFNHB6R1diVFZZOU5XM1pvaUxyaUtXVm5Dc3V6cUtRak9hOUgyMHdpdEtIQTlocWs2WUNTSnEzRkdCdTA1aEVQVGlkX0xPejN0RXVRbHYtOVZTTVVWRk9WbEpycGVIc25PQndzMTYtYXpGXzZuRlh1WjBCdEU3VVV5SG1MeTk0SG1DN2NlZkh1eENRdmlURmdQcXYzRlV5VzBvaENJSEE0QmEteU0?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Times-Standard",
+   "country": "US",
+   "type": "news",
+   "source": "au-sheet-chung-1",
+   "published": "2026-12-14T22:29:11+00:00",
+   "fetched": "2026-12-17T11:35:34.075504+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "56fea7e3d38396ea",
@@ -13408,6 +13568,33 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "5eb3b94a621982be",
+   "src_group": null,
+   "src_country": "CB",
+   "title": "St. Kitts and Nevis Citizenship | Webinar - Henley & Partners",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQU0dqTlVnZjVtZlNtejdrRTFqODRRalZxaVVPNjR2OE42RTAydWIxZUlxOWRQQ1ppQm9fdWRBNDhqQjA3ZTFtQ09EajRiTGlzWThtTGxtSnF6M3NjTFBKMkc3cksyODZZOWdZUmhCRW54UkVjbWtXWkhULXJjZ1pFenotOHdSc3g1eWdwdQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Henley & Partners",
+   "country": "CB",
+   "type": "news",
+   "source": "cb-en",
+   "published": "2026-12-12T01:29:31+00:00",
+   "fetched": "2026-12-17T11:35:34.075504+00:00",
+   "visas": [
+    "st-kitts"
+   ],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "f72933b617c37798",
@@ -72306,6 +72493,37 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "15fe891ea319fb94",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "IBM's H-1B visa, green card move: Relocating from US to India could mean 80% pay cut for employees - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOT2MwS1dQUkwtZ3pfTXlnNkltMTd6di15V2l5ZngyV3RtTC1USTcxbVpNbHhPeThlaG1zS185bEdUdlR4akVLRWo0bzR0bG54UXB6SEtiV19HcmlHTkhwMmQybG1vSlpCYjhoc2UzdWZoLUZKUzgzek1tcHRObEhkel9pMGk2QjRJajFoaHlzc2FLMmRDNHlDREUtRVJfWDdMSWE2aHAzYVlnaHQyZUd3Nm1KZHN5XzJOUVp5Mmh0dXNCTFZnWDBfdURRdUpUY0tYRTN1VGl6M290TXNaQlVJaW9VN1AxUWJjS29oOURR0gHzAUFVX3lxTE5TbWlKQzRJSkVBSkpBdnZYSjVIQ1Q3TVFnbGVlOGJGWkxvQUpsLWc5dnYwVVJnOEMyWGhfbm9OOXZ2eGNiMlpZcjkxQ00xRlExNDdIX1FJUlZTUEs4anVZUzJWN0Q5dkx2Y0F5bndybzVBRVhLRnpZbXlRSGdnSFN6eTI3d0hrbmRwSGNhRVBfeDdCX0JSUy1DRFFxNnlfeENGUW5YZlh6U25jNXFJUkJPZ2ZxYTdxb1AtcUFXWXc0MjFDcFhhMXVtSmpuU3VTWjNkUUEtZWVUTGVVWGhJMXNBUk1yaDlDbkdhb2x0MnNERkhrMA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Economic Times",
+   "country": "US",
+   "type": "news",
+   "source": "nz-smc",
+   "published": "2026-11-26T08:00:00+00:00",
+   "fetched": "2026-12-17T11:35:34.075504+00:00",
+   "visas": [
+    "h1b",
+    "green-card"
+   ],
+   "groups": [
+    "chung",
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
   },
   {
    "id": "39a007df45010fcd",
