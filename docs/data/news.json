@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:57:14.641538+00:00",
+ "updated": "2026-12-17T01:29:03.769502+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -556,13 +556,13 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 37
+   "count": 36
   },
   {
    "id": "au-sheet-khac-1",
@@ -747,14 +747,14 @@
   {
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
-   "ok": true,
-   "count": 25
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-golden-visa",
    "name": "Google News – Châu Âu – Golden Visa · Đầu tư cư trú",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-citizenship-investment",
@@ -765,8 +765,8 @@
   {
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
-   "ok": true,
-   "count": 20
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-work",
@@ -837,14 +837,14 @@
   {
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
-   "ok": true,
-   "count": 8
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 27
+   "count": 28
   },
   {
    "id": "nz-smc",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 32
+   "count": 33
   },
   {
    "id": "nz-family",
@@ -970,7 +970,7 @@
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
    "ok": true,
-   "count": 25
+   "count": 26
   },
   {
    "id": "cb-dominica",
@@ -986,6 +986,35 @@
   }
  ],
  "items": [
+  {
+   "id": "acca12f57da6ec83",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "More than 54,000 Malaysians have given up their citizenship to become Singaporeans since 2022 - VnExpress International",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcldlajBzbnZhQ0ZzbTJOV1NMS25Za1pjdF9zRVFoRG9tbUhCdHh1UXYzcC04bC1jQU42RGJudkVJZWlYMGFCV2lrZDZSbHEyajBPbHdGQVY0alpBdno0Z1F6TnQweUhVOGNsUDlReFFrNktmMGFpZ2F0bkZ0QV9YRzFTLUt6eV9oQllZZ1ppTHVpZ0dBQ3FuQVNxS3hmbmNNdVk5WDhkNzBvQ1F4N2lITm56V3ZYakY3M2tjajcwSDFCdkdtX1ZxYnNodzVoTEdQWjhBNUdVMA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "VnExpress International",
+   "country": "AU",
+   "type": "news",
+   "source": "au-citizenship",
+   "published": "2026-12-17T01:09:56+00:00",
+   "fetched": "2026-12-17T01:29:03.769502+00:00",
+   "visas": [
+    "citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "1a90d81d8cbfa498",
    "src_group": null,
@@ -1064,6 +1093,35 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "e79599f77818d65f",
+   "src_group": "chung",
+   "src_country": "CA",
+   "title": "Canada’s expanded citizenship program proves popular - thedailystar.com",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTlZpUGJTYWkzeXdBQ2p1aHBreURva0xNMHM1SVlRTUJSS0lfYjMxU3Z5XzdRTzRQTUMwT0pMb0t6cHRNdmJscExFbUlVZ2pXLW9FWTdWT1ljWFNSUDFDSE1nbWcyWjZwbWR5Q29UZWNHMC0tOG1Ta3ZHZ2hhczNNbnNCbzk0X05DcldPT3I0dkpPX2tDUE5uOF9HMTNIYkI1SDk1VTVGS1AtVEFSVUJJSHhfSjA3ZTN1WU0yMFpTdk83aUI5UmhSb2FmTl9KZy1fSXFBZDY5QmVfVlNCZ2haRQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "thedailystar.com",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-chung-2",
+   "published": "2026-12-16T23:00:00+00:00",
+   "fetched": "2026-12-17T01:29:03.769502+00:00",
+   "visas": [
+    "pr-citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "20146444071bfcaa",
@@ -2718,6 +2776,35 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "801d8f95f3d5ca3c",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Japan Resumes Work Visa Applications for Foreign Workers in One Occupation in April 2027 - Yen News",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVm1NSjFJR1h4N3RYOUtqQlZORE1CM2s3TDBpUGZKOEVTM29Id053VEFGRkVzTENZWkJndVpDOTdzVDBYSk1wUm9WOUUzaklCLXVOeDJ2WjJaelVzU24yWk13WnVIMEpyQ1RhTENmTklsN2ItRjFOZzQxTzZOSkdoZFV4NE5xQThMdHRsWTd1aG9iTGtmeFN3WW81cWV2N2ZkRU9pNFJIVS1wblE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yen News",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-work",
+   "published": "2026-12-16T13:00:42+00:00",
+   "fetched": "2026-12-17T01:29:03.769502+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "8654642918e37c26",
@@ -8904,6 +8991,35 @@
    "fetched": "2026-12-15T22:23:07.014603+00:00",
    "visas": [
     "h1b"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "97c69bce176f1cce",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Study in Poland 2027 | Low Tuition Fees, NAWA, IELTS, Student Visa & October Intake | Indo European - YouTube",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE14ZnN0T25tNmcyZ2NtbndIRV9jdkpjbjI2X0JjejBBX2JQZFVjNktwSWktcWlrb3FfSzFsNUdqX1Nodw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "YouTube",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-student",
+   "published": "2026-12-14T12:15:04+00:00",
+   "fetched": "2026-12-17T01:29:03.769502+00:00",
+   "visas": [
+    "student"
    ],
    "groups": [
     "khac"
