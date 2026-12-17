@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:43:36.588457+00:00",
+ "updated": "2026-12-17T06:15:23.528447+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 34
+   "count": 36
   },
   {
    "id": "au-travel-vn",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 26
+   "count": 27
   },
   {
    "id": "nz-travel-vn",
@@ -466,7 +466,7 @@
    "id": "au-skills-in-demand",
    "name": "Google News – Úc – 482 · Tay nghề tạm trú (Skills in Demand)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-employer",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 37
+   "count": 38
   },
   {
    "id": "au-partner",
@@ -538,7 +538,7 @@
    "id": "au-sheet-tay-nghe-1",
    "name": "Sheet – Úc – Tay nghề (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "au-sheet-tay-nghe-2",
@@ -556,13 +556,13 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 37
   },
   {
    "id": "au-sheet-khac-1",
@@ -592,7 +592,7 @@
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
    "ok": true,
-   "count": 14
+   "count": 13
   },
   {
    "id": "us-student",
@@ -639,20 +639,20 @@
   {
    "id": "us-sheet-tay-nghe-1",
    "name": "Sheet – Mỹ – Tay nghề (1)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-sheet-dau-tu-1",
    "name": "Sheet – Mỹ – Đầu tư (1)",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
-   "ok": true,
-   "count": 5
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-sheet-khac-1",
@@ -730,7 +730,7 @@
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 17
+   "count": 19
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 24
+   "count": 23
   },
   {
    "id": "eu-golden-visa",
@@ -784,7 +784,7 @@
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 10
+   "count": 11
   },
   {
    "id": "eu-family",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 28
+   "count": 27
   },
   {
    "id": "nz-smc",
@@ -861,8 +861,8 @@
   {
    "id": "nz-investor",
    "name": "Google News – New Zealand – Active Investor Plus · Đầu tư",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-business",
@@ -904,13 +904,13 @@
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "nz-sheet-dau-tu-1",
    "name": "Sheet – New Zealand – Đầu tư (1)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "ae-sheet-chung-1",
@@ -921,8 +921,8 @@
   {
    "id": "ae-sheet-chung-2",
    "name": "Sheet – Dubai (UAE) – Chung các loại (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 1
   },
   {
    "id": "ae-sheet-dau-tu-1",
@@ -986,6 +986,31 @@
   }
  ],
  "items": [
+  {
+   "id": "3a5aa3bf6fefc6f8",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia Changes Visa Points System: How It Affects Indians? - Tupaki English",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPS3ZJenRwa2tKRGVTb3FXT2o2OFJrTF96bFdSbDEyMDhsbVBwbmpYQjM5TlVpdG9ZX19OcjFWZkFIN1dTUnFFNXppaDZjb0NPYlhNaF9Na00zMGZmdkpsQ1QwYXpHX1Z1S1c2OXcyTkVFd2h2Zmg3ZThucDV4cjhtT0pLRDJPUnNqUVYxdTZGV1FDeDZlZkE4QXdBcFAwd9IBowFBVV95cUxNY2p1ODFvRGctdnRsbk5rQ2d2YWlRZk5kbjNDWEJKOFNxYnM5Nmh4TXhjcmc3NnpsYjV0YmJONUpqeDNFSWI5Uk5WRDlEMFQ5WFI3akp5aTFZeFFaZ3cwUWpQdkVSVVQtejVMdUF1UFZ1QXA4dVkydWZIZTh4LW5QNW1fNlB5RkxrcW5OSUh4cVhLek0wQ1AzR0dXX0t2eTZmQlJv?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Tupaki English",
+   "country": "AU",
+   "type": "news",
+   "source": "au-skilled",
+   "published": "2026-12-17T05:34:43+00:00",
+   "fetched": "2026-12-17T06:15:23.528447+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "69e65695f518a696",
    "src_group": null,
@@ -1089,6 +1114,62 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "901ac15b562e14f2",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "Boman Group crosses the Tasman as New Zealand investor visa applications jump ninefold - Business News Australia",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcDl4Mmdpekt1N24yQlc3S2JfbXlWM09nRDZmS1B3MF90NUtpX2xvM0N6TDNhb2xudWYtSUcxMmtiWFdLSFNkNzZzYmJnNDJRTmY3UFg2dVlzQ1M3RG5uWkZVSEtwUFFmY0s4SW15MXZJa3ZabjB6WlJBeTZRUVBpajBta2hlVVZmYWlPazNud09iT3A1azhRMTdpVk1MX21XT0xINzdnd3dRUlpicFdWWm1TSnVGZDRUR2k5UUU2RVQxQllZMk51NjZKbHc4c3NNZVFRWNIB4AFBVV95cUxNMzBac3g1Wk1ISzdxM25OUlNuTW9mb045N0RuQjBQVlZLYXAyT3FxWkYwN2M5ckFodGdYVGVZOFI3Z0U4aC1DUC1VRnFBbVk2SXUzTVprMWI4U1VQdU4wNmhvV1RGcmdXYUZVdlZObWg2SEZNQ19OZGo1UVRHaV9WN1lzbVdFRHFYTVZkVDlaa1pBTFFySnN5TC11WmJNRzlucDU2MmhuMHJ2MGtTSnBPcExCazFZdHZyaVhuUU16Z3VGb3lQLVc2bk1HX0IzWlFIckRjbGF0Nmp5TU1JcllxcA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Business News Australia",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-17T04:16:28+00:00",
+   "fetched": "2026-12-17T06:15:23.528447+00:00",
+   "visas": [
+    "investor"
+   ],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "nz-aip"
+   ],
+   "si": true,
+   "score": 3.5
+  },
+  {
+   "id": "bdc30035c2f689e9",
+   "src_group": null,
+   "src_country": "US",
+   "title": "USCIS Cancels En Masse Staffing Furloughs, Averting Near Total Shut-Down - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZWxBLXJVbHpCNUJBdlJVX3FFUU5waURPZVBvNkVvQ1JHWDl4T2J2NmduODJBUl9wWGppTml3ZDFoNExjVlR6ZVBYVS1FeHlJQ0tQSE50TXpjdzZYbnY4b2Z4OFktbC00QkY5LWpHSjM0NUdfVGdPRHcxMUtaaEtRRDh1aDVQdWlJUEwyRzR2MEV4bUthNkNuclhyb1NRQjdGTF9GNG9LcnEzdU1XbVo5SlZHcWpvbm9HMUxHeHVUQU9UQjViNmlWWXFjenFfVU9n?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal 500",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-17T04:13:55+00:00",
+   "fetched": "2026-12-17T06:15:23.528447+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "1ad4a089a7a39e91",
@@ -4420,6 +4501,35 @@
    "score": 5.5
   },
   {
+   "id": "43795ca8c71a1412",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "Ireland student visa refusals rise to 44%, putting universities at risk of €24 million in lost revenue - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPRGp4WC1aRVQyaHdpUDZ4OHU5SU42M1dKRXRubVotdW00SG9Qa19td1FaTWJicGdaeHVyYjl3SGhhaktYbngyTmhYV3lTQmZKejdBUUo0RE16alhfc2d0MkRyY1N0YllIb1h4bWFEY1FpdUN4WXF5ZFlvZWNWMTJKV21RbktBYTluaUVZdWI2MkVWcDJibVRVRS1SSm1GdmRlcExCV21lbUEtdjdVQjJKUWdOOG4wRTg0SFdHQzJQWEd3eUpibWctMzRfQVJKbVd4R01nSUZuQWNrUHNjSXJEckxuUE1kVW1MRjByaF81QllvSHR5Y2fSAfsBQVVfeXFMTV85YXd0ZE1UQmNub1FGbDZpRDJlWmQ1WEtaOFJlX2hCSEFrczBUY0hkb0RwaDJ0eWQ2VUJVUzFYVDMwSVdscUNGSllxVG9CRXE1RDB1cGdWbFFRRTZhWXJPb0xKVDAwc1paalo4VTBwU2RtRTlpcmg3U25KSlBuM1dLSENyZHM5dTFZX2JtLUdxX0hlSnNzY0VUZGwtNjdwUks3a1BCNnk4U3kzOHNxZzY5bUt6MHhaeE5PazctV2tCNTYwV0dwcW12ZndkbWx2Zm9zeXFWWW9jRC1qYmNpZFd6d1VKUGZxWllCMkw4bnJMQk1pcmtRUzdwcEU?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Economic Times",
+   "country": "EU",
+   "type": "news",
+   "source": "nz-student",
+   "published": "2026-12-16T04:47:01+00:00",
+   "fetched": "2026-12-17T06:15:23.528447+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "6dafb2c58bd43fbe",
    "src_group": null,
    "src_country": "AU",
@@ -6491,6 +6601,35 @@
    ],
    "si": true,
    "score": 6.0
+  },
+  {
+   "id": "36a9f5d969b43916",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia updates skilled visa points test from 2027 with new opportunities for skilled migrants. Check your eligibility! - Y-Axis Overseas Careers",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNelo4LVBVNlVYU2ZnX3VadGpWNzhrUzFfZHFrcTV5dHNnVzFaNHpRQnJQLUt3c0NYb08wdk1FVXBIRklfb0FPZVpUVWc5MzZTQ2NKMkdKZGNMYWRobkdWWE9qVUVKaDFaVDlVamstdzZKeHFRcU5LQ1Utb2lVU3lpY1FB?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Y-Axis Overseas Careers",
+   "country": "AU",
+   "type": "news",
+   "source": "au-skilled",
+   "published": "2026-12-15T08:00:00+00:00",
+   "fetched": "2026-12-17T06:15:23.528447+00:00",
+   "visas": [],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [
+    "au-migration-program"
+   ],
+   "si": true,
+   "score": 2.0
   },
   {
    "id": "b89b92806c3c48ad",
@@ -47056,6 +47195,35 @@
    "visas": [],
    "groups": [
     "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "4994213e445531be",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Federal court overturns DHS student visa rule: What scientists need to know - American Society for Biochemistry and Molecular Biology",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdHlyajBQbVh2bUVPZDBxazA4NU95WDZnTHZNZzJFSW15cHNYWEtlUUp0amNDX3NCV09ESUpPaGk1aEhQU0M4alU3LUV0UmEtTEFKZlo0Z1FNbHhiRWlVSTA2N3k0dmM0cXZ3SFdXcHl6WjlYNnY3QjFCX1RrYnlhVXJYMHFoT1lxQ1FIVUhuS3ZJWUZoeFhiOQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "American Society for Biochemistry and Molecular Biology",
+   "country": "US",
+   "type": "news",
+   "source": "us-student",
+   "published": "2026-12-02T08:00:00+00:00",
+   "fetched": "2026-12-17T06:15:23.528447+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
    ],
    "lang": "en",
    "policy": true,
