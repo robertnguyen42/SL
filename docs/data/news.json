@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T04:08:12.675250+00:00",
+ "updated": "2026-12-17T04:40:00.623049+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -387,14 +387,14 @@
   {
    "id": "cb-en",
    "name": "Google News – Quốc tịch đầu tư Caribe",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 36
+   "count": 37
   },
   {
    "id": "au-travel-vn",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 34
+   "count": 36
   },
   {
    "id": "au-partner",
@@ -568,7 +568,7 @@
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 27
+   "count": 28
   },
   {
    "id": "us-eb5",
@@ -717,8 +717,8 @@
   {
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -759,8 +759,8 @@
   {
    "id": "eu-citizenship-investment",
    "name": "Google News – Châu Âu – Quốc tịch đầu tư (Malta…)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-blue-card",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 30
+   "count": 27
   },
   {
    "id": "eu-student",
@@ -904,13 +904,13 @@
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "nz-sheet-dau-tu-1",
    "name": "Sheet – New Zealand – Đầu tư (1)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "ae-sheet-chung-1",
@@ -986,6 +986,87 @@
   }
  ],
  "items": [
+  {
+   "id": "1ad4a089a7a39e91",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "Filipino seafarers, take note: New Zealand changes crew visa applications from January 18 - The Filipino Times",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQ1lSTVBfMlJxaS1ZWE5hSEprczl1eWhjYXpNT0JNaGhGYjNTci1WYjV3NnpaV3Q5Vm1oT044YVd3NDB5dnVBejVqWVM2NEYtOGRUYmlaRFY5R2xNZTFMTzBYeExBNGJEZzVyU0RldXNSNnVjb1o5UTZLMzR1amo1d3lSeXpkWXVIRjR5QnNhN2pmTk1FQWdYRlM3Mmc3R0wtbnUtaDkwUWkyYWYwckFqNF9KV1R4NTlFU1E3bG1CUWxVM1JFSmZWQnVlYkljSVU?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Filipino Times",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-17T04:09:07+00:00",
+   "fetched": "2026-12-17T04:40:00.623049+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "668b395e79b9a093",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Want to work in Australia? How Filipinos can check which skilled occupations receive visa invitations - The Filipino Times",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZ2k5c1VUMFFnRDE0WmpVV1VuZ2djSUdIbkRFVE5nUjFhOXJVNUhmYjE0LWdqemlUclFUZlFfeGswMGRKLWRCcXVwZ0VuS2lSQjVIVldzenZsYUd1S1hnRFhOYk1zMG1Rc1h3R2FqYVVxYk9KWWRETEVOV3h5YWVKUjFwdUVZZk1UREEzSHdsOXhsNWtmb2VQc19TbDgxN0dRdWdLR1RGN2I4VG11ZmktQVo0MGhMbG5YaXA3WHBxYWZIY0JSQVVOM05IR3pYYXF5Wnh1UGtXWk9JYlMzSGkxYQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Filipino Times",
+   "country": "AU",
+   "type": "news",
+   "source": "au-skilled",
+   "published": "2026-12-17T04:08:14+00:00",
+   "fetched": "2026-12-17T04:40:00.623049+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "f20d606bc9c02067",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia unveils new skilled migration points test for July 2027: What Filipinos should prepare - The Filipino Times",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcVItWkdQWWNXRFk1RDdIZG40c1BFQkNiWVF5cE94cjRqSTVsZTlEN1ZzcEpfd3paVGFjSUxtbVd5SFQ0UXFMdjZZX1lKNFRFb1dTVlZQNkczQ0YtWnE1b3p3NTBQR2RRNUVLVTdMWkJKazVybWRpMlNfT1dhb1pXcy0wcDlQc3lVVUhXcjNiVG1WaU1TeTZZMTZzT3Ffa2x0WjgzQU5UaTd6XzBBNUM1WkZHNWRHSUdWMHc5V3B5U05wSlRtZDVPNEFrbHRicFVlc3VsWg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Filipino Times",
+   "country": "AU",
+   "type": "news",
+   "source": "au-skilled",
+   "published": "2026-12-17T04:07:48+00:00",
+   "fetched": "2026-12-17T04:40:00.623049+00:00",
+   "visas": [
+    "skilled"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "au-migration-program"
+   ],
+   "si": true,
+   "score": 3.5
+  },
   {
    "id": "4d2d3de471745e5b",
    "src_group": null,
@@ -1064,6 +1145,60 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "f078a1c676af000b",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Indian Students In US Could Benefit From Proposed OPT Legislation - indica News",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRk51aFkzLU85WHRvUFQ3dTdMZGxHa1lpemMxRGMwNmlwbkVHYVBHZUd2V0VnWE15Q3ctVXhHemo5LWF6WDJ6cDZkUE9NYTNhNjFSVldVb0Q1WDByYlZrTkVaaEFTLUU2Ui1JOG9QQWl1NXBCcWZIc01iQm1MSWEyVExfZ2JDSDRIb2xLYUdra1VLZm8?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "indica News",
+   "country": "US",
+   "type": "news",
+   "source": "us-student",
+   "published": "2026-12-17T02:57:11+00:00",
+   "fetched": "2026-12-17T04:40:00.623049+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "d0be2aba574d1c95",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "Applications for New Zealand Refugee Advisory Panel open in 2027 - Immigration New Zealand",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVmxHdVlQczVxVkV5RVBZUF81NUVsREd3VGpMMVQxa0JzaDVaSjd6ekpQMjJiT0I5bHB3eENuZXlNRmJ2RkVKZUx6ZWFYWEFjNjl1blZ4T3Y0TE9QZzNnWVRON3N5TWlUckVuT1ZvYWNkZGhRdDVlM0E5SFBlZ3g3TTBnaDlwcGMyZmpjdUNqMjVWc0FkZWdVRXNQMzRiTzY3WmNBeUVBcl94SVptQzFJS0dURzdSMWJndHc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Immigration New Zealand",
+   "country": "NZ",
+   "type": "official",
+   "source": "nz-gov",
+   "published": "2026-12-17T02:06:01+00:00",
+   "fetched": "2026-12-17T04:40:00.623049+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "gov",
+   "programs": [],
+   "si": false,
+   "score": 5.5
   },
   {
    "id": "acca12f57da6ec83",
@@ -8395,6 +8530,31 @@
    "lang": "en",
    "policy": true,
    "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "2c4dc14f75123098",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "UK rules: 4 salary categories migrants must meet for permanent residency - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTFN5OERnT1BxYV9LYVlEVmdHRk1OWDhLY3F1bzlOWGUzWlVCTzR0VXZETnVpTFY3TU1xakcwTXA3Wm56S1JtZldHLXptTW1jM1l2MzJ3ZkJtOU5IdG12aE9USi14U2YxNFBDdXJWUWxVbTJxX0dOUlhYZ1lZV3hsVTA5QmhuZXBBVV9QZmVmaWhYSG1UQVNxSzJoNTRhX0RJWGdoY2tuOWd5QQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "EU",
+   "type": "news",
+   "source": "au-citizenship",
+   "published": "2026-12-14T16:37:32+00:00",
+   "fetched": "2026-12-17T04:40:00.623049+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
    "prio": false,
    "tier": "press",
    "programs": [],
@@ -25151,6 +25311,31 @@
    "programs": [],
    "si": false,
    "score": 1.0
+  },
+  {
+   "id": "bfbc1a8c4cd05643",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "UK university loses licence, foreign graduates risk losing graduate visa - Yen News",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQUlILUdqLTU5ckxFdGlMZUh0N2xIUWJNRlR4bnlGRjNmTjVodW5OQ056eDRTZE9JNDNvMVVKVi1oZFZacURCVlcyVG85cFNINDExbFZQR0RrclhLdlpQcHV5TEN1TTRMOXpqc2E3dkM0MUpmVmtXQjVmUWM2UjlFZm1NMmU5Q2lsMGs0cEpsV1dwMVFPYVNOTFp5clZYaHdjNmRNZVVOYTNIN3N4Ui1LMjB6VEhVT3dBUkE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yen News",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-student",
+   "published": "2026-12-08T15:40:08+00:00",
+   "fetched": "2026-12-17T04:40:00.623049+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "03c5ebe7e53e0a97",
@@ -42613,6 +42798,35 @@
    "score": 2.5
   },
   {
+   "id": "c05eff9f15eb352e",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada Lists 6 Categories of Foreigners Eligible for Work Permits While Awaiting PR - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLUFXQmRYdl9qVkk2QjFYWGN1RGw0TjRVNHl5RzFFOFZ1YUZSUFNpcEJzSFdyZGJ1UFJoS0t2V252TC1EdGRXcjl5bTJhYzMyM1l1NTE5TzVraHpvbmZaeHFkX1ROV3RGWnVKZk5yWWtDYlJ0b3doeFE5b2V3a2VBR01pTkdZeS1OTkh4TUloVGlxVFpERnZRVmVGbWx4d1NxMjdMdG4xeGlpdw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-work",
+   "published": "2026-12-03T08:00:00+00:00",
+   "fetched": "2026-12-17T04:40:00.623049+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
    "id": "97a8a76a6f45e0b2",
    "src_group": null,
    "src_country": "NZ",
@@ -43777,6 +43991,35 @@
    "score": 6.0,
    "title_vi": "Thay đổi về Green Card: yêu cầu mẫu khai đi lại mới, phí EB-5 tăng",
    "ai": true
+  },
+  {
+   "id": "f90b08d7ede210ac",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Significant Investor Visa aims to attract foreign investors and boost Australian economy - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUTBWd2hKUHpBODllQWFNbHU1akZoNzlXMmhvWjY5YldpNkpYaE9vUnJCT1MtSS1LSlJTM1dBOURxb1JPUy01LVpTd29nRUc1bGRQcXZQS2pwTjV0bzZwSzFqTXNJZ2V3RVBQRTZNeEJQOXp4UF93SE1PWVJZRlBtemVUbWZwRnlYajhMS3hTYUtfQlRNb0RjZEluRllrME80M25POTBiZnAwcjNHTnlnQnpkOUFLcmxacXFXMnd2R1V5M09qZ1Z5SGY5UzVZYTRDUVBGME50OHBYTW5hX1p4OG5n?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal 500",
+   "country": "AU",
+   "type": "news",
+   "source": "au-investor",
+   "published": "2026-12-02T19:22:05+00:00",
+   "fetched": "2026-12-17T04:40:00.623049+00:00",
+   "visas": [
+    "investor"
+   ],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
   },
   {
    "id": "906b668177f5f59d",
@@ -45757,6 +46000,35 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "b00199783c98a2ea",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia Opens Permanent Residency to 20,000 Skilled Foreign Workers in New Intake - Yen News",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaGpEaEw0U0tzdUFWMDNNTVA1ZlRmU1ZRQ1R4aldLZ3VzdXBtRGpybEFFOWEzVGl0NDkyeFpwVzFHc09RMDg2S3RKOFpCT01JcklpbnY1c1l0TWw5YnRFb0phOXpHNmV2VGk0eXpZNTQ5RHV2N0psTDVTVHA5Qk9tMG15a3BBR2V2NV9fcnFpWjRDbklnaGhGQ2RsV1o3RkNEY193S2hUblU?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yen News",
+   "country": "AU",
+   "type": "news",
+   "source": "au-citizenship",
+   "published": "2026-12-02T08:55:35+00:00",
+   "fetched": "2026-12-17T04:40:00.623049+00:00",
+   "visas": [
+    "citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "f4a9d06312cc14d7",
@@ -51921,6 +52193,31 @@
    "source": "eu-uk",
    "published": "2026-12-01T08:00:00+00:00",
    "fetched": "2026-12-17T03:36:25.080982+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "ebd2d349e6e5113d",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "UK Publishes 7 Immigration Offences that Could Stop Foreigners from Getting British Citizenship - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbUh0c1kwazZZMkU0T3A1TGhTdW14MzVnc0hvY3BMdVJ3WUF3c2M0ZUh2elNUZ0lNWS1IRVhNVVNySGo3VlBTU1luWXlXaGh2YW5hU28zZ1RoMzdzX2JiMHYxSC11cWRDT2g1amFhZjdEUklZcl84d184T0ZQVjQyampKZ2hEU0xZdF9xWHBnMnh0WTY3eVJ5WmVFOG5fWXV0SS1KTHZiRUFzS1E?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "EU",
+   "type": "news",
+   "source": "au-citizenship",
+   "published": "2026-12-01T08:00:00+00:00",
+   "fetched": "2026-12-17T04:40:00.623049+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -91130,6 +91427,35 @@
    "score": 2.5
   },
   {
+   "id": "9007528746ee6c4a",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Archbishop Makarios granted Australian citizenship in Sydney ceremony - Neos Kosmos",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeEFJamlOdVItbXZ1d2JGdzhhRF9uVW5CZlBYNTJIRXBrOWIxYnI1Tnc0TkEwcTItRmlLSlB1UnFQLV84RzhaTEJXWHFWcDZRYjNYYlFUdjQ1RzJVbE1TNGJxVlh4djNKdEFZUE9QRXV2U3M1b1VIeFRaOEJhVlFxNEFUZURpQnVwR2szS3NBZ0s2d01BZlZ3Mk9FaHEyS0NyZ2ltWk1qOWVManBZNzNqQ1VrRGIxTmFfMzdYX0tMaw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Neos Kosmos",
+   "country": "AU",
+   "type": "news",
+   "source": "au-citizenship",
+   "published": "2026-11-20T08:00:00+00:00",
+   "fetched": "2026-12-17T04:40:00.623049+00:00",
+   "visas": [
+    "citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "60a86460f8e583d1",
    "src_group": "khac",
    "src_country": "EU",
@@ -99432,6 +99758,35 @@
    "score": 0.0
   },
   {
+   "id": "9e5f03968f750015",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Norway Announces 3 Categories of Foreigners Who Can Get Citizenship in Less Than 8 Years - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZkY2eExNTVVPc29DcERvWlFaNGV4Qkt6bnRuelRWdXBIc0lKeTJTUFFaNW9zTGRKS0M2LWt2RU9sY3JiLU1jajQtOUhQNEw5WHdOaGxQUml1dTJlSVAzb2tfOXZOSnpKVmh5QUlNQy1NU1BlWGZiUTJhb0JnZkFPZjFzVUtRaFduZUdjYWNEaG53VVJIb1E?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "AU",
+   "type": "news",
+   "source": "au-citizenship",
+   "published": "2026-11-18T08:00:00+00:00",
+   "fetched": "2026-12-17T04:40:00.623049+00:00",
+   "visas": [
+    "citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
    "id": "db13f6a697297f3a",
    "src_group": null,
    "src_country": "CA",
@@ -105637,6 +105992,35 @@
    ],
    "groups": [
     "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "b8a8b9aff95a4525",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "The Slovak immigrant who became the first ‘alien’ to gain Australian citizenship - The Slovak Spectator",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNmtvci1RQjlkZEhrR1hacm0zWG1qM1prMGJ2TDhJaU5xRWktcjk0R1Vod1N1SFZ0V01SNnQxRzFvMWg5akl4VnpqVk1aNFUwZ1kzT29mU2ZScm1VbmxKdkVSWE1nZ1dSXzFhanVhejYxUHQtd1ZBM3ptbWJfYUZoc1ZIS3lDUDlzS0tBWnlRTVlDaTM2WHBBWDBsN3czV3dBTEhYMTV6M2dUSVM1YVZaSHh4ZDlPaExRZlhMcGp5a3lsM19PNWc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Slovak Spectator",
+   "country": "AU",
+   "type": "news",
+   "source": "au-citizenship",
+   "published": "2026-11-17T08:00:00+00:00",
+   "fetched": "2026-12-17T04:40:00.623049+00:00",
+   "visas": [
+    "citizenship"
+   ],
+   "groups": [
+    "chung"
    ],
    "lang": "en",
    "policy": false,
