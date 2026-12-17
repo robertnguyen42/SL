@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:46:36.953986+00:00",
+ "updated": "2026-12-17T17:18:24.057706+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -340,13 +340,13 @@
    "id": "au-gov-immi",
    "name": "Home Affairs Úc – Tin di trú",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "au-gov-minister",
    "name": "Bộ trưởng Nội vụ / Di trú Úc",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "us-gov-uscis",
@@ -406,7 +406,7 @@
    "id": "ca-travel-vn",
    "name": "Google News – Du lịch CA cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 4
+   "count": 5
   },
   {
    "id": "eu-travel-vn",
@@ -568,7 +568,7 @@
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 32
+   "count": 33
   },
   {
    "id": "us-eb5",
@@ -592,7 +592,7 @@
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
    "ok": true,
-   "count": 11
+   "count": 14
   },
   {
    "id": "us-student",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 28
+   "count": 27
   },
   {
    "id": "us-visa-bulletin",
@@ -627,8 +627,8 @@
   {
    "id": "us-visitor",
    "name": "Google News – Mỹ – B1/B2 · Du lịch – Công tác",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-sheet-chung-1",
@@ -651,8 +651,8 @@
   {
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
-   "ok": true,
-   "count": 5
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-sheet-khac-1",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 40
+   "count": 30
   },
   {
    "id": "eu-student",
@@ -838,13 +838,13 @@
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 29
+   "count": 28
   },
   {
    "id": "nz-smc",
@@ -898,7 +898,7 @@
    "id": "nz-sheet-chung-1",
    "name": "Sheet – New Zealand – Chung các loại (1)",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "id": "nz-sheet-tay-nghe-1",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -986,6 +986,39 @@
   }
  ],
  "items": [
+  {
+   "id": "43209407415a5a27",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada invites 500 researchers to apply for permanent residence under new Express Entry category - CIC News",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZ0tNMDc4UmQyUno4WWl5UzhXWWxKckhpVFJkamMwbVprRGRUMlVEeF9rdDQ0cXRsVjNiSTNvSUhqWkROTHZORkgteTY4elliWDFBdXVfTTd6QUxodGxkMEVOczhUWE85elEwOU1kR21JTG9lOUFiYVV6ODlKa1MzNGlXS0lBTk1hX1oyano3ZUNjeVZ6dEFzYlhMYmtkX2o1N283b0EyMnF5V1RVSXFaeHlJV3h0TUM0NzQ2b3N1OGtWQmVsNmpPcGQ4VVBuc2g2V2V0c3lsZFLSAd4BQVVfeXFMUHFqamxtbFhlM3J4d1NhQVRhZ25IS1BpRXY4N3lud0trWmRxR0ZzSzNFNGhuWm1ybXN4SEl3TWJnNUVnNWZSQ2F3S1lBd29BWW00ZE1QZDBzM2tnd1hXdkw0MTBvWl9hbTgtVU41RHVMc21KZVBNandKYVBPQmM2cnE2OWpPU3dNZ1V6OVNNbXF6U0padjJsMEoyOW1CRVBjV2ttX2ZUQUFsX0NuSi1xMXBfalRZc0M3UFBBQlpLOTBkWURUQWtvbE9zelBYOExXclY1NUFHUzlJejg4cFRB?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "CIC News",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-express-entry",
+   "published": "2026-12-17T16:53:47+00:00",
+   "fetched": "2026-12-17T17:18:24.057706+00:00",
+   "visas": [
+    "express-entry",
+    "pr-citizenship"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [
+    "ca-express-entry"
+   ],
+   "si": true,
+   "score": 2.0
+  },
   {
    "id": "faaaa59a8ac75eee",
    "src_group": null,
@@ -2481,6 +2514,33 @@
    "score": 0.0
   },
   {
+   "id": "a8986640216e6131",
+   "src_group": "chung",
+   "src_country": "EU",
+   "title": "Netherlands Raises Skilled Migrant Salary Thresholds & Permit Fees From 1 January 2027 - SchengenVisaInfo",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbEJfWkNNSnRNOEtZUFdkeDJ5WktZSW1vM0IwaDZaOEM4VC1ZaWY2TG5nNVR6ZGJjRzU0SDJRM1p1eTVGMXJUbFhobklnX2F1MzJ6MmdDdG9Mc3JucW5lLUZualRrQ3JVR2ZwUk0zOHVFLUxyN2E3NU9tSUxFZ2dybHZsemVFQXplckpEc2tNc18tUGhhcTJjUUlkV1l4d3k0N2ZjM2s2RnQ5RE1VWXlMMTFSQ0M5Wnc3MmxB?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "SchengenVisaInfo",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-chung-1",
+   "published": "2026-12-17T08:41:08+00:00",
+   "fetched": "2026-12-17T17:18:24.057706+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 1.0
+  },
+  {
    "id": "4680734f75a7a1b8",
    "src_group": null,
    "src_country": "EU",
@@ -2820,6 +2880,35 @@
    "source": "eu-sheet-chung-1",
    "published": "2026-12-17T06:35:00+00:00",
    "fetched": "2026-12-17T07:20:18.622673+00:00",
+   "visas": [
+    "schengen"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "214e0d1bc08896af",
+   "src_group": "chung",
+   "src_country": "EU",
+   "title": "Warning of ‘significant’ festive travel delays due to EES shortcomings - Travel Weekly - Home",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVWYzc0VSWVZHS0NpVzlsM0xQX3lPcklqYzA0WEpBemRPY2cyd1JSQWxnQndLdlRaQkxRVWxWdndVY2pCT2gxVTBEMFVpR2doUGdONXROWWFBcFZMQUlPcXBXbW5DVG93ZU5EWUdGT2hRb0lTVlVTcy1MVjY2YURPNTRYcU5DNFZTS3I0U09vakc4ZXJCQnZzejIzSDhMT3RGWHFYRFB5dmROUE9lbi1xMERhZzI4aVhDNVFzak9ZZjlMamVXcHc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Travel Weekly - Home",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-chung-1",
+   "published": "2026-12-17T06:35:00+00:00",
+   "fetched": "2026-12-17T17:18:24.057706+00:00",
    "visas": [
     "schengen"
    ],
@@ -18292,6 +18381,31 @@
    "programs": [],
    "si": false,
    "score": 1.5
+  },
+  {
+   "id": "d36c5f4da3eb9c91",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Portuguese Permanent Residency: What Actually Changes at the 5-Year Mark - Portugalist",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlYlFIQTF4NHQ4ZDlfdEZIM093dVpQUkNXWUw3MlM4eHRDOUV0RkJmTG03WXoyWWx5dWZ6aHJLT1NhazFicFh5Zk9UMHNmOW5NV0NmY2VFaEJPRlJqNVEtNlRBMGkxdzFQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Portugalist",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-golden-visa",
+   "published": "2026-12-11T08:00:00+00:00",
+   "fetched": "2026-12-17T17:18:24.057706+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "eeb8ee42c4961fc1",
@@ -46150,6 +46264,35 @@
    "score": 4.5
   },
   {
+   "id": "4af7482c02db6a4f",
+   "src_group": null,
+   "src_country": "CB",
+   "title": "Grenada Proposes January 31, 2029 CBI Application Deadline - Outbound Investment Group",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQnZ5Wm02bm5CS0ZYWC14NUlpMjZBbFJJc3Nna0N3ZVRGY05rcDdrdWgxVW1lNkRhQzdITUFLZE10TVQ1YkktUFlIYnpqeE9LeGd2QmlaRDhtaUktRVp5OWh4aXZZMjZ1X2VYakp1VEN2eC1udzl5bk1UVTFhWG5yRzNCVHNiUQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Outbound Investment Group",
+   "country": "CB",
+   "type": "news",
+   "source": "cb-grenada",
+   "published": "2026-12-03T08:00:00+00:00",
+   "fetched": "2026-12-17T17:18:24.057706+00:00",
+   "visas": [
+    "grenada"
+   ],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "cb-cbi"
+   ],
+   "si": true,
+   "score": 3.5
+  },
+  {
    "id": "97a8a76a6f45e0b2",
    "src_group": null,
    "src_country": "NZ",
@@ -55630,6 +55773,31 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "af45fac6a74ed240",
+   "src_group": null,
+   "src_country": "CB",
+   "title": "Why My Clients Are Considering Nauru Citizenship and What They Ask Before Applying - IMI Daily",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTjRVZ1JEeW1KcUROMmxJM2pHRnpZc1lfNWxoUV8yRzB4Y0J5LUMtTUJaM1ktbkthVVZ0OXhwNEI5WlZxdk9IbTRBcnNYS3pPejJfUmlGUnBkd0FPVFk1a2dHczlJSGxhWldIZ3luWV91bEJTc2dlazROWS04SklkemZyLXc5MmVsOEltTXZpc3RrOERRSlk4ajNmOG9ueDFSTDM2Zkt0TENoYVBQdk9SdWI1ZTdKbGxua2ZlVTF4Z0EwRjcx?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "IMI Daily",
+   "country": "CB",
+   "type": "news",
+   "source": "cb-regional",
+   "published": "2026-12-01T08:00:00+00:00",
+   "fetched": "2026-12-17T17:18:24.057706+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": -1.5
   },
   {
    "id": "31659c946adfef6e",
@@ -87199,6 +87367,35 @@
    "programs": [],
    "si": false,
    "score": -1.5
+  },
+  {
+   "id": "603e378c90f1b9d8",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Indian students with Canada study permits set to hit decade-low | World News - Hindustan Times",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObVg3blBzczhCYXBNQm1HT09BNW1oOXRwbndJV3pMcVBZWE53dzJSODlqVmRweHRXNFdpRHBZaVZMWW13TFRHOHNNTWMtX2gwWFlfbnB0ZUI3bFp2d21US0ZZak9lUW5kOWdPeVMtM3lGWUtsTXBLQ3VXWmxBTG56Z1YzMU5TWkczUHJid0VJYXhLZFZxaWFjeE5nLWJGUHY2ZXlEZkdPcktJQWFQQzFkaElWRVhPNmFmVlNxVE1IUFowTVNZNHVGVkM3OWwteWxvQlI3RWNjV1NjZTjSAeABQVVfeXFMUEhyT2dNNF9ndEtsNlFJMmhMbkd4TWZrR1VRR09Kb1hhcHhhMFNwODdfbC1GaXpGUmZ6eDVTQ1JrVzFqWmY4cDM3MHpmSTdCNC13N0ZEYXJrVTJfd3pLQno5QTdULTRaRWNMOWJZUnZpQWVmMDUtMHpVVkswenRyTUg2U2V6aXN4ZEFsaGRWSVpDTTFVQWNQUkpGWGdTbGFObjA1TEdkVmFVSWFacTd4Q0ZOeHZzajJHQjlmS00yNVY5dHNxUVhGSUx6MnF0S0RLWWZNUmptUG11QmR2UnR5aXA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Hindustan Times",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-student",
+   "published": "2026-11-23T08:00:00+00:00",
+   "fetched": "2026-12-17T17:18:24.057706+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "4800c6e71e0e2db1",
