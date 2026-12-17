@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:14:48.361520+00:00",
+ "updated": "2026-12-17T16:46:36.953986+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -340,7 +340,7 @@
    "id": "au-gov-immi",
    "name": "Home Affairs Úc – Tin di trú",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "au-gov-minister",
@@ -376,7 +376,7 @@
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
    "ok": true,
-   "count": 19
+   "count": 21
   },
   {
    "id": "cb-gov",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 27
+   "count": 28
   },
   {
    "id": "nz-travel-vn",
@@ -429,8 +429,8 @@
   {
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 26
   },
   {
    "id": "au-du-lich-vi",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 39
+   "count": 40
   },
   {
    "id": "au-partner",
@@ -555,20 +555,20 @@
   {
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 7
   },
   {
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 36
+   "count": 35
   },
   {
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 31
+   "count": 32
   },
   {
    "id": "us-eb5",
@@ -592,7 +592,7 @@
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
    "ok": true,
-   "count": 14
+   "count": 11
   },
   {
    "id": "us-student",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 30
+   "count": 40
   },
   {
    "id": "eu-student",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "id": "nz-smc",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 31
+   "count": 30
   },
   {
    "id": "nz-family",
@@ -903,8 +903,8 @@
   {
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 9
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -939,8 +939,8 @@
   {
    "id": "ae-sheet-khac-1",
    "name": "Sheet – Dubai (UAE) – Khác (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 6
   },
   {
    "id": "ae-sheet-khac-2",
@@ -963,14 +963,14 @@
   {
    "id": "cb-antigua",
    "name": "Google News – Caribe – Antigua & Barbuda · CBI",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
    "ok": true,
-   "count": 24
+   "count": 25
   },
   {
    "id": "cb-dominica",
@@ -986,6 +986,89 @@
   }
  ],
  "items": [
+  {
+   "id": "faaaa59a8ac75eee",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Risk of visa cancellation: Australia restricts marriage for some foreign workers - Tuko News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSVdCdWJzWU9jY284VVJ5SWN6cmZ6UlpUSm9QXzVUbVlTZHI4aF9rWHZydjNaQmRoR2FrZE9tQ3d3T0ZEMzFUd282ZTk5TFVBa2w5VGhHZnJhR1BhU1kzYXZsYng2OU5abVpMczZmQ1JPNW44N0J5ZGo1dVdnRkIzZ2RRS3dNeG9jX0NlR3VRMFNnd0ZIVnh4a2dxVkoxSnM?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Tuko News",
+   "country": "AU",
+   "type": "news",
+   "source": "au-employer",
+   "published": "2026-12-17T16:26:40+00:00",
+   "fetched": "2026-12-17T16:46:36.953986+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "3646c4099526e85c",
+   "src_group": "chung",
+   "src_country": "CA",
+   "title": "International Experience Canada To Prioritize Working Holiday Visa Candidates With Qualifying Job Offers In 2027 - Immigration.ca",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQS0wtTkNyRW9LZVNBNEoyZF9wRUJzUHJlV0E0NHQ2dE9XZC0yNE1xcjJfRHV4b0t0WERiYTJuWFlPYTNCMlVOemIwSUg3SXBsa0tlZk43YmNDck9uZWNLSHBmakZyQkdrbjFxMXN3bmpQeTZ0S1JNNGNnR0QyUFVYUTNSNzlweklfWkZPVlRwa2RwQ2dzZVVMbUd4TnpINkdDT3dhZ0M1SlJOenRYTXZPRGVfcDRwRENzOE5tX18xU0Q5b0pTeVRqdWtmcVVHeWdncVE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Immigration.ca",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-chung-2",
+   "published": "2026-12-17T16:21:12+00:00",
+   "fetched": "2026-12-17T16:46:36.953986+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": -1.5
+  },
+  {
+   "id": "955e1db707de04f7",
+   "src_group": "tay-nghe",
+   "src_country": "CA",
+   "title": "Third Express Entry Draw Of The Week Sent 500 Invitations - INC News",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGYm5CdlZWWEVqVjlsVnJlLWFDSFA1TUZ6SzB6c0JyVno0c0lRc0hDc1Vlb0I3S1dIcFI3bW5UeDltQ3ZvRGN3MUtIV0ttYm56WEtyOVNlclVsejkyUXFyc3JNb3cwdXZZYVA2RjI0ellfNmVRRXZPRA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "INC News",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-tay-nghe-1",
+   "published": "2026-12-17T15:41:49+00:00",
+   "fetched": "2026-12-17T16:46:36.953986+00:00",
+   "visas": [
+    "express-entry"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "ca-express-entry"
+   ],
+   "si": true,
+   "score": 6.0
+  },
   {
    "id": "5e171cbd6b2490e8",
    "src_group": null,
@@ -1604,6 +1687,33 @@
    "fetched": "2026-12-17T14:39:27.743776+00:00",
    "visas": [],
    "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "ad5ead5c9be6992d",
+   "src_group": "khac",
+   "src_country": "EU",
+   "title": "ECB Interest Rate Decision for 2026 in Euro Area is 2.90%, higher than the previous value of 2.65%. The forecast was 2.90%. - AAstocks",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONDlFN3hIVnpnY0xBM05MVWU4VEhvRWo0b0licWV2X08yVms2a3NNTFN2T1FtYXpxeVZvTk1tYk5hdVRYSThVbkpJdzlxVHVLVG1ZMmRSS2UycDNfVVp1bWVFdUR2Mi1yNnJNYXdibWhJekVkc09PWENybXpaUmtrRVR0YS1LZw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "AAstocks",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-khac-1",
+   "published": "2026-12-17T13:15:00+00:00",
+   "fetched": "2026-12-17T16:46:36.953986+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
    "lang": "en",
    "policy": false,
    "direction": null,
@@ -3342,6 +3452,31 @@
    "score": 5.5
   },
   {
+   "id": "a1200950a1a22ef3",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Whoopi Goldberg claims employee ‘was disappeared’ by ICE despite having US work permit - inkl",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdTBzWFN6V2tlaWFCb1h0cmhGcFZjLTRBMjNEbkdCbkQzdjM0TUhpUFJaY3FSRUMzcHU3TmJJNEhxTlN6ZThkVGVBZ1psazlpSWRLcmFpRG55Y3VUendzUGNQaW81a3dEbGxWWTl0bzhEbTBmQ0pJTDc5RUVoWkpzTzY2VWFBS0tnMFBxdGs4SkRrb0JUU3NFNDRObnlhVlpLTFNiWkh1M3VnQm9rQmZF?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "inkl",
+   "country": "US",
+   "type": "news",
+   "source": "eu-work",
+   "published": "2026-12-17T02:03:06+00:00",
+   "fetched": "2026-12-17T16:46:36.953986+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "b0e3019a0b420435",
    "src_group": "khac",
    "src_country": "US",
@@ -3367,6 +3502,31 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "b6928bde2d892381",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Southern District of California | Immigration Officer and Girlfriend Charged in Bribery Scheme - Department of Justice (.gov)",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObTI0ejBhYXFGMUxTVDVhaGRESEF6OC1NUTVWcm5pQzNnVjBTdTNXb012ZkZfOXFVOWItLUpydkxiUGxuaVF0dlYwbk1HUWJnaXF2ZV9QdEJRYkpBU3A2Ml8wTnhwdEtMX1NGeHd2UTRrR05OSi1wdTBjMjZFU2F2TlRrMnZxdTZQc09mSXpkNjBocmljR1VYVU5B?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Department of Justice (.gov)",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-17T01:40:00+00:00",
+   "fetched": "2026-12-17T16:46:36.953986+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "acca12f57da6ec83",
@@ -5030,6 +5190,37 @@
    "score": 4.0
   },
   {
+   "id": "11f6635988e5916a",
+   "src_group": "tay-nghe",
+   "src_country": "CA",
+   "title": "Latest Express Entry Draw On December 16 Issues 3,000 ITAs - INC News",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5fQkVFV1FLZHN1b3NIb3VOR2podjRhbF9tRk9QMFNHVkt6SkZVLV93by1sa3pXZFJ1SWNBRXJTS1dxektjOGJCYTNZbG51c1k3NjJnejIyN05ROF9fRGtWTDdpM0hPYVlpa1AySGRWOGxCUkQ3d05Rdg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "INC News",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-tay-nghe-1",
+   "published": "2026-12-16T14:46:40+00:00",
+   "fetched": "2026-12-17T16:46:36.953986+00:00",
+   "visas": [
+    "express-entry"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "ca-express-entry"
+   ],
+   "si": true,
+   "score": 6.0
+  },
+  {
    "id": "c82fc738d72b93b7",
    "src_group": "chung",
    "src_country": "US",
@@ -5703,6 +5894,31 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "ec58d46141ddb47f",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "New migration rules for non-EU/EEA students - Jönköping University",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQakFBUE1wN3p3ODRuWGZrZUNxcUhmSkRXbFNEM1NxYno0UzJVal9DMVotd21Nb2xoTm9YWlBmWno2NnNpLUJ4VHh0aTZJOE5ielJvd3NMa0tlUDMtb1Z5MlIxR3dpUWN2Sm8yeWdmRm91VV9SYmtrcEZQa2xaMFd3a3ZPQmJKTG1WczV0MGQwMA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Jönköping University",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-work",
+   "published": "2026-12-16T11:24:15+00:00",
+   "fetched": "2026-12-17T16:46:36.953986+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "f3155283dd90acdd",
@@ -7784,6 +8000,35 @@
    "score": 6.0
   },
   {
+   "id": "93ffafc953f1d8eb",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Norway Opens Jobs For 12 Categories Of Foreigners Without Needing Work Permit - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQT21Jdkp3N1pHVnk4MWtGRnlNOWZRQ2U5UnJMSE1NZmtESV94bHE2VGRuVGI4TXU2TnFKcnVnU0tuRERGaXRwbjRXYnN0eGpzZEhDTmpXdnZVWWNEeHdWVG96R3JKY2VCNkhoYmYtckp0WC1lcVNuSnBQVnlnTUN5a2pQdVYzVlA1LTE1N09VRno3Qkw2WGZnTV9FWUpOVVE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-work",
+   "published": "2026-12-15T17:51:24+00:00",
+   "fetched": "2026-12-17T16:46:36.953986+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "25a5184e5adbcd2f",
    "src_group": null,
    "src_country": "US",
@@ -8183,6 +8428,31 @@
    "score": 0.0
   },
   {
+   "id": "a2123051ddbfbfd2",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Ilabaca & Ravinet Law Extends Detention Defense From Bond to Immigration Court - The Register-Guard",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMFdCeHNHLW5HLUtyUU1RaGpJN3d0TVNXa1VRNFFIMUw4a2Y0RUxVeHBLSnotR0xZUVdxVEN0Zmw5Q0ctZUNkSnBnY3lUVGNHTjBRRHFGanhocUV6SUpVNzBzXzc3NmdfMzhrR3pxTkVTRzhNQkZISjZsT0stN0FMQ0VEZlo4ZUR3ZzRwaE5WUG1tY0NwdEhOTTl2OWYzV01CZThrNy1TdTVfenVPZTBrSHllZUI4dFlBQzZNdV81SVdSdy1jWXBLdk9rV1NEVGM?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Register-Guard",
+   "country": "US",
+   "type": "news",
+   "source": "us-family",
+   "published": "2026-12-15T14:49:22+00:00",
+   "fetched": "2026-12-17T16:46:36.953986+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
    "id": "ca9dce1af93abeb1",
    "src_group": "khac",
    "src_country": "EU",
@@ -8266,6 +8536,35 @@
    ],
    "si": true,
    "score": 4.5
+  },
+  {
+   "id": "46be50b11ecaa033",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Sweden's migration minister: The work permit salary threshold 'is set high today' - The Local Sweden",
+   "link": "https://news.google.com/rss/articles/CBMitANBVV95cUxONU8wc0dHVkpjNVpnLTdmbWd2TVNUazIzMjlGNGhabkN6U0NRYkpWT2w4NGJTRkJkUmhXRS1jaXhrZ0Fmd2lURTVWNkdPU0lwWXUxeGMydk5xUWw5UHdIZmZySkpYdUdEUzNCMnFkZFNxcDVad0pVMUJ3d3l6Z0VHaUx0YjVHZDZBSEZJVHM5eFBLZURRcDRyRTVBX2dza3pHTUdldUpGc0xRQmlKbWtVSV9aWVR4UDV0bzQyLVltWTl2eUxwMzRzdXVrM0pFUWNhelRkdVMwcmIwQkEweXRsRGdvdHNvVElkNW4yTU5iZEZjcklBd3ZsZTNRaDhSN0F0U2lQY1JncFdMQm4xNHBsdWN1bnVMWDJIMW5STDVyZTZlMjE3c05ISkg2UjRnaFZQNVBxY015akNTZGNndzhWSHdnbHpaNTZmSk9Kc1Y4Zld6eV9iYjNVTFk5NEFNOUdRQXNPQVEtZHRqbHd2NWxrSjZIbU90a19iX0dnZjFiSGZmSl9fWFR1MFFXMkNqSHVSVjExS2hwMUNDOElLVTNsbE9md2FNVExncTUwdWhpNDFsR1NH?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Local Sweden",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-work",
+   "published": "2026-12-15T13:34:03+00:00",
+   "fetched": "2026-12-17T16:46:36.953986+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "4f53b7196f5d830d",
@@ -10920,6 +11219,37 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "63ebb88edbc0924a",
+   "src_group": "tay-nghe",
+   "src_country": "CA",
+   "title": "New Express Entry Draw On December 14 Issues 2 Invitations For PR - INC News",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE94TTdLQXY4T1I5MGZlODFJa05qVnJfRDFGY29rSFplN0VEd3JjZmJEYnRSVnEzYTFER0RWd0xRbW0tNVM2blMzUk10ZmxQNkZEVzVRWFBPbFFucnJNRjJ3Mk9xdy15TEdBRlNzdzY4V1o1aGg3MlJ5bA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "INC News",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-tay-nghe-1",
+   "published": "2026-12-14T18:46:52+00:00",
+   "fetched": "2026-12-17T16:46:36.953986+00:00",
+   "visas": [
+    "express-entry"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "ca-express-entry"
+   ],
+   "si": true,
+   "score": 6.0
   },
   {
    "id": "622bf03d0e0d7447",
@@ -13798,6 +14128,31 @@
    "groups": [
     "chung"
    ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "b5b22a7d5a4120e3",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Indian Embassy warns of visa scams as migrants face detention in Bosnia - The Tribune",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSW9kUmxNV0dKQUVTWUcwMnA4SzAyV0ZNRklCZWNvbFZHYXRvaVZLRGJ6Y3I0N2l5YUg3Q0tPMU1zYU1iajhrNlkwcmRkVXFUcnZDQnVoOVBsR05EbEpmRTRkdUFWQ2l0SUNPZWlpX01BTnVNdkxDU0lLaUYwam5qbWJtV0FaMW0tNHRpdjFLTUhZdTZoUGI0cWpVNUowY29mdlpJSWsyeFJHa1llV2s5YkNR0gG2AUFVX3lxTE5JRUhZTklpTGpmb2xhNFdRdVZFY2ZWUmFSN2JKNTZZdV9JaHlmbktEcGU5OGtERnlsckw3TzRFbk1SaWV2bGFqU3hoRlJIM0g2LUkyc0ZYcVJnWUVhcnBPdkhSNjNmWFVUQUF2dnhQT1VDbkgyNVh2OHE2MTUtSjljb3Y3MEhDSWlITHNrWks1dC15OHcweHpoZ21rdkxPald0YkY3RFNqVFZIWnh5aHRLYVRFVzh3?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Tribune",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-work",
+   "published": "2026-12-13T02:06:01+00:00",
+   "fetched": "2026-12-17T16:46:36.953986+00:00",
+   "visas": [],
+   "groups": [],
    "lang": "en",
    "policy": false,
    "direction": null,
@@ -29171,6 +29526,31 @@
    "score": 0.0
   },
   {
+   "id": "2e4e36dab3c0f9a1",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "US Expands Online Work Permit Applications for Foreigners, Names 2 Eligible Categories - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMEM2WFhaZGhPemVEVDdfekJCY2ZRbHhJeDZZZy1VcG0tcXNmUV8xcFh2Mmh5WWJpdzJsWVJHVzRRNU9hazJBOXRZanRmNXQ4a3lNMGtvNElDNlB1U21qZnc2OER4LW5XSDdvcUoyTDczd1V5Z2JPUVNaQ3NTMTM1WHJqOWFNZHVTZFRoY3NOUFdqUkVVaHpPVy1TRG0xd2k0WDlrMXZsOGowQWNYcFlCaS1uQVhOOTlubWh1bQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "US",
+   "type": "news",
+   "source": "eu-work",
+   "published": "2026-12-08T08:00:00+00:00",
+   "fetched": "2026-12-17T16:46:36.953986+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
    "id": "e4a5b132de8c9b72",
    "src_group": null,
    "src_country": "EU",
@@ -33271,6 +33651,35 @@
    "lang": "en",
    "policy": true,
    "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "ee7f58be7b26c5f7",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Major changes to Luxembourg work permit rules for non-EU nationals - Luxembourg Times",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQjNpSEdyNVYwN2tiLWx1QlFJVkhTVmgycnB4VkxpX1dpWkdXVGVQbU5rZktNblR6N09sel9DNU1hUXNSTGxRRGlwaU4wSWlNT0UyZEtiU29pZjE5Vk0xdUVVQ2N1WHdlMGdGMVlSdHpKczZ1QXZwZ05UUDZrX0Y5bHFCWHIxUmRnTEV3MXlvQmpVZzB2RF9hUzljR0NfWFZJcnFUSzJhZ0lXcDFsdFdQZ2ViZDdUcEE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Luxembourg Times",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-work",
+   "published": "2026-12-07T08:00:00+00:00",
+   "fetched": "2026-12-17T16:46:36.953986+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
    "prio": false,
    "tier": "press",
    "programs": [],
@@ -55198,6 +55607,31 @@
    "score": 0.0
   },
   {
+   "id": "bb19420678cbfb59",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Spain shifts to the right: what lies ahead for Romanian immigrants? - Central European Times",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOENQajJfdkk1LVFPT0lGcHJjcjdlSEh4TmdtNTFOdmNJWXZBSVNoQnJXczl3a2otREdQQjRwbWZvWVQwR18xSkl6ZHQxQWo2dmtuaVE5OWpMQzhiNzVRX2ZmSl9sWmx5OWlhQWxTT0hYV0lHWGlua3NLOHVDMXpheDFxMEF5aUZYWjJqWmtDTnBEWWp6S1NYWFRocTB6eTJ1?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Central European Times",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-work",
+   "published": "2026-12-01T08:00:00+00:00",
+   "fetched": "2026-12-17T16:46:36.953986+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "31659c946adfef6e",
    "src_group": null,
    "src_country": "AU",
@@ -74129,6 +74563,60 @@
    "score": 0.0
   },
   {
+   "id": "5091abde1472505a",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "US Government Offers 3-Year Work Visa To Citizens of 2 Countries Under TN Route - Yen News",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNX0o3U1lXUVVwd29KeDZZUXYySFB5Y2NRUmJCcDZKTDRwQzE0aS1JOXNZV2RFMFF0TUMzWEhuLU5lbXJHSEo4bGV0Rno5U2J4Q284a3lTaVhsemc1M0Y5OTllRDFCU2RqTVd5d3pxU1Z1WmhTRndndlpnZXQyZE4wNnM5el9wUmdWY3BISEdqb25XeFBveklHamFkc2oxTWtTZThzWU93?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yen News",
+   "country": "US",
+   "type": "news",
+   "source": "eu-work",
+   "published": "2026-11-26T08:00:00+00:00",
+   "fetched": "2026-12-17T16:46:36.953986+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "db466b5b767804e0",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Moving to the Netherlands? Work visa and residence permit fees to increase from 2027 - Business Today",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPckxSTkRuLTE0RTBGbVh6YzFlTnRaNGVJVlB4d18teDcyZDhoSHhJaDI3MktqRTJWWll1ZzVrYmxTYW00ckVxdkVKb29DQWlJLVFObGhLS1FlY2NubzUtLUs4ZktSRGZZSnNLcjJQV0FkNXZ4MGVFSGY0Uy1NTkR1bGdtaGRORk1EQ0x1YURYbW51eUM2b1VyZjVHRXVDSEdUSno5eDFWUUJUckN2bTRwMTNPcmZZZld0dl91b2VsSXVrMUFaUm45Q196cWRNMTZlWEVhSENJTHJOQ0FEWXfSAeMBQVVfeXFMUHNXZERLYTRVeF9NLXFuU01ic0c5QkRVb0lfajRmRHltRTRaSTEyeHh0ZUNjSXlpSVd1b05GVWNqMVlCaVA0T0p6OU50REQ5RGtOYUFGQ0ppMzBBMjlDR2JjWFlCdWNwRjZXdUtxbGZlYkR3WTVSWU5BeEhUWHZmZDVsc18tekhob043dmZ6THBjMEs5SjdTS0dMcW05dGpfVkxiMndkd05BR21SV2hzMGdDcUFhUjVuQUpGSWM1a2VMQW9wRDBESGdrdmlybm9yQUZEbzk2UzNQdVFjbTlkbElIRkk?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Business Today",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-work",
+   "published": "2026-11-26T08:00:00+00:00",
+   "fetched": "2026-12-17T16:46:36.953986+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
    "id": "39a007df45010fcd",
    "src_group": null,
    "src_country": "US",
@@ -78696,6 +79184,35 @@
    "programs": [],
    "si": false,
    "score": -1.5
+  },
+  {
+   "id": "59fd0bffb27ec421",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Switzerland Maintains Work Permit Quotas for 2027 - Erickson Immigration Group",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5IaXJ3OGVXZEZWdXNaQ2NTVUhyaV83S1ZXWkhQMlFhaTRxRkNJUmlyN1I4QnlLX0FLdFl4UE1PcmswLVlWcGtIM2hOMmt5Y1F4M1RLYlRra2NrcGNxNWpseFBDa2VKbXRrUHpLLXFhZWdwRF9rY1J1Rg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Erickson Immigration Group",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-work",
+   "published": "2026-11-25T08:00:00+00:00",
+   "fetched": "2026-12-17T16:46:36.953986+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 1.0
   },
   {
    "id": "79acde32377c78e3",
@@ -86653,6 +87170,35 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "c44c1dcfbf04eaf6",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Romania: New Unified Work Permit System and Online System Implemented - Fragomen",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRVhtcDJocjRXZi1CSkhyYjRTb09WUVItZ3pWM2gyNnNPMTdJYWdJQ3Z1NVV3RTVlb2Fqekx2aGtJbnNCMHcwSWVvVThuc0NwSS1tamswamFqWTZLNFRBZzJmNW05cV9UVjh5M3FrUGdseWN0LXZCQXZGajl3dDduXzFwYm5sZFMwQ1piblRvdzNKdHlZSjNmNVRIQ2dYOWwxM3RCM1JnZGlyTFk?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Fragomen",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-work",
+   "published": "2026-11-23T08:00:00+00:00",
+   "fetched": "2026-12-17T16:46:36.953986+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": -1.5
   },
   {
    "id": "4800c6e71e0e2db1",
@@ -103187,6 +103733,35 @@
    "fetched": "2026-12-17T07:20:18.622673+00:00",
    "visas": [],
    "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "00c06a04350ee4fe",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Sweden Releases List of 2 Occupations That Cannot Qualify for Work Permit - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOR1dVQzZyMUVGYmhnNFh0NktOdnpaUGlBcDhVTllwXzhHZVN2bmk5dTRqX1VuVGVPajktOFpQRGlHdHM1aW8wMWQ3d2VwM2tmLTBEUUdsVFVfTzVvU0hnM1N3RmFadm5jYVVQcExvUVdTYW0wY2hCbWxpalFnMzdqRDVWNnlhM2Q1eFE0T013?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-work",
+   "published": "2026-11-18T08:00:00+00:00",
+   "fetched": "2026-12-17T16:46:36.953986+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "khac"
+   ],
    "lang": "en",
    "policy": false,
    "direction": null,
