@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T14:39:27.743776+00:00",
+ "updated": "2026-12-17T15:11:14.984045+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -327,8 +327,8 @@
   {
    "id": "nz-gov",
    "name": "Immigration New Zealand",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-en",
@@ -339,14 +339,14 @@
   {
    "id": "au-gov-immi",
    "name": "Home Affairs Úc – Tin di trú",
-   "ok": true,
-   "count": 9
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-gov-minister",
    "name": "Bộ trưởng Nội vụ / Di trú Úc",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "us-gov-uscis",
@@ -387,8 +387,8 @@
   {
    "id": "cb-en",
    "name": "Google News – Quốc tịch đầu tư Caribe",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-travel-vn",
@@ -406,13 +406,13 @@
    "id": "ca-travel-vn",
    "name": "Google News – Du lịch CA cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 3
+   "count": 0
   },
   {
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 29
+   "count": 28
   },
   {
    "id": "nz-travel-vn",
@@ -448,7 +448,7 @@
    "id": "eu-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch EU",
    "ok": true,
-   "count": 4
+   "count": 3
   },
   {
    "id": "nz-du-lich-vi",
@@ -538,7 +538,7 @@
    "id": "au-sheet-tay-nghe-1",
    "name": "Sheet – Úc – Tay nghề (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "au-sheet-tay-nghe-2",
@@ -682,7 +682,7 @@
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
    "ok": true,
-   "count": 15
+   "count": 16
   },
   {
    "id": "ca-student",
@@ -747,8 +747,8 @@
   {
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
-   "ok": true,
-   "count": 26
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-golden-visa",
@@ -766,7 +766,7 @@
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
    "ok": true,
-   "count": 18
+   "count": 19
   },
   {
    "id": "eu-work",
@@ -801,8 +801,8 @@
   {
    "id": "eu-uk",
    "name": "Google News – Châu Âu – Anh (UK) · Skilled Worker, Du học, ILR",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-sheet-chung-1",
@@ -898,13 +898,13 @@
    "id": "nz-sheet-chung-1",
    "name": "Sheet – New Zealand – Chung các loại (1)",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -986,6 +986,60 @@
   }
  ],
  "items": [
+  {
+   "id": "11ceaca4f6eca89e",
+   "src_group": null,
+   "src_country": "US",
+   "title": "FFVA Urges USCIS To Address H-2A Processing Delays - Citrus Industry Magazine",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPclRFamk5N2dYRVBqMmwzSnRPaFRqUkF2S2ZfRXN4VHBTUkxBVFE1T09uUy1Ic1R4Q250R3dYVFR5ZEZIbDBuaWR5d2liZGYxX1NCNUFRRWNfaWR6SnViaUFUVmduZTctQVNHa1MyWGJXUEhaenFIcDJkRmdhcmdzYnUwRGpoMGdBdXZqQ0lKYw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Citrus Industry Magazine",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-17T15:00:00+00:00",
+   "fetched": "2026-12-17T15:11:14.984045+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "d6ba602c645e861f",
+   "src_group": "tay-nghe",
+   "src_country": "AU",
+   "title": "Australia changes skilled visa requirements for foreign workers nearing age 45 - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSDFENlRzNEt6ZXN4a1g4ZThPUnlQLXh5aV92dEVqN2xRVXpLbU1fM0VQMTlkRDNtN2N0STNlVWtqUXU2ejlWbnEzaW8yNFVFV0VpdmpMaUlfbEZIcGwydE11UGhxOHI0OF93THBOUzJHcHVpT2FKUmRvRUVZU1piQkhMTTV2bkJrbWJjQ0RyOTBrenl2OGs0WmJEdTBsYU5vS1E?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-tay-nghe-2",
+   "published": "2026-12-17T14:41:22+00:00",
+   "fetched": "2026-12-17T15:11:14.984045+00:00",
+   "visas": [],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "au-migration-program"
+   ],
+   "si": true,
+   "score": 3.5
+  },
   {
    "id": "2e00958611e7b868",
    "src_group": "khac",
@@ -1392,6 +1446,37 @@
    "score": 4.5
   },
   {
+   "id": "20ec87e9f04c199e",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia announces new skilled migration points test for overseas workers - The Financial Express",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVWNCSXhxUkI0eXBNbmpLc2I1WnhSU1B0NE5YSm1jUmdSRXhyMDV1T3VPS0twUTBTSy13ZFBURHJ2NGh0cGNPMFdyM3NiWFdnalFUNkk1X1RqbVVSV0tWcGNvamZfMm1zNUhSVE5nOFh1Ti04M09zSEp2Q21XZUlFRWE5aEtkd3NIREJsZjJSTGJpNFRKNzBaTHduZkoydmh6a1lDLTdUdjhIYTM0U041NFpoeTM2NU1jMW1fRmFMNHdnZjBXSWZkVdIBzwFBVV95cUxOdS05RW02QXplR1h2MDVydmk5c2FHRG03RExTNzZmM3hMazBWa1ZtMDVPc25wN2s2aml1YThBWktidnVBdkRCSmJ1Z3pmdVlVUkxLbURzLXFYckFINkJvdzdId0FUQ2FiMEpDanVlekZoaThLZWJsemZqTzA4dHc3T1FNbUlDd3J0RHNNUWJMX3R1Ym1KMHg1N0N0ZkgzQ29Da295OFV0TmFtWGZsM2QzcmcyMHJqSEN3a3hxUXFhcEVqSnh2SEVCbUEyRjlsc28?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Financial Express",
+   "country": "AU",
+   "type": "news",
+   "source": "au-skilled",
+   "published": "2026-12-17T13:37:32+00:00",
+   "fetched": "2026-12-17T15:11:14.984045+00:00",
+   "visas": [
+    "skilled"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "au-migration-program"
+   ],
+   "si": true,
+   "score": 6.0
+  },
+  {
    "id": "4bd03f82d71a9094",
    "src_group": null,
    "src_country": "US",
@@ -1637,6 +1722,66 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "d02ec4d6f3a63480",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "New Zealand Lists Evidence Foreign Spouses Need to Obtain Residence Visas - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRlFXdHpCVWF1VFpuQkdjMjNBTWJDeDQzT1FxejlTUVRpb29CLW9Pdm11SEtyWFFGWEM0NGk4YjRDVlhfNHNqbGtweE5zc2FNWU0xZ1J3WlZIclRRdnc1RlNWR2NkT1N5bDQzaHYxU3JhTXFtRVJGRWRwT3VuSFZUd2EwNmVNTV9BQXppNDZnNmJ6ZnJncWdyS2o0SHFYLWZ3NTN3?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-17T12:18:11+00:00",
+   "fetched": "2026-12-17T15:11:14.984045+00:00",
+   "visas": [
+    "residence"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "4f1dc2f6da38856b",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Fastest Golden Visa in Southern Europe: Italy in 3.3 Months - IMI Daily",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdk10bVRncXJXX1B4THdXNTJOc05rMllFVHJfbVVwdUQtVF9hNzgzRGkweC1TV3RuZldYZld3d3pFdzJ6eTltWnlHblVkSGl0dWRWNTkxNm5hQllaVm5qQWprdDNtYWlUdS0tSi1tMWMzU09MUnl6cmhaSjJ4WTRjUm14NEx4Y2ptYkhRcHJ1MUg0OEtzX2hRUzdUQTdRN2pGdkFVNFVXam9vWjd6V2lRMW5GMEQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "IMI Daily",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-golden-visa",
+   "published": "2026-12-17T11:55:32+00:00",
+   "fetched": "2026-12-17T15:11:14.984045+00:00",
+   "visas": [
+    "golden-visa"
+   ],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [
+    "eu-golden-visa"
+   ],
+   "si": true,
+   "score": 2.0
   },
   {
    "id": "aa61f0ab7c11d417",
@@ -3010,6 +3155,31 @@
    "score": 0.0
   },
   {
+   "id": "c5fe10f2fb6514be",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australians unable to access Visa and Eftpos gift cards just days before Christmas due to tech issue - Daily Mail",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NMEZZNXZSbDVsa3BqUWs3bzlPaS1XSmJsVjNDQVZub1ZubE1qLUp2bDYzMUVhUm9ua3I5Zm5Wb3kwMVVMcWplOEx0Mk5pdUo2b19PVzU2TFVyMVBaOWhNZmpyT2tGTFVLNXh1QjhQdGswU3BuYUlmM3F4WjlLVVk?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Daily Mail",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-17T02:52:00+00:00",
+   "fetched": "2026-12-17T15:11:14.984045+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "f49d55883ff57e1b",
    "src_group": null,
    "src_country": "US",
@@ -3058,6 +3228,33 @@
    "programs": [],
    "si": false,
    "score": 5.5
+  },
+  {
+   "id": "b0e3019a0b420435",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "Court imposes travel ban on former AL lawmaker, family - New Age BD",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9sLTJYdlVDZ2xkaEplVjVkd052MzdtUnlsZ3VpMXplWXRsaVdsS2VhWVhjZEMyZHI2a3NWc0RWTnNEa1lYc3lUa0Z4WkR6YmlVZElqOXo0c25lVXczUGVmcXl3QUlEWHhQVEEyX2RtUTFhbDRNLXVpSWR6SWpkZw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "New Age BD",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-17T01:43:37+00:00",
+   "fetched": "2026-12-17T15:11:14.984045+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "acca12f57da6ec83",
@@ -62581,6 +62778,33 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "ba35718437ab4b2c",
+   "src_group": null,
+   "src_country": "CB",
+   "title": "Nevis weighs $1 billion tax-free zone pitched by Bitcoin investor Olivier Janssens - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORElIWm5zNXNPQi1pT05aTmJkQTFwWmZpOGlFXzlVMzZuQkJOd3RlZnM4REhLMkVEYUNDMUJSNjRlbHpLamt6Y0g5SHlEZTdLU3lXYWVxZ1dreWl6b1R1V0pmWHpVc2tTSHRRQXRObXRMMTRtMXFzNXFmYWVYanVuZlhORlc4bjBuRHdza0hjajFUVUktOXo0MlJXTWdTVXFVRzNYUFpMVVpqVVNfZE5Yd1NpeTRiUmcwQ0V3MldKUFoxRHNhZ2VJallyVUFaWmJ1dzJDaERDRWQzZF9WRU1j?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "TradingView",
+   "country": "CB",
+   "type": "news",
+   "source": "cb-st-kitts",
+   "published": "2026-11-29T08:00:00+00:00",
+   "fetched": "2026-12-17T15:11:14.984045+00:00",
+   "visas": [
+    "st-kitts"
+   ],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
   },
   {
    "id": "c93ca0a2da7365bb",
