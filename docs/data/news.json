@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:35:34.075504+00:00",
+ "updated": "2026-12-17T12:07:25.575287+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "id": "nz-travel-vn",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 40
+   "count": 38
   },
   {
    "id": "au-partner",
@@ -508,7 +508,7 @@
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
    "ok": true,
-   "count": 21
+   "count": 20
   },
   {
    "id": "au-citizenship",
@@ -532,7 +532,7 @@
    "id": "au-sheet-chung-3",
    "name": "Sheet – Úc – Chung các loại (3)",
    "ok": true,
-   "count": 1
+   "count": 2
   },
   {
    "id": "au-sheet-tay-nghe-1",
@@ -549,14 +549,14 @@
   {
    "id": "au-sheet-tay-nghe-3",
    "name": "Sheet – Úc – Tay nghề (3)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 3
   },
   {
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "id": "au-sheet-dau-tu-1",
@@ -568,7 +568,7 @@
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "id": "us-eb5",
@@ -603,8 +603,8 @@
   {
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
-   "ok": true,
-   "count": 27
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-visa-bulletin",
@@ -658,7 +658,7 @@
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "us-sheet-khac-2",
@@ -682,7 +682,7 @@
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "id": "ca-student",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 21
+   "count": 22
   },
   {
    "id": "eu-golden-visa",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 29
+   "count": 27
   },
   {
    "id": "eu-student",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "nz-family",
@@ -903,8 +903,8 @@
   {
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 9
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -922,13 +922,13 @@
    "id": "ae-sheet-chung-2",
    "name": "Sheet – Dubai (UAE) – Chung các loại (2)",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -975,8 +975,8 @@
   {
    "id": "cb-dominica",
    "name": "Google News – Caribe – Dominica · CBI",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "cb-regional",
@@ -986,6 +986,91 @@
   }
  ],
  "items": [
+  {
+   "id": "e6a16d2fcae69d49",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia revises skilled migration visa requirements for foreign workers - Yen News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZGRsTlJwUXh2bFdRUjhZeW0zaC0xYmFYaFFrRmtzeWx4MnMwMVoxdWtrZ19tTDNEempBVHZ2V3JiVUJfSG5OT0MxTnR5bzRIanBsSERVdjhaRm5RZjdGQTRnZGVCbTJEVDhxb1FRX0M4aGlpcDIyS0cwYmhQd041d0FCalpoQ1htZDVaMk9Qa0Z3c3RqY2FTWFlJSGVhT0E?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yen News",
+   "country": "AU",
+   "type": "news",
+   "source": "au-skilled",
+   "published": "2026-12-17T11:54:34+00:00",
+   "fetched": "2026-12-17T12:07:25.575287+00:00",
+   "visas": [
+    "skilled"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "au-migration-program"
+   ],
+   "si": true,
+   "score": 3.5
+  },
+  {
+   "id": "452b4795d95ccfc7",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia Announces New Age Requirements for 3 Permanent Residency Visa Categories from July 2027 - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNS2dPdVNxWG1yU3hGell2dlhsay1ieFVBbUVCd0hrb2FiVmV6NE4wSDYzM0VPbzNHeldJdy0tVXFZSzhsR3RTM1hWd29kQXY2TVJlcU1OcTcyUnROYXJJQVR1bHRRSDNOclBjSjQ2Yno5NGY3ZHkzYnE1RU5KaWNVNXdueEJPUTkwcWVRR2ljZkF0LWp6Q28tWDVlTXYyQXZ0SXNBMjBjUHZOMl94M20wU2tLQWItZjh2endVVQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "AU",
+   "type": "news",
+   "source": "au-skilled",
+   "published": "2026-12-17T11:42:41+00:00",
+   "fetched": "2026-12-17T12:07:25.575287+00:00",
+   "visas": [
+    "citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "947a6b3e352760fc",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada suspends previously approved visas, residence permits of 3 African Countries - Vanguard News",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSm1CQzhBc190eFJJaG1MOXB0dzF1ZlJELUpyMEp1dmVYUjVkclhrX0lxdm5XYmdIYjZaRzNGTlFoUFMyM1FFRXNEc3FkTlZ5WnJWY2R1X3ZMU21uQkhKeUVuaXl4OXV3bFAwLWR6X2VJam1PcUxVX2Znb1VhMTYtYVpqTFdvTEc5NFlVcjVoanFnMkRlQjQybllJb1RjQzZtNHB1SVNrUG9uNlV2TzFadjlDMDNUUkZaWEtR0gHAAUFVX3lxTE5URUlkY29Td2ZDTWR4ODlUUkZ6S3RRc3VHZ0ZvaXJHNkZmay13VXFrekVoNm5ib2tPWmtPZUZEYUl6UHh0OV9YZFhvWVNsMHM0Q1NaUjRFcWppTFo4ZWJSR0d0cEdpcUlXNWxhTTFNcFppZ01LOGE1VnpPb3F1UzJsX0o3cGY1WGpSV2pJNzAtejhINWJ0eVlMSGpBRVZva3R2QTMtOENVS05VV29UMzdFQjVQVmtoMG9aX3FoN1hBWA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Vanguard News",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-family",
+   "published": "2026-12-17T11:37:04+00:00",
+   "fetched": "2026-12-17T12:07:25.575287+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
   {
    "id": "720c51387c354b29",
    "src_group": "chung",
@@ -1012,6 +1097,31 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "beface725ba4b3ad",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "Full List: New Zealand To Hike Fees For Foreigners In 29 Countries Applying For Visas From January 1 - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQT0J0elNGaWdGQWRLYUgwNm8zWDhmNExsU2NROEhQdWd5QlM2YkNkTTFadUZWSjIzZ0duTnNvQUNtZUNURENEOHJRVjZEbWF4UUtjY1AxSDV0VHBBQ1VUa0VFdEdtQ1M5MWtZNjc3dVN3eWhJdXZhYnVOZl8tazRUd3ZLQi1IYkZDWkFJVnFnTGJDajZtckJUcXREMVZWX0dpc2lURlFJZUl4RlVGa2xyZ3Nn?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-residence",
+   "published": "2026-12-17T11:11:02+00:00",
+   "fetched": "2026-12-17T12:07:25.575287+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "9ad826e4deb97b22",
@@ -1373,6 +1483,37 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "7590165ac6438981",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Portugal’s Golden Visa Funds: Eligibility Is Not Investment Quality - RankiaPro",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaGZhX3hpM3pVYk9uUGhVcEVaZ1NwOVBwVGZ1bnF6d0VVemZlTXktamh3ck45ZU5UUHZnN3MzckFSb0tJVlkzNTctc0s1MGQ2Mkt5VEhsRE9MNC1uMG9fSlpTZDBOek44d1JDTjk4OWtKNXg5ZlE3bVNxYkFyTmthTmg4ZGU1NDhhREJjdmRzQkpjSms5N2JVV3daZnRzbGlLa3c?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "RankiaPro",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-golden-visa",
+   "published": "2026-12-17T07:59:52+00:00",
+   "fetched": "2026-12-17T12:07:25.575287+00:00",
+   "visas": [
+    "golden-visa"
+   ],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "eu-golden-visa"
+   ],
+   "si": true,
+   "score": 3.5
   },
   {
    "id": "d1d615a008aab2aa",
@@ -5185,6 +5326,31 @@
    "score": 1.5
   },
   {
+   "id": "adc5502a73c9a06a",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Government crackdown on 457 visa breaches - 10 key requirements - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQmxLckI1UjRzS2YyN2p0Nk83N0pZV3pXcWZDYlVqYmRvdjk0SDVMcHdmSUVBaUtNc3FjZDlqTmJtbWhHalZrZGpHT3FNUWQ3NGpTSGdYOHROX0lteTFfcktEc3pha1dnZC1LMXk2MUJ3elhyUUdDQmFvWUhIUmNGeWRBUFpTWlZGZUJzUjdKTThTLUprQU9tNi1mLXQ5QUdEQVBtU1FLc3ZiZ3oxaVh2M2l5LTFLR1ExdmxjZnR3?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal 500",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-16T06:11:03+00:00",
+   "fetched": "2026-12-17T12:07:25.575287+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
    "id": "cace5db42e7cc232",
    "src_group": null,
    "src_country": "NZ",
@@ -5463,6 +5629,39 @@
    "programs": [
     "us-eb3",
     "us-visa-bulletin"
+   ],
+   "si": true,
+   "score": 6.0
+  },
+  {
+   "id": "180ab356ddeba86c",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Breaking news: 457 visa to be abolished – reforms to employer sponsored skilled migration programme - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxORXlocWZEUDhNZkw0cFBVTTR6RDdFcGk4UlFDR0E2ank1QktQdkxFTTVBdnl0Y2w4bzZ0T2VWQUhIXzlPSGdqdjlxcUdFSTAwd1loMHhzZ3haOVJsb0ZkRjR4WHZRdUdPb3Y3WWVlNGtOcjJaTkdtc3Npdm1zMVotNGlEMTg0dEQzRmpkdHNrVkM1WFV1aHJVc0VLMjAtdHFzUGY2c1RLM0JUSTJTOGFLbE1uMGNoY1JOWTdmQjNWb0FseE00cGpXWlAwVEdnTXd5YUxDRjRVa2xpT2Zhem9Qb3RWdEdhbU5ieFVUSV9mNFI0VnYyNVlqRGVn?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal 500",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-16T03:11:17+00:00",
+   "fetched": "2026-12-17T12:07:25.575287+00:00",
+   "visas": [
+    "employer",
+    "skilled"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "au-186",
+    "au-migration-program"
    ],
    "si": true,
    "score": 6.0
@@ -56403,6 +56602,31 @@
    "score": 2.5
   },
   {
+   "id": "46314cee84bb338f",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Germany: Migrants and their descendents twice as likely to live in poverty, report shows - InfoMigrants",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVTV6bjJObE1HSHVuOC10WC1qVGRJVHJwNW03STE1dmp2UUZ0NzQ2LVgzZEdxUElJMzVKNnVlSDRIazJpdjE2MjIxVE9mQUVEd3dGSUJicWVvYUtNeDBKeUlyZmlMUC10R1Vuc2V1TjR2eTNOV3AwdGVUc1Y0MTUxSWJFdzhSZXVlXzdva1ItYUM1SmJ6SDYzY1pXTHZENE9Qa3RoZFlVTFl6bkJndTExWFpZNk5pZGpQLVYxV0ktRFY5NXlPYjdfZg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "InfoMigrants",
+   "country": "EU",
+   "type": "news",
+   "source": "au-citizenship",
+   "published": "2026-11-30T16:29:30+00:00",
+   "fetched": "2026-12-17T12:07:25.575287+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "ac183180cf78b23d",
    "src_group": null,
    "src_country": "US",
@@ -58610,6 +58834,35 @@
    ],
    "si": true,
    "score": 6.0
+  },
+  {
+   "id": "01b23e0217158d02",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Reform UK pledges to scrap Graduate Route \"scam\" if elected - The PIE News",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR3pFT2dHMG81M3dBT25pdklKV2VxREV6cngtVHQxSUhxbUgzanRhY2JJQWdxLU13ZHpoVXdEdlU0VlFidG5ub1diUVI3aDJjVnZSaGxBUVkzQjVvcWdjTHZJRkhVZkpUa1c2aGg2NTNVb0ZaVkRxUnRHazFkNGZIUkZRc3RSbVdu?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The PIE News",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-uk",
+   "published": "2026-11-30T08:00:00+00:00",
+   "fetched": "2026-12-17T12:07:25.575287+00:00",
+   "visas": [
+    "uk"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "601b573fad0f211a",
@@ -68072,6 +68325,35 @@
    "score": 2.5
   },
   {
+   "id": "9b55be6a6ab70c21",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "UK Home Office Publishes Code of Practice Compliance Report for Migration Transparency Statistics - CASRAI",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcTZSYURkWldMUXFCRjY0WGUwdkstYmRtOXo5NzlLUkNVSGFwY3dORXREWDFnb1pkS1loM29tWmhhZ1pLOUNNUDNadEhmb3hyc2xESndYVHNLQkc3OVdPZFNBWWVQNG1QanNpRS04V2RPaS10OG5fQTlsTVBrbDZlUlBPRVpVQUlGWjVtSDNucHlKUHMyTVNGaEE0NC1xaDdaczZsNENyenAwTWNr?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "CASRAI",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-uk",
+   "published": "2026-11-27T08:00:00+00:00",
+   "fetched": "2026-12-17T12:07:25.575287+00:00",
+   "visas": [
+    "uk"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "294b05dcf9ef831b",
    "src_group": "chung",
    "src_country": "US",
@@ -72524,6 +72806,35 @@
    "programs": [],
    "si": false,
    "score": 4.0
+  },
+  {
+   "id": "7f3372a0895afbc2",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "IRC UK Responds to Home Office Net Migration Figures - International Rescue Committee",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPU05CLVpMdFZpN3NEX2NtSHVWTHo4VEQ5bGdFLU9QQUs4bmQyQ0xHZlEwaHlvX25FZXRfUEJJVUVIMWVYOTBwcy1zeEhwM2VYM2wtQ2E1MmMwQUdyd3lUZDZncnA5aWV0LXFpMDBKdHJ3enpyRnphdTN1VE96NWJlYkdtNWdWQmZDRjczVm5OajVZM0xfbmc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "International Rescue Committee",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-uk",
+   "published": "2026-11-26T08:00:00+00:00",
+   "fetched": "2026-12-17T12:07:25.575287+00:00",
+   "visas": [
+    "uk"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "39a007df45010fcd",
