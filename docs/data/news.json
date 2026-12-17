@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:11:48.112533+00:00",
+ "updated": "2026-12-17T05:43:36.588457+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 37
+   "count": 34
   },
   {
    "id": "au-travel-vn",
@@ -453,8 +453,8 @@
   {
    "id": "nz-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch NZ",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "ae-du-lich-vi",
@@ -465,14 +465,14 @@
   {
    "id": "au-skills-in-demand",
    "name": "Google News – Úc – 482 · Tay nghề tạm trú (Skills in Demand)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 10
   },
   {
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "au-skilled",
@@ -538,7 +538,7 @@
    "id": "au-sheet-tay-nghe-1",
    "name": "Sheet – Úc – Tay nghề (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-sheet-tay-nghe-2",
@@ -561,8 +561,8 @@
   {
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
-   "ok": true,
-   "count": 36
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-khac-1",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "us-visa-bulletin",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 31
+   "count": 30
   },
   {
    "id": "eu-student",
@@ -784,7 +784,7 @@
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "id": "eu-family",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 27
+   "count": 28
   },
   {
    "id": "nz-smc",
@@ -856,7 +856,7 @@
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
    "ok": true,
-   "count": 12
+   "count": 13
   },
   {
    "id": "nz-investor",
@@ -873,8 +873,8 @@
   {
    "id": "nz-student",
    "name": "Google News – New Zealand – Du học NZ",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "nz-post-study",
@@ -885,8 +885,8 @@
   {
    "id": "nz-family",
    "name": "Google News – New Zealand – Bảo lãnh gia đình · Parent Boost",
-   "ok": true,
-   "count": 7
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-residence",
@@ -904,7 +904,7 @@
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -916,13 +916,13 @@
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 26
+   "count": 25
   },
   {
    "id": "ae-sheet-chung-2",
    "name": "Sheet – Dubai (UAE) – Chung các loại (2)",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-sheet-dau-tu-1",
@@ -986,6 +986,110 @@
   }
  ],
  "items": [
+  {
+   "id": "69e65695f518a696",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australian net migration figures fall to their lowest point in four years - The Guardian",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdmEtM0x2OUg1SGM3QThZaXRSUGFUTGNvcHNRR2l6c0EzeThjTGFvTHpNVlUtWDdyRnJwT0ptQmV5aVhNcnFHak5fZzFMWEg4eE1xaWtfT1duMVpSQktOZXpqVk0xWXVwTl9UWkdaemo2TkZsekZ2VmhjWW9qLUQxa1ZvOFZpSmZkSm5udEU3Z2ZjemQ5VXhEa3d6SkxzTHNiSm80SlBiLUM4dw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Guardian",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-17T05:18:00+00:00",
+   "fetched": "2026-12-17T05:43:36.588457+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "2ca2c3765ca459d5",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia's skilled visas: Age, qualifications and partner rules to change - Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMGFtZUdLSjhaUGp6VWhSMFZiU1FwWVFqUnY4bElPeFZnbEdjbjJscTVJeXhZczVRdUdCZ2Z4REo1amJQcndiZFJvbWktWFdnVUhhUXBUZ0JiSENSZVFZVUptYUlxVkhKek1kUGJCM1A0ODJudXhqSHJabXZRMTVvOVBoM2VOejJ3TFdKNUZvUFV5dllxYW5RR1NIQ1NtbkctdkZEZ1o3bkRTN1NMa2RScERBUGtaZkJlemdSbWlIVVVPVjZQSHpWbEJRSWxwVDBnRnpVetIB2gFBVV95cUxNbU4tV0JmNEk0eTZQckRlVFVpc2VjTTM0M1JVRUo4bC0xY21RYzFaeG1pUmE3VWo5djRpSXI5N2pfTXdpcmszQWk4NFQtVjBpNDI5SFJYbnVXdFFhcjQzb09tQWE4WkFrNUI0emxLOFJUYWRQWGNhVGVTeHRmZzlmWnRmdG9qMEN4dVc1eTdFZTBwWUJQRGJGNVFmX0FxenZRM3hQQ09SUWkzc3Z0NjhYWWh6QnVQSGZyLVBiSVBvVmpuQjZuVnpOS1dxRXVmeHVXcWQ3RnBFaTJNUQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Business Standard",
+   "country": "AU",
+   "type": "news",
+   "source": "au-skilled",
+   "published": "2026-12-17T04:58:12+00:00",
+   "fetched": "2026-12-17T05:43:36.588457+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "edb2ef672c421209",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Over 58,000 Malaysians Gave Up Citizenship Since 2022, 93% Became Singaporeans - TRP | The Rakyat Post",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOS0huOGJUZERzV3BNbHpTN09hUC1mYVdfcGUzWTFsc2x1cnJwQVFhR29LYlRjelVMRlB4S09BNHNnd3V1OHZHbzdFVXhPb0dxcS1Meko2UkNDRUVVSzBGOFJ6bDhuR1ZkekF2R3huTndfVjBXVlpfdzhPcERtRExiMVdwVmpiYmVKUURSQkk4N2liY1ZvOFJKQm5xMWYzTVNINjk4Z09nZWhVbFBjNkdEQUlZZDJlUEQzR0NVTlB4Yw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "TRP | The Rakyat Post",
+   "country": "AU",
+   "type": "news",
+   "source": "au-citizenship",
+   "published": "2026-12-17T04:36:25+00:00",
+   "fetched": "2026-12-17T05:43:36.588457+00:00",
+   "visas": [
+    "citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "248aa66e3ee9e7b9",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "New Zealand migrant wins appeal over 24-cent wage shortfall: Lessons for Filipino workers - The Filipino Times",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcnBjWm0tVU5NakNiQTZCM1k1bHk4c29NVDdLbGFzWURxMGxIaTJDNEdkUGZfVHhPZnhpNjE5dUlGYUtFTE9IWnVocmEyaTFiWi1rLVp6eFhEQ2ZKQlZOcTBGX1lLYnlmQ01xVXdCaGdxQTdVTXVtRzBFQ0duSm82RUtXRGZMdGlrZl92YnhRcE9yRW9XbDBtOUN3R2hmM25XTE9KWEVBSVdXLUVPaXp5bGpicEs5LWdnbE83RDcwVl91dG1rb3NvckpCcVdabE5z?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Filipino Times",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-17T04:16:55+00:00",
+   "fetched": "2026-12-17T05:43:36.588457+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "1ad4a089a7a39e91",
    "src_group": null,
@@ -1228,6 +1332,35 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "aa681bb69bd7a15a",
+   "src_group": null,
+   "src_country": "US",
+   "title": "USCIS Makes Critical Announcements For The Upcoming H1B Cap Season - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTzZVUG16UHBRc3N1dFJseXNrc0swbGZmcjNtVzJucmJFXzZRaG1pdmZNU1dNY0ZkaUd3WkdscktYZUZvUUY0NkNRbXY0bWlmSlFEekZfeW1UcUw2MGozZmpMbG5hNjMzUUdJVUgtLThOem1JMDhNNW5tQ2RWQnRQSXhZUENSYnNwa1hTdEV5QS15V2hQQU1KU08tVzlFQlkwRkwyc2NvWkRZa2ZwNVYzZVBaNDN0aFZNVGp0TzhmN1g1ZzNRQmFBS2dB?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal 500",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-17T01:06:26+00:00",
+   "fetched": "2026-12-17T05:43:36.588457+00:00",
+   "visas": [
+    "h1b"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "85d82177f4b5c50e",
