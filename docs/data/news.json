@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:50:11.136596+00:00",
+ "updated": "2026-12-17T18:21:56.854371+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -340,7 +340,7 @@
    "id": "au-gov-immi",
    "name": "Home Affairs Úc – Tin di trú",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "au-gov-minister",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "id": "nz-travel-vn",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 26
+   "count": 27
   },
   {
    "id": "au-du-lich-vi",
@@ -472,7 +472,7 @@
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-skilled",
@@ -508,7 +508,7 @@
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
    "ok": true,
-   "count": 21
+   "count": 22
   },
   {
    "id": "au-citizenship",
@@ -538,7 +538,7 @@
    "id": "au-sheet-tay-nghe-1",
    "name": "Sheet – Úc – Tay nghề (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "au-sheet-tay-nghe-2",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "eu-student",
@@ -795,8 +795,8 @@
   {
    "id": "eu-schengen",
    "name": "Google News – Châu Âu – Schengen · Du lịch, ETIAS/EES",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-uk",
@@ -825,8 +825,8 @@
   {
    "id": "eu-sheet-dau-tu-2",
    "name": "Sheet – Châu Âu – Đầu tư (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 1
   },
   {
    "id": "eu-sheet-khac-1",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 28
+   "count": 27
   },
   {
    "id": "nz-smc",
@@ -898,7 +898,7 @@
    "id": "nz-sheet-chung-1",
    "name": "Sheet – New Zealand – Chung các loại (1)",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "id": "nz-sheet-tay-nghe-1",
@@ -916,7 +916,7 @@
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 26
+   "count": 27
   },
   {
    "id": "ae-sheet-chung-2",
@@ -986,6 +986,56 @@
   }
  ],
  "items": [
+  {
+   "id": "634773fd0b8e2d2f",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Official | The United States lets some foreign travelers enter legally without a U.S. visa if they get electronic travel authorization - El Cronista",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPb0RIRHZkVDNVbEw4YjFWSkFyOGVYc3VBVU9LT2tLalIwQ0tTR21xMmMya21LejdScnBjUnNaZDFjaGd5dVFEQXBOa0FSNmFjRnlCVTBOTjFWVjJ0ME0xSjR3S3hRQUxRTzVGS21DdUxsdjJ0WUxhT3dLdWE3bmFzclRub3JtSUFCb2x1YXRPTl81eXEtNm5LODAwenR4ZmxmNEdacXJZX0p1c3lsNWlZcV9HQy02endHNjVXOWFlc0lSQkJtUEdSRGdpWjR6WXZUUEhsY0ZUSzZVS2xyRURSLW5oY0czMXFacm5lRnVwOHZGbUh1WEVORlE5NzYwWG13?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "El Cronista",
+   "country": "US",
+   "type": "news",
+   "source": "us-visitor",
+   "published": "2026-12-17T18:14:56+00:00",
+   "fetched": "2026-12-17T18:21:56.854371+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "cfb72654d9e68f94",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "New Zealand shares age limit for foreigners to get direct residency without wait - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObHBGYkRkS09MLUhsQXpkeW0zTXZjQWVCSmR1OEU0MEdFRld3ZTg3a1c0bXdlS1FtZnVIcXNGUDBzTkk3azRiRXZUX0NzUkZVaGhLRFdjSGdhWjJqMjFpMnZaUU93WU1XXzdKVHRxZVVPV1JnVjFCZ0RLQWVFMC1LeU5YaV9RNkpvRVhyUlZDRkVzNmRCM1RfNjhWYy1xT3FHeWQyaFVtZTBtejVl?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-smc",
+   "published": "2026-12-17T18:10:59+00:00",
+   "fetched": "2026-12-17T18:21:56.854371+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
   {
    "id": "bd8b424f94fd9eb7",
    "src_group": "chung",
@@ -1815,6 +1865,33 @@
    "score": 6.0
   },
   {
+   "id": "4bbde09cdab62ccc",
+   "src_group": "khac",
+   "src_country": "EU",
+   "title": "European ECB Interest Rate Decision 2.90% vs. Exp. 2.90% (Prev. 2.65%) - Newsquawk",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUW9JTVBwdktMeFI3N0RkM2ZfMU45c2pqeHFPTDhoTEx5WWRaLXdwajVJbUQ2dUFHcXRHUmZQVEZZTzN6bnBXa0JIaTRmbVRLUU5nX2FFRzdZeEVjM0pPdUJ1QWx0TU1rclR4Y3o0Q3ZscUZfT3dqR0VoaWw2cVZ1Y25WWWNkYTBSMmNmb2tVZXhFWURqaXRmVmk4OA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Newsquawk",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-khac-1",
+   "published": "2026-12-17T13:35:00+00:00",
+   "fetched": "2026-12-17T18:21:56.854371+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "4bd03f82d71a9094",
    "src_group": null,
    "src_country": "US",
@@ -2543,6 +2620,33 @@
    ],
    "si": true,
    "score": 2.0
+  },
+  {
+   "id": "9201f5b0c2272ecf",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "US Supreme Court Upholds Latest Travel Ban - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSVhsME5PWUJQX2N4empXaDVHUGhaYTdQNkxfb0ZlMHVvY0laVmRRUW45TGM2YzdEcW5lVUpBZUhJazNsV2xzZTJPc18yRGxYYTRGdFMycm9qRm9NamZHMzg0SXBITlo1MW13cE5nbG5vdjJhdHo1MkJJRms1a1VMRGlOZTJ4TXR6WVZaRjc4U3FmT191R0tFSzhuVkN3VEcySGkzRmNGSkR2QQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal 500",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-17T09:38:03+00:00",
+   "fetched": "2026-12-17T18:21:56.854371+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "e53a0c27b0fe7506",
