@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:10:28.019963+00:00",
+ "updated": "2026-12-17T23:42:18.314657+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 33
+   "count": 31
   },
   {
    "id": "au-travel-vn",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 28
+   "count": 27
   },
   {
    "id": "au-du-lich-vi",
@@ -466,13 +466,13 @@
    "id": "au-skills-in-demand",
    "name": "Google News – Úc – 482 · Tay nghề tạm trú (Skills in Demand)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-skilled",
@@ -538,7 +538,7 @@
    "id": "au-sheet-tay-nghe-1",
    "name": "Sheet – Úc – Tay nghề (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-sheet-tay-nghe-2",
@@ -556,7 +556,7 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "au-sheet-dau-tu-1",
@@ -592,7 +592,7 @@
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
    "ok": true,
-   "count": 11
+   "count": 14
   },
   {
    "id": "us-student",
@@ -730,7 +730,7 @@
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 20
+   "count": 19
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -783,8 +783,8 @@
   {
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 11
   },
   {
    "id": "eu-family",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "nz-smc",
@@ -856,7 +856,7 @@
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
    "ok": true,
-   "count": 11
+   "count": 12
   },
   {
    "id": "nz-investor",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "id": "nz-family",
@@ -898,7 +898,7 @@
    "id": "nz-sheet-chung-1",
    "name": "Sheet – New Zealand – Chung các loại (1)",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "id": "nz-sheet-tay-nghe-1",
@@ -916,7 +916,7 @@
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 26
+   "count": 27
   },
   {
    "id": "ae-sheet-chung-2",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -1012,6 +1012,31 @@
    "programs": [],
    "si": false,
    "score": 1.5
+  },
+  {
+   "id": "f2d2df55d8555565",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Kansas Denaturalization Case Ends With Citizenship Revoked - immigration-analytics.com",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNENXbnppZWVIb09UT0RuUmZxX3JXMjdFdWxJdzg2V0RYX0c0YVlueW5qeVNQZ0pFYVVhUFlNZjZXWDNEQVczdGEtZXZrbl9ITUNIVUhBNVlGWFRKSDluVi1WNjgyVjZtUzN3Ry1lQ0lRN3ZTNmZuRkVqT19OeVlfeDI4bHdack5BYmozd1lCeGV0cndwRnhnMk9n?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "immigration-analytics.com",
+   "country": "US",
+   "type": "news",
+   "source": "us-citizenship",
+   "published": "2026-12-17T22:20:59+00:00",
+   "fetched": "2026-12-17T23:42:18.314657+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "fe464f3a1ceb94c4",
@@ -1516,6 +1541,35 @@
    "visas": [],
    "groups": [
     "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "50317d1047aeeeaa",
+   "src_group": null,
+   "src_country": "US",
+   "title": "H-1B Visa Worker Alleges Labor Trafficking in Lawsuit - Newsweek",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSlExQnZMRWNLdElicUdMQm85TkhBRE00VlBjV1lkSVpQc0FFNVFxUm9rbnVLTGdycEw4Ny1yVUNwMG5QQVdhZjNlQTl1Tlc1bktnVVEwcEFHRklXQ2pJbmtib1ZxRy1ua3JqSjJ4bFk5ZGw2WTk1VVdqcjRjUllSREh1aVNqMTZiQmk0TXFpSDQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Newsweek",
+   "country": "US",
+   "type": "news",
+   "source": "us-h1b",
+   "published": "2026-12-17T17:05:00+00:00",
+   "fetched": "2026-12-17T23:42:18.314657+00:00",
+   "visas": [
+    "h1b"
+   ],
+   "groups": [
+    "khac"
    ],
    "lang": "en",
    "policy": false,
@@ -2312,6 +2366,39 @@
    ],
    "si": true,
    "score": 3.5
+  },
+  {
+   "id": "4f191166d9c73feb",
+   "src_group": null,
+   "src_country": "US",
+   "title": "LCR Capital Partners Announces First Permanent Green Card Approvals for HALL Arts II EB-5 Investors - The Register-Guard",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZDZjdEwybVgzRG8wQ0VTLS1HbnFLSDRxajUtNjlra09CZllBa3NlcW94d280c1lwNmhnMFVqeEFMbmhLTXNkNU42TmpnTkxoSWQ5MnlhdkRTSGNfU0NGRzVfZW1RUmxyWlNjTEprYzdJZlcyWi1hWTdKZE50QjZweDJPbERnMVZ2Mlg1NGx2bmRDaF9qa1AzSnd6VkpRZkFxVTNvdEctVFg5VzB0MGxKeEdKNXEzeUQ3QTVnc2UxR3R4Z2VSbElSTl9qOUZEY0xFTU1ycHVDSDVwalFVNUlhendEeWQ1ZHJxTVl2YUtn?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Register-Guard",
+   "country": "US",
+   "type": "news",
+   "source": "us-eb5",
+   "published": "2026-12-17T13:58:08+00:00",
+   "fetched": "2026-12-17T23:42:18.314657+00:00",
+   "visas": [
+    "eb5",
+    "green-card"
+   ],
+   "groups": [
+    "chung",
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "us-eb5"
+   ],
+   "si": true,
+   "score": 6.0
   },
   {
    "id": "f050172e5f9bb250",
