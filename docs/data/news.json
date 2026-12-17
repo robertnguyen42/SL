@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:57:15.336911+00:00",
+ "updated": "2026-12-17T19:59:12.858171+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -472,7 +472,7 @@
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-skilled",
@@ -615,8 +615,8 @@
   {
    "id": "us-green-card",
    "name": "Google News – Mỹ – Thẻ xanh – Điều chỉnh tình trạng",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-citizenship",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 29
+   "count": 31
   },
   {
    "id": "eu-student",
@@ -970,7 +970,7 @@
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
    "ok": true,
-   "count": 25
+   "count": 26
   },
   {
    "id": "cb-dominica",
@@ -999,7 +999,7 @@
    "type": "news",
    "source": "us-en",
    "published": "2026-12-17T19:12:07+00:00",
-   "fetched": "2026-12-17T19:25:29.971054+00:00",
+   "fetched": "2026-12-17T19:59:12.858171+00:00",
    "visas": [
     "eb-work"
    ],
@@ -1028,7 +1028,7 @@
    "type": "news",
    "source": "au-citizenship",
    "published": "2026-12-17T19:09:36+00:00",
-   "fetched": "2026-12-17T19:25:29.971054+00:00",
+   "fetched": "2026-12-17T19:59:12.858171+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -1051,9 +1051,9 @@
    "publisher": "CIC News",
    "country": "CA",
    "type": "news",
-   "source": "ca-startup",
+   "source": "ca-family",
    "published": "2026-12-17T19:09:02+00:00",
-   "fetched": "2026-12-17T19:25:29.971054+00:00",
+   "fetched": "2026-12-17T19:59:12.858171+00:00",
    "visas": [],
    "groups": [
     "chung"
@@ -1066,35 +1066,6 @@
    "programs": [],
    "si": false,
    "score": -1.5
-  },
-  {
-   "id": "c176c19cddb28468",
-   "src_group": null,
-   "src_country": "CA",
-   "title": "Canada Study Permit Extension: How to Apply Online, Fees and Key Requirements - Legit.ng",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRkM1Uk9OSGRxMnNTTEZkalFRNWNDMkpDbzVYRHo3enNPWWVsTDdfVHFpUDcwNXFaamhveVVUSERIdjJQaDl4cGdnTlYtRFZacUM4dzJZUlljUGcxV3dWT0VNQXZzdWNtUFpiYW5rNUxCWDRuc1p0V3NGc01nMHVKejBLLVdiS0JPOUNZeG81RWlKaFlYdlBYbS1vOXcxOXFlajdtRjEyZw?oc=5",
-   "summary": "",
-   "src_summary": false,
-   "publisher": "Legit.ng",
-   "country": "CA",
-   "type": "news",
-   "source": "ca-student",
-   "published": "2026-12-17T19:07:22+00:00",
-   "fetched": "2026-12-17T19:25:29.971054+00:00",
-   "visas": [
-    "student"
-   ],
-   "groups": [
-    "khac"
-   ],
-   "lang": "en",
-   "policy": true,
-   "direction": null,
-   "prio": false,
-   "tier": "press",
-   "programs": [],
-   "si": false,
-   "score": 2.5
   },
   {
    "id": "634773fd0b8e2d2f",
@@ -2068,7 +2039,7 @@
    "type": "news",
    "source": "cb-antigua",
    "published": "2026-12-17T13:19:33+00:00",
-   "fetched": "2026-12-17T19:25:29.971054+00:00",
+   "fetched": "2026-12-17T19:59:12.858171+00:00",
    "visas": [
     "antigua"
    ],
@@ -2174,7 +2145,7 @@
    "type": "news",
    "source": "eu-sheet-chung-1",
    "published": "2026-12-17T13:00:10+00:00",
-   "fetched": "2026-12-17T19:25:29.971054+00:00",
+   "fetched": "2026-12-17T19:59:12.858171+00:00",
    "visas": [],
    "groups": [
     "chung"
@@ -3311,7 +3282,7 @@
    "type": "news",
    "source": "us-en",
    "published": "2026-12-17T07:35:37+00:00",
-   "fetched": "2026-12-17T19:25:29.971054+00:00",
+   "fetched": "2026-12-17T19:59:12.858171+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -3611,7 +3582,7 @@
    "type": "news",
    "source": "ca-student",
    "published": "2026-12-17T05:18:29+00:00",
-   "fetched": "2026-12-17T19:25:29.971054+00:00",
+   "fetched": "2026-12-17T19:59:12.858171+00:00",
    "visas": [
     "student"
    ],
@@ -4147,7 +4118,7 @@
    "type": "news",
    "source": "au-en",
    "published": "2026-12-17T02:01:22+00:00",
-   "fetched": "2026-12-17T19:57:15.336911+00:00",
+   "fetched": "2026-12-17T19:59:12.858171+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
