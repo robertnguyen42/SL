@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T07:20:18.622673+00:00",
+ "updated": "2026-12-17T07:52:14.519380+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -346,7 +346,7 @@
    "id": "au-gov-minister",
    "name": "Bộ trưởng Nội vụ / Di trú Úc",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "id": "us-gov-uscis",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 26
+   "count": 27
   },
   {
    "id": "au-du-lich-vi",
@@ -472,7 +472,7 @@
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "au-skilled",
@@ -490,7 +490,7 @@
    "id": "au-graduate",
    "name": "Google News – Úc – 485 · Tốt nghiệp ở lại làm việc",
    "ok": true,
-   "count": 13
+   "count": 14
   },
   {
    "id": "au-investor",
@@ -502,7 +502,7 @@
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
    "ok": true,
-   "count": 13
+   "count": 14
   },
   {
    "id": "au-parent",
@@ -531,8 +531,8 @@
   {
    "id": "au-sheet-chung-3",
    "name": "Sheet – Úc – Chung các loại (3)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 1
   },
   {
    "id": "au-sheet-tay-nghe-1",
@@ -562,7 +562,7 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 37
+   "count": 36
   },
   {
    "id": "au-sheet-khac-1",
@@ -592,7 +592,7 @@
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
    "ok": true,
-   "count": 11
+   "count": 14
   },
   {
    "id": "us-student",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "us-visa-bulletin",
@@ -646,7 +646,7 @@
    "id": "us-sheet-dau-tu-1",
    "name": "Sheet – Mỹ – Đầu tư (1)",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "id": "us-sheet-dau-tu-2",
@@ -759,20 +759,20 @@
   {
    "id": "eu-citizenship-investment",
    "name": "Google News – Châu Âu – Quốc tịch đầu tư (Malta…)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
    "ok": true,
-   "count": 21
+   "count": 19
   },
   {
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "id": "eu-student",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "id": "nz-smc",
@@ -970,7 +970,7 @@
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
    "ok": true,
-   "count": 25
+   "count": 26
   },
   {
    "id": "cb-dominica",
@@ -986,6 +986,35 @@
   }
  ],
  "items": [
+  {
+   "id": "bcd8e18ce2084692",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia Bars Visitor Visa Holders From Marrying Before Entering Country - Yen News",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOFV0QmZ0SHdncGM4ZU5tQ002a2tPclJnel9XREVPNTFnME5EdnNScjBuRGxfeVlnelhRNXdqV1ZBMW9yMEtONFQwZ3hkMTRLaEJVekhBQzdTeHRLbjlWclpVRXBHVFU3YVI1c3NjRUhZZlFob25iNHJkaC11ZG05RzJSTXlVSVVuR2t6WTFUZUxmTy1nc01OTkxudkNWbWNIRVBJ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yen News",
+   "country": "AU",
+   "type": "news",
+   "source": "au-partner",
+   "published": "2026-12-17T07:45:47+00:00",
+   "fetched": "2026-12-17T07:52:14.519380+00:00",
+   "visas": [
+    "visitor"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "e20e28cf53667303",
    "src_group": "chung",
@@ -1194,6 +1223,39 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "a43ec95680121289",
+   "src_group": null,
+   "src_country": "US",
+   "title": "How to Protect Your Green Card and Investment Principal After the 2027 US EB-5 Investment Increase - 매일경제",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9oWFBjZVBBX0c4ZndEMnhDVkJNYnpBWV9CZEVHNlp3NWV5Q0dqM1RpOVlLeXVRbVFlY0dOeEFZYnhZSnRsWVE4NWtjTEd4MWVkVGc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "매일경제",
+   "country": "US",
+   "type": "news",
+   "source": "us-eb5",
+   "published": "2026-12-17T04:55:20+00:00",
+   "fetched": "2026-12-17T07:52:14.519380+00:00",
+   "visas": [
+    "eb5",
+    "green-card"
+   ],
+   "groups": [
+    "chung",
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "us-eb5"
+   ],
+   "si": true,
+   "score": 3.5
   },
   {
    "id": "edb2ef672c421209",
@@ -1576,6 +1638,33 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "879599c71910a0b5",
+   "src_group": "khac",
+   "src_country": "EU",
+   "title": "PM Modi congratulates Péter Magyar and Tisza Party for victory in Hungary election - News On AIR",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRGFtNGRIWVBXQmNhbWpMd3NGSTVtNUs3VXd1b1ZzdGZ1UlJkbm9mQUJsbkRoSDRIVzNRRXVhYnVXMjlJNWREMWNQWGdGS2hyVEswSmdLaGZocmR1TWppNU43SVZMRndQZWRnUnc3XzZUVmJBZ1J2Y09oWlFubVlLZnlGeU9EY2djR1lOMW9BRGNWMFV6RXNIRklCeDZrMllFTERFZFdybk1XaTlF?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "News On AIR",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-khac-2",
+   "published": "2026-12-17T01:03:14+00:00",
+   "fetched": "2026-12-17T07:52:14.519380+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "85d82177f4b5c50e",
@@ -28375,6 +28464,31 @@
    "score": 2.5
   },
   {
+   "id": "e225994e3174dad5",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "British Columbia immigration selects workers in care-based and construction occupations - CIC News",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORjFWcXRSd3FIWUdmR3RVbnhWMEdhdUVmLUhJRXRwR2FQejJKS1IwLVdCeDFRNlpNdElHSEpkZVZ1bGNfVzBUdFBNQXBNdjNXcG5IV0RfNDcwWFJ6cWN1cnBoUGx1czRxTm5aQmdHRTJITGdsVnF1eEpZM2VGc09Dc1NFUnNOd1Y1a0RXS2hCWWphbFRIbkdtZnlqYWFpS1ExSlp6LWJNeTc1THNYM2prMWlHOUp0TTRLaDBZeVZuZFMybFBRcC1DVm9nS0nSAdIBQVVfeXFMTng5ZUYzQjN3NE5UX1MzeUkzVGR3TW4zV0JzdWFCZ1RvN3o2eDdoNzlreTFMY0tLaUJpeHVMZ0RCdHd1cVhhcHFRSllXZWpOcWNpWjQtOHBDUVlSM240aVZPWnlhZ181UTJiUWFydktGYXNCOU1UdEtGVDBXblJkUkxvVkFlWDFScEEyUDRnRnh5Z3laa0FHV0VuRXRUX2IzeWlzOG1kcVZzMG5oYjV5WnVyMEtYOTMydG5CT2FJWGwtbEh5LUlQZ09TUWpSNGJldmRR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "CIC News",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-pnp",
+   "published": "2026-12-07T21:10:51+00:00",
+   "fetched": "2026-12-17T07:52:14.519380+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": -1.5
+  },
+  {
    "id": "e0ad7c9a9337124a",
    "src_group": null,
    "src_country": "CA",
@@ -34987,6 +35101,35 @@
    "fetched": "2026-12-05T18:47:51.540723+00:00",
    "visas": [
     "h1b"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "ba9b3d90e38a15a7",
+   "src_group": "tay-nghe",
+   "src_country": "AU",
+   "title": "UK raises Student visa maintenance to £1,570 a month for London - 3News",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9QeFpISXV1djBPVnZ5TDJqVHZEMEVFWlNscFkzbHYtWEZUanNYQk8wTl91SC1pbGVDa0NoZG9CNWZET3lzYWtEZlVIb05wZzJsUDAwZndMRTVYU2RkVVJ4TlgyVlJKa1dHMGRUUjNja1VSVE0?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "3News",
+   "country": "EU",
+   "type": "news",
+   "source": "au-sheet-tay-nghe-2",
+   "published": "2026-12-05T08:00:00+00:00",
+   "fetched": "2026-12-17T07:52:14.519380+00:00",
+   "visas": [
+    "student"
    ],
    "groups": [
     "khac"
