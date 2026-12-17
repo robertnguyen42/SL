@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T09:59:56.006006+00:00",
+ "updated": "2026-12-17T10:31:50.112819+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -327,8 +327,8 @@
   {
    "id": "nz-gov",
    "name": "Immigration New Zealand",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-en",
@@ -357,8 +357,8 @@
   {
    "id": "us-gov-state",
    "name": "Bộ Ngoại giao Mỹ – Visa Bulletin & thị thực",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "us-gov-dol",
@@ -369,8 +369,8 @@
   {
    "id": "ca-gov-canada",
    "name": "Canada.ca – Di trú",
-   "ok": true,
-   "count": 4
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-wam",
@@ -393,8 +393,8 @@
   {
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 33
   },
   {
    "id": "au-travel-vn",
@@ -405,14 +405,14 @@
   {
    "id": "ca-travel-vn",
    "name": "Google News – Du lịch CA cho công dân Việt Nam / ĐNA",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 3
   },
   {
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 29
+   "count": 28
   },
   {
    "id": "nz-travel-vn",
@@ -424,7 +424,7 @@
    "id": "ae-travel-vn",
    "name": "Google News – Du lịch AE cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 5
+   "count": 6
   },
   {
    "id": "us-du-lich-vi",
@@ -466,7 +466,7 @@
    "id": "au-skills-in-demand",
    "name": "Google News – Úc – 482 · Tay nghề tạm trú (Skills in Demand)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-employer",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 40
+   "count": 39
   },
   {
    "id": "au-partner",
@@ -556,13 +556,13 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 37
+   "count": 36
   },
   {
    "id": "au-sheet-khac-1",
@@ -658,7 +658,7 @@
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "us-sheet-khac-2",
@@ -748,13 +748,13 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 21
+   "count": 22
   },
   {
    "id": "eu-golden-visa",
    "name": "Google News – Châu Âu – Golden Visa · Đầu tư cư trú",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-citizenship-investment",
@@ -831,14 +831,14 @@
   {
    "id": "eu-sheet-khac-1",
    "name": "Sheet – Châu Âu – Khác (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "id": "eu-sheet-khac-3",
@@ -861,8 +861,8 @@
   {
    "id": "nz-investor",
    "name": "Google News – New Zealand – Active Investor Plus · Đầu tư",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "nz-business",
@@ -873,8 +873,8 @@
   {
    "id": "nz-student",
    "name": "Google News – New Zealand – Du học NZ",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "nz-post-study",
@@ -885,8 +885,8 @@
   {
    "id": "nz-family",
    "name": "Google News – New Zealand – Bảo lãnh gia đình · Parent Boost",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 7
   },
   {
    "id": "nz-residence",
@@ -939,8 +939,8 @@
   {
    "id": "ae-sheet-khac-1",
    "name": "Sheet – Dubai (UAE) – Khác (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 6
   },
   {
    "id": "ae-sheet-khac-2",
@@ -951,14 +951,14 @@
   {
    "id": "cb-grenada",
    "name": "Google News – Caribe – Grenada · CBI",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "cb-antigua",
@@ -981,11 +981,67 @@
   {
    "id": "cb-regional",
    "name": "Google News – Caribe – Quy định chung CBI Caribe (ECCB, OECS, EU/Mỹ)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   }
  ],
  "items": [
+  {
+   "id": "94e40aa628bac7bd",
+   "src_group": "tay-nghe",
+   "src_country": "AU",
+   "title": "WA population surges again as national immigration slows - The West Australian",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPT0dJVEhHTm8ycm5ubGxNbWw4NG01MlJDbm1CZ0wxNXkwNXp0aUZ6ZUlwVVVYNU5nVXBGMjl6cjJQMjA1MnE5WHlRMzBCWE9Iem5na285UEw0M3pmUXhVVXhnRXozMXMtNDMzUk9xWndnN05SYmR2R0ZUY2RkbUR3UklXNENBa3Vxc2NvYkEtQUdxQWpxd0d5YXdzbzFWR0xmUkV5U1NBUGxwd0xNMDBhdGk2WHE2anZjX21jeFhGTlNkLWV5WFE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The West Australian",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-tay-nghe-2",
+   "published": "2026-12-17T10:22:00+00:00",
+   "fetched": "2026-12-17T10:31:50.112819+00:00",
+   "visas": [],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "58f1ecd076af3fd7",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "Bluehawks Edu Finds Three Recurring Errors in Refused F-1 Visa Applications - EIN Presswire",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSnRCZ0NGUmRUNTZVclV0Q3AzQmVpdG1CSnF0YzllX1hoc2xXTXdTUmRiZ19zdU9HWkl1MkFNQ3pIY01tTE0zUVQ5MU5IWEQ2ZXJvNHNpTkM2VEZhMGpybmxqOGhSUDNTV1Eta05IM0JzdGt6WmNRMXFXSEs3aHlUeGhMMXQtUk5hclNockNmMWRFS3c4TmVodFpJcXZBaVE4OEw3UHo2QzM0cnJwTVlCVFQ5VS1SSTMwZG84WlVKdw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "EIN Presswire",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-khac-1",
+   "published": "2026-12-17T10:22:00+00:00",
+   "fetched": "2026-12-17T10:31:50.112819+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "e53a0c27b0fe7506",
    "src_group": null,
@@ -2410,6 +2466,31 @@
    "source": "us-en",
    "published": "2026-12-16T21:15:35+00:00",
    "fetched": "2026-12-16T21:36:55.462956+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "0cc5e3342a1f0ae3",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "CXB RENT 2018-ESTA (21339628.MC) Seasonal returns chart - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2d2dUcl9EajNCWFk0M3F1WnRDYndtdUREZ05mMFlJVHEyaU5QOXVRcV9vVzBYNzlld2IwOU9fN09RMzg5ZUdYNzlrTkJaWExBV3dBend4OFVuZEtLdGNnUkRzMG5RMHdqM0o0?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yahoo Finance UK",
+   "country": "EU",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-16T20:57:50+00:00",
+   "fetched": "2026-12-17T10:31:50.112819+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -58197,6 +58278,37 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "e481ee74b1b06019",
+   "src_group": null,
+   "src_country": "US",
+   "title": "US DOL PERM Modernization: 6 Steps Employers Should Take Before The New PERM Rule Is Final - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOOWZRNWxBMXBBWUZJRHhjSU1hSFdnMmtzcDd1cE9GODlQYmlyMEtFc21jb2ZMTjQwOGljUnByQW9WODZPb1BGZF9JRjk3S2ticFdORGxRcWNfU0xCN3pTOXpZb1dpMGRoSll3MFluVnNQYmwwaEdrdUlONFhaRmpVRC1nUFRoMHFVU25KazdKVmpwZnFKZjdIc2wzUG54WDlLZU5VaHJONVFSa1h4QkdnZHhrTXNuWW1pcFppRlFGT21ZVHpUZmtUcVhQREtmQlFEQ0ZFTUFNU0RZNGJnSjZYU2ZEVVlXSlNG?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal 500",
+   "country": "US",
+   "type": "news",
+   "source": "us-eb-work",
+   "published": "2026-11-30T08:00:00+00:00",
+   "fetched": "2026-12-17T10:31:50.112819+00:00",
+   "visas": [
+    "eb-work"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "us-eb3"
+   ],
+   "si": true,
+   "score": 6.0
   },
   {
    "id": "601b573fad0f211a",
