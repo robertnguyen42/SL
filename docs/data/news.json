@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T08:56:09.858290+00:00",
+ "updated": "2026-12-17T09:28:03.593104+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -346,7 +346,7 @@
    "id": "au-gov-minister",
    "name": "Bộ trưởng Nội vụ / Di trú Úc",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "us-gov-uscis",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 25
+   "count": 26
   },
   {
    "id": "au-du-lich-vi",
@@ -466,13 +466,13 @@
    "id": "au-skills-in-demand",
    "name": "Google News – Úc – 482 · Tay nghề tạm trú (Skills in Demand)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "au-skilled",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 38
+   "count": 40
   },
   {
    "id": "au-partner",
@@ -568,7 +568,7 @@
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 27
+   "count": 28
   },
   {
    "id": "us-eb5",
@@ -723,8 +723,8 @@
   {
    "id": "ca-sheet-tay-nghe-1",
    "name": "Sheet – Canada – Tay nghề (1)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-sheet-tay-nghe-2",
@@ -838,7 +838,7 @@
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "id": "eu-sheet-khac-3",
@@ -916,7 +916,7 @@
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 24
+   "count": 25
   },
   {
    "id": "ae-sheet-chung-2",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -986,6 +986,85 @@
   }
  ],
  "items": [
+  {
+   "id": "e53a0c27b0fe7506",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia makes major changes to skilled worker visa requirements - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdmFlTXVWMUlvRHBKZzhSbkdaNG5sb05TNkdLeVJTSXRKQlNwT29mT1J0UzZBZ201Q2Y0bW1NdWg5UzlMZFFueFl1ajl1TUZiVTFka09WOE1zQkY1RjVUS3doVHN1R09QVjNvUlR3ZVlmVUZmTXlQT2NzR3EtOTF4Y0RQX3hBaHp2N2tQaC1XOWx6QTMzLXFONDlCbVplcDBr?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "AU",
+   "type": "news",
+   "source": "au-skilled",
+   "published": "2026-12-17T09:24:37+00:00",
+   "fetched": "2026-12-17T09:28:03.593104+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "091578bdce327da8",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Airlines, airports warn EU of border delays, missed flights over new entry system - ET TravelWorld",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPT09HOVVwNWk1RkVuNHM1cGo0Tnd4dk9CdzExbnRrOXk1ZXE0WG1RQkFiTXp6U0pxTHk3RXhiMmFBYzRKeGxZeDFSZjhwa1hPQ2tCUHJBWjRVd0Vab3Z4N184WHRqODBmMmdhbnp2WUtfUndpUk1HQkZKeEI5NXJSQzdLNFBHdnF3d2J2dkpIRmJoOG16TXJlQ0lJel9taVN1akZGT21Md19YaUIzZEp5LTJJckl1d20wTmJzRS1sejFIbXg2VGNGMWxWRTd2VFJsWFA2dzB6NHpqekpodTdOUmI3Q2p2WmM1U2pxSlpYc04wRWvSAfgBQVVfeXFMT01jOTI1d0NJUmNtOFE4UXVfS0tOZzJTN3JhU0pTVW1DZVdpOGZWejBYTE1HblpjME5CbnRCclFOeGJOZWhOZW1iUVpTb0I3Rnp4dUR1b0dsWEYzMWhGUG94WnB1ODlhQXJQcHFIaW93MGxHVGdVbEJPRTUwcHdkbTR6YjM0WTUwMnEzVk5ZVnNtellPbDZVTUpCcExhRVBIQm9jUUdSWkVMZ1dSd1RGMXlvbTQyb1VZMzFWRmdiem9LckUyTkFVTUNweFdVbXI5QnQ1QndILV8xb1JxM2wtSkVmNndCWUlvcGdDWWxFMkpBdVROeDlRSTk?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "ET TravelWorld",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-schengen",
+   "published": "2026-12-17T09:07:51+00:00",
+   "fetched": "2026-12-17T09:28:03.593104+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "4680734f75a7a1b8",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Avoiding Pitfalls When Making A Graduate Route Application - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUDI4aFBDYjBoeDlEdHhwVXZSOHoweWNqTjJfdWJpYXFHdFJyQ1pUcFJsSm0zY3B4ZW1zcVdaVUljY0J1TVp5eEEtTm1FeFplaXdFYWoxajV4aWF3bzJVbFg1ZUV1VFNoYklCQmRQdGRkRVpUaTdnMnpGMnE3eVAtTjZWNHZpVFhFXzJvWmJLTWtKcTNnemlGUTZBdkhnODdOLXhwcmZ1SjNFWGxwaE5tZzg4d2VYazlvZVkxbjRxUHI?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal 500",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-uk",
+   "published": "2026-12-17T08:27:40+00:00",
+   "fetched": "2026-12-17T09:28:03.593104+00:00",
+   "visas": [
+    "uk"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "58a6d78dbfdbdde7",
    "src_group": null,
@@ -2235,6 +2314,33 @@
    "programs": [],
    "si": false,
    "score": 1.5
+  },
+  {
+   "id": "77bff0146fd64ab1",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "TotalEnergies advances Mopane drilling as exploration expands offshore Namibia - Offshore Magazine",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVzZ2UjdMdHdNZlJWLUVDRlYxY3VpZHpieVFfSXQ2MURNSVZ3RzlHQTVXaXQ3Rmo3MTBfYmNnYkxwOElHbTRRX2xmY2NKTXNRX2pfYXJkOHBaN3ZnX2x4QWh0U3BVRjduU2lzdi13SlRtNnJxc2N1dTVQdjczYXpIUWNoLV9hMnhieWNVNVdNd2QwU01GOXNGV05VRENucVZVT1dWd3ZCaE1scFlMS0U1SkNxMVROdVg4anZMQ0tRWXkzeUtEUldtX3N2Rjl4X0FmWFlBUmdlc05jMG5TTVE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Offshore Magazine",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-1",
+   "published": "2026-12-16T21:16:58+00:00",
+   "fetched": "2026-12-17T09:28:03.593104+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "46aad5071b1c49ad",
@@ -31324,6 +31430,31 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "1b09f0854ad6244e",
+   "src_group": "khac",
+   "src_country": "EU",
+   "title": "US President Donald Trump demands Fed make ‘giant’ rate cut ahead of expected hike - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdkxIQzdfa2JST3JTeWN5YUhNNnM4OXJTM0x5czg0SDhjNUxtZnJwVU1sbWMyOVF4cmFkVjhtcnprQmhxODg2LVZjenVWekY4VFJrZHY3cUtOY2lFT1cwbGdnMDZlNTBBNFpzR3BCcUFfbHJsa1EtdGZHam1ONE5BZWpaV0xReU9DbENVUUItazNHYXBLbXgxZ19LZjhYOFoxbWd6Z0lucFE2VWN3ck9MeDN4TTBZekhYZ3hWS0NvbG0?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "FXStreet",
+   "country": "US",
+   "type": "news",
+   "source": "eu-sheet-khac-1",
+   "published": "2026-12-07T08:00:00+00:00",
+   "fetched": "2026-12-17T09:28:03.593104+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "84d49ef242080568",
