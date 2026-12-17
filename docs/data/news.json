@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T03:04:35.636568+00:00",
+ "updated": "2026-12-17T03:36:25.080982+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 36
+   "count": 37
   },
   {
    "id": "au-travel-vn",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 27
+   "count": 26
   },
   {
    "id": "au-du-lich-vi",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "id": "au-partner",
@@ -543,8 +543,8 @@
   {
    "id": "au-sheet-tay-nghe-2",
    "name": "Sheet – Úc – Tay nghề (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "au-sheet-tay-nghe-3",
@@ -592,7 +592,7 @@
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
    "ok": true,
-   "count": 13
+   "count": 14
   },
   {
    "id": "us-student",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 31
+   "count": 30
   },
   {
    "id": "eu-student",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 28
+   "count": 27
   },
   {
    "id": "nz-smc",
@@ -856,7 +856,7 @@
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
    "ok": true,
-   "count": 12
+   "count": 13
   },
   {
    "id": "nz-investor",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "id": "nz-family",
@@ -904,7 +904,7 @@
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -939,8 +939,8 @@
   {
    "id": "ae-sheet-khac-1",
    "name": "Sheet – Dubai (UAE) – Khác (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 6
   },
   {
    "id": "ae-sheet-khac-2",
@@ -957,8 +957,8 @@
   {
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "cb-antigua",
@@ -969,8 +969,8 @@
   {
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 25
   },
   {
    "id": "cb-dominica",
@@ -986,6 +986,60 @@
   }
  ],
  "items": [
+  {
+   "id": "c77576328f82bac8",
+   "src_group": "khac",
+   "src_country": "AU",
+   "title": "AustraliaMigrate Examines the New No Further Stay Rule for Visitor Visas - The Manila Times",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVmxuRkI0LXAybnp0VmxXOUVSbUVSZ05sR1NjUkJoUnV4cjJxeVU5SzNBSlpYY09pU3VTUkk0SmRCazN6NExGd3lXTjZva1pLeVBObElyVjBOS3RobUdKOEhHT2VsZ0JfMVppWUVvVnkyUll5eGxfNXQ0YTdxQ01VNUg0em0wUjNZTFU1RHBEQktBVEg3R09yQUZjZ2syaWpFbTg0RF9xYlhaVmJ2b3JsTFBUSW85SGRwYnZtOGFvTXZDUGJFU2JmV18zZ0Q2VXRaeUNSNVZwckh3NDMydDlB0gHkAUFVX3lxTE04S2tLNWhzR2o2aXNuTnhEY21leGU3Y0pSd0ViaVFzY2doX2NvR2xYN3dycDNkdFU0UGpyck5mWjZPa0ZrYkM2bDNxQXk5T1FUek9VRm9PWW8xWi05RGdDb05BWnNtOGVreG9KNFR5LXJQWGRMOUdZYlhhX0drWW5zYUlJZGhweVRiMHZ5VWlmd3kzSGVyU0cwQjBWUmNaWEVJaXdNWVQ3Z3FyMW9ySXpoWHJoNjNDZlBaek9zdTdpRWc2REx1NnBUZkZJY3Q2aGpKdVhhbU8xSTRNa3NuTFI0ZW0yaw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Manila Times",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-khac-1",
+   "published": "2026-12-17T03:19:57+00:00",
+   "fetched": "2026-12-17T03:36:25.080982+00:00",
+   "visas": [
+    "visitor"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "3a8c5217634ab785",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "New Zealand FTA: No Indian visa applications yet despite new work pathways - Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTVl5UGhIM29BYUN0OHJZNjc2QnRCRnczdkNxMEEyc3VGbWJiTU9nd1JMa0lNMFZlSU1EbUFhYnZtejJzX2ZYcHowWGZMV2s4cFNxbDFzZUtrcWswZlpCVDcwQ0s1UjhYa180RWRiMEpSQl9PRHpjQkVuMGk0VjY1Mkt6N1N4QWc1cUMyVktuTlZBZ000VWNNYjg4M2liSkFSeTF5QXQxb1RFaExXYjQwdUQwaUlwb2xvazU4dTJtSEhQRXJYVjkxX3pqbjh0bjZDUG56MTRB0gHbAUFVX3lxTE1pSFQ5UWx3bzFhRWp1SC1qUUEzRko5ejJtcEw3ZElHTHllZjYza0RScndmeGMxRVVtdTQ0aUxRWkxCQ2FrWTZSdjNJNGFWTXAwLWNRNGU2dlphR1VuaXRfNEpjRjUwMkttNzhYLVNrY0RrMHotYkN3Sm9pWXRRRWFnZzl6a1IySVdFcHFoRUFWNDFwbWgtVHZSdmYtNHVGZUpaTmg2M3QzTFlLMWU5NTI5MzRIeXdIWlh5eEFRYU54ZFdqOHZ6UEF3NXdoQzcteUtVbGduTU9uNGstWQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Business Standard",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-17T03:03:41+00:00",
+   "fetched": "2026-12-17T03:36:25.080982+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
   {
    "id": "acca12f57da6ec83",
    "src_group": null,
@@ -51773,6 +51827,31 @@
    ],
    "si": true,
    "score": 6.0
+  },
+  {
+   "id": "afeae6b8c0c99844",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Free Movement Weekly Immigration Newsletter #147 - Free Movement",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcDJzakRxNUtmcjZGVHNhUW54S0R4d1NHQWFxNzBpNnZYMFRoOU5kdXFJNVdsZ0RFeFBWZFN5RmxJNGROa3I0dG84eDNITmR5SW4tcHNmMkdUVXRQRWdTbGpCclZjSDlCMnBGUXItMGhuRjh6dzlFdXN0YlN3QVhINGZn?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Free Movement",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-uk",
+   "published": "2026-12-01T08:00:00+00:00",
+   "fetched": "2026-12-17T03:36:25.080982+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "31659c946adfef6e",
