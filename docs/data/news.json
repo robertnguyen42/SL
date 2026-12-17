@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:38:38.747837+00:00",
+ "updated": "2026-12-17T23:10:28.019963+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -376,7 +376,7 @@
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
    "ok": true,
-   "count": 22
+   "count": 21
   },
   {
    "id": "cb-gov",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 32
+   "count": 33
   },
   {
    "id": "au-travel-vn",
@@ -466,13 +466,13 @@
    "id": "au-skills-in-demand",
    "name": "Google News – Úc – 482 · Tay nghề tạm trú (Skills in Demand)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "au-skilled",
@@ -556,19 +556,19 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 34
+   "count": 36
   },
   {
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 37
+   "count": 36
   },
   {
    "id": "us-eb5",
@@ -592,7 +592,7 @@
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
    "ok": true,
-   "count": 15
+   "count": 11
   },
   {
    "id": "us-student",
@@ -730,7 +730,7 @@
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 19
+   "count": 20
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 28
+   "count": 32
   },
   {
    "id": "eu-student",
@@ -783,8 +783,8 @@
   {
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
-   "ok": true,
-   "count": 12
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-family",
@@ -856,7 +856,7 @@
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
    "ok": true,
-   "count": 12
+   "count": 11
   },
   {
    "id": "nz-investor",
@@ -898,7 +898,7 @@
    "id": "nz-sheet-chung-1",
    "name": "Sheet – New Zealand – Chung các loại (1)",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "id": "nz-sheet-tay-nghe-1",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -940,7 +940,7 @@
    "id": "ae-sheet-khac-1",
    "name": "Sheet – Dubai (UAE) – Khác (1)",
    "ok": true,
-   "count": 6
+   "count": 5
   },
   {
    "id": "ae-sheet-khac-2",
@@ -986,6 +986,33 @@
   }
  ],
  "items": [
+  {
+   "id": "94503bf2511bcbf0",
+   "src_group": "tay-nghe",
+   "src_country": "AU",
+   "title": "Australia 'moving further away' from meeting housing needs despite slower migration - mpamag.com",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUm9ZeTVRc25ORldXLWlfck1UZmZfcGFJWW5aaWZqNlJGZXp6OTlvNHNWNUo2dEdDVHE2ck5LN2w5dEQ1Y2VLRkkzTmVxTDN1d2xaZWI4QlV5OGhIQWdaNEExS3FVY2RTbGdKTExGemtMRUNMR05UU2JIODFVelR6Y0ZSdThMTThia0d0N2xxNDVNeURLNHdkcnI2akxYUjEwdGs2YkZJbE51bDVSX0YwU2NwUG8xaWZSWmN5QW1mb19MV2twTEE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "mpamag.com",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-tay-nghe-2",
+   "published": "2026-12-17T22:29:36+00:00",
+   "fetched": "2026-12-17T23:10:28.019963+00:00",
+   "visas": [],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
   {
    "id": "fe464f3a1ceb94c4",
    "src_group": null,
@@ -1064,6 +1091,33 @@
    "programs": [],
    "si": false,
    "score": 1.5
+  },
+  {
+   "id": "5bfbe7ec81b78572",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "ABS introduces standards for floating data centers and offshore solar farms - Offshore Magazine",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPV1NxUUlSR01SdWIzVzIyTk5sRmpSSHRXbXdpS3dQa0xqOVFtdV8wUzJud3l3aWd2Z1dsdUdPb3ZMNzFDZ1hsTVU2VFBmaUhDRmdscWw3VmM2S2s4RUdvRkJoLWxOTTZtU3h1dUZCYTVjYl9hT25tX1BMaUExTGtXR2xUUVdKaGd6eHJlNEFqLUJfdW0wcjBEYnNsSTVQZWg1MmJab0JHT2hSTjh5OXR1WGNnc1dmazJhN3VJTTVVSnZ0Zm9hWWtJc3Vud3NIZmxTTS1HbmU1OA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Offshore Magazine",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-1",
+   "published": "2026-12-17T21:22:10+00:00",
+   "fetched": "2026-12-17T23:10:28.019963+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "fbc32efb447a5239",
@@ -1589,6 +1643,33 @@
    "score": 2.5
   },
   {
+   "id": "eb7f5144be90cea0",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "ABS publishes certification framework for offshore solar farms - WorkBoat",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORUdqNjljMXdNRDZlQ1p2aTBJanNyQ3JjVWFjbDVWbGhfczY1VEpocXRISE1oRVZEOGd4RXBuSElDMFVyMWEzSzV6OEMyaTFLNlJIZ3haa2NWWGM1eXRwQWIzTDZ6bGtNZzh5OGtvZDFOam5OTGNmYlluWEM3aVFkR2xma0pPTEV0RWtEdFJoNE4?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "WorkBoat",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-1",
+   "published": "2026-12-17T16:21:58+00:00",
+   "fetched": "2026-12-17T23:10:28.019963+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "3646c4099526e85c",
    "src_group": "chung",
    "src_country": "CA",
@@ -1911,6 +1992,33 @@
    "programs": [],
    "si": false,
    "score": -1.5
+  },
+  {
+   "id": "34172214ab896eaf",
+   "src_group": "chung",
+   "src_country": "CA",
+   "title": "Canada suspends previously approved visas and residence permits for residents of 3 African countries for a crucial reason - Business Insider Africa",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWjFBdE9iYVlmU01XclgyUDhuSHliVS1DWUxzUHR6STdlWjBOZUNXXzFPaHo2QW1rUXNDU2lrZ0VpbGNocHk5R0Ezbk5ZV1VtX0VpTVRCbVlZdUdZRjkxTWM1UUlZcElTWVNoOHdXV25sZFkzR2pRXy0wT1BaR0NoUXlTNGsxZ1gyZkw1cWxMLTBKQjdBM1Frak54ZFBKNXBEcmNYTUpRVUE4UjBJdHV6M21sUmMteWNKLVFaZlBsSVZPQVJKUDBsRldjRld4eDlCSGFRd3VR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Business Insider Africa",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-chung-1",
+   "published": "2026-12-17T14:47:14+00:00",
+   "fetched": "2026-12-17T23:10:28.019963+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "d6ba602c645e861f",
@@ -51568,6 +51676,31 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "30e8f8ebbd2720eb",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "UK Moves to Block Foreign Nationals From 17 Jobs in Visa Sponsorship Shake-up - Yen News",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLW5rVXA1TXVLc1JQUmdYQkxuRTNiS0RpWHBFaU95ZVQ0ZTNqeTltR3loTG1DRk94NjFMSUJMYjJaT1Y3SVdoc1luWEtZQ0F5OFlTTTNzZEtPbGE2c2ppVHdITVJFZzlyejZYNjFBRTFWelhFUzRJQ3VIYkxWRVNyOVcwR1FtZ2pzRVBBUTE2emFDRVhUdnA2bUJCQzJiV0F2WTZOZTc0VnUzQQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yen News",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-work",
+   "published": "2026-12-02T08:00:00+00:00",
+   "fetched": "2026-12-17T23:10:28.019963+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "964503d4125d57ad",
