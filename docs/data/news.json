@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T09:28:03.593104+00:00",
+ "updated": "2026-12-17T09:59:56.006006+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -298,7 +298,7 @@
    "id": "us-gov",
    "name": "Federal Register – USCIS",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "id": "us-en",
@@ -357,8 +357,8 @@
   {
    "id": "us-gov-state",
    "name": "Bộ Ngoại giao Mỹ – Visa Bulletin & thị thực",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-gov-dol",
@@ -375,8 +375,8 @@
   {
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
-   "ok": true,
-   "count": 21
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "cb-gov",
@@ -393,8 +393,8 @@
   {
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
-   "ok": true,
-   "count": 34
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-travel-vn",
@@ -405,14 +405,14 @@
   {
    "id": "ca-travel-vn",
    "name": "Google News – Du lịch CA cho công dân Việt Nam / ĐNA",
-   "ok": true,
-   "count": 3
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "id": "nz-travel-vn",
@@ -466,7 +466,7 @@
    "id": "au-skills-in-demand",
    "name": "Google News – Úc – 482 · Tay nghề tạm trú (Skills in Demand)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "au-employer",
@@ -562,13 +562,13 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 36
+   "count": 37
   },
   {
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "id": "us-eb5",
@@ -723,8 +723,8 @@
   {
    "id": "ca-sheet-tay-nghe-1",
    "name": "Sheet – Canada – Tay nghề (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-sheet-tay-nghe-2",
@@ -748,13 +748,13 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 22
+   "count": 21
   },
   {
    "id": "eu-golden-visa",
    "name": "Google News – Châu Âu – Golden Visa · Đầu tư cư trú",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-citizenship-investment",
@@ -831,20 +831,20 @@
   {
    "id": "eu-sheet-khac-1",
    "name": "Sheet – Châu Âu – Khác (1)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 28
+   "count": 27
   },
   {
    "id": "nz-smc",
@@ -861,8 +861,8 @@
   {
    "id": "nz-investor",
    "name": "Google News – New Zealand – Active Investor Plus · Đầu tư",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-business",
@@ -873,8 +873,8 @@
   {
    "id": "nz-student",
    "name": "Google News – New Zealand – Du học NZ",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-post-study",
@@ -885,8 +885,8 @@
   {
    "id": "nz-family",
    "name": "Google News – New Zealand – Bảo lãnh gia đình · Parent Boost",
-   "ok": true,
-   "count": 7
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-residence",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 10
+   "count": 8
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -939,8 +939,8 @@
   {
    "id": "ae-sheet-khac-1",
    "name": "Sheet – Dubai (UAE) – Khác (1)",
-   "ok": true,
-   "count": 6
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-sheet-khac-2",
@@ -951,14 +951,14 @@
   {
    "id": "cb-grenada",
    "name": "Google News – Caribe – Grenada · CBI",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "cb-antigua",
@@ -970,7 +970,7 @@
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
    "ok": true,
-   "count": 25
+   "count": 24
   },
   {
    "id": "cb-dominica",
@@ -981,8 +981,8 @@
   {
    "id": "cb-regional",
    "name": "Google News – Caribe – Quy định chung CBI Caribe (ECCB, OECS, EU/Mỹ)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   }
  ],
  "items": [
@@ -1002,6 +1002,35 @@
    "fetched": "2026-12-17T09:28:03.593104+00:00",
    "visas": [],
    "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "a26a10b8106dd5ea",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "US State Department warns international students of longer visa processing times as Trump's new vetting o - The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNbXJRV2FvUGJwYzl6NXhpMUxqVG9MTG9DV19tZlp3LWc2X2ViRU5kWHkyOEt1enMzYVREQVZ2Qi04bU1ReHotODRRejhIS3l2NUR0Y09BZGxyZjNER3RUc0d6RjB6ZERabUQ5TDVUQTBZX2pZeldCN2l5QTJ3MEdscjVuVE1DR2JLWmpjVWE1MTkwdjdlUkVUOGlrNHZNZ1UzbFpPME1faklFVjRhZHhfX3ZyaEY5dzgtYmlocGdUSjIzNTYwZzBJT1d5SW5fcXNWbklSa3VYOGpOYjB2X3psOWw2VmU1ZlJkN24zaVFCbWxib2E1M3BZNFFvWTByOHlDMVlPRjhhVFNPUHJrb05zNTgtTXRsX2V5ZVNYNkJ6dDNYZ1ZxUnA0LTdfWVhpbHlYaHpCdUN6Q3JSbnpMUVZYVXhzbjRJaFFjX09XZFBfdE10LUxzRlhaM3VtVEk3aWljQmdaVldzQVpqM291M2lqb00xTkV4TGPSAfwCQVVfeXFMUGIwaGE4YmtRVUQyWTJxVDI4SnlPYUs3VDRuNC1ibzR0VF9kcE9wZFhSZ0o5dmN5c01XbzdDNjM2OFF0NW1yM0poTkdXYmdYa2kxekRYbG11Z2FWSGR4eVluYmkzcm1ST01KLWJzSkhGUDZESGlsNHYyaTItbkk5Q2c2Q2JFOUF5V2hEV2poRHdmU2pvcnhuTTdqY0tnN3RBMFFPWjVwY19lMV9SRDZOLXJTZWhtZklmOHNKY3lzLThZMW5aNk1TdjVLeEhmcGFXem4xcU1Db09nWllNREJHNkpsT1c0MS1iZVVocUpBZUt3Qk1BY2dnd1BRdlFmZ2xZQVJzYktnQWw5cG5yTXBoUElMYldQdFRudXNoWnhteVRyUUNEUG94SElkd0pZSmhkWC11VlFkd0oxV0F2Q3c3RDR6eG5yd240bGpoSU15Rnh6bXRFNzBtc0hUMFNlMVhzT0syZGJ1R0hua3JORVVIUlQ4ejYwTFpVOUNpRFE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Times of India",
+   "country": "US",
+   "type": "news",
+   "source": "eu-student",
+   "published": "2026-12-17T09:14:00+00:00",
+   "fetched": "2026-12-17T09:59:56.006006+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
    "lang": "en",
    "policy": false,
    "direction": null,
@@ -1437,6 +1466,31 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "7f3a08a65c74cdb0",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Termination of the Designation of Sudan for Temporary Protected Status",
+   "link": "https://www.federalregister.gov/documents/2026/12/17/2026-25758/termination-of-the-designation-of-sudan-for-temporary-protected-status",
+   "summary": "Through this notice, the Department of Homeland Security (DHS) announces that the Secretary of Homeland Security (Secretary) is terminating the designation of Sudan for Temporary Protected Status. The designation of Sudan was set to expire …",
+   "src_summary": true,
+   "publisher": "Federal Register – USCIS",
+   "country": "US",
+   "type": "official",
+   "source": "us-gov",
+   "published": "2026-12-17T05:00:00+00:00",
+   "fetched": "2026-12-17T09:59:56.006006+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "gov",
+   "programs": [],
+   "si": false,
+   "score": 5.5
   },
   {
    "id": "2ca2c3765ca459d5",
@@ -6008,6 +6062,33 @@
    ],
    "si": true,
    "score": 2.0
+  },
+  {
+   "id": "038fb04b5c8ef809",
+   "src_group": "chung",
+   "src_country": "CA",
+   "title": "Canada names 8 documents that could lead to visa refusal - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORXZ4WWRuSk5aZ3JIdTlPOHJpby1xRVNGenN6c0QxSzdNWE4ybXdGQTd4eF9uSlFiZmhXcW9hVGVSMnp6Y2tLcV9ESE1BeGFQOEJ2UDdEWXFESDdrR3YtMFdZX1ZHc3h0X3gtcHMyTVNhZGlJOWhmZWVWZ25rSk1FUXluN2ZiRXlwQ1lVRi1QSzAwb00?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-chung-1",
+   "published": "2026-12-15T18:06:57+00:00",
+   "fetched": "2026-12-17T09:59:56.006006+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "005c3a0a1dc6eb47",
@@ -80360,6 +80441,35 @@
    "score": 6.0
   },
   {
+   "id": "373ad5f341edabb4",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "US H-1B visa curbs could hurt American workers in non-STEM jobs, study finds - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbUl4bFl0OW11bVdsT09JQk5uMlIwdDBIZm1hb2RNZVhNYWtFZjhoS3Azams1TTBzRXh0RXJrUDZ4bGxOajFjOC12SXMydjhCSHd4MUI4OExjQ1o4ZGNlako3eUl4dU9lSlhoQ3E0eFZOMW5JNFZwb0lvX3IxakhHU2duYlp3UmxULUpYZ3EwbUQzU0J0bjYzUlR5WFFWWHV6ekkzUzVWMjZoaXpET29QRjRCYjVfMnNvd3JYWHM4Qk84Z2pMOHB2cTN1b2c2N3FiRUZGNdIB2gFBVV95cUxNQXlXNU9uOXluVlBSd2t4QVE0XzJyOEpJU3JRanZMSHNxWC12c1BnSTZfaTF0V2pyUi1vWTJMTHJYdVo5YTNhWkhpYVljcy16anF0NF82N2pSeGhkYjRUcFBjLVpyY2JfSFQ1TmtLTjZGdWpQbmgtVWdUSUZ1cENSTTVqVWVSLTd4Y3VYR2tmWnVxWnFRV0ZvNDFQdW9fX00tVGhPSlBtUlJLTzAzc1UwQnZMaV9ETXQ2VGlmTTB5MUtTbVR3Q2UzYmhuUmZjaVh1bGs2dTFiRi1UUQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Economic Times",
+   "country": "US",
+   "type": "news",
+   "source": "nz-smc",
+   "published": "2026-11-24T08:00:00+00:00",
+   "fetched": "2026-12-17T09:59:56.006006+00:00",
+   "visas": [
+    "h1b"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "083c428e070bee1f",
    "src_group": "khac",
    "src_country": "US",
@@ -96520,6 +96630,35 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "1fe1bc367a3ac5ce",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "More asylum hotels closed as reforms ease pressure on communities - GOV.UK",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYXdDYVdtZjFINWRaUFhUcW1ZNDBxTEFNQVNlbUtUZjE1a0hkckFmUm9xc2NIMmhZQm9oZXhHaE9zVTk5bXFJdW9SYUhiZXZLWjIxbm9FMUpCYlNZWkNOR0NGLURzcmRTYzdwSFhEX3g4YkpMeUVRV3YtRkpTcDg3MG9jOTdnMmQ3c1NxMXJwaEFjR1ZmVkVRVDlWVEN2ZWZTZWc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "GOV.UK",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-uk",
+   "published": "2026-11-19T08:00:00+00:00",
+   "fetched": "2026-12-17T09:59:56.006006+00:00",
+   "visas": [
+    "asylum-policy"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
+   "prio": false,
+   "tier": "gov",
+   "programs": [],
+   "si": false,
+   "score": 5.5
   },
   {
    "id": "828896b3f94a4051",
