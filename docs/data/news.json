@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:02:57.706701+00:00",
+ "updated": "2026-12-17T21:34:58.890844+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -376,7 +376,7 @@
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
    "ok": true,
-   "count": 22
+   "count": 21
   },
   {
    "id": "cb-gov",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 29
+   "count": 26
   },
   {
    "id": "au-du-lich-vi",
@@ -448,7 +448,7 @@
    "id": "eu-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch EU",
    "ok": true,
-   "count": 3
+   "count": 4
   },
   {
    "id": "nz-du-lich-vi",
@@ -538,7 +538,7 @@
    "id": "au-sheet-tay-nghe-1",
    "name": "Sheet – Úc – Tay nghề (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "au-sheet-tay-nghe-2",
@@ -562,13 +562,13 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 35
+   "count": 36
   },
   {
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 37
+   "count": 36
   },
   {
    "id": "us-eb5",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "id": "us-visa-bulletin",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 4
+   "count": 3
   },
   {
    "id": "us-sheet-khac-1",
@@ -838,7 +838,7 @@
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "eu-sheet-khac-3",
@@ -856,7 +856,7 @@
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
    "ok": true,
-   "count": 11
+   "count": 12
   },
   {
    "id": "nz-investor",
@@ -879,8 +879,8 @@
   {
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
-   "ok": true,
-   "count": 30
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-family",
@@ -898,7 +898,7 @@
    "id": "nz-sheet-chung-1",
    "name": "Sheet – New Zealand – Chung các loại (1)",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "id": "nz-sheet-tay-nghe-1",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "id": "cb-grenada",
@@ -986,6 +986,64 @@
   }
  ],
  "items": [
+  {
+   "id": "fbc32efb447a5239",
+   "src_group": null,
+   "src_country": "US",
+   "title": "N-400 Social Media Handles: USCIS Adds Five-Year Question - immigration-analytics.com",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBMV095a3lZQWdDOFFObWNZa2hOV0ZWRURaY3JQaExtY2RtX3ZkOXM3dnVKUFN0Y1ZkX0lMYzRLN1VJUzE4cHVLWFNCUm9ScHZrOUZiVkJKb3lra1ExUkRXREE0S0VpSzNxcHJqQ2drZkRvYnV5Y2RYbUlJcFM?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "immigration-analytics.com",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-17T21:15:54+00:00",
+   "fetched": "2026-12-17T21:34:58.890844+00:00",
+   "visas": [
+    "citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "d112fa1af74ed8d2",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "New Zealand opens direct residency to foreigners in 100+ Green List occupations - Yen News",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ2NVbFZrM29MTXo0Z2M4MTQ2T0lvVzVYN3k3TDh0bEpEV2J2Sjdqd3N5enM3YmV5b1diQ1l1UG1MYWNBcWptQTdHOHVOczlyeG1venpPbUMtTDB6MjFWXzNUOWJpSGJvM2ZFMzlHOW1rb2tFMGFQSmlXcEs3cE1hMjRfckdFLXo4RUtzanVGbHZQelo2YUhwdy15ellkUlN1emY1UHc3bnNCVDlQT2VwT2tKSQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yen News",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-smc",
+   "published": "2026-12-17T20:58:55+00:00",
+   "fetched": "2026-12-17T21:34:58.890844+00:00",
+   "visas": [
+    "smc"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
   {
    "id": "8d750cbc666067ca",
    "src_group": null,
@@ -1039,6 +1097,31 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "d306ffd8002ea253",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Samsung’s $133 Billion Texas Fab Plan Tests the Korea Visa Pipeline - immigration-analytics.com",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNjRlRkNxVklGMFl6Skh0TU9uaVZJdFpJbWktSWVCWDh2MmJTdVJ1ZWpJTG9QYTZvc1ZPQjRwaTZJeEtTLVA3YVByWC10aXFJdGRpU3BxT1dTOXQ1SkN2T3NjWUFteDFjV1M3NlJEb0pjWS1BaXd1R2JOZW5zUTl2TzhYYXN6ODN1Rm81Q01B?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "immigration-analytics.com",
+   "country": "US",
+   "type": "news",
+   "source": "us-visa-bulletin",
+   "published": "2026-12-17T19:26:03+00:00",
+   "fetched": "2026-12-17T21:34:58.890844+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "fef798c5ac6aaf67",
@@ -1398,6 +1481,31 @@
    "programs": [],
    "si": false,
    "score": -1.5
+  },
+  {
+   "id": "a837e05a310820ea",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada has 230,358 fewer temporary residents. Ontario is half the drop. - opendatacanada.ca",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE41V2dZZ2Ixb0UxeGxWSDVpdEl3QVo5b1ZwRkVfLUp1eUR5NDkyMnNhbHJGbFRwMFRkUy1kTUE4SzVhSUloNXJBSzhPcC1NYU10aUpOTG9oN3psUWQ4Z05RVU5nNnB6MWI0Y01RWjJuT1JhWThk?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "opendatacanada.ca",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-pr-citizenship",
+   "published": "2026-12-17T16:13:21+00:00",
+   "fetched": "2026-12-17T21:34:58.890844+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "gov",
+   "programs": [],
+   "si": false,
+   "score": 3.0
   },
   {
    "id": "955e1db707de04f7",
@@ -2946,6 +3054,33 @@
    "score": 0.0
   },
   {
+   "id": "cb644cf5a61243b6",
+   "src_group": "khac",
+   "src_country": "EU",
+   "title": "Countries With Wealth Tax: Rules and Rates for Residents and Non-Residents - Nomad Capitalist",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sZjNfaWdFd3dDLUxXcXlobTFpV3RReXlmVGhjazA0WXNZbDB5VFp5a0dHTl9Ba1FSQUlzSVV1b3BEOWVId2RNdXpaT2NxYndtZG1ZV2tfX1dMeVNndThOTkpGN0xqMTcxcC1idW95bw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Nomad Capitalist",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-khac-3",
+   "published": "2026-12-17T10:08:07+00:00",
+   "fetched": "2026-12-17T21:34:58.890844+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 1.0
+  },
+  {
    "id": "bd2ba7dd6e1a800e",
    "src_group": "chung",
    "src_country": "US",
@@ -3573,6 +3708,33 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "a8b89a77c5ecd7be",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "USCIS Prepares To Implement Public Charge Regulation - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQjJLYWx0eFRlNHpWZVh4TWM4U01ZN0x3SVVaVUpjNnMtWFJObmQ0SnpSeENBd2ZRZ01OY0pfSjlRdzhZUHc1MVdoLUl5aTBBT1UxdW9jMGVza04zWTdrTE1VQUZDeUFBcjcyek1aYWp6cjlqeVd5Zm1vT1dmRW9VZDNnX2Q4Vk9vQk56ZFRyMHozdUlOVG5UckdRZ0RuanFSZTlBSnR0LVRfcmdEem80TmxjZUFQTnM?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal 500",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-17T06:17:47+00:00",
+   "fetched": "2026-12-17T21:34:58.890844+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "ea1df1c4ea94cff8",
