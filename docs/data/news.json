@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T04:40:00.623049+00:00",
+ "updated": "2026-12-17T05:11:48.112533+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -387,8 +387,8 @@
   {
    "id": "cb-en",
    "name": "Google News – Quốc tịch đầu tư Caribe",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-travel-vn",
@@ -406,7 +406,7 @@
    "id": "ca-travel-vn",
    "name": "Google News – Du lịch CA cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 3
+   "count": 4
   },
   {
    "id": "eu-travel-vn",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 27
+   "count": 26
   },
   {
    "id": "au-du-lich-vi",
@@ -453,8 +453,8 @@
   {
    "id": "nz-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch NZ",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-du-lich-vi",
@@ -465,8 +465,8 @@
   {
    "id": "au-skills-in-demand",
    "name": "Google News – Úc – 482 · Tay nghề tạm trú (Skills in Demand)",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-employer",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 36
+   "count": 37
   },
   {
    "id": "au-partner",
@@ -550,7 +550,7 @@
    "id": "au-sheet-tay-nghe-3",
    "name": "Sheet – Úc – Tay nghề (3)",
    "ok": true,
-   "count": 2
+   "count": 3
   },
   {
    "id": "au-sheet-tay-nghe-4",
@@ -717,8 +717,8 @@
   {
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -759,8 +759,8 @@
   {
    "id": "eu-citizenship-investment",
    "name": "Google News – Châu Âu – Quốc tịch đầu tư (Malta…)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-blue-card",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 27
+   "count": 31
   },
   {
    "id": "eu-student",
@@ -873,8 +873,8 @@
   {
    "id": "nz-student",
    "name": "Google News – New Zealand – Du học NZ",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-post-study",
@@ -910,7 +910,7 @@
    "id": "nz-sheet-dau-tu-1",
    "name": "Sheet – New Zealand – Đầu tư (1)",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "ae-sheet-chung-1",
@@ -970,7 +970,7 @@
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
    "ok": true,
-   "count": 26
+   "count": 25
   },
   {
    "id": "cb-dominica",
@@ -1228,6 +1228,33 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "85d82177f4b5c50e",
+   "src_group": null,
+   "src_country": "CB",
+   "title": "ST. Kitts and Nevis PM presents EC$1.93 billion budget to Parliament - The St Kitts Nevis Observer",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUmJ0X1RrQW1lNmR3TVFyd2NSRWlnY05qNzd2TjNzTUtoVTdMY1pyaF9kYzhLck5JMVZfY3BwdGdQN29Xd2lZOFRJQ3Y4Mm53VmFIdVphaUVXOTRQUGZRVkItejRjdWo0eW1mZ25mSDFfcGcySmNCdmxXNm0xNGtKQk9NT2tMLS1TSlQwai1feVBpbDlVcWd6OFhnYkZveWhmYWgtVXhWWUxWd0k?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The St Kitts Nevis Observer",
+   "country": "CB",
+   "type": "news",
+   "source": "cb-st-kitts",
+   "published": "2026-12-17T00:56:12+00:00",
+   "fetched": "2026-12-17T05:11:48.112533+00:00",
+   "visas": [
+    "st-kitts"
+   ],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
   },
   {
    "id": "1a90d81d8cbfa498",
@@ -2731,6 +2758,35 @@
    "programs": [],
    "si": false,
    "score": 4.0
+  },
+  {
+   "id": "aed4309b664ed011",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia Exempts Foreigners In 2 Occupations From Work and Skills Test For Permanent Residency - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVkdsN2o3a3RsYlNtWGNyMFIzenp0QkFwN1Q5Zm9MZWJ2SmhYcDI2bjlRRWVGcEtuVE1ubW1JN0tjQ1pRV2U5WUtHQXhxelF1RnJpZnRELVp5SUo0SldFTURUOFJDaF9uVjJ0cTg4a1Nvc2FLR0ZhQ1NiMDQxekwxak44RkkwTUVWSXlXajN2NUxXRFRPQWpSekM2dDFWbnNTM3FwelN4R3ZHckFjLXpreUUydWpxUQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "AU",
+   "type": "news",
+   "source": "au-employer",
+   "published": "2026-12-16T14:15:36+00:00",
+   "fetched": "2026-12-17T05:11:48.112533+00:00",
+   "visas": [
+    "citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "8716ae542e684b13",
