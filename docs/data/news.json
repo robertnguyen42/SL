@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:39:06.856171+00:00",
+ "updated": "2026-12-18T22:10:52.703255+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -370,7 +370,7 @@
    "id": "ca-gov-canada",
    "name": "Canada.ca – Di trú",
    "ok": true,
-   "count": 5
+   "count": 4
   },
   {
    "id": "ae-wam",
@@ -417,8 +417,8 @@
   {
    "id": "nz-travel-vn",
    "name": "Google News – Du lịch NZ cho công dân Việt Nam / ĐNA",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-travel-vn",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 31
+   "count": 30
   },
   {
    "id": "au-du-lich-vi",
@@ -459,14 +459,14 @@
   {
    "id": "ae-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch AE",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-skills-in-demand",
    "name": "Google News – Úc – 482 · Tay nghề tạm trú (Skills in Demand)",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-employer",
@@ -592,7 +592,7 @@
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
    "ok": true,
-   "count": 15
+   "count": 13
   },
   {
    "id": "us-student",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 28
+   "count": 30
   },
   {
    "id": "us-visa-bulletin",
@@ -646,7 +646,7 @@
    "id": "us-sheet-dau-tu-1",
    "name": "Sheet – Mỹ – Đầu tư (1)",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "id": "us-sheet-dau-tu-2",
@@ -657,8 +657,8 @@
   {
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 7
   },
   {
    "id": "us-sheet-khac-2",
@@ -766,7 +766,7 @@
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
    "ok": true,
-   "count": 15
+   "count": 21
   },
   {
    "id": "eu-work",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 28
+   "count": 27
   },
   {
    "id": "nz-smc",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 31
+   "count": 30
   },
   {
    "id": "nz-family",
@@ -922,7 +922,7 @@
    "id": "ae-sheet-chung-2",
    "name": "Sheet – Dubai (UAE) – Chung các loại (2)",
    "ok": true,
-   "count": 3
+   "count": 4
   },
   {
    "id": "ae-sheet-dau-tu-1",
@@ -986,6 +986,31 @@
   }
  ],
  "items": [
+  {
+   "id": "193d94450d2183aa",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "New Zealand lists 5 job conditions foreigners must meet for direct residency - Yen News",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTVljZXpaZWRQQXlwblBTQ3BNZjhKazlYY0ozUk1VNy1PNHRQQkxha0xISnJaZE9sa2hNWFllUGJFM1JzcnJIYlpXTTN4Z0FCWFJGSWdva0cxRlRQZnE3ZENZcVpDeTNzenZiMFVBd0plNjhpbzRWSU9NajNVYkF3bnZERHRycThkZzNLTndVSmtIZUpOYWZiT1lSWnZGN2FlVXFucDVoTGhXOVY1?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yen News",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-smc",
+   "published": "2026-12-18T21:42:14+00:00",
+   "fetched": "2026-12-18T22:10:52.703255+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "b147dea8558159ba",
    "src_group": null,
@@ -1829,6 +1854,33 @@
    "score": 0.0
   },
   {
+   "id": "067f87f2b11203f2",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Island Offshore Takes Delivery Of Hybrid OECV Island Evolution From VARD - Ocean News & Technology",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWDJOd2U3VTNIcExlWmJEY21KOXJscTFiNElXRjVCSXlyS3psY2d5QkE2Y24wNVUzR25iSWR2Ri0tZnlTQTFaUk9IYlVMWlJoZ0xLLTFoTkFkWTJsSGlSNW5yVG12cFdkRmtrWUFSVlNmRWw3bDl1UHJmN3RwR1EyXzBVYmtRUTZVS3Fsa0J3UEhQamp1bjBGZXpfVkFqc0ZIbGg0djBuQi1XODI5dkJsTA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Ocean News & Technology",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-1",
+   "published": "2026-12-18T15:57:52+00:00",
+   "fetched": "2026-12-18T22:10:52.703255+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "bfb3a495d73a7311",
    "src_group": "khac",
    "src_country": "AU",
@@ -2649,6 +2701,40 @@
    "score": 2.5
   },
   {
+   "id": "daa3777b3b3f8258",
+   "src_group": "chung",
+   "src_country": "US",
+   "title": "Spring Forward, But Fall Behind: The September 2015 Visa Bulletin Brings Unwelcome News For Indian And Chinese \"Green Card\" Applicants In The Employment-Based Second Preference Category - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxOOVN5LTBDeG14clBKMFQ3YVNqVGtka25UQnZuRUNoNGgyNmNQNjdCY3BYQ2FjdmZOZTVNNnlBak5KYXhpZGFWUDYzbWF0bkNkU2hLX1FuRXhFUl9IelN3QUdNSGxJVVVmTzB5TzVJbHkwalpPMjd3Q29oMkNoS0xaQ1VkN09CcnVNVWZHQ1lucjNycVY3cHMweldld0RKajNodS1VOVpna0JHYjFlRXJMdEZ3Y1pPcUNHeTVYaXhNZXRheHRweGFYSXctb0F5eXBmRE5pUWJ3MXpGT0VKb2E3NmxVUUJnWmJ2azNVdVlDVkRRX01TVDQybTY3Q0hZYk9RTDFMekQ5SUt5ekhqbFZjRU5RcGFwNHJzRVpqTmFXemFyYTE2bkNaTThUU0o0X3BlQXZWMXk2aWoxcHl1RXZPU2FoUmI5Y2FxaGZPOFUwX1V0T1hDSzgtQkVPZ1BzbzNNUldz?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal 500",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-chung-1",
+   "published": "2026-12-18T10:41:39+00:00",
+   "fetched": "2026-12-18T22:10:52.703255+00:00",
+   "visas": [
+    "eb-work",
+    "visa-bulletin",
+    "green-card"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "us-visa-bulletin"
+   ],
+   "si": true,
+   "score": 6.0
+  },
+  {
    "id": "46087ba349e32cfb",
    "src_group": "tay-nghe",
    "src_country": "AU",
@@ -2964,6 +3050,31 @@
    "programs": [],
    "si": false,
    "score": -1.5
+  },
+  {
+   "id": "5fb9bb8d2c9bba64",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Indonesian WHV holder's visa cancelled over attempted cigarette smuggling - SBS",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxObXBGcEhkVVRQaDdWY1V6cWFzazNUdV9vcEozbndqbFRpdG45Q1NVTnRYeEJqQXdCa3hQeHB4LTAtcEQ3ZWJjVGdOQXdmM1NyUEFYSmUweEJoUzdDZHJ5d25oX3N3bVR3c3Q5Z1RCcGxZNE5oZnVxQkpiaUxmVGdIbUFlVVc5bEFBUjhRb2t2S1Rlbm9yazhjZ1hmQl9sejY2Vk9tM3hqR0tXT2tncTlwSVlMS2RGODI5VENQRktOSnQ0NWtZSjNZcGxWV2RqY0E3SzhQYTVrMllfUGt0?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "SBS",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-18T05:54:00+00:00",
+   "fetched": "2026-12-18T22:10:52.703255+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "48f222dddf9dded4",
@@ -8524,6 +8635,35 @@
    "programs": [],
    "si": false,
    "score": 5.5
+  },
+  {
+   "id": "ce8b052a0362a527",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "New Zealand waives English requirement for two seasonal work visas - Centrist",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOHNBM2p4ZWM2M3BRM0paeGxuUFJHWGsxTl9tRGx0ZGRMRzh0STQwSF9DSHBHR1RZTDQxTXlvRmpES3lFVk5MS3p5b3J0eGRrWGp5WjJxUFBFYmxRcThlc3dJd2dld1pUUS14TUZVN2Jwdk04Ti01dHpIQUwtOFVCYVRuRkcwMzNkX0VmNWhfcno1ckoydzRkREl5MnRnRW9Pa3c?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Centrist",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-aewv",
+   "published": "2026-12-16T22:56:37+00:00",
+   "fetched": "2026-12-18T22:10:52.703255+00:00",
+   "visas": [
+    "aewv"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
   },
   {
    "id": "20146444071bfcaa",
@@ -95099,6 +95239,31 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "dbeb1f8be0b1e252",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Conservative Motion on Immigration Plan: What Newcomers Should Know - UL Lawyers",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBkX2pnOVlDVjh6aGxOUnE5VGdHRlRCNnl2Tk5sZ2xvZDFjZGRXblpROUpZemZZU25uWG1NM3VoNl81T1JUUmFBNW1ERERyVkdXWmZ3XzNibl9ieEtjc2ZVT2lBWHF2Z1Y3OHhJNXFJajY?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "UL Lawyers",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-pr-citizenship",
+   "published": "2026-11-22T08:00:00+00:00",
+   "fetched": "2026-12-18T22:10:52.703255+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": -1.5
   },
   {
    "id": "fa94391069af127e",
