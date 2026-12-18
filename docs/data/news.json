@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:51:44.886997+00:00",
+ "updated": "2026-12-18T02:23:35.671248+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -376,7 +376,7 @@
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
    "ok": true,
-   "count": 20
+   "count": 21
   },
   {
    "id": "cb-gov",
@@ -393,8 +393,8 @@
   {
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 31
   },
   {
    "id": "au-travel-vn",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 35
+   "count": 36
   },
   {
    "id": "nz-travel-vn",
@@ -466,7 +466,7 @@
    "id": "au-skills-in-demand",
    "name": "Google News – Úc – 482 · Tay nghề tạm trú (Skills in Demand)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-employer",
@@ -508,7 +508,7 @@
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
    "ok": true,
-   "count": 22
+   "count": 21
   },
   {
    "id": "au-citizenship",
@@ -562,13 +562,13 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 34
+   "count": 35
   },
   {
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 36
+   "count": 35
   },
   {
    "id": "us-eb5",
@@ -592,7 +592,7 @@
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "id": "us-student",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 28
+   "count": 27
   },
   {
    "id": "us-visa-bulletin",
@@ -730,7 +730,7 @@
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 20
+   "count": 19
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 31
+   "count": 33
   },
   {
    "id": "eu-golden-visa",
@@ -766,7 +766,7 @@
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
    "ok": true,
-   "count": 21
+   "count": 15
   },
   {
    "id": "eu-work",
@@ -784,7 +784,7 @@
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 11
+   "count": 7
   },
   {
    "id": "eu-family",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "nz-smc",
@@ -916,7 +916,7 @@
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 26
+   "count": 27
   },
   {
    "id": "ae-sheet-chung-2",
@@ -986,6 +986,66 @@
   }
  ],
  "items": [
+  {
+   "id": "842b508b5ac43448",
+   "src_group": "tay-nghe",
+   "src_country": "AU",
+   "title": "Australia net overseas migration drops to 286,000 - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWHZvaWtuTXRZSDdkajZLUUg0MW5YV2dhbVlRWmJnMG1sZVByVktrdFdRZUpvb0dwZWRqZnNhTEY1RE5FaWJtcUN2UkxhWUxVOXdSVnBSVm9jaDhCT0h5bGsyY3g4RnJmeVlCUzREU2w3dl9MX3M5NW5lMDJGbU9qMy1SMmhPZG1MS0F6Q0Z3?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "grafa.com",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-tay-nghe-2",
+   "published": "2026-12-18T02:22:48+00:00",
+   "fetched": "2026-12-18T02:23:35.671248+00:00",
+   "visas": [],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "au-migration-program"
+   ],
+   "si": true,
+   "score": 3.5
+  },
+  {
+   "id": "ebc985e9da35d31b",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "SkillSelect moves to ImmiAccount: What skilled visa applicants need to know - Absolute Immigration",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQM1RSbXV5cjdwbWM3eUhHalpmQTJBWVd3RVdxZ2s4ZVNWdkg4eHVYUnlHV2Fld0x6T0pSaklMemNta29uNzZ4SktSanpUenV4NjlaYkptNjI0R3BtbTFkaWFZNUNWR0xYck5yTWVZSlZnc01WSGRBVXAzYXc5clY1UXRCTGplN2hkcHRfSTlZU2g5cFhNckpVbGpQbkhyb0swcHRNWEVRR3o2emxBak1URQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Absolute Immigration",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-18T02:04:41+00:00",
+   "fetched": "2026-12-18T02:23:35.671248+00:00",
+   "visas": [
+    "skilled"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "au-migration-program"
+   ],
+   "si": true,
+   "score": 3.5
+  },
   {
    "id": "08c340c5852c984c",
    "src_group": "khac",
@@ -1070,6 +1130,31 @@
    "score": 2.5
   },
   {
+   "id": "22944fc6e3c7f3cb",
+   "src_group": null,
+   "src_country": "US",
+   "title": "New Year, New Requirement: USCIS Expands Address Reporting Obligations - The National Law Review",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONTJiRjg4NXljTnRGbEJsdkxkWjQ3Yk1ZbktJLTM1dWxoWFhBNmY2SUdCNTVVVVhISlJuTGVBNnZKY3JhNU0xaHNtWC1QckZkNW9iak43ZTJjTDdnTWNEdlB6XzdhUDNCVFBwYnRuZWo0VHRyMTc1anhvWjlrMENOdEVfWTFpM1p1WjdDMUEyNzQ3OFVwY01BNnRQS2hGdk1GZ0hn0gGoAUFVX3lxTFBSUmxYeXBLb2xDd3hIYmp1RkJmODVtM054VkxTcko4M3ZuM2lVYllBWFVYdlFuOWNlREI2LThkMjFZRlhoaXdRMVpkeTFrTW9sQ3ZOYk13TG1hTXRzS1YxSHNRV2NrMDExTjlsVUotbDFIWnFvR21JWjRrb19tT0pZbURaS0xOazRtc3VEN3JXTzFGZTdkcmdVUXlrOHF3VUFKTEZmdWk4SQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The National Law Review",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-18T00:43:00+00:00",
+   "fetched": "2026-12-18T02:23:35.671248+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
    "id": "947409bdc0dd1bc4",
    "src_group": "khac",
    "src_country": "EU",
@@ -1093,6 +1178,33 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "8019486092c5e807",
+   "src_group": null,
+   "src_country": "CB",
+   "title": "Saint Lucia Refuses 15% of Citizenship Applications in Year - Outbound Investment Group",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOV1RiSHNJYzlkcFdGaUFJMjk0bUNGOWRSbHRVTm11X0RGdjdjYldscnJKTkxrX3F1ekFmRTEwNTh2NjJwMDN3bW5MWExrZWhfb3lYQl9MV2ZHYVAtb3R6U19vdDFTOXBuNmMzWUV1MWhOazRvV3ZDWG02bUdUZ3RhMURDeGJ2ZVFqeWhzU3hhZw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Outbound Investment Group",
+   "country": "CB",
+   "type": "news",
+   "source": "cb-en",
+   "published": "2026-12-18T00:16:54+00:00",
+   "fetched": "2026-12-18T02:23:35.671248+00:00",
+   "visas": [
+    "st-lucia"
+   ],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
   },
   {
    "id": "7d4185d92dc984d9",
@@ -1143,6 +1255,35 @@
    "programs": [],
    "si": false,
    "score": 5.5
+  },
+  {
+   "id": "998a5da1b26a7aa2",
+   "src_group": null,
+   "src_country": "US",
+   "title": "‘Tis the Season for H-1B Planning - The National Law Review",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oN1JKb0lWU1pWMHlENjhzR3VHaUNXN2VfTEw1aEhPRHZfUnhGaUU2b3NuTENqbHRJREpwUC05a2VMWGJXWXh1Mm02bjU3YWNxVUZCWTYxMkY3TDczM2hVVUZwcUN6bjJw0gFuQVVfeXFMT2ZKRkRfWWFSRERqRF9kcmFJYnBCZVFtbGJRRl8wWHdXVHpqdlB6SGNaaVVqckYySWg3eFhxRWd0bW1aUXlEd3lyYjI3QmNvTGtVZEp6UFE3eUdSaGZpSlV5bzhqcnVnUjIxZU4zdUE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The National Law Review",
+   "country": "US",
+   "type": "news",
+   "source": "us-h1b",
+   "published": "2026-12-17T22:58:38+00:00",
+   "fetched": "2026-12-18T02:23:35.671248+00:00",
+   "visas": [
+    "h1b"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "94503bf2511bcbf0",
