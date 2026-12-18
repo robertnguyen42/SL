@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T11:58:50.124746+00:00",
+ "updated": "2026-12-18T12:30:49.202864+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 34
+   "count": 35
   },
   {
    "id": "nz-travel-vn",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 28
+   "count": 27
   },
   {
    "id": "au-du-lich-vi",
@@ -501,8 +501,8 @@
   {
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
-   "ok": true,
-   "count": 14
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-parent",
@@ -519,14 +519,14 @@
   {
    "id": "au-sheet-chung-1",
    "name": "Sheet – Úc – Chung các loại (1)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-chung-2",
    "name": "Sheet – Úc – Chung các loại (2)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-chung-3",
@@ -537,8 +537,8 @@
   {
    "id": "au-sheet-tay-nghe-1",
    "name": "Sheet – Úc – Tay nghề (1)",
-   "ok": true,
-   "count": 9
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-tay-nghe-2",
@@ -555,14 +555,14 @@
   {
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
-   "ok": true,
-   "count": 7
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 36
+   "count": 35
   },
   {
    "id": "au-sheet-khac-1",
@@ -591,20 +591,20 @@
   {
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
-   "ok": true,
-   "count": 14
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-student",
    "name": "Google News – Mỹ – F-1 / J-1 · Du học – Trao đổi",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 27
+   "count": 28
   },
   {
    "id": "us-visa-bulletin",
@@ -681,14 +681,14 @@
   {
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
-   "ok": true,
-   "count": 16
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-student",
    "name": "Google News – Canada – Study Permit · Du học",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-work",
@@ -699,8 +699,8 @@
   {
    "id": "ca-family",
    "name": "Google News – Canada – Bảo lãnh gia đình",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-pr-citizenship",
@@ -711,8 +711,8 @@
   {
    "id": "ca-sheet-chung-1",
    "name": "Sheet – Canada – Chung các loại (1)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-sheet-chung-2",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 31
+   "count": 32
   },
   {
    "id": "eu-golden-visa",
@@ -759,8 +759,8 @@
   {
    "id": "eu-citizenship-investment",
    "name": "Google News – Châu Âu – Quốc tịch đầu tư (Malta…)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-blue-card",
@@ -771,20 +771,20 @@
   {
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
-   "ok": true,
-   "count": 36
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-student",
    "name": "Google News – Châu Âu – Du học châu Âu",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 11
+   "count": 13
   },
   {
    "id": "eu-family",
@@ -795,8 +795,8 @@
   {
    "id": "eu-schengen",
    "name": "Google News – Châu Âu – Schengen · Du lịch, ETIAS/EES",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-uk",
@@ -831,20 +831,20 @@
   {
    "id": "eu-sheet-khac-1",
    "name": "Sheet – Châu Âu – Khác (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "id": "nz-smc",
@@ -861,8 +861,8 @@
   {
    "id": "nz-investor",
    "name": "Google News – New Zealand – Active Investor Plus · Đầu tư",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "nz-business",
@@ -879,20 +879,20 @@
   {
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
-   "ok": true,
-   "count": 29
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-family",
    "name": "Google News – New Zealand – Bảo lãnh gia đình · Parent Boost",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-residence",
    "name": "Google News – New Zealand – Thường trú – Quốc tịch",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-sheet-chung-1",
@@ -909,8 +909,8 @@
   {
    "id": "nz-sheet-dau-tu-1",
    "name": "Sheet – New Zealand – Đầu tư (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 8
   },
   {
    "id": "ae-sheet-chung-1",
@@ -922,13 +922,13 @@
    "id": "ae-sheet-chung-2",
    "name": "Sheet – Dubai (UAE) – Chung các loại (2)",
    "ok": true,
-   "count": 0
+   "count": 2
   },
   {
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 0
+   "count": 7
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -969,8 +969,8 @@
   {
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 28
   },
   {
    "id": "cb-dominica",
@@ -986,6 +986,66 @@
   }
  ],
  "items": [
+  {
+   "id": "869ab0f0eb6a414b",
+   "src_group": "tay-nghe",
+   "src_country": "CA",
+   "title": "Express Entry Draw #461: 500 Researchers Invited (CRS 518) - ImmigCanada Immigration Consulting Services",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMEh2QXFocU5YeTlVUklQMHE2X2ZNZTBBbXZXaGhBUUIzMzhKbXpjYjRZT29jaWptUnJuSTRXLWVEYV9rZmx1Q1BWbnBhOHdJOG13T1ZsaktiYk9YZHNVRVprMkYtQUZycDlJWjBaTWh2dkgzcUtXSUx3c0twZ0xnLW1sWjliQXc2V3hNRkN0T2dXWXY0Mm5tZmM5dnhqYUh0QktMNjgyaWM?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "ImmigCanada Immigration Consulting Services",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-tay-nghe-1",
+   "published": "2026-12-18T12:01:15+00:00",
+   "fetched": "2026-12-18T12:30:49.202864+00:00",
+   "visas": [
+    "express-entry"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [
+    "ca-express-entry"
+   ],
+   "si": true,
+   "score": 4.5
+  },
+  {
+   "id": "796bd13db59cf296",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "You don’t need a job in Europe to live there: how the Portugal Digital Nomad Visa works - The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQNTlYbzRHMmxWWl9ibk4yV1ZuM0xBSWpGbmVvNXhzVDBhYlU5cVRWU1N0SFBQQl9OOTg1TTFleTVPY05zXzRmQ2pXOWFfemlpd3dFM2xtQmR2aUFpNGhDOGVQRlNWX05Rekh5Mlp1M3kwNXoyM0NMbmliejlBNjBCSVVYdldnR1FXSjhtQmRuaVFmbHlGZlFUMTZ0RGtnVmROcU9qVFEteHJvRkw2bnZlZUNVOG1xM2ZKY042T1RJUE1LSnMtSloweWFBUUJhM1FFRndqb0ZaQXlNS1F3eWd3TDBCbUl2bW5pSzEtWGNB0gH0AUFVX3lxTFBMWnQ5ZERZWGpNVC1WOGlPVzRvNVZ2RFIwMTR2TlkwanhfOV9BZWVnTXphb3I1b0wwY2U2NmprZ05oQTVfbmt2Y0xXZ2RuQi1Tb1pLSDBMVUFRSUNlbzRRdG50UHo2S2dCaVJuVGF2YWVSSElyWmRLWnBCSnBwdTZnY1dtLW50UXVBRVRJRTExdmRKdG5EaG9rNzNOMDFWSUZ6Nk9ZQ2dvaDhSUVctWmd2N3pKLVV4X0lPTlFxSFNSbi13bU1ZZWlaUFRrTUpnQkRrZ1RtV3RNR3VQMmJtTzV2STBGU20wNTR3d0l1OTMxTk81TVg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Indian Express",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-digital-nomad",
+   "published": "2026-12-18T12:00:08+00:00",
+   "fetched": "2026-12-18T12:30:49.202864+00:00",
+   "visas": [
+    "digital-nomad"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "12bc4d5ee09fcc4b",
    "src_group": "khac",
@@ -1014,6 +1074,37 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "4448e8461330e4ec",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada Express Entry: 3,000 invited for PR under French-language category - Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNR1hRU3RESEJXUVVuWXZZRnZ3cGlldDljSmhyemxwMkNJcnlRSmZYNDE0cEdYUm1xN0x2c0p3d0l0WUxFdDAxTEFiZ3VFYUlETURvNDFsZ3NsX1BscHMzNjdhdG95OGctZXRBT19fajF3UHlxbFlDUjNNUzJycjZFN3JybEQtQmdHSm5Xd0U4eWRxZ2E3Z3Q2Mk9EVUVTbmtRNTdkUFFBV0t4bVpxSTIwMTVRdEtwRFZDTnBrUjVGRTMxUG5BMmVzSFlqWmxQVTRjRjZhNtIB2gFBVV95cUxOaUdNdm5IMndQQXBDd0Rwb0FrSjF6QjU1bG02c0NaTzY5NTkwU1lVaXBidnBCSHc0ck9nSU56MXQtUHN1UGRWR2lXOEtOaGl1UF9URHpsMm9TUnp3UDBpQTBDaHgyNkJUVFFqOHVZVXowTnZuU1hueDduM0J4ekE5a0NMZlJQal94Umd0SFBqZVFLZEcyWEhNeV9wRW5jWEUtb3k1VnpNV1VlOGNnU0pwZzJvNXdQeEVya2pOTk12ZGhKTS1DZjVRdXBRMHlLS2pwaERhRjlhNDczQQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Business Standard",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-express-entry",
+   "published": "2026-12-18T11:53:15+00:00",
+   "fetched": "2026-12-18T12:30:49.202864+00:00",
+   "visas": [
+    "express-entry"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "ca-express-entry"
+   ],
+   "si": true,
+   "score": 3.5
   },
   {
    "id": "4981b1088627ad19",
@@ -1147,6 +1238,35 @@
    "fetched": "2026-12-18T11:58:50.124746+00:00",
    "visas": [
     "asylum-policy"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "d26f92995594acb1",
+   "src_group": "chung",
+   "src_country": "AE",
+   "title": "UAE Green Visa Sets Educational Requirements For Freelancers to Get 5-year Residency - Yen News",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYVhuNllsMG1Ea3p4ZUJsd0RraV91YVh2TUxxT0dhbDdzS19tQ1lyUURlSW9tcjRoV29qU2NXSFF0bUhtdFBxV3c1b3luV1BBSTJhb2tLMDE5WjFVd3FFb3dnSHZ1SHpzY09vSFY5QXR0X2hxQk1KblM5bEwxOTJpYkNDLThKTXZOX3FDZndROFUyREp1U3lFSDY5UDNRNTBWRzFXSU5FQnNrUXNjX3J3Ng?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yen News",
+   "country": "AE",
+   "type": "news",
+   "source": "ae-sheet-chung-2",
+   "published": "2026-12-18T08:30:32+00:00",
+   "fetched": "2026-12-18T12:30:49.202864+00:00",
+   "visas": [
+    "green-visa"
    ],
    "groups": [
     "chung"
@@ -120356,6 +120476,33 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "87926586cf74fb15",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "Crew joining a Ship or Plane Visitor Visa - Immigration New Zealand",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb3ZJUHRSSjg4ZlptVmlzLXVkZTB1SHppalVleWhpUXpXNXdpVjMwTGlRQmxRM0U3b2xsdW5jOEt0dzVzVTVTeFlVdHQtb1hVcV9FbGdFcTBoa2w5WXhlTGVZYVVpME1sSUFxT1hzMDBoRnUzanRXNThLWnpIUjhRV0tXMVNZa2s0LXp0M1dWXy1yQVllN3lpV3ZuUlM0c2RTRG9XV3NR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Immigration New Zealand",
+   "country": "NZ",
+   "type": "official",
+   "source": "nz-gov",
+   "published": "2026-11-15T23:10:09+00:00",
+   "fetched": "2026-12-18T12:30:49.202864+00:00",
+   "visas": [
+    "visitor"
+   ],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "gov",
+   "programs": [],
+   "si": false,
+   "score": 5.5
   },
   {
    "id": "576567df558382d1",
