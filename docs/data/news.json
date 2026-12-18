@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:12:33.113517+00:00",
+ "updated": "2026-12-18T20:57:39.226864+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -472,7 +472,7 @@
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-skilled",
@@ -813,179 +813,262 @@
   {
    "id": "eu-sheet-chung-2",
    "name": "Sheet – Châu Âu – Chung các loại (2)",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-sheet-dau-tu-1",
    "name": "Sheet – Châu Âu – Đầu tư (1)",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-sheet-dau-tu-2",
    "name": "Sheet – Châu Âu – Đầu tư (2)",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 1
   },
   {
    "id": "eu-sheet-khac-1",
    "name": "Sheet – Châu Âu – Khác (1)",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 10
   },
   {
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 27
   },
   {
    "id": "nz-smc",
    "name": "Google News – New Zealand – Skilled Migrant · Định cư tay nghề",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 12
   },
   {
    "id": "nz-investor",
    "name": "Google News – New Zealand – Active Investor Plus · Đầu tư",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "nz-business",
    "name": "Google News – New Zealand – Doanh nhân · Business Investor",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 3
   },
   {
    "id": "nz-student",
    "name": "Google News – New Zealand – Du học NZ",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 30
   },
   {
    "id": "nz-family",
    "name": "Google News – New Zealand – Bảo lãnh gia đình · Parent Boost",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 7
   },
   {
    "id": "nz-residence",
    "name": "Google News – New Zealand – Thường trú – Quốc tịch",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "nz-sheet-chung-1",
    "name": "Sheet – New Zealand – Chung các loại (1)",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 10
   },
   {
    "id": "nz-sheet-dau-tu-1",
    "name": "Sheet – New Zealand – Đầu tư (1)",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 7
   },
   {
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 26
   },
   {
    "id": "ae-sheet-chung-2",
    "name": "Sheet – Dubai (UAE) – Chung các loại (2)",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 3
   },
   {
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 7
   },
   {
    "id": "ae-sheet-dau-tu-2",
    "name": "Sheet – Dubai (UAE) – Đầu tư (2)",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 1
   },
   {
    "id": "ae-sheet-khac-1",
    "name": "Sheet – Dubai (UAE) – Khác (1)",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 3
   },
   {
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 10
   },
   {
    "id": "cb-grenada",
    "name": "Google News – Caribe – Grenada · CBI",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "cb-antigua",
    "name": "Google News – Caribe – Antigua & Barbuda · CBI",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 31
   },
   {
    "id": "cb-dominica",
    "name": "Google News – Caribe – Dominica · CBI",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "cb-regional",
    "name": "Google News – Caribe – Quy định chung CBI Caribe (ECCB, OECS, EU/Mỹ)",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   }
  ],
  "items": [
+  {
+   "id": "9edc4e7215c27f9a",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "New Zealand Announces Route for Foreign Workers to Get Permanent Residency Without Work Visa - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVFFNbC03QnEwY0xBN00xenppeGxEcVVNOVdvQ3lrbDJkT2xnSEdsRU9wQUU2YnQ5REZoak1aemxsUFA3WWZxSmFLS2dsWEsxSnI5VWNQREdsbVQ5bmxJb2pIU19SVTRGdnJJSnNoR2VLU3ExWmFZMmJzekNxS1EwYWNuZmdrVDRISWtRSGZTVVUxMmJWSnNLQTFYcExJVjRldHlUY2d4T211dw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-smc",
+   "published": "2026-12-18T20:40:00+00:00",
+   "fetched": "2026-12-18T20:57:39.226864+00:00",
+   "visas": [
+    "aewv"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
+  {
+   "id": "ee9fd668513c2785",
+   "src_group": "chung",
+   "src_country": "AE",
+   "title": "UAE names 3 categories eligible for Abu Dhabi's 5-year Green Visa - Yen News",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbHZzQkRFZ21jQ0d2Rm5TQUVtVXJJWm9BLVl4Nzd1bEtxQ3ZFUm1SUXRoRHl2OEpaY2kxLXcyTXZnaS1HYnB2aG5wSWVnOUlxNlRia3cwNHdLendEMm1ZOXNhY1pYMnhQdUhPNlVCbV81UUVsTHJFTl9zMnY0MGRNdUp0UGNNdVdXWktrZy1oU2Nsamc4S2xBMzFVVjVIY25XSTltSmZsbi1tb3JXc2s5R3ZB?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yen News",
+   "country": "AE",
+   "type": "news",
+   "source": "ae-sheet-chung-2",
+   "published": "2026-12-18T20:04:36+00:00",
+   "fetched": "2026-12-18T20:57:39.226864+00:00",
+   "visas": [
+    "green-visa"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "02983370cba654e7",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "New Zealand opens residency pathway to foreigners after 2 years in 30+ jobs - Yen News",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaktKZ2NIUWRvakw5QkdCbmpSdmZJREJhQUlJNXB0T19VNGc1VWVFZU90RXJzdjhjeGtLRHhpTUtRZTBySThxbTNuUnBlTWtjUk9OM3plUEtPVVNnNTRoOGRVS1p6ZldvQm4xaXVZZlZITTFEQ2wycHFpYThreXg3LXhGVkRvdzM1Qktia0JRcTg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yen News",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-smc",
+   "published": "2026-12-18T19:27:34+00:00",
+   "fetched": "2026-12-18T20:57:39.226864+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
   {
    "id": "b760c032fe6da3bf",
    "src_group": null,
@@ -1003,6 +1086,33 @@
    "visas": [
     "family"
    ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "e9dfa4c48a72dfe9",
+   "src_group": "khac",
+   "src_country": "EU",
+   "title": "European shares rise as markets digest ECB interest rate rise - The Irish Times",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYlU0dWRfUXpkLU1WZU1jYmVBRTFoUERCM000MXRKUUtZM2JxV3E4S3UwRzk4UGIzdXpsWmZMZmNiYTJLUHNjc3czSEFxd1hNT0hWbDJpaHdjQXF2M1RneG40NUNkWmJTeUF3blJnRExQNWw1U2hkN1owcmRBVFdOd05hWGRGbldxRWxUVmFKaXgxTVhVLS11N3hoTm5HcmJ3WmE4S292ckJzc3Vt?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Irish Times",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-khac-1",
+   "published": "2026-12-18T18:38:37+00:00",
+   "fetched": "2026-12-18T20:57:39.226864+00:00",
+   "visas": [],
    "groups": [
     "khac"
    ],
@@ -1288,6 +1398,31 @@
    "source": "au-citizenship",
    "published": "2026-12-18T16:55:34+00:00",
    "fetched": "2026-12-18T17:20:21.224616+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "b5a584509285a077",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "U.S. Net Migration Turns Negative as Population Growth Slows - CEOWORLD magazine",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOS3kxYk00T2FlX2RQQkllSkp2UTBUZG55UmgxS2xfZjhvTE9YVUtOYmY1TTFiS0F0YV9rY01jQjNKVS1BX2FpMUxaVGQ3UEl4dTdmSUNIejBoY18ybGJ6NDFtWTNJdFFDMVR2c2pwZ1plTmNsMzZlNFpLQnJpMm9VMGtzdnJydmhjRU02MWxIelRWMTFaQTBN?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "CEOWORLD magazine",
+   "country": "US",
+   "type": "news",
+   "source": "nz-residence",
+   "published": "2026-12-18T16:15:27+00:00",
+   "fetched": "2026-12-18T20:57:39.226864+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
