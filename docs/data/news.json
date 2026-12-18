@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T06:06:19.600205+00:00",
+ "updated": "2026-12-18T06:38:05.963570+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -315,8 +315,8 @@
   {
    "id": "eu-gov",
    "name": "Ủy ban châu Âu – Di cư & Nội vụ",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 30
   },
   {
    "id": "uk-gov",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 36
+   "count": 37
   },
   {
    "id": "nz-travel-vn",
@@ -424,7 +424,7 @@
    "id": "ae-travel-vn",
    "name": "Google News – Du lịch AE cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 6
+   "count": 7
   },
   {
    "id": "us-du-lich-vi",
@@ -448,19 +448,19 @@
    "id": "eu-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch EU",
    "ok": true,
-   "count": 5
+   "count": 4
   },
   {
    "id": "nz-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch NZ",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch AE",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-skills-in-demand",
@@ -471,8 +471,8 @@
   {
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 10
   },
   {
    "id": "au-skilled",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 33
+   "count": 35
   },
   {
    "id": "eu-student",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 32
+   "count": 30
   },
   {
    "id": "nz-family",
@@ -916,7 +916,7 @@
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 25
+   "count": 26
   },
   {
    "id": "ae-sheet-chung-2",
@@ -986,6 +986,31 @@
   }
  ],
  "items": [
+  {
+   "id": "6f036f9137c1b104",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "“After Years of European Dominance”: Investment Migration People in the News This Week - IMI Daily",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNmxHTG9Cc193RGlIN1k4Y3RadE5QeTRpMVJzRmR4Q1E3azM4RHBORlhLbUljNG1wOHM3TFBweTdBMktwRlJ4eGNqRFg5SXJ6VnR2ZEdtenBodU9Jc2lUREkxTndZTHZlTUoyRlpyU1ZlOGkzLUktb2ZjNzl0dFFPVGVENTJQNXBqQml4emhMZlk1MDI5Mm5jOWx4VnNfbVJxM3lTVUt6Z1RiMk95M0JKdzVyTEIyLVoybGpvZFlBV2hUcnphTm15LU84TQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "IMI Daily",
+   "country": "EU",
+   "type": "news",
+   "source": "au-citizenship",
+   "published": "2026-12-18T06:00:00+00:00",
+   "fetched": "2026-12-18T06:38:05.963570+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": -1.5
+  },
   {
    "id": "48f222dddf9dded4",
    "src_group": null,
@@ -6933,6 +6958,31 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "e9ad88603361e85b",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Indians Got a Record 227,577 First EU Residence Permits in 2025 - IMI Daily",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5xY1E1eU9pcld4SVV3MjYzQ3lwSzNiT19BTmE2QTlySmJIYjkwNUlhYjFjOTZvOTdNTExZSXA3SXNaaGZaNjRYaGtFM01WOFg5UGhpLTVFNTFGeTFFUVQ1aGEyQ21DbzZRVFVNcWZGUEdMUlBhaEpJ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "IMI Daily",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-citizenship-investment",
+   "published": "2026-12-16T15:33:25+00:00",
+   "fetched": "2026-12-18T06:38:05.963570+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": -1.5
   },
   {
    "id": "f06a4532de9b83b9",
@@ -77302,6 +77352,31 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "92fc2dbec9b25c24",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Slovak Citizenship by Descent: The Complete Guide for 2026 - IMI Daily",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWjhVZ05UWlJHVjktLTRYOGQyRU5EMHd1MXJQZVhPZm53Mlp6S1JqeklMcjFxRXdZUm1kaXBQQzFsc05KcGdSYTE1Q1ZFejRRWERiQ3luc0NPM0RsSGYwSXphMWFRM3lVQjh5TlRMMU5sazl2bmxLUVRPTlZMQWN2X2ZtRjRHbWtQMDVBWmVfRkdrN2RC?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "IMI Daily",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-citizenship-investment",
+   "published": "2026-11-26T08:00:00+00:00",
+   "fetched": "2026-12-18T06:38:05.963570+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": -1.5
   },
   {
    "id": "39a007df45010fcd",
