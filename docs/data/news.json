@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T12:30:49.202864+00:00",
+ "updated": "2026-12-18T13:02:42.793091+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 27
+   "count": 28
   },
   {
    "id": "au-du-lich-vi",
@@ -465,8 +465,8 @@
   {
    "id": "au-skills-in-demand",
    "name": "Google News – Úc – 482 · Tay nghề tạm trú (Skills in Demand)",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-employer",
@@ -477,8 +477,8 @@
   {
    "id": "au-skilled",
    "name": "Google News – Úc – 189 / 190 / 491 · Tay nghề độc lập & đề cử",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-student",
@@ -501,8 +501,8 @@
   {
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 14
   },
   {
    "id": "au-parent",
@@ -519,14 +519,14 @@
   {
    "id": "au-sheet-chung-1",
    "name": "Sheet – Úc – Chung các loại (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "au-sheet-chung-2",
    "name": "Sheet – Úc – Chung các loại (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "au-sheet-chung-3",
@@ -537,8 +537,8 @@
   {
    "id": "au-sheet-tay-nghe-1",
    "name": "Sheet – Úc – Tay nghề (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 10
   },
   {
    "id": "au-sheet-tay-nghe-2",
@@ -555,14 +555,14 @@
   {
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 7
   },
   {
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 35
+   "count": 36
   },
   {
    "id": "au-sheet-khac-1",
@@ -591,20 +591,20 @@
   {
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 14
   },
   {
    "id": "us-student",
    "name": "Google News – Mỹ – F-1 / J-1 · Du học – Trao đổi",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 28
+   "count": 27
   },
   {
    "id": "us-visa-bulletin",
@@ -681,14 +681,14 @@
   {
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 16
   },
   {
    "id": "ca-student",
    "name": "Google News – Canada – Study Permit · Du học",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-work",
@@ -699,8 +699,8 @@
   {
    "id": "ca-family",
    "name": "Google News – Canada – Bảo lãnh gia đình",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-pr-citizenship",
@@ -711,8 +711,8 @@
   {
    "id": "ca-sheet-chung-1",
    "name": "Sheet – Canada – Chung các loại (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-sheet-chung-2",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 32
+   "count": 31
   },
   {
    "id": "eu-golden-visa",
@@ -759,8 +759,8 @@
   {
    "id": "eu-citizenship-investment",
    "name": "Google News – Châu Âu – Quốc tịch đầu tư (Malta…)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-blue-card",
@@ -771,20 +771,20 @@
   {
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 34
   },
   {
    "id": "eu-student",
    "name": "Google News – Châu Âu – Du học châu Âu",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 13
+   "count": 14
   },
   {
    "id": "eu-family",
@@ -879,20 +879,20 @@
   {
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 29
   },
   {
    "id": "nz-family",
    "name": "Google News – New Zealand – Bảo lãnh gia đình · Parent Boost",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 7
   },
   {
    "id": "nz-residence",
    "name": "Google News – New Zealand – Thường trú – Quốc tịch",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "nz-sheet-chung-1",
@@ -986,6 +986,34 @@
   }
  ],
  "items": [
+  {
+   "id": "4e265bc406347d5a",
+   "src_group": "tay-nghe",
+   "src_country": "CA",
+   "title": "IRCC Sets Final RCIP Deadlines Before Jan 1, 2027 Launch - ImmigCanada Immigration Consulting Services",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNG91eTd4M1RYZDBHdFEtT2FpWkZLamFUbGtSSWc2cG5VZXJ5UFhwU2dMd3JteFRONU1uYWw3clJwTGNWZF9ZLWhnYnVPRF9pZE9WcDdCQW1QOGF5WXZvQ3JVMTlxZE84ZVg4bl9nWW8tUU5uR3BMLTVmeWowd2ktazhkQ1Fqamc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "ImmigCanada Immigration Consulting Services",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-tay-nghe-2",
+   "published": "2026-12-18T12:41:21+00:00",
+   "fetched": "2026-12-18T13:02:42.793091+00:00",
+   "visas": [],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
+   "prio": true,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
   {
    "id": "869ab0f0eb6a414b",
    "src_group": "tay-nghe",
@@ -1124,6 +1152,37 @@
     "st-kitts"
    ],
    "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
+  {
+   "id": "f113ca29e688a2c0",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "US senators introduce bill to protect OPT programme, allow F-1 visa students to pursue green cards - Business Today",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPMGNjVTNpQzVpMTYyNWh5R2J6TFdRNnB3aTUwdnlvYUZqUVpvX05VMTdYMjAzeVhTVG5wOHJ0VUpMVXRWRGxMRjNyMWliQTBDV0lLOHp5d2JpaXQwRk02SjFVZWM2cjQ1bDYtQTNRcnpnRmRpY2VjREt4d1JBRDdRSWxQY2VMTWlmSnY4eFVmTVdBZXJpN3BOMkRtNFVkVmEtbWl4SEVQSVFyaldCbmVaUVVNT0pIYWNCd3VpT0Q4dWdISkF3STdPaFd6TzdfUlF4cm15SzgycXhjSkplYkpWTlZOT09zWWtKbEtfNGYzcm83MlNRcEHSAfYBQVVfeXFMTzBjY1UzaUM1aTE2MjVoeUdiekxXUTZwd2k1MHZ5b2FGalFab19OVTE3WDIwM3lYU1RucDhydFVKTFV0VkRsTEYzcjFpYkEwQ1dJSzh6eXdiaWl0MEZNNkoxVWVjNnI0NWw2LUEzUXJ6Z0ZkaWNlY0RLeHdSQUQ3UUlsUGNlTE1pZkp2OHhVZk1XQWVyaTdwTjJEbTRVZFZhLW1peEhFUElRcmpXQm5lWlFVTU9KSGFjQnd1aU9EOHVnSEpBd0k3T2hXek83X1JReHJteUs4MnF4Y0pKZWJKVk5WTk9Pc1lrSmxLXzRmM3JvNzJTUXBB?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Business Today",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-khac-1",
+   "published": "2026-12-18T10:46:22+00:00",
+   "fetched": "2026-12-18T13:02:42.793091+00:00",
+   "visas": [
+    "student",
+    "green-card"
+   ],
+   "groups": [
+    "chung",
+    "khac"
+   ],
    "lang": "en",
    "policy": true,
    "direction": null,
@@ -2101,6 +2160,36 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "a9a0f0ce11f405a6",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Dead or Alive? Where the H-1B Payment and Proposed H-1B and OPT Fees Stand - The National Law Review",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQk1DN3lHODRCazBrVXhydkQ4VGFRRVduX2VjQVpUbUo2dXdVNnBCbmg5Z3VmRGNuaUZPUHZfZHZ5SVBzNzRNT1hxSmpUaWd6ZXVKTTNmYjRzd0xRS3ZZUUktRTlxZHhrZG51c3hpOG16Qkx0Ynl6SVFCN1ZuQlpDbFpyMThyVndNR01nbzdBRGtRc005X3FjZDdFQjdDQlhVX3dpRdIBqgFBVV95cUxOajc5MlBwaXVtT2tqZVJod0o2dmtLTHI2U2g3OHI1Y0VDX1ZJVHNadGJFNWE3THhDOUFnUEpPTExwSHJ0SjVOcVQ1N25VOFE0MXFDMnZtTjI2bEpKb3FmT3dfcFhfVHVMa2FhUmlaQ3lqQkNDXzdvb2c0OTFleGNBRTlIalJ0OGxwMEl1b1VWMy05QXc2MkhtYk5maDkzR3VzUWpLNTg2WmoyZw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The National Law Review",
+   "country": "US",
+   "type": "news",
+   "source": "us-h1b",
+   "published": "2026-12-17T23:45:19+00:00",
+   "fetched": "2026-12-18T13:02:42.793091+00:00",
+   "visas": [
+    "h1b",
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "af572cae1bd91de1",
