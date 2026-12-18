@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T11:56:55.925803+00:00",
+ "updated": "2026-12-18T11:58:50.124746+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 35
+   "count": 34
   },
   {
    "id": "nz-travel-vn",
@@ -424,7 +424,7 @@
    "id": "ae-travel-vn",
    "name": "Google News – Du lịch AE cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 6
+   "count": 7
   },
   {
    "id": "us-du-lich-vi",
@@ -562,7 +562,7 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 35
+   "count": 36
   },
   {
    "id": "au-sheet-khac-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 32
+   "count": 31
   },
   {
    "id": "eu-golden-visa",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 34
+   "count": 36
   },
   {
    "id": "eu-student",
@@ -838,13 +838,13 @@
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "nz-smc",
@@ -861,8 +861,8 @@
   {
    "id": "nz-investor",
    "name": "Google News – New Zealand – Active Investor Plus · Đầu tư",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-business",
@@ -886,13 +886,13 @@
    "id": "nz-family",
    "name": "Google News – New Zealand – Bảo lãnh gia đình · Parent Boost",
    "ok": true,
-   "count": 7
+   "count": 0
   },
   {
    "id": "nz-residence",
    "name": "Google News – New Zealand – Thường trú – Quốc tịch",
    "ok": true,
-   "count": 40
+   "count": 0
   },
   {
    "id": "nz-sheet-chung-1",
@@ -909,26 +909,26 @@
   {
    "id": "nz-sheet-dau-tu-1",
    "name": "Sheet – New Zealand – Đầu tư (1)",
-   "ok": true,
-   "count": 8
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 25
+   "count": 26
   },
   {
    "id": "ae-sheet-chung-2",
    "name": "Sheet – Dubai (UAE) – Chung các loại (2)",
    "ok": true,
-   "count": 2
+   "count": 0
   },
   {
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 9
+   "count": 0
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -969,8 +969,8 @@
   {
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
-   "ok": true,
-   "count": 28
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "cb-dominica",
@@ -987,6 +987,35 @@
  ],
  "items": [
   {
+   "id": "12bc4d5ee09fcc4b",
+   "src_group": "khac",
+   "src_country": "CA",
+   "title": "Canadian eSIM, Heathrow flights and eTA: a West Londoner's guide to a Canada trip - Hounslow Herald",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSFRQdmxhZmhHNFVHX0dOS1gzbmVWckhsYXRURXJKY1U3akxBY1NDVm1CQk52U0Uxa1NJWHlvM1pwamJxcE1sVXlidVRLdTJzTnc2dHA5QU5PTFRlVmxXTzNaQmVzUDdfN2Y3NkxSbV9FdzhKSlQyQ1VjTXpkQkl4WDI4VDMtaTY4U0xTWUkxbEFTOXpickVQOWllTlQ0OHFXNV9zbVNOUjVYb1hGeTE0MlZJXzZkOWpaZjdNVg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Hounslow Herald",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-khac-1",
+   "published": "2026-12-18T11:58:23+00:00",
+   "fetched": "2026-12-18T11:58:50.124746+00:00",
+   "visas": [
+    "visitor"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "4981b1088627ad19",
    "src_group": null,
    "src_country": "CB",
@@ -999,7 +1028,7 @@
    "type": "news",
    "source": "cb-st-kitts",
    "published": "2026-12-18T11:32:04+00:00",
-   "fetched": "2026-12-18T11:56:55.925803+00:00",
+   "fetched": "2026-12-18T11:58:50.124746+00:00",
    "visas": [
     "st-kitts"
    ],
@@ -1026,7 +1055,7 @@
    "type": "news",
    "source": "au-sheet-tay-nghe-2",
    "published": "2026-12-18T10:00:00+00:00",
-   "fetched": "2026-12-18T10:21:49.287824+00:00",
+   "fetched": "2026-12-18T11:58:50.124746+00:00",
    "visas": [
     "citizenship"
    ],
@@ -1056,7 +1085,7 @@
    "type": "news",
    "source": "eu-student",
    "published": "2026-12-18T09:46:43+00:00",
-   "fetched": "2026-12-18T10:21:49.287824+00:00",
+   "fetched": "2026-12-18T11:58:50.124746+00:00",
    "visas": [
     "student",
     "family"
@@ -1086,7 +1115,7 @@
    "type": "news",
    "source": "eu-sheet-chung-1",
    "published": "2026-12-18T09:23:33+00:00",
-   "fetched": "2026-12-18T09:50:09.476333+00:00",
+   "fetched": "2026-12-18T11:58:50.124746+00:00",
    "visas": [
     "schengen"
    ],
@@ -1115,38 +1144,9 @@
    "type": "news",
    "source": "eu-uk",
    "published": "2026-12-18T09:02:00+00:00",
-   "fetched": "2026-12-18T09:18:27.910270+00:00",
+   "fetched": "2026-12-18T11:58:50.124746+00:00",
    "visas": [
     "asylum-policy"
-   ],
-   "groups": [
-    "chung"
-   ],
-   "lang": "en",
-   "policy": false,
-   "direction": null,
-   "prio": false,
-   "tier": "press",
-   "programs": [],
-   "si": false,
-   "score": 0.0
-  },
-  {
-   "id": "d26f92995594acb1",
-   "src_group": "chung",
-   "src_country": "AE",
-   "title": "UAE Green Visa Sets Educational Requirements For Freelancers to Get 5-year Residency - Yen News",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYVhuNllsMG1Ea3p4ZUJsd0RraV91YVh2TUxxT0dhbDdzS19tQ1lyUURlSW9tcjRoV29qU2NXSFF0bUhtdFBxV3c1b3luV1BBSTJhb2tLMDE5WjFVd3FFb3dnSHZ1SHpzY09vSFY5QXR0X2hxQk1KblM5bEwxOTJpYkNDLThKTXZOX3FDZndROFUyREp1U3lFSDY5UDNRNTBWRzFXSU5FQnNrUXNjX3J3Ng?oc=5",
-   "summary": "",
-   "src_summary": false,
-   "publisher": "Yen News",
-   "country": "AE",
-   "type": "news",
-   "source": "ae-sheet-chung-2",
-   "published": "2026-12-18T08:30:32+00:00",
-   "fetched": "2026-12-18T09:50:09.476333+00:00",
-   "visas": [
-    "green-visa"
    ],
    "groups": [
     "chung"
@@ -2049,7 +2049,7 @@
    "type": "news",
    "source": "au-skills-in-demand",
    "published": "2026-12-17T22:50:46+00:00",
-   "fetched": "2026-12-18T10:53:31.854412+00:00",
+   "fetched": "2026-12-18T11:58:50.124746+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -2129,6 +2129,33 @@
    "fetched": "2026-12-17T22:38:38.747837+00:00",
    "visas": [],
    "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "97409d63e7f8a80a",
+   "src_group": "chung",
+   "src_country": "EU",
+   "title": "Airlines and Airports Warn of 3-Hour Passport Queues Under EU Border System - Greek City Times",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOT2l0YnA4NFlJT2JNTGNjYXFjMEpwZDd5UjJJZHhGY3JvZFB2WElQUXV4OFNUQklnT21adnNJTEk0emZrOWJYMGFIVC1pNnF5X0Rqdm5kdXk3ZE01akF5bWxZYTltM1IzUzlOZTRmczZrLXBfZjZxVU9kQkd4ZzVicTgwMEhWeHlJZk1oY3VMcTRJQQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Greek City Times",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-chung-1",
+   "published": "2026-12-17T22:04:48+00:00",
+   "fetched": "2026-12-18T11:58:50.124746+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
    "lang": "en",
    "policy": false,
    "direction": null,
@@ -13486,7 +13513,7 @@
    "type": "news",
    "source": "eu-work",
    "published": "2026-12-14T22:05:26+00:00",
-   "fetched": "2026-12-18T10:53:31.854412+00:00",
+   "fetched": "2026-12-18T11:58:50.124746+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -25290,7 +25317,7 @@
    "type": "news",
    "source": "eu-citizenship-investment",
    "published": "2026-12-10T08:00:00+00:00",
-   "fetched": "2026-12-18T10:21:49.287824+00:00",
+   "fetched": "2026-12-18T11:58:50.124746+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -36886,7 +36913,7 @@
    "type": "news",
    "source": "ae-sheet-chung-1",
    "published": "2026-12-07T08:00:00+00:00",
-   "fetched": "2026-12-18T09:18:27.910270+00:00",
+   "fetched": "2026-12-18T11:58:50.124746+00:00",
    "visas": [
     "residence"
    ],
