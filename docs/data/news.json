@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T09:50:09.476333+00:00",
+ "updated": "2026-12-18T10:21:49.287824+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -340,13 +340,13 @@
    "id": "au-gov-immi",
    "name": "Home Affairs Úc – Tin di trú",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "au-gov-minister",
    "name": "Bộ trưởng Nội vụ / Di trú Úc",
-   "ok": true,
-   "count": 9
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-gov-uscis",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 26
+   "count": 27
   },
   {
    "id": "au-travel-vn",
@@ -405,14 +405,14 @@
   {
    "id": "ca-travel-vn",
    "name": "Google News – Du lịch CA cho công dân Việt Nam / ĐNA",
-   "ok": true,
-   "count": 5
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "id": "nz-travel-vn",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 26
+   "count": 27
   },
   {
    "id": "au-du-lich-vi",
@@ -472,7 +472,7 @@
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "au-skilled",
@@ -562,13 +562,13 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 35
+   "count": 34
   },
   {
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 32
+   "count": 33
   },
   {
    "id": "us-eb5",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 22
+   "count": 27
   },
   {
    "id": "us-visa-bulletin",
@@ -699,8 +699,8 @@
   {
    "id": "ca-family",
    "name": "Google News – Canada – Bảo lãnh gia đình",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-pr-citizenship",
@@ -723,14 +723,14 @@
   {
    "id": "ca-sheet-tay-nghe-1",
    "name": "Sheet – Canada – Tay nghề (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 19
+   "count": 20
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 31
+   "count": 32
   },
   {
    "id": "eu-golden-visa",
@@ -766,7 +766,7 @@
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
    "ok": true,
-   "count": 20
+   "count": 21
   },
   {
    "id": "eu-work",
@@ -802,7 +802,7 @@
    "id": "eu-uk",
    "name": "Google News – Châu Âu – Anh (UK) · Skilled Worker, Du học, ILR",
    "ok": true,
-   "count": 40
+   "count": 0
   },
   {
    "id": "eu-sheet-chung-1",
@@ -849,8 +849,8 @@
   {
    "id": "nz-smc",
    "name": "Google News – New Zealand – Skilled Migrant · Định cư tay nghề",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-aewv",
@@ -916,7 +916,7 @@
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 25
+   "count": 26
   },
   {
    "id": "ae-sheet-chung-2",
@@ -986,6 +986,66 @@
   }
  ],
  "items": [
+  {
+   "id": "46087ba349e32cfb",
+   "src_group": "tay-nghe",
+   "src_country": "AU",
+   "title": "Australian migration falls to a four-year low as fewer students arrive - PRESS Insider",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZjEtMkFRLXRFSnRCd2pVR1RSMzNnamFyLU5OMlEyeUJNckY4bV91V0xSdmNtOTB5Z0lWczhhQS1jV0d3aU1VTkJ1QnFpUXJGMUFaNGFnb1lwVkozdDlJalBQaFBYd2tGZFd1d3lfUExmclV3UmRfS0hkYkhvNFhVN1pEU2NJTk9oQjBpcndXYWN6d2Q2OWoxdk8xdEJYaURlSFg3Q0F3?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "PRESS Insider",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-tay-nghe-2",
+   "published": "2026-12-18T10:00:00+00:00",
+   "fetched": "2026-12-18T10:21:49.287824+00:00",
+   "visas": [
+    "citizenship"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "2c0f6cb5becceeef",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Finland student visas: New language and family reunion rules explained - Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQlRrYmpjTlUyUWtKSTBBZHllNW1WbkJIUDh2NlFRRnM1RG1HMWFSZ0RVWTg3bUhXYmdOajBIWkw1MlZfRmduSXJXamJrdzYtbzBwVFNKelByZVEtSzVCRWxsYnNBeVZMSGJYV2xSS09KdWpiMFJZSXJvZXgzNFNqWEsxZlh3UVpmVkJ6MHprTC1zdl9zbURGanVfaVlWazFPQllWMmNuVDdDWUl5U1B5R0ljb0pOM29jNFVRM01udmNDZDR4aUNOM09Xb2h2VFV50gHWAUFVX3lxTE9PaWJTZHJVZGZheGJSclVMQTFqdnpDTVBJZ1I3WnBsNTlpQjNuWUJzMnFhSWRjUXd6aEhsa281alRyLTRLcDg4WHZxd1dULTFjRDYxUG9fbzY0dmJSc3l3cjMtSGRsOFBad2VCamVxNC1IYVhHd3A0VmFkT2UwQWJ5dnE5S2VWLThXZHFUR3hCVmdxMWpTVnpXMFM4LW9PdDJENl9CR2dmU2tYNjJ6UFo5Y2txR295VVBrUlpKb2NLaTZ2cHJ6ckNBMktxYVVJbFVVM1BqRXc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Business Standard",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-student",
+   "published": "2026-12-18T09:46:43+00:00",
+   "fetched": "2026-12-18T10:21:49.287824+00:00",
+   "visas": [
+    "student",
+    "family"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
   {
    "id": "7f5fb31b29818784",
    "src_group": "chung",
@@ -25114,6 +25174,31 @@
    ],
    "si": true,
    "score": 4.5
+  },
+  {
+   "id": "c90ade1c68fef990",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "German Citizenship by Descent Route for Pre-1949 Families Ends December 31 - IMI Daily",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQVNydGJfNF9Ra29KeXAwY2l5TUlyWWJ5TkJVRUxwa29TRDdreU9XSjN4aXZUWmlpcEh5M1M5djl4VlF3YkwtLUI3ZW40TXF4ZU04R2tjb0hyWjR3eHNBbzFVa2pTNW1xM0dqdC04VFJTLWlWUlpnUkJzN0gtbFB0QWpzMA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "IMI Daily",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-citizenship-investment",
+   "published": "2026-12-10T08:00:00+00:00",
+   "fetched": "2026-12-18T10:21:49.287824+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": -1.5
   },
   {
    "id": "e94051dbccd41245",
