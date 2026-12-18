@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T08:46:46.440318+00:00",
+ "updated": "2026-12-18T09:18:27.910270+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -351,8 +351,8 @@
   {
    "id": "us-gov-uscis",
    "name": "USCIS – Newsroom",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 13
   },
   {
    "id": "us-gov-state",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 26
+   "count": 29
   },
   {
    "id": "au-du-lich-vi",
@@ -448,7 +448,7 @@
    "id": "eu-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch EU",
    "ok": true,
-   "count": 4
+   "count": 5
   },
   {
    "id": "nz-du-lich-vi",
@@ -562,7 +562,7 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 34
+   "count": 35
   },
   {
    "id": "au-sheet-khac-1",
@@ -603,8 +603,8 @@
   {
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
-   "ok": true,
-   "count": 27
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-visa-bulletin",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   {
    "id": "us-sheet-khac-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 32
+   "count": 33
   },
   {
    "id": "eu-golden-visa",
@@ -766,7 +766,7 @@
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
    "ok": true,
-   "count": 20
+   "count": 21
   },
   {
    "id": "eu-work",
@@ -843,8 +843,8 @@
   {
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 32
   },
   {
    "id": "nz-smc",
@@ -916,7 +916,7 @@
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 25
+   "count": 26
   },
   {
    "id": "ae-sheet-chung-2",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -986,6 +986,35 @@
   }
  ],
  "items": [
+  {
+   "id": "e6f85a08865b5535",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "UK immigration used child refugees’ images without consent to test AI age verification - The Guardian",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWHZ6aDV2WTBLXzdFS1l5a1BKT0l4NlN2Q3d4bGtnTWRMMS1OZFd4TlV4b0hlNlJ5em5tYlZYWEJqcEltbmtyWk1zMkR5NnNkWFp6OWI1NlBVd1hnUmtzN1hKeGgxWXNGQ0hNSS05Y3l1OTllMENfVjFtWndFZkxXWFBaTkpvaWxUaEFhajNiMklFVUdIMWE0U3Jnc3lsTlk2STZIeUpBTldoRER6azRnZVVycmN4MXJ0OU1jWVNDUXVmN1lwTk5HcjM0bGZYRjR1WVE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Guardian",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-uk",
+   "published": "2026-12-18T09:02:00+00:00",
+   "fetched": "2026-12-18T09:18:27.910270+00:00",
+   "visas": [
+    "asylum-policy"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "d20370cfadf318d8",
    "src_group": null,
@@ -36600,6 +36629,35 @@
    "score": 0.0
   },
   {
+   "id": "58907e7b53f4d7f4",
+   "src_group": "chung",
+   "src_country": "AE",
+   "title": "Dubai launches WhatsApp service for residence visa renewal, cancellation - ARYnews.tv",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVldqSWxXQWVqaXZmMFptNXR3QUtDZGQ2eDEyQTVtZzljYUhsMElZbFVCc2VxdHdNTGhNM1R6NU9oaXdZNW44Z2VFYTdvMHlNOXVYX2hxSmhIcUVTTFBDUVY5OUhLVGtxaVVtYlFUWXZfTjIyS2VjZGp4cHlyd18wTm1SQnRTZF9BZTJSQmRzZWNHWlFK?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "ARYnews.tv",
+   "country": "AE",
+   "type": "news",
+   "source": "ae-sheet-chung-1",
+   "published": "2026-12-07T08:00:00+00:00",
+   "fetched": "2026-12-18T09:18:27.910270+00:00",
+   "visas": [
+    "residence"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
    "id": "84d49ef242080568",
    "src_group": "chung",
    "src_country": "US",
@@ -38489,6 +38547,35 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "c70bd4f9e30908aa",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "Golden visa buyer snaps up ‘incredible sanctuary’ home - ODT",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWHBOM21BTzRXVG84WTc4aVFMTGpFM2Y0WlJHb1ZYanUyT01jSFBNbXJ0amZvVHBwX3RyOGFCQlFRSTVLd29TSkdkdnJTZWpiZXhhN3Q2S291dXpHLURLblpDQkM2X2h2UmtQLUtUNFE5VTZYYVNfZ2RkbE9OYzRXUUZIUmhqbncwU2RDWTdUbWZELW1ZV01BYjB2SkRDUkluWHVwMG8zM1lOVmM?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "ODT",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-investor",
+   "published": "2026-12-06T08:00:00+00:00",
+   "fetched": "2026-12-18T09:18:27.910270+00:00",
+   "visas": [
+    "investor"
+   ],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
   },
   {
    "id": "74f288d41428780c",
