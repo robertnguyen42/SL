@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T14:38:24.965660+00:00",
+ "updated": "2026-12-18T15:10:17.033970+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -351,8 +351,8 @@
   {
    "id": "us-gov-uscis",
    "name": "USCIS – Newsroom",
-   "ok": true,
-   "count": 13
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-gov-state",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 36
+   "count": 37
   },
   {
    "id": "nz-travel-vn",
@@ -508,7 +508,7 @@
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "id": "au-citizenship",
@@ -675,8 +675,8 @@
   {
    "id": "ca-pnp",
    "name": "Google News – Canada – PNP · Đề cử tỉnh bang",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-startup",
@@ -711,14 +711,14 @@
   {
    "id": "ca-sheet-chung-1",
    "name": "Sheet – Canada – Chung các loại (1)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 32
+   "count": 33
   },
   {
    "id": "eu-golden-visa",
@@ -771,8 +771,8 @@
   {
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
-   "ok": true,
-   "count": 34
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-student",
@@ -784,7 +784,7 @@
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 17
+   "count": 19
   },
   {
    "id": "eu-family",
@@ -819,8 +819,8 @@
   {
    "id": "eu-sheet-dau-tu-1",
    "name": "Sheet – Châu Âu – Đầu tư (1)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-sheet-dau-tu-2",
@@ -844,31 +844,31 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 30
+   "count": 29
   },
   {
    "id": "nz-smc",
    "name": "Google News – New Zealand – Skilled Migrant · Định cư tay nghề",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
-   "ok": true,
-   "count": 11
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-investor",
    "name": "Google News – New Zealand – Active Investor Plus · Đầu tư",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-business",
    "name": "Google News – New Zealand – Doanh nhân · Business Investor",
-   "ok": true,
-   "count": 3
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-student",
@@ -891,8 +891,8 @@
   {
    "id": "nz-residence",
    "name": "Google News – New Zealand – Thường trú – Quốc tịch",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-sheet-chung-1",
@@ -916,7 +916,7 @@
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 26
+   "count": 25
   },
   {
    "id": "ae-sheet-chung-2",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 7
+   "count": 6
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -987,6 +987,62 @@
  ],
  "items": [
   {
+   "id": "4c1cc72386ab8e2c",
+   "src_group": null,
+   "src_country": "US",
+   "title": "US green card, work visa backlog pushes USCIS pending cases to 78 lakh - The Financial Express",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaGRCRGlzSjFjOTAwSVhIYWRoem9HWWtzVWxvVHVqUlpFeFpSUzZPb0Q1Vy11TjdncDlOcnZRcGhNbUxxaTdmcmg1OHNhR3VDT3lTTTBGQ1RQSjNVa2dFZXQySUwteW9QeERzS1VNTm9uYzlZcnRwa1V3QVFERmFVdXpNdmJlRG82SW1sRS1tb3IwSTNBQ3dFZ3ZYaFJ5N3BESmluVHQ4aEc1VklZbE9faDJvZjdraVlWcEZPakxMSVgyRDhubFHSAcwBQVVfeXFMTk1LakNXMFltNnJ6a3NTeGJpTEJsUm1waUIxRU85X0p4NC0tbTFLdXpNMF93MWxiM2JNRHpGTlBCRmc1WDhhRGVvVVBNV1pUUVJzV1BZSWotMWU3SE1yMnJWaDRrc1FRZ0hpVmY1VHJwYzdlN1huNmhCRk8xc1pKZmRjakktYnFWM0tNTDRkMWtndmg1UEJxS1BlcS1FU2pwa0hFWEZMZVdoMTlnYkloeTZKaFpCRnBEQXdYOWc4OVVLb3ZHSzdhWnNkWk5h?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Financial Express",
+   "country": "US",
+   "type": "news",
+   "source": "us-family",
+   "published": "2026-12-18T14:50:21+00:00",
+   "fetched": "2026-12-18T15:10:17.033970+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "7de7fa1e5837b195",
+   "src_group": "khac",
+   "src_country": "CA",
+   "title": "New Canada Passport Ranking With Full List Of 183 Visa Free Countries - INC News",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YaW5zR3JWdW1iamo4WUxEX09wQmxENnVYSzZVNkt5aTRtZWZ5VmwyY0Q1MXFDVk1XVHFLZzhzNjl5OFdBQzFtWmlGWHNDY2pMN0h5ZktNQlh2NzN5SlgzRE44Ulc0WUNXOE4zZDdZck1mQ3F5aHc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "INC News",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-khac-1",
+   "published": "2026-12-18T14:38:37+00:00",
+   "fetched": "2026-12-18T15:10:17.033970+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "070b9a1b98113f32",
    "src_group": "khac",
    "src_country": "AU",
@@ -1041,6 +1097,33 @@
    ],
    "si": true,
    "score": 4.5
+  },
+  {
+   "id": "9a93660db8061f2c",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia’s net overseas migration falls for third straight year as student arrivals drop - The PIE News",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUFdxeDkyaGNJdVFkck01Sm5YNFlfbU9BSlZ2TlNfdkhhRF9UaE1FbXo5S3hmSjdTRFRIWTFJV1dsOE5LVHJwdWc0ZHpOel9WcFVBTENtdnpuV2Z6WmhzUEdUbnNGU0JFdFM2U3ozeFd5OEdZMEJTUWtpZWpBcVdJdVJyWkJqVXdkbkJzUVNORFFvakM3NXFVZDRHaW4yRzZvaHpjbTIxRXJZQ0hyelItX0dn?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The PIE News",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-18T14:09:34+00:00",
+   "fetched": "2026-12-18T15:10:17.033970+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [
+    "au-migration-program"
+   ],
+   "si": true,
+   "score": 2.0
   },
   {
    "id": "50ca2f7cbdfcdf79",
@@ -1128,6 +1211,31 @@
    ],
    "si": true,
    "score": 3.5
+  },
+  {
+   "id": "a68c60d77f8656d1",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "Forty years on: The visa waiver that brought 5,000 Tongans to New Zealand in less than three months - Kaniva Tonga News",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWDI1dEFxUlV0U1ZrT1M5N2ZzMmJtN1FkYXFJMlJudFEtVWowandhN094SVdoVmc0VDZ3eGw2RExaNDZXbk5IMU5PTGs2Yk5QYjhjUE9hTlZNQmpqZ1plTjhZWXFheVNXcUdPbHUyMHZrR2dNcFd3YnlqVGVyMU1UZTc3bmJyTFQwZkhjNHJEZDQ4ZjdSZ1A5bHViTVpkV1cwOE5uXzAycEtLUFdNaHU0WlE2WFBBWVhURzBUREY1UW9tSTRPRU1FMG1FekQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Kaniva Tonga News",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-18T12:55:49+00:00",
+   "fetched": "2026-12-18T15:10:17.033970+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "f5a8f4d3283af90d",
@@ -4307,6 +4415,35 @@
    ],
    "si": true,
    "score": 4.5
+  },
+  {
+   "id": "16e68ce20747bd15",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Germany warns Schengen visa applicants against using fake documents. - Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMzRwdE15cGNUZjRrY1IwSVB1R3pjWDBNSEhGSnhSWDI5UTQyUlJiN3hxeEtiMW1wY3F3VUhxZndwV1BYclY1RkxrTnN6a0tzcWQtcVpleXI3cUlkalNubkwxa1g3NVFSTHBoLURrcWhuaHJ5RmFUNkxjSWlrTU1lN2EtTW5TcW8yVGhHcEZMdw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Vietnam.vn",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-travel-vn",
+   "published": "2026-12-17T13:40:42+00:00",
+   "fetched": "2026-12-18T15:10:17.033970+00:00",
+   "visas": [
+    "schengen"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "20ec87e9f04c199e",
@@ -103463,6 +103600,31 @@
    "programs": [],
    "si": false,
    "score": 5.5
+  },
+  {
+   "id": "ee2c499820a0102a",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "One Nation’s migration plan: Deep harms and minimal benefits - Crikey",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQ21kenV1MFc2SExEdGF0MFhrR1FyT1lnYko0WDVJTVlQTGpldXlqZnpiR2pBLTZNTldRaHdVVVJXcFA1U1NFNVJYbXRIZ3cwV2Y2X0hybWJCYVp1bTdFYmJNcWZjcDFjTGE1MzNjdEM5cTJGa0hPV210QTg5TDRQamxUU1I?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Crikey",
+   "country": "AU",
+   "type": "news",
+   "source": "au-parent",
+   "published": "2026-11-19T08:00:00+00:00",
+   "fetched": "2026-12-18T15:10:17.033970+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "828896b3f94a4051",
