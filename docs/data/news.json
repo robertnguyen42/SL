@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:42:18.314657+00:00",
+ "updated": "2026-12-18T00:14:06.119656+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 35
+   "count": 36
   },
   {
    "id": "nz-travel-vn",
@@ -490,7 +490,7 @@
    "id": "au-graduate",
    "name": "Google News – Úc – 485 · Tốt nghiệp ở lại làm việc",
    "ok": true,
-   "count": 14
+   "count": 13
   },
   {
    "id": "au-investor",
@@ -556,13 +556,13 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 36
+   "count": 34
   },
   {
    "id": "au-sheet-khac-1",
@@ -592,7 +592,7 @@
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "id": "us-student",
@@ -747,8 +747,8 @@
   {
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
-   "ok": true,
-   "count": 29
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-golden-visa",
@@ -766,7 +766,7 @@
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
    "ok": true,
-   "count": 21
+   "count": 20
   },
   {
    "id": "eu-work",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 30
+   "count": 29
   },
   {
    "id": "nz-smc",
@@ -904,7 +904,7 @@
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -916,7 +916,7 @@
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 27
+   "count": 26
   },
   {
    "id": "ae-sheet-chung-2",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -970,7 +970,7 @@
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
    "ok": true,
-   "count": 26
+   "count": 27
   },
   {
    "id": "cb-dominica",
@@ -986,6 +986,56 @@
   }
  ],
  "items": [
+  {
+   "id": "7d4185d92dc984d9",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "Can climate change make you a refugee? New Zealand sets a precedent, and shows some heart - awaaz.co.nz",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQmpDVmlBM3A0QzNHZ3RWMXVEdHFJR1NYR05IU2VYVm1zdlpZSXk3cTBsSnMtVmVna0xHZUJSTDFwaE5JdVNIMjNVNDMtbUNWOXgyOWRTem5DUWNsMlc1SjVGNndRdGtCeTJsNDVaREk3dG9MaEdNb3pvbFZ0c0M4ZTNCTnN4UDhVZnhkXzdvakdPbU1RVVZNalk4a3VYNUdtMjQxSVJ0T19WU0ZTQ0VWRExQdWhnUkRWaVNnNHk5dm9oQQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "awaaz.co.nz",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-18T00:11:32+00:00",
+   "fetched": "2026-12-18T00:14:06.119656+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "037c9def111756ca",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australian Migration Declines Further After Government Cutbacks - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT2hTNkZ2ZFBnQ2hEWGZ1NWx0MFVWUDhKMHMySU01RkZSSElaaUNWTTgxOUtpSXVSQXUyUFJqUkF4MXN4QlBSWmg4Y3NnRm5Eby12UTNJeFlmUU9ZZ3ljWllaMk55UVJweGJmMHNyWUJjREV1eUZHNzByZnZrdndEODVXekQxZnRhOWFpckxEanZTYzJBVmVaMklYWkFGc0JydUUyYnJjMUh3ZkQ3Y2I3Ny0zZFQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Bloomberg.com",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-17T23:11:30+00:00",
+   "fetched": "2026-12-18T00:14:06.119656+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "94503bf2511bcbf0",
    "src_group": "tay-nghe",
@@ -1077,6 +1127,31 @@
    "source": "nz-smc",
    "published": "2026-12-17T22:04:23+00:00",
    "fetched": "2026-12-17T22:06:48.901557+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "6a71d6c180657625",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Marriage migrant finds purpose in giving back to community - The Korea Times",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUVgyM2l4cGlXSzBkeWhWdWJzd0V2SGtGTjZGN2JjTWY1bjV3LXJ0OGZmeC1YNTFBV093MmV5TjJrYTllNzZ3MTBITURSeVN0NVdrQm1sd2Q2aHBCLWJ2c1ZLdThocVRiTk8yaHF1T1NRWEYxODZDTERtcG1obHIxZW5SQ29ndVpGSlNUOGVBTDVWZ0FGaXBKeEtYekVkOVpNUU1ybmh0eVMyMjd0dDB3SjR3Yzk1VE5KUHBsM3dGMlnSAcYBQVVfeXFMTW9XdDR2TW5JamJicUZIZ2VvNXFjd0otbXhCdE5zaDh1dVlDTnpqQ1JiVFU2WHVTa1JyOUtjZmlCZXRhcDd3SGVmbjRua3lBZzVKVFZWVUN1eDFVNFpMR2JSdHBLRG14Z1RJWG9YQnJxRWtUckM0bFFJaUFOTl9nQWdsWm5DSDZzdXBESUQ2Q1RiRXVFQkozMUdZYWVTUUZyVnN3RV94QXBZSUI5VTBzU1ZMdUwwY3ZvMEk4eWZHRFpydVk4VTJB?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Korea Times",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-travel-vn",
+   "published": "2026-12-17T22:00:00+00:00",
+   "fetched": "2026-12-18T00:14:06.119656+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -4195,6 +4270,31 @@
    "score": 0.0
   },
   {
+   "id": "fa1ccc5fb56aa295",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "‘Should have started tightening much earlier’: Migration levels fall for third year - SMH.com.au",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWDlFMkQ0em02VTVDUWl6NWFIMkVzME5HLUo3VFZBa21fN2c4SjU0QmRvQ2pFMXV1ZHFRNG45YTc1cVhPS2J6VXhETkwwd2RvSU96a3JsM0NXRTFvYTE0WnVwa2NmWF9wcmIxeFJ0SFlGaUtPWHREdHAta0pVX1NMbGVVNld3TkRNdm9BVGFNX2hyNTVZVkhsOWhxVVFqSUNXU3hLeTkxSjFHV0VlUURhRFR5enpFS0dXdmpQY0NqRlM5N2loTGJENXVJSTR3VS00YmlBNjlzb2Q?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "SMH.com.au",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-17T05:30:36+00:00",
+   "fetched": "2026-12-18T00:14:06.119656+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
    "id": "7e60a036b472e677",
    "src_group": null,
    "src_country": "US",
@@ -4361,6 +4461,31 @@
    ],
    "si": true,
    "score": 3.5
+  },
+  {
+   "id": "26d13ba6a26778a0",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Migration falls to lowest level since pandemic - InDaily South Australia",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdEJvT0w5RW0yOEtTSEVkalhSZ1VYVS1WZVZDamR2TmxQejhIdjhpWHFIcEsxTHVacHdEeG9EOG9EUUNWa3ZURnIxTE4waTB0cHJSQkdhMG1yVmlNaXVoSTZYQ1JnQVdlNUlxaUlJNmd0VEs5QTloS1hOUHhtdkMyUGNFTHJyWU4yb2NRVWFIRGZYcmR1d1djS2UzLVVlVzB6MV9QLURR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "InDaily South Australia",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-17T04:48:39+00:00",
+   "fetched": "2026-12-18T00:14:06.119656+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "edb2ef672c421209",
@@ -5580,6 +5705,31 @@
    "programs": [],
    "si": false,
    "score": 1.5
+  },
+  {
+   "id": "e0ba352d32dce79f",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "'Politically attractive headline': The reality behind proposed migration cuts - SBS",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMXNLQVBTT2lSYjIwYmdBY2d0bXRJa2VybldIRUFhOE1SZnlaSW1QSDlaTV9GT3k0dmNqSXQwZDZReUlIcVE5WjhPRmNlaXZZTlV3WkhmT3JaeDg4M3UxSE8xcWg0VXZGSVh2WlpZaGNDNy1ZU1BjczhFZ2djUF9WRXlEaWdOQ21ZLUhweExIc01ZOFV1MllBM2xIZjRfRm1rTmEwWFR3elM1bUdoS1ZkTnpwRi0xV0VUWWZPVQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "SBS",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-16T20:11:52+00:00",
+   "fetched": "2026-12-18T00:14:06.119656+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "4cf6a3398bfa4d2c",
@@ -8604,6 +8754,35 @@
    "visas": [],
    "groups": [
     "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": -1.5
+  },
+  {
+   "id": "fbaff7d61b7a11b5",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia Visitor Visas: No Further Stay Condition Added - WR Immigration",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdGNNSkRVc2gyalB2bUpDc3pNSlRKWUxJdHNYR1ltc1ZQZHZSazRpblp3cHFvanU1LVRtTE1UWW5rZ3pfdUFNeW80RmQwcFdjSlIzUDFSd1hJZWxxMU9zMXRnTGV6YmxfZFppRW9JYzVleTMyZ1J1WHdvSTJMZTdRLXc2MUlZX25zLTc0SS05YnlNS3o5M2ZnOWhMeXVuc20wMnRLYzRlOEk0QQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "WR Immigration",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-15T22:31:05+00:00",
+   "fetched": "2026-12-18T00:14:06.119656+00:00",
+   "visas": [
+    "visitor"
+   ],
+   "groups": [
+    "khac"
    ],
    "lang": "en",
    "policy": false,
