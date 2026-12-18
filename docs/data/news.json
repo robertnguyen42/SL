@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T14:06:29.518639+00:00",
+ "updated": "2026-12-18T14:38:24.965660+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 29
+   "count": 28
   },
   {
    "id": "au-du-lich-vi",
@@ -538,7 +538,7 @@
    "id": "au-sheet-tay-nghe-1",
    "name": "Sheet – Úc – Tay nghề (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "au-sheet-tay-nghe-2",
@@ -568,7 +568,7 @@
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 32
+   "count": 33
   },
   {
    "id": "us-eb5",
@@ -669,14 +669,14 @@
   {
    "id": "ca-express-entry",
    "name": "Google News – Canada – Express Entry · Tay nghề liên bang",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-pnp",
    "name": "Google News – Canada – PNP · Đề cử tỉnh bang",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-startup",
@@ -730,7 +730,7 @@
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 20
+   "count": 21
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -784,7 +784,7 @@
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 16
+   "count": 17
   },
   {
    "id": "eu-family",
@@ -957,8 +957,8 @@
   {
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "cb-antigua",
@@ -970,7 +970,7 @@
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
    "ok": true,
-   "count": 27
+   "count": 28
   },
   {
    "id": "cb-dominica",
@@ -986,6 +986,120 @@
   }
  ],
  "items": [
+  {
+   "id": "070b9a1b98113f32",
+   "src_group": "khac",
+   "src_country": "AU",
+   "title": "UK lists 6 exemptions allowing African travellers to obtain visitor visas despite suspension - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTm1YaFRsQk9tQ1B4TENRXzkzYlZxRHlUZ1FtV19hMkloUEJmeEV2eWRpcERJZ1Vzb1NlczEyWnlPX0w0RDhnZXEzTHZsZThQY05mV2NJTDZ4cENENFVicjZneDdxT0F4UlgzMTF2Z0RHdXVCNXc5dHhyMWItV3JZcTE4Y0FXTVBaTmRhVlBQTUZROGhLaHItZUprdlBZU2MyYzc0Vy1xcUpsTDdr?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "EU",
+   "type": "news",
+   "source": "au-sheet-khac-1",
+   "published": "2026-12-18T14:24:29+00:00",
+   "fetched": "2026-12-18T14:38:24.965660+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "798da824ff9aeb2c",
+   "src_group": "tay-nghe",
+   "src_country": "CA",
+   "title": "Canada Invites 500 Researchers With Canadian Work Experience in December 17 Express Entry Draw - Immigration.ca",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObGtSQy16dFdoUTBCZktDeHVtenAyeWZsb1dkUWdaZS1pT1c2UkZaTEdKbjF2S3ZGNWpFSVZ5dnB4NjJtdmtkYTlwMXJaWEdsZzAwTmxkTjFOSmtydXFmRklJT1diSWtkLV9PcmJlTUFVRnZ4UEU4bjlGOXpVbU8wRmllS0lRWDZ6TENDUVUwMzdFamFTNXgxNQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Immigration.ca",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-tay-nghe-1",
+   "published": "2026-12-18T14:14:32+00:00",
+   "fetched": "2026-12-18T14:38:24.965660+00:00",
+   "visas": [
+    "express-entry"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [
+    "ca-express-entry"
+   ],
+   "si": true,
+   "score": 4.5
+  },
+  {
+   "id": "50ca2f7cbdfcdf79",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Lords committee warns about ‘wholly inadequate’ Entry/Exit System - Travel Weekly - Home",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS3dZMkpSQ3dZaVprVXIzTXljUmRvOXFLeVpOUnVVbG1kRS1LaXBXNUFBMFl4ZHlTWkxGZHVqUXVYQlZiTzFKd1hYTDJVTTBNT2xkRkNmMkJJSkgyNElaNzNwWlhpdTFSSy03TXFOU0NYU1JCQmxjcmI5cFlKMzJjY09wbVJlZkgxd0FBV3VwSzdDSWJMZmtTeTZn?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Travel Weekly - Home",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-schengen",
+   "published": "2026-12-18T14:05:00+00:00",
+   "fetched": "2026-12-18T14:38:24.965660+00:00",
+   "visas": [
+    "schengen"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "eb1730299ecc784a",
+   "src_group": null,
+   "src_country": "US",
+   "title": "According to USCIS | Foreign nationals who want to work legally in the United States without a visa, green card or other authorization must file Form I-765 and get an EAD - El Cronista",
+   "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNZnZJcWw3c1dBVXBpZ2Y1UGdaWDJiRUJtWERXSHFmbTZMYllVT3hNLVFmeXhralVZWDhUd0s3NVBMM2JsUnlnZ29neUxCZUdZcV9IekZxNXVOczJvTjVfbTF2SlRLQUE1NW8wZ3cxQjBjOTAyTDN5TEpUVXVPYjdLTXUtd0NWc1kyb2NMVFJHdjFqajlBSWl0SG1zdmZQR1hxVWlxalQ2Tlc2VWZZVGxOdl9sUldfZVZlOWFEam9ORldSZTJxaV9IRjdHY051ZmVqOUNBa2hHRUk4SFN5bXJxVTFPVWVLS0pLVUhkM1NERElEYklOaE81TmtiOFo4VjZpQm5UNl9wdHZlelU4a0J5cmpfSmNDOFVrRGM4dGgydFlpVDlGWlpfTUdydVJWMVBSVWc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "El Cronista",
+   "country": "US",
+   "type": "news",
+   "source": "us-green-card",
+   "published": "2026-12-18T13:53:28+00:00",
+   "fetched": "2026-12-18T14:38:24.965660+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
   {
    "id": "a0becd1aae0dead8",
    "src_group": "tay-nghe",
@@ -2759,6 +2873,33 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "5454fe0fac154ee7",
+   "src_group": "khac",
+   "src_country": "EU",
+   "title": "ecb interest rate decision day eurgbp at 0 77757800 inflection zone potential short term downside re - Forex.com",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVDl2M2dzVjI1emkxRW1tLUNzZHNobjB0RjV3V1pDNy1fVC02M3hZVmdXTTBhQTFYaFdMM0poMk1mZWFJc25rQ0VhVkdyQUY4MTJYTF9uV284NjJ5TGY4Mk10Yk9WMVlzbEpESENVT1Jjc2RJVmxiSGlKTWNDZEZ6bjYyNkNQWnM4U3dvbVgxV3hHelJZUnMxbzVUckoyem0tUHdEbkN0U0ZsTXBtMktHQlNMNXFoUHBHTzdRNmNmeEN5cnNhTXFod3VwYlRuaGtGd3hkakhfMFFweGgwWjd4cA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Forex.com",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-khac-1",
+   "published": "2026-12-17T19:34:28+00:00",
+   "fetched": "2026-12-18T14:38:24.965660+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "d306ffd8002ea253",
