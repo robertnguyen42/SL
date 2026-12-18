@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:46:00.249555+00:00",
+ "updated": "2026-12-18T17:17:58.596249+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -435,8 +435,8 @@
   {
    "id": "au-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch AU",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 1
   },
   {
    "id": "ca-du-lich-vi",
@@ -783,8 +783,8 @@
   {
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 21
   },
   {
    "id": "eu-family",
@@ -831,20 +831,20 @@
   {
    "id": "eu-sheet-khac-1",
    "name": "Sheet – Châu Âu – Khác (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 29
+   "count": 28
   },
   {
    "id": "nz-smc",
@@ -855,8 +855,8 @@
   {
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 11
   },
   {
    "id": "nz-investor",
@@ -910,7 +910,7 @@
    "id": "nz-sheet-dau-tu-1",
    "name": "Sheet – New Zealand – Đầu tư (1)",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "id": "ae-sheet-chung-1",
@@ -922,7 +922,7 @@
    "id": "ae-sheet-chung-2",
    "name": "Sheet – Dubai (UAE) – Chung các loại (2)",
    "ok": true,
-   "count": 2
+   "count": 3
   },
   {
    "id": "ae-sheet-dau-tu-1",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "cb-grenada",
@@ -986,6 +986,114 @@
   }
  ],
  "items": [
+  {
+   "id": "2fee585543fc56af",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "Public Health Scholars Urge Federal Court to Reject Public Charge Rule, Citing Threats to Individual and Community Health - Milken Institute School of Public Health",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdXhHUkx5SF82YVA1emFXVkktNU1VbHFsUFZkTU5HUC1RMmdoTTlQZ3Q1YnZOaWFVYVhfbkY5TTJ1VVFOWDUteEdxc1NtY1EwdFZRSVViSzNYNWp0bFdPOEhSYXlEZnJVQWRNWU1TbWIzNUxZTG1WWHFoMHdIZUYwVFBveG5jSDFJSmhOQ2J0NHRuc2JZdHNSOXNjVEM5QUFiN2gtdml3ZThYNWMxakgyTHRIUGRYZUs3YVRhZF8wZWNNSXph?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Milken Institute School of Public Health",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-18T17:12:41+00:00",
+   "fetched": "2026-12-18T17:17:58.596249+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "e93d1dc9ac2ca7de",
+   "src_group": "khac",
+   "src_country": "EU",
+   "title": "AMLA consults on draft guidelines on risk factors - Global Regulation Tomorrow",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTVA5d1pINTllQmlqQkNKZ3B4RE1FdkZDTk9qaklDQ0E3TTBJTHY0cmVPUWN0b3JYU1BYRnpBZWE4SVkzdnYwcW9BOVM5Uy1VREtLMVE0ak1mXzBIM0M2ZFE0bEF2QkF2bWJnNjlWcVdSTTQ5dFpqQkhid2NkMlpFdzdMRjAtbDQtU0V2MlVReEZmX1VkemY0Qg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Global Regulation Tomorrow",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-khac-2",
+   "published": "2026-12-18T16:59:58+00:00",
+   "fetched": "2026-12-18T17:17:58.596249+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "5b2b83305bd2c29c",
+   "src_group": "chung",
+   "src_country": "AE",
+   "title": "UAE Green Visa: 3 key requirements freelancers must meet to qualify - Tuko News",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONFdaUWc0bkwwS1VHUi1WalRnTlpMSGJ0VmtBQXlTZVZQS1JhUFJzN0dvLWpkN1Utdm1SdTVZZjJyeGxlYmdTc3JNS0ZNc0V1XzBYYkZBT2IxcXZEX1FROFRSdG5Ib1dUc193c3NYZzVRcjllZjhGdTVjcXFFMEhlYm9ESEZKcXhHd1hvVDE4NlhrU3g2b3VNOG1Fa0dZWjRfd0lyR1psbEZWZw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Tuko News",
+   "country": "AE",
+   "type": "news",
+   "source": "ae-sheet-chung-2",
+   "published": "2026-12-18T16:58:29+00:00",
+   "fetched": "2026-12-18T17:17:58.596249+00:00",
+   "visas": [
+    "green-visa"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "cd76c188f59d28d9",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Migrant Workers Deserve Rights, Safety, and Dignity - Canadian Labour Congress",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMzBNa2NiSkJhVloxWV9PX1M5U3ZGaE9DY282T1B5VEtFdFBnQ0c3dE81YmRWbVpuQ1RSZ0Y2ODhCaU5zQ2xOZFY1RGRnbFBCcTU2VEtOVEZCd0lkTjN2WDNKcjFDcWRvX0V2RERRYjEwUl9sTkF1QTJ1LXVLd1ZVdUZR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Canadian Labour Congress",
+   "country": "CA",
+   "type": "news",
+   "source": "au-citizenship",
+   "published": "2026-12-18T16:55:34+00:00",
+   "fetched": "2026-12-18T17:17:58.596249+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "661fd403436a805d",
    "src_group": null,
@@ -1149,6 +1257,37 @@
    "programs": [],
    "si": false,
    "score": -1.5
+  },
+  {
+   "id": "4dca0e1577926fed",
+   "src_group": "chung",
+   "src_country": "US",
+   "title": "Newsweek: Trump Admin Overhauls Green Card and H-1B Wage Rules: What Has Changed - Fragomen",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOenNjU0RkTnp2X3ltYWlHUEg5QnQzbHFNbGRYXzJ4aUNnT0tfUkpqZHI2RmUxamphM3Zja3pmQU1JOFNhVGd5ZU9ldjFpU3NCZnZDSC1UYXhqQ1R0UlpiY2ZYdkFCM1EzdTk4NXBLZ3RWZ29TaFJlSzhsaHUzXzdIYlF0T0hKRG9tRjBPRlB2elNLTHR1alVZNzB2OG43YUs3MU9WcnF6cUdoSGZRd0I2cnYzQzlWb0Ex?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Fragomen",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-chung-1",
+   "published": "2026-12-18T15:00:46+00:00",
+   "fetched": "2026-12-18T17:17:58.596249+00:00",
+   "visas": [
+    "h1b",
+    "green-card"
+   ],
+   "groups": [
+    "chung",
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "cd01c5d89c4861e0",
@@ -1485,6 +1624,35 @@
    "score": 6.0
   },
   {
+   "id": "c367214b1b817fde",
+   "src_group": null,
+   "src_country": "US",
+   "title": "USCIS adds new citizenship form for Green Card applicants; will collect additional information, including - The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMi2ANBVV95cUxPS2pPWk5NdjdPWnYyeGYzdVVEWW4tV0RSbHVzbUpybzVxTUtOV0VXMkcxZ3FNR08wSGVWUm5uTHp4RDlfWXJ2YlJVZzlYSzF3ZVRTZ3lUcndVOXJHSXFQeWRmUC1pSGNOM0E3c2FfQV9uaTBHTVotSW9IMDIyUC16ZHNmNEtRU1ZScEVfZWNZOFEyWGlMVHFJVmVjeVdwaU95bE94dUFrYlZSb1E0MjBJOHdOU0FBU21kcWZndC1BWDI3N0oySEpia1dWUExDVzliRXpySUlnRXZ1OFRjRkFXZmNwWGp3UzBCYUQ0eklXWV9fS0FIY0ttUWxld2NEY1M2WF9PcFlEc1VqR2lNNjNTc2E2MEh3S0lnUnF1Sk1lbHBwRUY5NUN1MlhNU0VaX1gzZmRHM0FHS3gyU2NfdHlhT19HaVJ3MWZoalRYMTZSUVh2T1dOY2FMOUVOc2F2cHpkOENORUZxbFdCUmxXNHhQWi1DMlAzemlWS0dKSUd6cG5JUUF5MFF0SzNGRndnUm5LeGJ1ZDlsQmwtNWtKMmxZREZ0ZEhnQWE4blpfdG5NazdZMWhNNW5jVUVWRlIwYlhxVGxMREVOUTRXVkgwYWJQcDNCX2Z6VWx30gHeA0FVX3lxTFBjc0lHX1l3LXBMNTVQVjl4bHVQS1dCdlRXZzZ1Nk1BRDMycWdldmpreU1WLWs5UDZGUnZtVktFZkgwcUJ6QTJxams1My1Bcm1tSmZzMUdOeHVXaHBIcVlXdENTYmdLLXBmMlMtXzMxbzVXVnNaT000RFJwSmZEYmVHQjU3ekxtQzg3ejFLSDhwa3FVdmc1X0hvMEVxOW1XR0paRnZGeE9SMEdFUFhjdXppb2R4M05HNnY0X1VYcHpFXzgybHlVaUxkQ25Rcm1MS3ExNFhaTlV2Y1BXSVhORGo1UlcxdFJHUHphOUdZNkhyUmM1aF9uaWJ4TkRYak1OMmNVaDNiLUJzY2l1QkQ3aGRJd3FuMjI2Y2VJYjVjRkVWVi1kTEE4bDhpMkRtWHRpbmptVTVtWW1SaXRqZ1BCZ0l5dGlrZzBfcHRWZUowbEJCaVZ5MGZkZTJYc29FX2VXVk9wLUpKeE1nanduQUVXTHIzeVdRZ0ZRRi1IQ2tBY2VvblFHVmxDX05UU29BbmRyeVgwY3lGMW5jd2d4Ym9xWDNuempKbHU1WGMybzJFTlo5MXJLRkJIXzZKVHFYc1drNldKNGZ4eWdjc0NZTDFMTFdGODBXQl9nbkJXMXVZbHc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Times of India",
+   "country": "US",
+   "type": "news",
+   "source": "us-green-card",
+   "published": "2026-12-18T12:47:00+00:00",
+   "fetched": "2026-12-18T17:17:58.596249+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
    "id": "4e265bc406347d5a",
    "src_group": "tay-nghe",
    "src_country": "CA",
@@ -1660,6 +1828,35 @@
    "score": 4.0
   },
   {
+   "id": "4fa857449cf9107c",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Eurostat: fewer migrants in the EU – asylum applications down 26 per cent - Eunews",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSWRib1NNVFhmczRiNGVTUWViVkVyTXVBWlJNa2cwSXlEU0xiTUJ5YlRFT3gtb1pMc2lxd0xQc0Q0dWxiSHBoNDlHWTdrdGcyTVNVZFI2YndEcGlMX1ROR05SMjhfSkp1QkpvMFJaZnppVWhpb3lDQ1NpQ2xfdWdYS2F4RXItQ3J2N1lTYmJNOWFhcVZiT2pXVjhRN2RJZFJlX1JOU2ZpMVRNcnc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Eunews",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-family",
+   "published": "2026-12-18T11:25:05+00:00",
+   "fetched": "2026-12-18T17:17:58.596249+00:00",
+   "visas": [
+    "asylum-policy"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "f113ca29e688a2c0",
    "src_group": "khac",
    "src_country": "US",
@@ -1689,6 +1886,35 @@
    "programs": [],
    "si": false,
    "score": 4.0
+  },
+  {
+   "id": "345a93700109928f",
+   "src_group": null,
+   "src_country": "US",
+   "title": "USCIS Reaches FY 2014 H-1B Cap - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSy1URnpBRngwXzdWdHBjd3NIbWkzckxWZFNqMk9FZFBPUGdaSERrSVgtYktsX0tPQXV4b2hBQThBbzRyMkJkek93S1h6QTQ5ZmRqWWFLTXZ6UlkycmY4bXVSTXFTRWJfZFJPUUZ5Q1dPS0xVcWNQcS1ZS19XU2dNUFkzaGhXclU2QTRxUmlhZnoySEtxS2JBT1R3?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal 500",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-18T10:43:41+00:00",
+   "fetched": "2026-12-18T17:17:58.596249+00:00",
+   "visas": [
+    "h1b"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "46087ba349e32cfb",
@@ -26174,6 +26400,31 @@
    "programs": [],
    "si": false,
    "score": -1.5
+  },
+  {
+   "id": "d4522ce44a90e19e",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "Report: Trump order expands screening of foreign visa applicants - KOKI FOX 23",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUFVhbWUyYWpqVURwVVRMLWx0Mm12YmVkQXVIZEJPMGRRS0owLUZ4YnBqektac0F5aXRoOU11WDBGNmE5Y3k4TFRyYlJJNWY0OFlxT2JGYzdrZ0FPRzl5X1lMaXJTY0EyT29tRjhGQ0hnUy0zOVVvYndrLUZlQnkxRmdiVVNfb1dyQXc3T0RfcmxfMDUtRlVpNmpRWnAzeUx6?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "KOKI FOX 23",
+   "country": "US",
+   "type": "news",
+   "source": "nz-residence",
+   "published": "2026-12-10T08:00:00+00:00",
+   "fetched": "2026-12-18T17:17:58.596249+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "e94051dbccd41245",
