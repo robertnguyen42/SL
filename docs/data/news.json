@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:19:54.720087+00:00",
+ "updated": "2026-12-18T01:51:44.886997+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -340,7 +340,7 @@
    "id": "au-gov-immi",
    "name": "Home Affairs Úc – Tin di trú",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "au-gov-minister",
@@ -376,7 +376,7 @@
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
    "ok": true,
-   "count": 21
+   "count": 20
   },
   {
    "id": "cb-gov",
@@ -393,8 +393,8 @@
   {
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
-   "ok": true,
-   "count": 31
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-travel-vn",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 36
+   "count": 35
   },
   {
    "id": "nz-travel-vn",
@@ -429,8 +429,8 @@
   {
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 25
   },
   {
    "id": "au-du-lich-vi",
@@ -525,8 +525,8 @@
   {
    "id": "au-sheet-chung-2",
    "name": "Sheet – Úc – Chung các loại (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "au-sheet-chung-3",
@@ -538,7 +538,7 @@
    "id": "au-sheet-tay-nghe-1",
    "name": "Sheet – Úc – Tay nghề (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "au-sheet-tay-nghe-2",
@@ -556,13 +556,13 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 35
+   "count": 34
   },
   {
    "id": "au-sheet-khac-1",
@@ -730,7 +730,7 @@
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 19
+   "count": 20
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 32
+   "count": 31
   },
   {
    "id": "eu-golden-visa",
@@ -766,13 +766,13 @@
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
    "ok": true,
-   "count": 20
+   "count": 21
   },
   {
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 29
+   "count": 33
   },
   {
    "id": "eu-student",
@@ -795,8 +795,8 @@
   {
    "id": "eu-schengen",
    "name": "Google News – Châu Âu – Schengen · Du lịch, ETIAS/EES",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-uk",
@@ -819,8 +819,8 @@
   {
    "id": "eu-sheet-dau-tu-1",
    "name": "Sheet – Châu Âu – Đầu tư (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-sheet-dau-tu-2",
@@ -837,14 +837,14 @@
   {
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 9
   },
   {
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 30
+   "count": 29
   },
   {
    "id": "nz-smc",
@@ -879,8 +879,8 @@
   {
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 32
   },
   {
    "id": "nz-family",
@@ -898,7 +898,7 @@
    "id": "nz-sheet-chung-1",
    "name": "Sheet – New Zealand – Chung các loại (1)",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "id": "nz-sheet-tay-nghe-1",
@@ -986,6 +986,33 @@
   }
  ],
  "items": [
+  {
+   "id": "08c340c5852c984c",
+   "src_group": "khac",
+   "src_country": "EU",
+   "title": "ECB interest rate decision: Property markets do not expect any immediate relief - ASSETPHYSICS",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUlpkT2thN1JxNW1MYmhBa2RQdmJPZ2VWcEtZODBnbXBWYVQxcGpGeElYVmNMcjF2VEEzWmlkRjVEX3JHMUllenBxTDJJbmVEellHbWp2b3IySDNiR0hIbTluNF84LWk3eGJIaUxna3lVMkVSQ3V0YlZrZ3ZMZE1Ta0J2MG1icHUxZkRubzFXRjgxRDJKZGVDYzBFYkcyS3BDWDlqbVJn?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "ASSETPHYSICS",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-khac-1",
+   "published": "2026-12-18T01:37:30+00:00",
+   "fetched": "2026-12-18T01:51:44.886997+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "961c14ae140c01fe",
    "src_group": null,
@@ -1091,6 +1118,31 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "af572cae1bd91de1",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "Issue with Privacy Act requests - Immigration New Zealand",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZDJISEVUeWdnbnd0UzhvMnRtMEp6N0g0eGY3aGQ4ajRNdHZSbDliLTZPNWpCSi1JTGtWMDRQcHBGUWppVVBHQWl6ODJva0l4SVJVeFpJbFJjd0s2S0tfOEh0czQ4WW5uSWdEZkJidVg2SDlqRjBhLVRLdFBnMk1YSXJfajV1SmhEWUdCTlV3?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Immigration New Zealand",
+   "country": "NZ",
+   "type": "official",
+   "source": "nz-gov",
+   "published": "2026-12-17T23:26:55+00:00",
+   "fetched": "2026-12-18T01:51:44.886997+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "gov",
+   "programs": [],
+   "si": false,
+   "score": 5.5
   },
   {
    "id": "94503bf2511bcbf0",
@@ -42287,6 +42339,33 @@
    ],
    "groups": [
     "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "8939831c8a21dc63",
+   "src_group": "khac",
+   "src_country": "AU",
+   "title": "Australia keeps 185,000 permanent migration places for 2026–2027 - GistReel",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE42N0JMeEJSNTFwUF9qT2t5N1h2OGZJVmF1R2Z5UjZPZHhnTFNOanVyZW5fa1oxYS16aTZvY0VWLUlzbEpCaFBIQklDZ2MxV3pmVktuX1Q3czNDQVRTUFU2UWlmT1hidEdBTl81TS1HcVhCREU1cDVrT19fRQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "GistReel",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-khac-1",
+   "published": "2026-12-04T12:29:15+00:00",
+   "fetched": "2026-12-18T01:51:44.886997+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
    ],
    "lang": "en",
    "policy": false,
