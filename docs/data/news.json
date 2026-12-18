@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T00:45:57.214906+00:00",
+ "updated": "2026-12-18T01:17:51.200844+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -339,8 +339,8 @@
   {
    "id": "au-gov-immi",
    "name": "Home Affairs Úc – Tin di trú",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 9
   },
   {
    "id": "au-gov-minister",
@@ -375,8 +375,8 @@
   {
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 21
   },
   {
    "id": "cb-gov",
@@ -417,8 +417,8 @@
   {
    "id": "nz-travel-vn",
    "name": "Google News – Du lịch NZ cho công dân Việt Nam / ĐNA",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 2
   },
   {
    "id": "ae-travel-vn",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 27
+   "count": 26
   },
   {
    "id": "au-du-lich-vi",
@@ -538,7 +538,7 @@
    "id": "au-sheet-tay-nghe-1",
    "name": "Sheet – Úc – Tay nghề (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-sheet-tay-nghe-2",
@@ -592,7 +592,7 @@
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
    "ok": true,
-   "count": 15
+   "count": 14
   },
   {
    "id": "us-student",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 29
+   "count": 28
   },
   {
    "id": "us-visa-bulletin",
@@ -621,8 +621,8 @@
   {
    "id": "us-citizenship",
    "name": "Google News – Mỹ – Nhập tịch – Quốc tịch",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-visitor",
@@ -682,7 +682,7 @@
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
    "ok": true,
-   "count": 16
+   "count": 17
   },
   {
    "id": "ca-student",
@@ -730,7 +730,7 @@
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 20
+   "count": 19
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "id": "eu-golden-visa",
@@ -766,7 +766,7 @@
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
    "ok": true,
-   "count": 15
+   "count": 20
   },
   {
    "id": "eu-work",
@@ -843,8 +843,8 @@
   {
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
-   "ok": true,
-   "count": 31
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-smc",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 32
+   "count": 30
   },
   {
    "id": "nz-family",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -970,7 +970,7 @@
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
    "ok": true,
-   "count": 27
+   "count": 28
   },
   {
    "id": "cb-dominica",
@@ -986,6 +986,87 @@
   }
  ],
  "items": [
+  {
+   "id": "961c14ae140c01fe",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "Green card holders to face new social media checks under US citizenship application update - Hindustan Times",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQdFFlNW5QU1ZsZHd6SnBzNDg0V01rYVJxSU9kTlBzbV9KdXZYSE1MM2VTeGJXcWZSaGhreDRVQ1I5ajBLdVVYZG9JXzFkUXM3MF9yOWJNUFZJdHBoWXN4Tk5IVmZGNW5QVWRxOXVuMzZnYXlIZ3ZLRHZocjVBQkxNUVZUUWNjZXJ6a091a0tXWUdTelUwRUJyc2lfVHcyUUN6R041Qno0bUhmTWIwYXJReEZia29pQl9vaFhnWkhXMTFxdDZ5RTJKZlVzNXFTVjZLQmtkWDNVVE1FZGNLMGRqczBfS3RpRFRoeFZDU2xtbFZGZG8?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Hindustan Times",
+   "country": "US",
+   "type": "news",
+   "source": "nz-residence",
+   "published": "2026-12-18T01:01:36+00:00",
+   "fetched": "2026-12-18T01:17:51.200844+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "bbaaaecaa3e3ec16",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "Public Charge: It’s back! - The National Law Review",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHWHZWYTk2NnE1NHUwMm83R3FNQVlYOEhvbTZVM20zcjh1OEtKa0lNbDg5aU1rdFIzRjlGbFY1M01SZXFRdzZ1bUwyZ2dHSEpDOHlHd1YyYi15NGpjWXMtYUdTLXNiQdIBa0FVX3lxTFBpa2Z1RTBRa1VTSHdOdElmMjVkWXlST3pXNTdYRGw1YWtDaEh3anc3ajFNcXMxTkhzZmIxM09mQk12cF9fZm10SjNrQUU3TjQxV3JSdjVGeWlUdnFDYWtRNnlCdUtoVWtzZ1Aw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The National Law Review",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-18T00:51:40+00:00",
+   "fetched": "2026-12-18T01:17:51.200844+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "947409bdc0dd1bc4",
+   "src_group": "khac",
+   "src_country": "EU",
+   "title": "[Morning Economic Briefing] December 18th…ECB interest rate hike, sharp decline in US jobless claims, Seoul housing price drop, and more - 재경일보",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1WTHlWS0I5N00xV0Z5XzVkdGFvQXlONGN2UTN1RFc2cllwZTVSUTcweUVmUHVDdXpfaDgwRTRCcFZ6OXJTVUh0YTg0cS1sVmZIMUtCeW5CZVpIYnU3Y245THlR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "재경일보",
+   "country": "US",
+   "type": "news",
+   "source": "eu-sheet-khac-1",
+   "published": "2026-12-18T00:40:05+00:00",
+   "fetched": "2026-12-18T01:17:51.200844+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "7d4185d92dc984d9",
    "src_group": null,
@@ -1010,6 +1091,31 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "af572cae1bd91de1",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "Issue with Privacy Act requests - Immigration New Zealand",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZDJISEVUeWdnbnd0UzhvMnRtMEp6N0g0eGY3aGQ4ajRNdHZSbDliLTZPNWpCSi1JTGtWMDRQcHBGUWppVVBHQWl6ODJva0l4SVJVeFpJbFJjd0s2S0tfOEh0czQ4WW5uSWdEZkJidVg2SDlqRjBhLVRLdFBnMk1YSXJfajV1SmhEWUdCTlV3?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Immigration New Zealand",
+   "country": "NZ",
+   "type": "official",
+   "source": "nz-gov",
+   "published": "2026-12-17T23:26:55+00:00",
+   "fetched": "2026-12-18T01:17:51.200844+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "gov",
+   "programs": [],
+   "si": false,
+   "score": 5.5
   },
   {
    "id": "037c9def111756ca",
@@ -3393,6 +3499,35 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "77471862377263ad",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Premium Processing Suspension For H-1B Cap Cases To Continue Into 2019 And Expand To Include Other H-1B Cases - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNd2hVTDFGQnVsMWxrZlBuSDJTNF9vVEgwaXVVS0RIU0JHRGZLS1dodVpZX0pnbkF0RXJIaTV2Ull5bXpRVkVycUIyTWNJQ0xJZHpuMzYzZTRxNjFhUVI2eGotekxoY0lKWEtKOEpLaUJvZGMtZ0k0cjJsNjByY1hDZ2d6blRWT2FvQzJNdmZ2bnVDVmg5SS0xQnl6LVZkQk05WkFmVnNXQWRVQTMzU0pXRWdsdGhPYXBWUVJWbDlPTGNmOHRfRWF5b2ZqaEFMbEpicWlyallteWlYN21oLS11UUhzZF9hS284RXpTZ0QtUl9GblN2blZtUDUyMVBLWDdjN080?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal 500",
+   "country": "US",
+   "type": "news",
+   "source": "us-h1b",
+   "published": "2026-12-17T11:02:15+00:00",
+   "fetched": "2026-12-18T01:17:51.200844+00:00",
+   "visas": [
+    "h1b"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "e06b9fa9bee583e3",
