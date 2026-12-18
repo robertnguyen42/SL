@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T22:42:40.568811+00:00",
+ "updated": "2026-12-18T23:10:43.749581+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -370,7 +370,7 @@
    "id": "ca-gov-canada",
    "name": "Canada.ca – Di trú",
    "ok": true,
-   "count": 4
+   "count": 5
   },
   {
    "id": "ae-wam",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "au-travel-vn",
@@ -424,13 +424,13 @@
    "id": "ae-travel-vn",
    "name": "Google News – Du lịch AE cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 7
+   "count": 6
   },
   {
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 30
+   "count": 29
   },
   {
    "id": "au-du-lich-vi",
@@ -441,8 +441,8 @@
   {
    "id": "ca-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch CA",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-du-lich-vi",
@@ -483,14 +483,14 @@
   {
    "id": "au-student",
    "name": "Google News – Úc – 500 · Du học",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-graduate",
    "name": "Google News – Úc – 485 · Tốt nghiệp ở lại làm việc",
-   "ok": true,
-   "count": 14
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-investor",
@@ -556,7 +556,7 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "id": "au-sheet-dau-tu-1",
@@ -568,7 +568,7 @@
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 34
+   "count": 33
   },
   {
    "id": "us-eb5",
@@ -592,7 +592,7 @@
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "id": "us-student",
@@ -784,7 +784,7 @@
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 25
+   "count": 26
   },
   {
    "id": "eu-family",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 27
+   "count": 28
   },
   {
    "id": "nz-smc",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 31
+   "count": 30
   },
   {
    "id": "nz-family",
@@ -904,7 +904,7 @@
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -970,7 +970,7 @@
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "id": "cb-dominica",
@@ -987,6 +987,60 @@
  ],
  "items": [
   {
+   "id": "a39f2440622334ea",
+   "src_group": null,
+   "src_country": "US",
+   "title": "India could turn US visa restrictions into a tech advantage - East Asia Forum",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONDl2ZXJEQW42ZzlTN25nTElGcHI5RUZvM2JZWWVXVGNZc2Mxdm1XQTZaMWdQVUVPelhyUU5TTmxrV21mbjJjNnhGYTJISVRMX0FUSnkwWWhCalBLeHlTbWJHdjJFYXpsZktYc1JqSDhjZko4em1MUzJDLVdmZnEyb2ZxNUd1WlFFcEctaUNNS1FyNFNTUDVOczMtMDJaUQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "East Asia Forum",
+   "country": "US",
+   "type": "news",
+   "source": "us-travel-vn",
+   "published": "2026-12-18T23:00:00+00:00",
+   "fetched": "2026-12-18T23:10:43.749581+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "92774d31506f226e",
+   "src_group": "chung",
+   "src_country": "US",
+   "title": "Green Card Hopefuls Face New Setback After Trump Court Victory - Newsweek",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaS04ZHgxSGQ5TG1ueEF2RlRqeVZrT3MtcVRfMzFzMjVPWTg0ZE1Td0lOQjhQbTdpWS01OTVETlQxX29HZlJoUE9zanYtZWhtRy1GN2ozR3prUjd5NF90U1o5M3B2SVcybmplSndnVFlqQWUyaTBKS0M4WWw0b0xDTkhsOGtSdVU?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Newsweek",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-chung-1",
+   "published": "2026-12-18T22:16:00+00:00",
+   "fetched": "2026-12-18T23:10:43.749581+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
    "id": "193d94450d2183aa",
    "src_group": null,
    "src_country": "NZ",
@@ -999,7 +1053,7 @@
    "type": "news",
    "source": "nz-smc",
    "published": "2026-12-18T21:42:14+00:00",
-   "fetched": "2026-12-18T22:10:52.703255+00:00",
+   "fetched": "2026-12-18T23:10:43.749581+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -1012,19 +1066,19 @@
    "score": 0.0
   },
   {
-   "id": "b147dea8558159ba",
+   "id": "c52f441709b1749a",
    "src_group": null,
    "src_country": "US",
-   "title": "Global Immigration Partners Publishes 2027 Guidance on E-2 Visa Business Eligibility and Investment Requirements - The Des Moines Register",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPSzl1ZV9tVGJhQ1pwb3o3UHQ3X2dCTEhUcFVfTzA4TTc4Ql94YUNCNWpuTkY2TFV3dkhNVnNfczE3X096S3Y5NnI1MWxocENOTnRPZ2N4LTE5aTh1c1RzUXZoMWFjVFdMWVN0NTNXUk5rR29hZnREbHFodnRCUDR5T1N4UHpBczl1Q2o0LUlTYkFSZjYtWGRyTlNKOWlubU5sVWRrV3pqRXU1QzZCdm9MdXRhc1lFQ0haMG03Y0FQYXl6S0k1SGk2Smxtbkx3a0tYaEFKZjZBekJwNFZPc3FzdGJDZnl3cXpiOHV3cGJvanBFN3p6bzJWcXFaRmFvbXBHS0pLVw?oc=5",
+   "title": "Global Immigration Partners Publishes 2027 Guidance on E-2 Visa Business Eligibility and Investment Requirements - Milwaukee Journal Sentinel",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNcGtNeFVuZXFMNUNJRkZvRkxUS0ZFbEswQmZ6Yk1SSW1Gb2FaSnNmeklFaGhFejQxc2kyQkwwbEZFcjQyZ1d5V0N6bFBfTWRGRzRtWVJvcENUWlFFQkctUGFQWWpLRmpudHVCZlpqUVlUNkg0NXhleDVkd05QYTRYRGptZkROZ3ZHSnNUU1MwTlFKaV9EUVlCd2pRNzNfRW5faVl2ZkFGYWFHMGpGbTlhemF0b0dNMHBKbThxT01jak9lVXdrN01oUXM5a1hOMEZIVTAyM25NX0hNZUlsb3ZyTFZDR3g5Ylo2WTNRYk8xR1NuaTJrcDJmbw?oc=5",
    "summary": "",
    "src_summary": false,
-   "publisher": "The Des Moines Register",
+   "publisher": "Milwaukee Journal Sentinel",
    "country": "US",
    "type": "news",
    "source": "us-l1-e2",
-   "published": "2026-12-18T21:31:12+00:00",
-   "fetched": "2026-12-18T21:39:06.856171+00:00",
+   "published": "2026-12-18T21:29:09+00:00",
+   "fetched": "2026-12-18T23:10:43.749581+00:00",
    "visas": [
     "l1-e2"
    ],
@@ -1051,11 +1105,40 @@
    "publisher": "Legit.ng",
    "country": "NZ",
    "type": "news",
-   "source": "nz-smc",
+   "source": "nz-en",
    "published": "2026-12-18T21:17:24+00:00",
-   "fetched": "2026-12-18T21:39:06.856171+00:00",
+   "fetched": "2026-12-18T23:10:43.749581+00:00",
    "visas": [],
    "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "e6167520c2b0bead",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Naturalization applications to collect five years of social media activity - Baltimore Sun",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOS0hGQkJPSkkyQVF3VzAwSTczaTFlbnBRajc2MU1XS25xR0RDbVFYRDM5dFAxUHc5N0JGVXVOUGFlTjdVcFl5WWIybWJMR3N4UkNzODZrM1hYLXB3MkM5MkNrbXQtVEU1QkRteExDTFpldG1fQzl2c01PelZtNlE4T3dmU1NUdVhPTHo0UF9kbUtob1BPZE03eE5HSEN2Y1NMaFp2Yy1ZemhWTkhRR2ZfcnhuT3ptUQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Baltimore Sun",
+   "country": "US",
+   "type": "news",
+   "source": "us-citizenship",
+   "published": "2026-12-18T21:17:19+00:00",
+   "fetched": "2026-12-18T23:10:43.749581+00:00",
+   "visas": [
+    "citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
    "lang": "en",
    "policy": false,
    "direction": null,
@@ -1078,7 +1161,7 @@
    "type": "news",
    "source": "nz-smc",
    "published": "2026-12-18T21:15:51+00:00",
-   "fetched": "2026-12-18T21:39:06.856171+00:00",
+   "fetched": "2026-12-18T23:10:43.749581+00:00",
    "visas": [
     "aewv"
    ],
@@ -1107,7 +1190,7 @@
    "type": "news",
    "source": "au-sheet-tay-nghe-4",
    "published": "2026-12-18T20:50:05+00:00",
-   "fetched": "2026-12-18T21:39:06.856171+00:00",
+   "fetched": "2026-12-18T23:10:43.749581+00:00",
    "visas": [],
    "groups": [
     "tay-nghe"
@@ -1134,7 +1217,7 @@
    "type": "news",
    "source": "eu-family",
    "published": "2026-12-18T20:47:39+00:00",
-   "fetched": "2026-12-18T21:39:06.856171+00:00",
+   "fetched": "2026-12-18T23:10:43.749581+00:00",
    "visas": [
     "asylum-policy"
    ],
@@ -1161,9 +1244,9 @@
    "publisher": "Legit.ng",
    "country": "NZ",
    "type": "news",
-   "source": "nz-smc",
+   "source": "nz-en",
    "published": "2026-12-18T20:40:00+00:00",
-   "fetched": "2026-12-18T20:57:39.226864+00:00",
+   "fetched": "2026-12-18T23:10:43.749581+00:00",
    "visas": [
     "aewv"
    ],
@@ -1180,35 +1263,6 @@
    "score": 4.0
   },
   {
-   "id": "e6167520c2b0bead",
-   "src_group": null,
-   "src_country": "US",
-   "title": "Naturalization applications to collect five years of social media activity - Baltimore Sun",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOS0hGQkJPSkkyQVF3VzAwSTczaTFlbnBRajc2MU1XS25xR0RDbVFYRDM5dFAxUHc5N0JGVXVOUGFlTjdVcFl5WWIybWJMR3N4UkNzODZrM1hYLXB3MkM5MkNrbXQtVEU1QkRteExDTFpldG1fQzl2c01PelZtNlE4T3dmU1NUdVhPTHo0UF9kbUtob1BPZE03eE5HSEN2Y1NMaFp2Yy1ZemhWTkhRR2ZfcnhuT3ptUQ?oc=5",
-   "summary": "",
-   "src_summary": false,
-   "publisher": "Baltimore Sun",
-   "country": "US",
-   "type": "news",
-   "source": "us-citizenship",
-   "published": "2026-12-18T20:19:04+00:00",
-   "fetched": "2026-12-18T21:39:06.856171+00:00",
-   "visas": [
-    "citizenship"
-   ],
-   "groups": [
-    "chung"
-   ],
-   "lang": "en",
-   "policy": false,
-   "direction": null,
-   "prio": false,
-   "tier": "press",
-   "programs": [],
-   "si": false,
-   "score": 0.0
-  },
-  {
    "id": "b5823d1fef8f877b",
    "src_group": null,
    "src_country": "US",
@@ -1221,7 +1275,7 @@
    "type": "news",
    "source": "us-en",
    "published": "2026-12-18T20:11:01+00:00",
-   "fetched": "2026-12-18T21:39:06.856171+00:00",
+   "fetched": "2026-12-18T23:10:43.749581+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -1246,7 +1300,7 @@
    "type": "news",
    "source": "ca-sheet-chung-1",
    "published": "2026-12-18T20:07:16+00:00",
-   "fetched": "2026-12-18T21:39:06.856171+00:00",
+   "fetched": "2026-12-18T23:10:43.749581+00:00",
    "visas": [],
    "groups": [
     "chung"
@@ -1273,7 +1327,7 @@
    "type": "news",
    "source": "ae-sheet-chung-2",
    "published": "2026-12-18T20:04:36+00:00",
-   "fetched": "2026-12-18T20:57:39.226864+00:00",
+   "fetched": "2026-12-18T23:10:43.749581+00:00",
    "visas": [
     "green-visa"
    ],
@@ -1302,7 +1356,7 @@
    "type": "news",
    "source": "us-eb5",
    "published": "2026-12-18T19:33:25+00:00",
-   "fetched": "2026-12-18T21:39:06.856171+00:00",
+   "fetched": "2026-12-18T23:10:43.749581+00:00",
    "visas": [
     "eb5"
    ],
@@ -1333,7 +1387,7 @@
    "type": "news",
    "source": "nz-smc",
    "published": "2026-12-18T19:27:34+00:00",
-   "fetched": "2026-12-18T20:57:39.226864+00:00",
+   "fetched": "2026-12-18T23:10:43.749581+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -1358,7 +1412,7 @@
    "type": "news",
    "source": "au-en",
    "published": "2026-12-18T19:23:18+00:00",
-   "fetched": "2026-12-18T21:39:06.856171+00:00",
+   "fetched": "2026-12-18T23:10:43.749581+00:00",
    "visas": [
     "skilled"
    ],
@@ -1389,7 +1443,7 @@
    "type": "official",
    "source": "us-gov-uscis",
    "published": "2026-12-18T19:16:54+00:00",
-   "fetched": "2026-12-18T21:39:06.856171+00:00",
+   "fetched": "2026-12-18T23:10:43.749581+00:00",
    "visas": [
     "asylum"
    ],
@@ -1447,7 +1501,7 @@
    "type": "news",
    "source": "eu-sheet-khac-1",
    "published": "2026-12-18T18:38:37+00:00",
-   "fetched": "2026-12-18T20:57:39.226864+00:00",
+   "fetched": "2026-12-18T23:10:43.749581+00:00",
    "visas": [],
    "groups": [
     "khac"
@@ -1609,6 +1663,31 @@
    "score": 2.5
   },
   {
+   "id": "b5a584509285a077",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "U.S. Net Migration Turns Negative as Population Growth Slows - CEOWORLD magazine",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOS3kxYk00T2FlX2RQQkllSkp2UTBUZG55UmgxS2xfZjhvTE9YVUtOYmY1TTFiS0F0YV9rY01jQjNKVS1BX2FpMUxaVGQ3UEl4dTdmSUNIejBoY18ybGJ6NDFtWTNJdFFDMVR2c2pwZ1plTmNsMzZlNFpLQnJpMm9VMGtzdnJydmhjRU02MWxIelRWMTFaQTBN?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "CEOWORLD magazine",
+   "country": "US",
+   "type": "news",
+   "source": "au-citizenship",
+   "published": "2026-12-18T17:32:07+00:00",
+   "fetched": "2026-12-18T23:10:43.749581+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "cf64c883512cb304",
    "src_group": null,
    "src_country": "US",
@@ -1746,19 +1825,19 @@
    "score": 0.0
   },
   {
-   "id": "b5a584509285a077",
-   "src_group": null,
-   "src_country": "NZ",
-   "title": "U.S. Net Migration Turns Negative as Population Growth Slows - CEOWORLD magazine",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOS3kxYk00T2FlX2RQQkllSkp2UTBUZG55UmgxS2xfZjhvTE9YVUtOYmY1TTFiS0F0YV9rY01jQjNKVS1BX2FpMUxaVGQ3UEl4dTdmSUNIejBoY18ybGJ6NDFtWTNJdFFDMVR2c2pwZ1plTmNsMzZlNFpLQnJpMm9VMGtzdnJydmhjRU02MWxIelRWMTFaQTBN?oc=5",
+   "id": "16ee5abe7f04061d",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Canada Explains Why Some Foreigners With Approved Visas Can No Longer Be Allowed Entry into Country - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdjM3akRzOVpUY0tHbURqYnZmc2xLOC15TGR4UHVqZ20tbGQtR3AzMFlhakNoX3o4dVB1N1VrN1RhTlVueTFNRGx0cndUd08ydHA1RURlNGFDRFR4cnB1Wm5zdzVaZnE4anpZV19FeklKaDJsdFNQZ3ZORDBkOWVNeEJwVlpfaDRuQmJoaFV3emE5SFctVlNLblZfNmhKbFVuaXllTmVyNE5MQQ?oc=5",
    "summary": "",
    "src_summary": false,
-   "publisher": "CEOWORLD magazine",
-   "country": "US",
+   "publisher": "Legit.ng",
+   "country": "CA",
    "type": "news",
-   "source": "nz-residence",
-   "published": "2026-12-18T16:15:27+00:00",
-   "fetched": "2026-12-18T20:57:39.226864+00:00",
+   "source": "au-sheet-chung-2",
+   "published": "2026-12-18T16:43:20+00:00",
+   "fetched": "2026-12-18T23:10:43.749581+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -1866,7 +1945,7 @@
    "type": "news",
    "source": "au-sheet-chung-1",
    "published": "2026-12-18T15:57:52+00:00",
-   "fetched": "2026-12-18T22:10:52.703255+00:00",
+   "fetched": "2026-12-18T23:10:43.749581+00:00",
    "visas": [],
    "groups": [
     "chung"
@@ -2541,7 +2620,7 @@
    "type": "news",
    "source": "au-skills-in-demand",
    "published": "2026-12-18T11:48:12+00:00",
-   "fetched": "2026-12-18T21:39:06.856171+00:00",
+   "fetched": "2026-12-18T23:10:43.749581+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -2713,7 +2792,7 @@
    "type": "news",
    "source": "us-sheet-chung-1",
    "published": "2026-12-18T10:41:39+00:00",
-   "fetched": "2026-12-18T22:10:52.703255+00:00",
+   "fetched": "2026-12-18T23:10:43.749581+00:00",
    "visas": [
     "eb-work",
     "visa-bulletin",
@@ -2983,7 +3062,7 @@
    "type": "news",
    "source": "eu-citizenship-investment",
    "published": "2026-12-18T07:00:00+00:00",
-   "fetched": "2026-12-18T21:39:06.856171+00:00",
+   "fetched": "2026-12-18T23:10:43.749581+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -3064,7 +3143,7 @@
    "type": "news",
    "source": "au-en",
    "published": "2026-12-18T05:54:00+00:00",
-   "fetched": "2026-12-18T22:10:52.703255+00:00",
+   "fetched": "2026-12-18T23:10:43.749581+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -3985,7 +4064,7 @@
    "type": "news",
    "source": "us-eb5",
    "published": "2026-12-17T22:27:16+00:00",
-   "fetched": "2026-12-18T21:39:06.856171+00:00",
+   "fetched": "2026-12-18T23:10:43.749581+00:00",
    "visas": [
     "eb5"
    ],
@@ -4685,7 +4764,7 @@
    "type": "news",
    "source": "us-sheet-tay-nghe-1",
    "published": "2026-12-17T18:09:21+00:00",
-   "fetched": "2026-12-18T21:39:06.856171+00:00",
+   "fetched": "2026-12-18T23:10:43.749581+00:00",
    "visas": [
     "h1b"
    ],
@@ -7163,7 +7242,7 @@
    "type": "news",
    "source": "eu-uk",
    "published": "2026-12-17T08:00:00+00:00",
-   "fetched": "2026-12-18T21:39:06.856171+00:00",
+   "fetched": "2026-12-18T23:10:43.749581+00:00",
    "visas": [
     "uk"
    ],
@@ -18571,7 +18650,7 @@
    "type": "news",
    "source": "eu-uk",
    "published": "2026-12-13T19:05:42+00:00",
-   "fetched": "2026-12-18T21:39:06.856171+00:00",
+   "fetched": "2026-12-18T23:10:43.749581+00:00",
    "visas": [
     "uk"
    ],
@@ -95253,7 +95332,7 @@
    "type": "news",
    "source": "ca-pr-citizenship",
    "published": "2026-11-22T08:00:00+00:00",
-   "fetched": "2026-12-18T22:10:52.703255+00:00",
+   "fetched": "2026-12-18T23:10:43.749581+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
