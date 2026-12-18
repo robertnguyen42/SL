@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:14:05.577504+00:00",
+ "updated": "2026-12-18T16:46:00.249555+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -393,8 +393,8 @@
   {
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 30
   },
   {
    "id": "au-travel-vn",
@@ -435,8 +435,8 @@
   {
    "id": "au-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch AU",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-du-lich-vi",
@@ -658,7 +658,7 @@
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "id": "us-sheet-khac-2",
@@ -783,8 +783,8 @@
   {
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
-   "ok": true,
-   "count": 20
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-family",
@@ -831,8 +831,8 @@
   {
    "id": "eu-sheet-khac-1",
    "name": "Sheet – Châu Âu – Khác (1)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-sheet-khac-2",
@@ -855,8 +855,8 @@
   {
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
-   "ok": true,
-   "count": 11
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-investor",
@@ -2220,6 +2220,31 @@
    "programs": [],
    "si": false,
    "score": 4.0
+  },
+  {
+   "id": "694d0b2b6a29a019",
+   "src_group": null,
+   "src_country": "US",
+   "title": "USCIS Expands Citizenship Application, Adding Five Years of Social Media and Family Information - NepYork",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUXM0ekQ4NjFJVklsN19oWUxBbk8zVmp6czZjWi1ZQlpYVFBsMVNxalUwSi1wanVzWi1YSzVCcFFzeTZma0xRMFR6SGNJRm9oNUhKdDRqSTBkdjRTWkZqUkpkZ25wOXR2ZE14Z2Rmc25kVExuaEItZWZwNGs2N2puZ0xobjNMbk9XV2VOOFB4cThiTnZuUEx6UDFHWEVtS2FBSGhBeV9CbjJwb3BfdVMxTmEwd2JtbGhBSWZJaU5iZ0VGZHp3?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "NepYork",
+   "country": "US",
+   "type": "news",
+   "source": "us-citizenship",
+   "published": "2026-12-18T03:15:41+00:00",
+   "fetched": "2026-12-18T16:46:00.249555+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "56aeb3e54f471934",
