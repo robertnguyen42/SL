@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:23:54.073825+00:00",
+ "updated": "2026-12-18T18:55:40.433144+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -424,7 +424,7 @@
    "id": "ae-travel-vn",
    "name": "Google News – Du lịch AE cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 7
+   "count": 6
   },
   {
    "id": "us-du-lich-vi",
@@ -466,7 +466,7 @@
    "id": "au-skills-in-demand",
    "name": "Google News – Úc – 482 · Tay nghề tạm trú (Skills in Demand)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "au-employer",
@@ -495,14 +495,14 @@
   {
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "id": "au-parent",
@@ -531,14 +531,14 @@
   {
    "id": "au-sheet-chung-3",
    "name": "Sheet – Úc – Chung các loại (3)",
-   "ok": true,
-   "count": 3
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-tay-nghe-1",
    "name": "Sheet – Úc – Tay nghề (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-sheet-tay-nghe-2",
@@ -579,8 +579,8 @@
   {
    "id": "us-eb-work",
    "name": "Google News – Mỹ – EB-1 / EB-2 / EB-3 · Định cư diện việc làm",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-h1b",
@@ -658,7 +658,7 @@
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "id": "us-sheet-khac-2",
@@ -730,7 +730,7 @@
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 23
+   "count": 22
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 35
+   "count": 34
   },
   {
    "id": "eu-golden-visa",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 27
+   "count": 28
   },
   {
    "id": "nz-smc",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "id": "nz-family",
@@ -904,7 +904,7 @@
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 6
+   "count": 7
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -986,6 +986,64 @@
   }
  ],
  "items": [
+  {
+   "id": "b760c032fe6da3bf",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Family reunification: 2,024 people still awaiting decision in Luxembourg - RTL Today",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcVhaS2kzUXpqc3VhQl9LRE13NWNubTFSN0FwYlI4WENCUW9iSm10ZWhYN01mMFN0aURHYW9SaVowS0RSZDk2Mlg5TTZRSlhXMWxKa0pzZkJ6WmphV05YWXN2UWZKY2xOZEFGSW1BdlVIenB2YS0zWi1SZzA2T19oZllSZXYtSGREVXhrWHkzRFhJWWUyekRvMklUZVBhUQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "RTL Today",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-family",
+   "published": "2026-12-18T18:47:23+00:00",
+   "fetched": "2026-12-18T18:55:40.433144+00:00",
+   "visas": [
+    "family"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "64cb0ae953a2b67b",
+   "src_group": null,
+   "src_country": "US",
+   "title": "USCIS Issues New Form N-400 for Naturalization for 2027 - Erickson Immigration Group",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQd2VXMVV3RzM1V20wRUxVX1A4U3hfQTh1eHpVa0dWSU1DTzVCUmNTMFc3TzBSQlloNW9vVlU3VXBZZDJSY0ppLS12TVFyU3FtaFQyeEtYVUpXYkpPSWlfbnRRQjNXM2FFeC1DODQyV2M0a3BDSGs5M3JUeEZIXzAyYg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Erickson Immigration Group",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-18T18:26:10+00:00",
+   "fetched": "2026-12-18T18:55:40.433144+00:00",
+   "visas": [
+    "citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": -1.5
+  },
   {
    "id": "49610ba046c8f4a2",
    "src_group": null,
@@ -1348,6 +1406,31 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "950f325bccd3673e",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Iberdrola agrees to acquire 403 MW of onshore wind in Greece, raising its capacity in the country to 847 MW. - Detroit Free Press",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPeVBmeVdIRWVCaFN2c0VmUGNLRkNuMTdfR1JOVG12anZ0OEhMUk5oMEtJVmVseVB5alZDY2FpNjM1NFBuZDVqak9sWjdTLWNSNjhKTDl4bWdEUFI5V0pPYTZsMlFTRGR5OE5NSjVLQ21hQVczV0hnd3JJeVJYRU9GM2RtdVZzV3pHY1lwNl9YNTVKX3V2OVFiNDNDZ3lzX2pCZVJyaF84cW9KX2ZMQjZXcGUtUVIxRGdVSi1hQTJfbnA1Tl8wcUNYRElhLXNFdkVpUndpZGhZYTEtVVJ0OXlkejVPeW43NXhxMV9ZMw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Detroit Free Press",
+   "country": "EU",
+   "type": "news",
+   "source": "au-sheet-chung-1",
+   "published": "2026-12-18T15:28:40+00:00",
+   "fetched": "2026-12-18T18:55:40.433144+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "dcb33a1b685c2e98",
