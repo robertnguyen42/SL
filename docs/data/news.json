@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:42:12.104250+00:00",
+ "updated": "2026-12-18T16:14:05.577504+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -370,7 +370,7 @@
    "id": "ca-gov-canada",
    "name": "Canada.ca – Di trú",
    "ok": true,
-   "count": 3
+   "count": 4
   },
   {
    "id": "ae-wam",
@@ -393,8 +393,8 @@
   {
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
-   "ok": true,
-   "count": 30
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-travel-vn",
@@ -490,7 +490,7 @@
    "id": "au-graduate",
    "name": "Google News – Úc – 485 · Tốt nghiệp ở lại làm việc",
    "ok": true,
-   "count": 13
+   "count": 14
   },
   {
    "id": "au-investor",
@@ -556,7 +556,7 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 6
+   "count": 7
   },
   {
    "id": "au-sheet-dau-tu-1",
@@ -658,7 +658,7 @@
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "id": "us-sheet-khac-2",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 34
+   "count": 33
   },
   {
    "id": "eu-golden-visa",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 34
+   "count": 35
   },
   {
    "id": "eu-student",
@@ -784,7 +784,7 @@
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 19
+   "count": 20
   },
   {
    "id": "eu-family",
@@ -838,7 +838,7 @@
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "eu-sheet-khac-3",
@@ -986,6 +986,114 @@
   }
  ],
  "items": [
+  {
+   "id": "661fd403436a805d",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Statement on International Migrants Day - Canada.ca",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeG9DcldkR24tRlptalFjMG1HNUpQLVA2VDAzUHl0T3dQTlJGSFJJSGRJYnJlV3VsbUdwa285c3VGb0V4U3VvQlJnamxhaUFPMU1Vdi1kc3MtQmZqaXlEejhmZ0M1Q3NvUnlwS0Z5NGtmd3ZGSEtWblVySVctQ0NZUW4wYkgwRG5LMDEwbW1tdWhGVmJnSDJ6Z290dk1ZbGhfZzhpQ3JPTW1ya3ZmVWpmdWdsbDBEUQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Canada.ca",
+   "country": "CA",
+   "type": "official",
+   "source": "ca-gov-canada",
+   "published": "2026-12-18T16:09:19+00:00",
+   "fetched": "2026-12-18T16:14:05.577504+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "gov",
+   "programs": [],
+   "si": false,
+   "score": 5.5
+  },
+  {
+   "id": "c0f22f350a939f75",
+   "src_group": "tay-nghe",
+   "src_country": "US",
+   "title": "DOL Finalizes Prevailing Wage Rule Affecting Long Term Care Recruitment - AHCA/NCAL",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSl9zNXBUQlp2YXBvdE93a1lBZ25zcmxpdnl2aDRKVWVUUDQ3VzQyUGVXVG1sb29ZbjgwTzFJSHlETU9GeHdENXp0S2lGa1BCV1JjcC12bmstLW9hNHdfTnhkNU9BWC0yYlNqdXdhb2NDUW1oa2xPSzhPejA1RER5bFdmcmZ4VGQ2Y2JBN1FiQlRGN1VQMDY3dU12TmhZMWJsV0ZTaXJPMnpEVFhicVNxaTdRa2lsUXJVejNfZkxuWjJqOGsyWE9DZkUxeFQ2dlhVNWh3?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "AHCA/NCAL",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-tay-nghe-1",
+   "published": "2026-12-18T16:07:48+00:00",
+   "fetched": "2026-12-18T16:14:05.577504+00:00",
+   "visas": [],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "us-eb3"
+   ],
+   "si": true,
+   "score": 6.0
+  },
+  {
+   "id": "b63e7b38c998c9b5",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "EU Introduces Military Service Checks for Russian Schengen Visa Applicants - UNITED24 Media",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcVZyaUlLbzB5UkFwaW5wWlBGMEJvcDBYZ1diOWkyM1RobzJ0Z2luT2ZRcFVIcElMRTFLLWYxV0F4eFdEM1BpTXpvSHE4MVAyNVIwNFlOUTZ2XzgwWnFsUS0wTkdrWWJscDRWdU5hUU1CaTVmemxwY2oteDFsZ3BFNGE5UTZOd29NeUxTcXhVQTVWNG56VmFxLUJzdDc3eDRPR09yXzJkdFpmeTB6aDVHVlJ3?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "UNITED24 Media",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-schengen",
+   "published": "2026-12-18T16:03:51+00:00",
+   "fetched": "2026-12-18T16:14:05.577504+00:00",
+   "visas": [
+    "schengen"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "bfb3a495d73a7311",
+   "src_group": "khac",
+   "src_country": "AU",
+   "title": "UK lists 6 exemptions for Eritreans to get visitor visas despite entry ban - Yen News",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOElEcUFvbVdEZXJSbFdndFJKOUE0WlRDRG9WNG9jMHc4eUVDQkpsQ3FibnpIdThLZWNXRVJIanhGenkzUDZKeURfSk9iZmw5M0lEZFUxc1MzaDlCZjZNaVZ0dUFZLVNqTUxuZEVscUozcUJmZ0RRbTR3V0kzZHR0QTUzRFVHb1A2SE5RaWVtT0toMXBRVXctMVlZS2lzTjNFWW9RckRRbGRkZw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yen News",
+   "country": "EU",
+   "type": "news",
+   "source": "au-sheet-khac-1",
+   "published": "2026-12-18T15:39:12+00:00",
+   "fetched": "2026-12-18T16:14:05.577504+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
   {
    "id": "dcb33a1b685c2e98",
    "src_group": "tay-nghe",
@@ -1263,6 +1371,33 @@
    "programs": [],
    "si": false,
    "score": 1.5
+  },
+  {
+   "id": "ee760d810d017807",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "Maria Elvira Salazar Calls on Secretary Rubio to Lift Travel Ban on Western Hemisphere Nations - Floridian Press",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUlltck5uSnJuNmNRUUpjSE5QcXc3eGtOT21UUFNEb3B2bGxGUXpnTHI1MnlLTzh6aXExbXFfVWlNTFdvYW5zT0hOR1dqbGQzeGRMVUVEdnk0TnNYTUZnV1FqaEU4ZlZJWXdfUFJTbnM5QkpEeGxHS0hkR1ltLW5DeURibWtFNXJBS1gzWFZYajE5b1VKc0MyLU8tOURZaFgtYXI5bUtHWEVRQldyWDMtSXA3amxTRjU0MXZ1ZGFWbWhrTDlWZVFjQlln?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Floridian Press",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-18T13:37:45+00:00",
+   "fetched": "2026-12-18T16:14:05.577504+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "a0becd1aae0dead8",
