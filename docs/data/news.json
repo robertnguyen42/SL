@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:02:44.790354+00:00",
+ "updated": "2026-12-18T05:34:32.814370+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -291,8 +291,8 @@
   {
    "id": "au-en",
    "name": "Google News – Australia Immigration",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-gov",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 26
+   "count": 27
   },
   {
    "id": "au-du-lich-vi",
@@ -466,7 +466,7 @@
    "id": "au-skills-in-demand",
    "name": "Google News – Úc – 482 · Tay nghề tạm trú (Skills in Demand)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "au-employer",
@@ -579,8 +579,8 @@
   {
    "id": "us-eb-work",
    "name": "Google News – Mỹ – EB-1 / EB-2 / EB-3 · Định cư diện việc làm",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-h1b",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 31
+   "count": 28
   },
   {
    "id": "eu-golden-visa",
@@ -807,8 +807,8 @@
   {
    "id": "eu-sheet-chung-1",
    "name": "Sheet – Châu Âu – Chung các loại (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-sheet-chung-2",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "id": "nz-smc",
@@ -897,8 +897,8 @@
   {
    "id": "nz-sheet-chung-1",
    "name": "Sheet – New Zealand – Chung các loại (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 1
   },
   {
    "id": "nz-sheet-tay-nghe-1",
@@ -921,8 +921,8 @@
   {
    "id": "ae-sheet-chung-2",
    "name": "Sheet – Dubai (UAE) – Chung các loại (2)",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-sheet-dau-tu-1",
@@ -945,8 +945,8 @@
   {
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 8
   },
   {
    "id": "cb-grenada",
@@ -975,8 +975,8 @@
   {
    "id": "cb-dominica",
    "name": "Google News – Caribe – Dominica · CBI",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "cb-regional",
@@ -1064,6 +1064,33 @@
    "programs": [],
    "si": false,
    "score": 4.0
+  },
+  {
+   "id": "56aeb3e54f471934",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "ACLU Warns Public Charge Rule Will Harm Early Education - Law360",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdnB4V1FEZW5mWVJMSDQtMzljSVpKWllnVS15QlpZcnI1eHRKVDhXcERYNWJGSGM0cVM0Q01KbXFSZjI1NjJLLUxMSWxFcDJ2cVpuanNSUUx1R28tMTRjZkpIc3FnLTFYTzBDMkJqSHZ1YlVFZVpzb2xCOFJiRzdxMjF4ekJiRmtSS2MyTllFNTlwNXdaRmRLZkJoajhIaUpHbFd3amRlMS03ai1uakZVai1RZHFLMGg5SE930gFWQVVfeXFMT0s0SV9WTjc3a0ZjYVliS21DTVNCd1JvdXlRMlJ3Z3RqY2YzdGxTZ19tdXJiZkYtVnRJUUpxWGZQbkZzVUlONFdEc2F3ZmhLN0ZUWUJxVFE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Law360",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-18T03:07:10+00:00",
+   "fetched": "2026-12-18T05:34:32.814370+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "a256b046017bce33",
