@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T11:57:13.272699+00:00",
+ "updated": "2026-12-19T12:28:56.534679+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -369,8 +369,8 @@
   {
    "id": "ca-gov-canada",
    "name": "Canada.ca – Di trú",
-   "ok": true,
-   "count": 5
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-wam",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "id": "au-travel-vn",
@@ -406,7 +406,7 @@
    "id": "ca-travel-vn",
    "name": "Google News – Du lịch CA cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 5
+   "count": 4
   },
   {
    "id": "eu-travel-vn",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 31
+   "count": 30
   },
   {
    "id": "au-du-lich-vi",
@@ -556,13 +556,13 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 11
+   "count": 9
   },
   {
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 37
+   "count": 38
   },
   {
    "id": "au-sheet-khac-1",
@@ -658,7 +658,7 @@
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "id": "us-sheet-khac-2",
@@ -736,7 +736,7 @@
    "id": "ca-sheet-dau-tu-1",
    "name": "Sheet – Canada – Đầu tư (1)",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "id": "ca-sheet-dau-tu-2",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 34
+   "count": 33
   },
   {
    "id": "eu-student",
@@ -784,7 +784,7 @@
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 32
+   "count": 31
   },
   {
    "id": "eu-family",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "nz-smc",
@@ -856,7 +856,7 @@
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
    "ok": true,
-   "count": 13
+   "count": 12
   },
   {
    "id": "nz-investor",
@@ -916,7 +916,7 @@
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 24
+   "count": 25
   },
   {
    "id": "ae-sheet-chung-2",
@@ -36127,6 +36127,35 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "346bee6f40951518",
+   "src_group": null,
+   "src_country": "US",
+   "title": "As visa uncertainty grows, international students face new hurdles coming to the U of I - IPM Newsroom",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcWJ5Q3FGNDZnZWNrSF9OS0RMcE9sTHFjNGM2b2ItbnRRMUw5MjNPejF2ZmhndlBwa3NGelFIRjgtQjJJMFlkcFZZNzZWSGJnQkhXNEYwX3NOQTJleXplcXdfekljZFZSeE5EZ1NEMTA0ZzROWC0teGVES3VmUXJiNHlZOWZTZXp1S01Gb1FNdjBDa1k5Nmh5QjJwU084SjJsOFA5cTcxWlZLX29YQnp2MQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "IPM Newsroom",
+   "country": "US",
+   "type": "news",
+   "source": "us-student",
+   "published": "2026-12-08T08:00:00+00:00",
+   "fetched": "2026-12-19T12:28:56.534679+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "e4a5b132de8c9b72",
