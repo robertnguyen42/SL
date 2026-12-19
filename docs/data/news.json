@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T03:57:07.762885+00:00",
+ "updated": "2026-12-19T04:28:57.473801+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -382,7 +382,7 @@
    "id": "cb-gov",
    "name": "Đơn vị CBI chính phủ Caribe (Grenada, St Kitts, Antigua, St Lucia, Dominica)",
    "ok": true,
-   "count": 6
+   "count": 5
   },
   {
    "id": "cb-en",
@@ -406,7 +406,7 @@
    "id": "ca-travel-vn",
    "name": "Google News – Du lịch CA cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 4
+   "count": 5
   },
   {
    "id": "eu-travel-vn",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "id": "us-visa-bulletin",
@@ -658,7 +658,7 @@
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "id": "us-sheet-khac-2",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 35
+   "count": 36
   },
   {
    "id": "eu-golden-visa",
@@ -784,7 +784,7 @@
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "id": "eu-family",
@@ -838,7 +838,7 @@
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
    "ok": true,
-   "count": 10
+   "count": 11
   },
   {
    "id": "eu-sheet-khac-3",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "id": "nz-family",
@@ -987,6 +987,60 @@
  ],
  "items": [
   {
+   "id": "112bb1fb3ef38792",
+   "src_group": "chung",
+   "src_country": "EU",
+   "title": "EU Blue Card in France Without a Degree: Which IT Jobs Qualify for the Three-Year Experience Route Since December 2026 - Hassan KOHEN",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWlRpbG5DNHFxSTFLUUIwZUtWX29FUkw0OVYyYUlVcU0zUnZkQmdpU3l4eW1jdFhNNXRDV2phbDc4M2hWSjlYdlgxRkhVY1poOVBndS01bEdha2lOYnN4TkFWVlo3WUcxRVZqR2pJeHRKaW5MMmFhUVJ1bnZCc3Rrd3VCY1RiNi1WU1NXUTB3YTV4ZV9HcEVKMDdMT1ZudEFG?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Hassan KOHEN",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-chung-1",
+   "published": "2026-12-19T04:17:39+00:00",
+   "fetched": "2026-12-19T04:28:57.473801+00:00",
+   "visas": [
+    "blue-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "11cdd61d62a93711",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada’s immigration backlog falls below 1.5 million as processing picks up - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPN3owOGFoLUp1UlR0Y1lrbGdybHFLclJiNDdoY2JiYVRSODdqOWtjeUN3Yk4taDVlNFB4c1ZRelhNUlM2UVQxOVhTZjFxVWRVWE8zZjlEa1VONEh4dm1BTjFpcWhpMVppVWF2TmhES2VOM2x2aG5NTHZjc0ozQkVLRmVrazM0ZXgyVVJoN0hBUE03N3JVdWRQSVZYR0liU2FycGkta0NMUk44QW1ydVl1UHdqc01yTGJJWEoxdWxvZGY0U21sTkN3NnAxRC1JVEJPQXpRREpTNmpESng0dFVNWg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Economic Times",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-family",
+   "published": "2026-12-19T04:09:09+00:00",
+   "fetched": "2026-12-19T04:28:57.473801+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "0ebbfd717b90373e",
    "src_group": "chung",
    "src_country": "US",
@@ -1035,6 +1089,31 @@
    "groups": [
     "khac"
    ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "dfdfd18db217c1ee",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Global migration: The map is changing. - Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBaYmNfXy1iMWF3R29HV0hTS01PUldrWU8wMUtZaURwenlFX2haTWw4Q2pFYmg2VVpOejFPR0oxeU1adS04VDhOV0pQc0FZMzhGNTFoUVlib2R3RndVYzU4Z1BGaVcxRmxnOEk2V2dn?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Vietnam.vn",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-family",
+   "published": "2026-12-19T02:57:16+00:00",
+   "fetched": "2026-12-19T04:28:57.473801+00:00",
+   "visas": [],
+   "groups": [],
    "lang": "en",
    "policy": false,
    "direction": null,
@@ -5042,6 +5121,37 @@
    "programs": [],
    "si": false,
    "score": 1.5
+  },
+  {
+   "id": "74826a1a03c72d8e",
+   "src_group": null,
+   "src_country": "US",
+   "title": "A First: The SEC Lodges Broker-Dealer Registration Charges Against Sellers Of Investments Through The EB-5 Program - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOU2NVSTZ4ckprUm1scEVwWlFCTzJvNURxa1JaT2Zmd3lPNURwME4za0VxWlozcTlBRzg0YUlOQS1XOFlEWFd2UlhVa1ZIcm5Vc1EyOFBMWV96dm45TEQ1MTRYYkRkOFVNaXgwaU5nMWdQLUN4QVRIcVV2RF9YaGZkYy1BeXV6LXZJS3pEaDB6aWR6Vi1yTHY5YWFtTi1HWUhkMEN5cTB5OXBnMDVjOGtnUEV5ajM4OVNOSzkwM2NEYk5HaWZDLXNiTE9HQjVyaHBvQy13ZDc3ZnFsRkNGVVhBVTJkYlFVQ1haclFUYmdlWmk5NDE5bVB5MU5uX1ZtdlJwMEI4bTBJNDFXcG9WT1JDNUk5dEdxQzBaTWc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal 500",
+   "country": "US",
+   "type": "news",
+   "source": "us-eb5",
+   "published": "2026-12-17T18:38:24+00:00",
+   "fetched": "2026-12-19T04:28:57.473801+00:00",
+   "visas": [
+    "eb5"
+   ],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "us-eb5"
+   ],
+   "si": true,
+   "score": 6.0
   },
   {
    "id": "634773fd0b8e2d2f",
@@ -93815,6 +93925,33 @@
    ],
    "groups": [
     "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "4e8e91ef6631ba27",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada Now Behind 2026 Immigration Target Despite IRCC Claims - INC News",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNV2Q1OTRhS2RqN0NkM2ZWM25XUnFoS19RaldXX0lNektjX2llRlJHTmplMXJLd2xRYm1ubWxvQzlycFVhdHlEWktxeV9sclVWUHlGSjRtTFlyUHBVbjdtcHBKRTFEbWlBeW9pME1uT29PUVNfRUZWTmVFeFNSN0JLRw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "INC News",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-pr-citizenship",
+   "published": "2026-11-23T08:00:00+00:00",
+   "fetched": "2026-12-19T04:28:57.473801+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
    ],
    "lang": "en",
    "policy": false,
