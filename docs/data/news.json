@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T04:30:56.528049+00:00",
+ "updated": "2026-12-19T05:02:44.398120+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -411,8 +411,8 @@
   {
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 38
   },
   {
    "id": "nz-travel-vn",
@@ -429,14 +429,14 @@
   {
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 29
   },
   {
    "id": "au-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch AU",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 1
   },
   {
    "id": "ca-du-lich-vi",
@@ -466,7 +466,7 @@
    "id": "au-skills-in-demand",
    "name": "Google News – Úc – 482 · Tay nghề tạm trú (Skills in Demand)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-employer",
@@ -483,8 +483,8 @@
   {
    "id": "au-student",
    "name": "Google News – Úc – 500 · Du học",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "au-graduate",
@@ -502,7 +502,7 @@
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "id": "au-parent",
@@ -556,13 +556,13 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 6
+   "count": 7
   },
   {
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 37
+   "count": 36
   },
   {
    "id": "au-sheet-khac-1",
@@ -591,8 +591,8 @@
   {
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 12
   },
   {
    "id": "us-student",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 31
+   "count": 30
   },
   {
    "id": "us-visa-bulletin",
@@ -675,14 +675,14 @@
   {
    "id": "ca-pnp",
    "name": "Google News – Canada – PNP · Đề cử tỉnh bang",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
    "ok": true,
-   "count": 17
+   "count": 18
   },
   {
    "id": "ca-student",
@@ -730,7 +730,7 @@
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 24
+   "count": 23
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 36
+   "count": 37
   },
   {
    "id": "eu-golden-visa",
@@ -766,7 +766,7 @@
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
    "ok": true,
-   "count": 21
+   "count": 20
   },
   {
    "id": "eu-work",
@@ -807,8 +807,8 @@
   {
    "id": "eu-sheet-chung-1",
    "name": "Sheet – Châu Âu – Chung các loại (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-sheet-chung-2",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "id": "nz-smc",
@@ -861,8 +861,8 @@
   {
    "id": "nz-investor",
    "name": "Google News – New Zealand – Active Investor Plus · Đầu tư",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-business",
@@ -922,13 +922,13 @@
    "id": "ae-sheet-chung-2",
    "name": "Sheet – Dubai (UAE) – Chung các loại (2)",
    "ok": true,
-   "count": 3
+   "count": 4
   },
   {
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 6
+   "count": 5
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -986,6 +986,147 @@
   }
  ],
  "items": [
+  {
+   "id": "f02f30f06d1eaaa5",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia's population: Comparison of Labor, Coalition and PHON immigration plans - Independent Australia",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTEhQOGhnQXhFUDVSQUxVQlNlVGZCeExCYW9DU3FWTDJPRXUtZFlaaENJYnA4a3hFZVNWdjlnaXp6a0FBUkpaeUxpZXVMUHJ0NkMzQl9qRXVwRG9venB0WnItQ2VLUHRoYXFoU08zVFZ0VFRmSlQtYXdiRkdJOVlXaHRWR3dfNzhKYmtabHBndzZfcC1hU0dqaDNUVU9UZmdXTWota29RU2p2R25ON1l4QmRJUEVLVnQ4d3ctVHFkeGlVR1QxdThPTllORGw1YmVHX3Jta3YybVFtZHM?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Independent Australia",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-19T05:01:34+00:00",
+   "fetched": "2026-12-19T05:02:44.398120+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "281ef04112d79178",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Trump Admin Deploys Special Visa Units to Europe to Curb Legal Immigration - Hungarian Conservative",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOC0tLXR3WmlvWDVXeE52TjlXblN1aTluWGw3U0JIQnVBUndDdHpseU56RG1RX1pFVmJJTDRUSVFZLU0zSHN2NkdFSkw2bVFfUl9SLXdZSWlYZ0ZHRkRxdmt6U2Z2VVY5dnFvZXl6UFhmUDJJQkdlQXFCUkxBdXlPaThITkN2NF81OWNuUmRjVXVtRmRDcUdhOVR5YW9vdGl6MVQ2QTJPN3FGaFFBZWFMa0liR3g?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Hungarian Conservative",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-family",
+   "published": "2026-12-19T04:41:24+00:00",
+   "fetched": "2026-12-19T05:02:44.398120+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "a87775c2634d6fa3",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia: Tasmania tightens graduate visa eligibility, residence rules and skilled migration priorities f - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQQV9odHlpMDNBTnF4NnlPR0RmN1lsTVBpU0d0QWtackFfUnVYcnFaek5UYkJkYWFqdG5QX2tET3oxQVNLMmdmaUROSkhxcVRHMm9KdGxVU3ZyVnVkWUtHZXRTMHFsV3JyRVV4Qmd4OUtENU9wbmhXN3JmbF9OUDFlRGR4clo2aHAyQnZWcGxqeTQtSTJabGY5aUxDMU1veG9BQlBGOFROYkdIbnI3dEZ1RVlJUW1LaHVtaXF0M1M5RDFmLU9IZllqLVY4M0o0Sjd0YmV0WU4zcl93SWJkUmhaY3k1N28xbmRjNlQ0SDc0UTNZU3JhX1FvY0NhZ2thWmxtY1BrZkFRVC1hSXlVcjZjVDh6MNIBmAJBVV95cUxNZTVES0s2VkVBZGE5LW9WdmNNMUw1clNDVXJ2ZHpYQkRXS3RkOVFic3lrbF94WHdRWUxlWkh2RmhTQW4wR205N0FYVzNQZXNaZ2FUR1lnbGwwcF90TDdPUWNwcEs1amhPUEFIMDhKWWllUk1QbGlOQ25FTnVXVWlXREkzeGZnODYydEh2UkJfd3c3bHd5eGx0UWg4UzRmejlGMkU4Mk8yLWlMal9ObGJKOENCczJ4cXNWOVUwV0drMVktSWZreDlFc050d0lnX3pHR3g3U28wZ2Q2SzRyMmFQVU9vMzl1R2J0M0JQZjMzbkZQaHYwaDhCSGp5S1VGYlV0YUx2Y3BlVU8zU29GWXctUFBnSWZ0VHlP?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Economic Times",
+   "country": "AU",
+   "type": "news",
+   "source": "au-skilled",
+   "published": "2026-12-19T04:37:01+00:00",
+   "fetched": "2026-12-19T05:02:44.398120+00:00",
+   "visas": [
+    "skilled",
+    "graduate"
+   ],
+   "groups": [
+    "tay-nghe",
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "au-migration-program"
+   ],
+   "si": true,
+   "score": 6.0
+  },
+  {
+   "id": "dd76c74fe3f1ca55",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Is $100,000 enough to obtain an E-2 visa in 2027 - FinancialContent",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOb0NRSTA3UmJCWnltLWVkZWVQTVJsblJYeDhOQWRrZHdTTzdKdmhUMHhzdTJMNWVWRE5GdTNPTGdIaVd4cEdlVWhRT3o1bUxOekx2UUJpeE9sUU9BaFdxdldILVBPNFlqWmtMRGNMclNndVpjc0JRNzlHQTFhemVvQzdndmVVU3pvZXNVbEJPd1NuRUhmR0xNQ1AtX0dCdzdLRFUwOVFMZ2hQMFZhUFVmeUN5Y3RBUUd5eWlsMmxfUQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "FinancialContent",
+   "country": "US",
+   "type": "news",
+   "source": "us-l1-e2",
+   "published": "2026-12-19T04:30:00+00:00",
+   "fetched": "2026-12-19T05:02:44.398120+00:00",
+   "visas": [
+    "l1-e2"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "112bb1fb3ef38792",
+   "src_group": "chung",
+   "src_country": "EU",
+   "title": "EU Blue Card in France Without a Degree: Which IT Jobs Qualify for the Three-Year Experience Route Since December 2026 - Hassan KOHEN",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWlRpbG5DNHFxSTFLUUIwZUtWX29FUkw0OVYyYUlVcU0zUnZkQmdpU3l4eW1jdFhNNXRDV2phbDc4M2hWSjlYdlgxRkhVY1poOVBndS01bEdha2lOYnN4TkFWVlo3WUcxRVZqR2pJeHRKaW5MMmFhUVJ1bnZCc3Rrd3VCY1RiNi1WU1NXUTB3YTV4ZV9HcEVKMDdMT1ZudEFG?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Hassan KOHEN",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-chung-1",
+   "published": "2026-12-19T04:17:39+00:00",
+   "fetched": "2026-12-19T05:02:44.398120+00:00",
+   "visas": [
+    "blue-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
   {
    "id": "11cdd61d62a93711",
    "src_group": null,
