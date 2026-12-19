@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:18:04.439946+00:00",
+ "updated": "2026-12-19T01:49:52.316736+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -352,7 +352,7 @@
    "id": "us-gov-uscis",
    "name": "USCIS – Newsroom",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "id": "us-gov-state",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 36
+   "count": 38
   },
   {
    "id": "nz-travel-vn",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 30
+   "count": 28
   },
   {
    "id": "au-du-lich-vi",
@@ -652,13 +652,13 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 3
+   "count": 4
   },
   {
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "id": "us-sheet-khac-2",
@@ -682,7 +682,7 @@
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
    "ok": true,
-   "count": 18
+   "count": 17
   },
   {
    "id": "ca-student",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 34
+   "count": 35
   },
   {
    "id": "eu-golden-visa",
@@ -879,8 +879,8 @@
   {
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
-   "ok": true,
-   "count": 30
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-family",
@@ -1719,6 +1719,35 @@
    ],
    "si": true,
    "score": 6.0
+  },
+  {
+   "id": "c9e94eb9ede90f1d",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "For Refugees in Greece, a Job Marks the Start of a New Life - tovima.com",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdHY1dXl2UFVCOFhQYVhUaG5ya1JwZWtKWGNaUWxiWUZjQ2I0aThScUdIdGp0clZzZER6UG9HY1JFSkZoUi1WVkkxNTBqUTkzU25DaWZnaHJ4YUdOUHVXSDB1UlY5Mk5kTXhXZGFkTDRMSzJYNXVUN3hZMXJDckIyRmdidkFqcVozSnpLUC1vS21QTXE4?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "tovima.com",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-family",
+   "published": "2026-12-18T17:43:00+00:00",
+   "fetched": "2026-12-19T01:49:52.316736+00:00",
+   "visas": [
+    "asylum-policy"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "19a7ffed39288375",
@@ -3179,6 +3208,35 @@
    "fetched": "2026-12-18T23:10:43.749581+00:00",
    "visas": [],
    "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": -1.5
+  },
+  {
+   "id": "4c504063df0cc115",
+   "src_group": null,
+   "src_country": "US",
+   "title": "New N-400 Citizenship Form Asks for Social Media Usernames - Boundless Immigration",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNODhSS1lSUVlUQ05PRzFVY1pCMHY4SlRDN0Z5SkNXVlVWQm1FanNReTJ4cGhqQnM2TEJTN1o1TzlsUWZGVFprQUVrTV9RYVpiX3JicVpFaE9OeHVlTkZlR1FDR1VLNVJNc1Z2TmNjV3dsUC1EcElKZEJoRVdZdWYtQVNzRU0xZl90SFE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Boundless Immigration",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-18T06:59:16+00:00",
+   "fetched": "2026-12-19T01:49:52.316736+00:00",
+   "visas": [
+    "citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
    "lang": "en",
    "policy": false,
    "direction": null,
