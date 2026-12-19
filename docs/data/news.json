@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T00:14:24.386237+00:00",
+ "updated": "2026-12-19T00:46:17.183920+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -376,7 +376,7 @@
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
    "ok": true,
-   "count": 20
+   "count": 21
   },
   {
    "id": "cb-gov",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 30
+   "count": 28
   },
   {
    "id": "au-du-lich-vi",
@@ -622,7 +622,7 @@
    "id": "us-citizenship",
    "name": "Google News – Mỹ – Nhập tịch – Quốc tịch",
    "ok": true,
-   "count": 0
+   "count": 40
   },
   {
    "id": "us-visitor",
@@ -658,7 +658,7 @@
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "id": "us-sheet-khac-2",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 35
+   "count": 34
   },
   {
    "id": "eu-golden-visa",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 34
+   "count": 35
   },
   {
    "id": "eu-student",
@@ -784,7 +784,7 @@
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 28
+   "count": 27
   },
   {
    "id": "eu-family",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 31
+   "count": 30
   },
   {
    "id": "nz-family",
@@ -927,8 +927,8 @@
   {
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 8
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -939,8 +939,8 @@
   {
    "id": "ae-sheet-khac-1",
    "name": "Sheet – Dubai (UAE) – Khác (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 3
   },
   {
    "id": "ae-sheet-khac-2",
@@ -963,8 +963,8 @@
   {
    "id": "cb-antigua",
    "name": "Google News – Caribe – Antigua & Barbuda · CBI",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "cb-st-lucia",
@@ -975,8 +975,8 @@
   {
    "id": "cb-dominica",
    "name": "Google News – Caribe – Dominica · CBI",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "cb-regional",
@@ -1232,6 +1232,39 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "0d116762fdf2943a",
+   "src_group": null,
+   "src_country": "US",
+   "title": "DOL Final Rule Raises H-1B, H-1B1, E-3, And PERM Prevailing Wage Levels - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQmZhSlBuQ001ZmpmX2dmYWxuZHpLa1dWVU1xZTltZEVKbmdYS2Z3QUhYaGo4VnVfYXFDdVNEaXJlNEJELV9wTTdpZDloNS1UR3pMM1JLX2dxOVRyV2hfVjQ0THVDeVJKTFRNSTZxZUdyN1NfSjRDUHRZaG1CNXRvajVQYWhta2VQcTctOV9DazBDZTluWVN3ekVtTnI4SXY5d1E5YnVNZGc4N0daOXowVkJmel8tWXMwM1dRcE15NE9vaFlqdl9xcWNxUmk?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal 500",
+   "country": "US",
+   "type": "news",
+   "source": "us-h1b",
+   "published": "2026-12-18T20:45:11+00:00",
+   "fetched": "2026-12-19T00:46:17.183920+00:00",
+   "visas": [
+    "eb-work",
+    "h1b"
+   ],
+   "groups": [
+    "tay-nghe",
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "us-eb3"
+   ],
+   "si": true,
+   "score": 6.0
   },
   {
    "id": "9edc4e7215c27f9a",
@@ -1503,6 +1536,35 @@
    "published": "2026-12-18T18:38:37+00:00",
    "fetched": "2026-12-18T23:10:43.749581+00:00",
    "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "bb4b1e284be1bc61",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Advance Parole, TPS Travel Can Trigger 10-Year Bar, USCIS Guidance Says - immigration-analytics.com",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcEtKSnBuN0E3YmRmbUFQQkpqQVl6WGdWcHNwdnl4LXV0ZENWM1RwT1hYLWxqaHlLX2VVTDRuaVFwTGlIcUV6cUtPbVpUWVJUNTUzR2JBSS00djJqUWlVb3VGWnNCWFk0MFJXLVN2Z0xrSFU0cUdISTBUU3ZBTU9TOTYtOWtuV196LVlHb3hpTjM3OFAyUHlTM3RMSQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "immigration-analytics.com",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-18T18:33:35+00:00",
+   "fetched": "2026-12-19T00:46:17.183920+00:00",
+   "visas": [
+    "asylum"
+   ],
    "groups": [
     "khac"
    ],
@@ -1958,6 +2020,33 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "11d9e293a0f79068",
+   "src_group": "chung",
+   "src_country": "CA",
+   "title": "Canada suspends visas, travel permits over Ebola fears - Galaxy Television",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRTZWZEQzTnp0VWtabEVNel9ZSlpvZThFSEc5cl96dmIyc2FqOVIyRVdhY2tnV3pyTndBTmQxWEQtWkZaZXhIX2FQYUFpcGZJQzRJRUV2RXQ4NVpWSE9kLS1KRXFPakdCV25wMnBCZzlGWkVwX3NteXI1d3V6dmhZTngzeVplR3F1emRmbkhja2owVEVLTUZFbVd1dUpqa2g0aGhXSUF0akljY2dKb214dmpn?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Galaxy Television",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-chung-1",
+   "published": "2026-12-18T15:48:11+00:00",
+   "fetched": "2026-12-19T00:46:17.183920+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "bfb3a495d73a7311",
@@ -27661,6 +27750,35 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "0c8df305a7f96ac4",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Europe Work Permits 2027: 5 Checks Before Accepting a Job Offer - Y-Axis Overseas Careers",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMWItS0hFazQ0TDRkTDdaaGhkbE9Xak5CRjlXU0RfY3J2VWE2VXI2Q1lwQTlDTkJLWnVIMGIwUVJMMWF1RUd1TkoxZHR4aldiVk1JNDIxbWREZDFZSVZSMlR1UW5XNVd1c0ljVDRqNllxV2RQcXg4YzNBMGw3TkNib3Bxa25YaGVDWG5LZGdTZWpGZTdURmtQb2Y3bUM2cGlzSkFra0NKdmw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Y-Axis Overseas Careers",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-work",
+   "published": "2026-12-10T08:00:00+00:00",
+   "fetched": "2026-12-19T00:46:17.183920+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": -1.5
   },
   {
    "id": "e94051dbccd41245",
