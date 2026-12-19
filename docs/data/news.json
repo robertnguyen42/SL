@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:06:35.623578+00:00",
+ "updated": "2026-12-19T22:38:20.626039+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -346,7 +346,7 @@
    "id": "au-gov-minister",
    "name": "Bộ trưởng Nội vụ / Di trú Úc",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "us-gov-uscis",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 37
+   "count": 36
   },
   {
    "id": "nz-travel-vn",
@@ -502,7 +502,7 @@
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
    "ok": true,
-   "count": 19
+   "count": 20
   },
   {
    "id": "au-parent",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 34
+   "count": 35
   },
   {
    "id": "eu-golden-visa",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 34
+   "count": 35
   },
   {
    "id": "eu-student",
@@ -856,7 +856,7 @@
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
    "ok": true,
-   "count": 19
+   "count": 20
   },
   {
    "id": "nz-investor",
@@ -986,6 +986,37 @@
   }
  ],
  "items": [
+  {
+   "id": "62168f237cc72226",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Global Immigration Partners PLLC Releases 2027 L-1 Visa Guidance for Companies Expanding into the United States - EIN News",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeVp2ZDVla2E2bTRMNU5zRUgtSTY4U3V0anlBdmg0OGFwZDMxVHpoTVpGcFFCbDduajU4Y1FvQmtnRlk2aVNoQ001Um1TMVY4VDFtMTVMOVF5ME5KLWV0NGlyeWc5RnpUM3VRYjFScmlpZTcwT25lMUpFY05zQVE2cXVhTXJkSXRhWDV5TjFmV3BLc0tIcDRNZ0RITGg5N3p2QXFnYUNyd2h4eHJ0YzJLNHAtTE8xTEt0QWZaQkxVbVpnODdtd25jTmlDZHBydFB1QkUwZm5UWmhEbWJTUkZQQ2V2TTJCX0FG?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "EIN News",
+   "country": "US",
+   "type": "news",
+   "source": "us-l1-e2",
+   "published": "2026-12-19T22:18:00+00:00",
+   "fetched": "2026-12-19T22:38:20.626039+00:00",
+   "visas": [
+    "l1-e2"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
+   "prio": false,
+   "tier": "press",
+   "programs": [
+    "us-l1"
+   ],
+   "si": true,
+   "score": 4.5
+  },
   {
    "id": "0f28c8ed3b22413c",
    "src_group": null,
@@ -1702,6 +1733,35 @@
    "fetched": "2026-12-19T05:02:44.398120+00:00",
    "visas": [],
    "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "52f521952ba435d1",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada to take 150,000 international students in 2027, has number decreased or increased? - Prothom Alo English",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBiUUlrTVItLTNtckhUQzRGSXl5azhMZmZtaDdncm44OElrdHE5OG9neHBudHBPaXBJbVpTcGpwXzNlSU5aSEJfYkwtaWNlOElleUp5VlAwREItekVIUDY4WmxR0gFvQVVfeXFMUEJUWHpTclE2cUxMa0w3ZHRPcmF4Q2FnZmQxU2tNS09NZkx4YjZsUEVTWXpPSkpEWHF5RWRuNGFYMFNwSndJUUpNUEJsRjVMNjZjWEw4ak13ZkJCMC1EMmZ1eTVWMmllSkpfYlJfd0Vz?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Prothom Alo English",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-student",
+   "published": "2026-12-19T04:49:21+00:00",
+   "fetched": "2026-12-19T22:38:20.626039+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
    "lang": "en",
    "policy": false,
    "direction": null,
