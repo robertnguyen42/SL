@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:07:40.914943+00:00",
+ "updated": "2026-12-19T15:09:39.104267+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -369,8 +369,8 @@
   {
    "id": "ca-gov-canada",
    "name": "Canada.ca – Di trú",
-   "ok": true,
-   "count": 4
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-wam",
@@ -453,8 +453,8 @@
   {
    "id": "nz-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch NZ",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-du-lich-vi",
@@ -502,7 +502,7 @@
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
    "ok": true,
-   "count": 17
+   "count": 18
   },
   {
    "id": "au-parent",
@@ -568,7 +568,7 @@
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 29
+   "count": 28
   },
   {
    "id": "us-eb5",
@@ -592,7 +592,7 @@
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
    "ok": true,
-   "count": 9
+   "count": 12
   },
   {
    "id": "us-student",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "id": "eu-golden-visa",
@@ -784,7 +784,7 @@
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 32
+   "count": 33
   },
   {
    "id": "eu-family",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "id": "nz-smc",
@@ -861,8 +861,8 @@
   {
    "id": "nz-investor",
    "name": "Google News – New Zealand – Active Investor Plus · Đầu tư",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-business",
@@ -879,8 +879,8 @@
   {
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
-   "ok": true,
-   "count": 31
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-family",
@@ -891,8 +891,8 @@
   {
    "id": "nz-residence",
    "name": "Google News – New Zealand – Thường trú – Quốc tịch",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-sheet-chung-1",
@@ -921,8 +921,8 @@
   {
    "id": "ae-sheet-chung-2",
    "name": "Sheet – Dubai (UAE) – Chung các loại (2)",
-   "ok": true,
-   "count": 3
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-sheet-dau-tu-1",
@@ -999,7 +999,7 @@
    "type": "news",
    "source": "nz-en",
    "published": "2026-12-19T14:38:10+00:00",
-   "fetched": "2026-12-19T15:07:40.914943+00:00",
+   "fetched": "2026-12-19T15:09:39.104267+00:00",
    "visas": [
     "aewv"
    ],
@@ -1027,8 +1027,8 @@
    "country": "AU",
    "type": "news",
    "source": "au-en",
-   "published": "2026-12-19T14:00:00+00:00",
-   "fetched": "2026-12-19T14:04:10.853132+00:00",
+   "published": "2026-12-19T14:02:00+00:00",
+   "fetched": "2026-12-19T15:09:39.104267+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -1044,7 +1044,7 @@
    "id": "0bfbe97fafa4fca4",
    "src_group": null,
    "src_country": "US",
-   "title": "Applying for U.S. citizenship? USCIS now wants 5 years of your social media history - The American Bazaar",
+   "title": "Applying for US citizenship? USCIS now wants five years of your social media history - The American Bazaar",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQekxaYkxUX094U0xXaHNMZWVFTWNBb2FfcUF1aUUyMUM0dmFZZUVkMV96ZThJa3VQVGZzQUZwTnUwbThxV1Z1M3dWQ2pjR2J3bzdtYk9VcktuTEQzNGRoSm1CZUxQMFZPTXFiRkFycWZCX0cwWERKaWE2Q3UtRnZzVUlURFdIRGhYUVlWOTZ1UERlR0x2ajl4THg4TWJ1Z1JPcTZGSk1QbEZaeVNZTUFYbVRsaHZMTUE?oc=5",
    "summary": "",
    "src_summary": false,
@@ -1053,7 +1053,7 @@
    "type": "news",
    "source": "us-citizenship",
    "published": "2026-12-19T13:57:17+00:00",
-   "fetched": "2026-12-19T14:04:10.853132+00:00",
+   "fetched": "2026-12-19T15:09:39.104267+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -1078,7 +1078,7 @@
    "type": "news",
    "source": "us-green-card",
    "published": "2026-12-19T12:26:09+00:00",
-   "fetched": "2026-12-19T13:00:40.493133+00:00",
+   "fetched": "2026-12-19T15:09:39.104267+00:00",
    "visas": [
     "green-card"
    ],
@@ -1107,7 +1107,7 @@
    "type": "news",
    "source": "us-sheet-khac-2",
    "published": "2026-12-19T11:53:30+00:00",
-   "fetched": "2026-12-19T14:04:10.853132+00:00",
+   "fetched": "2026-12-19T15:09:39.104267+00:00",
    "visas": [],
    "groups": [
     "khac"
@@ -1134,7 +1134,7 @@
    "type": "news",
    "source": "ca-sheet-chung-2",
    "published": "2026-12-19T11:30:06+00:00",
-   "fetched": "2026-12-19T11:57:13.272699+00:00",
+   "fetched": "2026-12-19T15:09:39.104267+00:00",
    "visas": [
     "pr-citizenship"
    ],
@@ -1163,7 +1163,7 @@
    "type": "news",
    "source": "au-parent",
    "published": "2026-12-19T11:18:46+00:00",
-   "fetched": "2026-12-19T11:57:13.272699+00:00",
+   "fetched": "2026-12-19T15:09:39.104267+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -3748,6 +3748,35 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "6557e7726f6b7737",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "UK Home Office discloses using 2.5 million immigration images to test AI age estimation - Superpower Daily",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVHhMUklUbTZuNkxLSjh1VjJhVmwwRU1ESU10Nld0UG9lZkxJbzdsNk4wdHdxVnZpejJZU19sV1FueEs0UXZtR20yRzVwRVpJNnNrMEFsRmpQMTJqWldYUENLLTEyR21lMjBKWWhBV1dLU2pUempUTFpiV2pYVEp5d01Rb0czZ0wzQnhpS1Fic3VVckxkTG11YXVLTTRmVWhCaTE3MW9MMG12VlMzdDA1NGxTSGFSZ0wxUE5iVmtR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Superpower Daily",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-uk",
+   "published": "2026-12-18T09:28:29+00:00",
+   "fetched": "2026-12-19T15:09:39.104267+00:00",
+   "visas": [
+    "uk"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "7f5fb31b29818784",
@@ -36326,7 +36355,7 @@
    "type": "news",
    "source": "us-student",
    "published": "2026-12-08T08:00:00+00:00",
-   "fetched": "2026-12-19T12:28:56.534679+00:00",
+   "fetched": "2026-12-19T15:09:39.104267+00:00",
    "visas": [
     "student"
    ],
@@ -41209,7 +41238,7 @@
   },
   {
    "id": "640ecc158740c3e7",
-   "src_group": null,
+   "src_group": "dau-tu",
    "src_country": "NZ",
    "title": "The Active Investor Plus Visa: Growth, New Investment Options and a Maturing Market - www.pathwaysnz.com",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUDZnRFNiQlJJdFlxWC04bGZIWWFwdVhLb2V0UUl1dnB5T3N1dmZfTktqaVpUbHMteEF5dTZpU1Y3alhXNTA3Xzd0WVp2UmFqUmpxczZTSk9vdE9PMkFwY1I1TkxGRW1LNjN3TEc2TkJ1dGZUbXVidXU3MmNNY0FOUTRUdFkxY3RSamY5Q1VLX3BxU3JnQTVscjBLejl4ai1XVzVpM0dUNWRiNUZtUVJHNDNyOA?oc=5",
@@ -41218,9 +41247,9 @@
    "publisher": "www.pathwaysnz.com",
    "country": "NZ",
    "type": "news",
-   "source": "nz-residence",
+   "source": "nz-sheet-dau-tu-1",
    "published": "2026-12-07T02:46:40+00:00",
-   "fetched": "2026-12-19T14:35:56.197309+00:00",
+   "fetched": "2026-12-19T15:09:39.104267+00:00",
    "visas": [
     "investor"
    ],
@@ -63081,6 +63110,31 @@
    "programs": [],
    "si": false,
    "score": 1.0
+  },
+  {
+   "id": "b6fad10c79f650a0",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Agreement reached in Brussels on a digital app to speed up Schengen border checks - Eunews",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ3hlbS1UOEZUd0V3WUNBM3R3QnU0aTFORHVPQ0YzaFdtN0t3S3BuU0FkTjFRV043bVREakswSzlaVlNnV0wyLUhma196WElFeElvZ0dFcjlaVG5nMEh5Umo4YzYxNFNRLTBRQmVfOWFRVlNTUllFQ2JCQUxNY2dNeXpZODVpb1FCX1ZocE1PMTlxS1dCckJNVHZYSDg1NENmV2V6M3VCVF92cjRhS2JlVGJvTWRyUTdXZFE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Eunews",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-schengen",
+   "published": "2026-12-01T08:00:00+00:00",
+   "fetched": "2026-12-19T15:09:39.104267+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "31659c946adfef6e",
