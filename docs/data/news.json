@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T14:35:56.197309+00:00",
+ "updated": "2026-12-19T15:07:40.914943+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -345,8 +345,8 @@
   {
    "id": "au-gov-minister",
    "name": "Bộ trưởng Nội vụ / Di trú Úc",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 9
   },
   {
    "id": "us-gov-uscis",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 32
+   "count": 31
   },
   {
    "id": "au-travel-vn",
@@ -406,7 +406,7 @@
    "id": "ca-travel-vn",
    "name": "Google News – Du lịch CA cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 5
+   "count": 4
   },
   {
    "id": "eu-travel-vn",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "id": "au-du-lich-vi",
@@ -483,8 +483,8 @@
   {
    "id": "au-student",
    "name": "Google News – Úc – 500 · Du học",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "au-graduate",
@@ -502,7 +502,7 @@
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
    "ok": true,
-   "count": 18
+   "count": 17
   },
   {
    "id": "au-parent",
@@ -538,7 +538,7 @@
    "id": "au-sheet-tay-nghe-1",
    "name": "Sheet – Úc – Tay nghề (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "au-sheet-tay-nghe-2",
@@ -556,7 +556,7 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "id": "au-sheet-dau-tu-1",
@@ -592,7 +592,7 @@
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
    "ok": true,
-   "count": 11
+   "count": 9
   },
   {
    "id": "us-student",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 34
+   "count": 33
   },
   {
    "id": "eu-golden-visa",
@@ -784,7 +784,7 @@
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 33
+   "count": 32
   },
   {
    "id": "eu-family",
@@ -795,8 +795,8 @@
   {
    "id": "eu-schengen",
    "name": "Google News – Châu Âu – Schengen · Du lịch, ETIAS/EES",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-uk",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 29
+   "count": 28
   },
   {
    "id": "nz-smc",
@@ -856,7 +856,7 @@
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
    "ok": true,
-   "count": 13
+   "count": 14
   },
   {
    "id": "nz-investor",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "id": "nz-family",
@@ -916,7 +916,7 @@
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 25
+   "count": 24
   },
   {
    "id": "ae-sheet-chung-2",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "cb-grenada",
@@ -986,6 +986,35 @@
   }
  ],
  "items": [
+  {
+   "id": "93876b950a0528a7",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "New Zealand Sets Limit on Jobs Foreigners Can Do on Accredited Employer Work Visa - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaFZ5SFphdkZTaXV6ZGRSeWdEN29wUGk4aHVuTzViZ01GZUxwYldQb3BmelFuNUNLbFdsbUJja3oyM2d0cXVXSmI2dlJaaU9td2Q1N3FXQ0dYMUdlWGZvdXBNeGpYakhNbnl3SElfNlBRRW1BMFFGYWtFWWl0Mmd1ZUQ2dWN0eERRNlRvd3EyejhGMS1PTm9kUnBhY2hkbU5SRml2clFpRQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-19T14:38:10+00:00",
+   "fetched": "2026-12-19T15:07:40.914943+00:00",
+   "visas": [
+    "aewv"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
   {
    "id": "7db7b799ed2a23fe",
    "src_group": null,
@@ -1199,6 +1228,31 @@
    ],
    "si": true,
    "score": 4.5
+  },
+  {
+   "id": "7852f469f4c0a281",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia's migration intake has fallen to its lowest level in years - SBS",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TenZJa1MxRXhlNHc4NWVTN3JSVjU4ZW1qcF9PekN6R3VPTDc2X1RNYnFjOEh4VFo5X3duN1NGdEt2QjV1U19ZVUFsRkU3YmVDbnFUV3I3cEN6VGRlUmVSQ2M2eUxINmJKR3pOejNLcmY0QlZEcGlTbHNSQmM2YWM?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "SBS",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-19T08:54:38+00:00",
+   "fetched": "2026-12-19T15:07:40.914943+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "3d73fa778bfd519f",
@@ -4219,6 +4273,31 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "cb2a1ce7811ead45",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia’s population nears 28 million as migration falls for third straight year - News24",
+   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOaGwtcUV6aEpJcHQ0aTd5bTFRQzJvdThwOUt4MVlsalRLU0tRLVVaaDAwYm1IMkJBWTFWVXJhQk9WUDVHUkFwTDdPLUtLY2hNWVdvMTRRNFNLQXY5cGFzVEtIVGFiemFmYVZ2QTVRZ1NRZW53MGxRbUxVU2FQdGxiUGJPUzJwN3JiTnV1TEd4RGhzU19PLUZUeFR5Q1A4S2hPbDIzQ1FzcV9OclFndGU4UFJWSWM0MVFISFJlRC1qcDgySnZCUU1qTjJ0bC1LcnEwX3FJNW1iQWpoOW1SSTcwX1dCazg1bnpfZFpCZEw2OFlPMU9MTHFDMFRMZEcwTUZmb19QdTg2UlN4b0lLNDFRcVRPLUhJUdIBmwJBVV95cUxPZ0FvVWpHck4tV3Fqa183SHRsY2xLSjB0aEwyM2pkZ05Za0hBTzdyRlRkQl9DQ01TdkhWQ2dFU183WEFZYVJ5eEpUZV93dERxUE9DQllCVFFiSGsya0t2ZTdnNmhqNUVBVmNmVWpWSGg2THlYNXhrV0JydXR3Y2VZbzF1OG9IQkVkMkUyX2FmM1V6R1JISWUwbkIxWWZkSkJJZzNOczI1ZXVwb2hFZlF0TW5OT3JXTXFBZElBZmhtdlJFOVU3ZFB0QkpRZHRqUHRUc09IZHUzZEowb1FKcWJGVEhuYjFISmFGTDdDMzc0WU9zaDJLYV9wX052dUI1YThuLXc5MEVNNzEzMWMtaURWYkRvX280c2RFMTFj?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "News24",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-18T03:52:30+00:00",
+   "fetched": "2026-12-19T15:07:40.914943+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "8766dab205bd8987",
