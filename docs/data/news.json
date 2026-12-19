@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T09:16:26.588497+00:00",
+ "updated": "2026-12-19T09:48:08.880336+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 29
+   "count": 32
   },
   {
    "id": "au-travel-vn",
@@ -556,7 +556,7 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 9
+   "count": 11
   },
   {
    "id": "au-sheet-dau-tu-1",
@@ -567,8 +567,8 @@
   {
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 30
   },
   {
    "id": "us-eb5",
@@ -585,14 +585,14 @@
   {
    "id": "us-h1b",
    "name": "Google News – Mỹ – H-1B · Lao động chuyên môn",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
    "ok": true,
-   "count": 11
+   "count": 12
   },
   {
    "id": "us-student",
@@ -682,7 +682,7 @@
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
    "ok": true,
-   "count": 17
+   "count": 15
   },
   {
    "id": "ca-student",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 34
+   "count": 35
   },
   {
    "id": "eu-golden-visa",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 29
+   "count": 28
   },
   {
    "id": "nz-smc",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "id": "nz-family",
@@ -904,7 +904,7 @@
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "cb-grenada",
@@ -970,7 +970,7 @@
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
    "ok": true,
-   "count": 31
+   "count": 30
   },
   {
    "id": "cb-dominica",
@@ -986,6 +986,60 @@
   }
  ],
  "items": [
+  {
+   "id": "3827cd2a12a41ebd",
+   "src_group": null,
+   "src_country": "CB",
+   "title": "Grenada CBI CEO Thomas Anthony Resigns as EU Talks on Closure Continue - IMI Daily",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ONjI2cXRmYVREc3Y3M2F2WGhpTlRlbGZFYUJXOWVVMFl1UkZvRkU3VUExMnU0bDBDZTBsdVRzc0xhMkhkY05LNy05Mm9QZkhnbnJucTBJSzdjSlhnclpheWZyNVdtdlhwbUdGck5ON1RjT0xhS01naGVKMEJ6bmc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "IMI Daily",
+   "country": "CB",
+   "type": "news",
+   "source": "cb-grenada",
+   "published": "2026-12-19T09:31:47+00:00",
+   "fetched": "2026-12-19T09:48:08.880336+00:00",
+   "visas": [
+    "grenada"
+   ],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": true,
+   "tier": "agency",
+   "programs": [
+    "cb-cbi"
+   ],
+   "si": true,
+   "score": 4.5
+  },
+  {
+   "id": "3d73fa778bfd519f",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "Australia and New Zealand - Which countries are easiest for Indians to get Permanent Residency in 2027? - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPcFdFYTUzMU15ZVdvaXZiZjhBaHg1ZFRSWjV3eWNjbGpmNVp0c25WaHUydk9uNHFIeUpROG9tMFJOaXZ3QTVaa2IzX09UTmdhSG5McFF5RUJrakVTemRGZFRwSjNuN1oxRFVGSzB0Mm92NXhoRUl5bEQ5NnJ2TFcyRzVlYkFSR3lLVGNIUGZFUGFRd3g3b24wOVB1MEpoTnhBTlJQXzRNalJxZ1M1Wm9iZGxJTElaZ1ZJUUF1bnV5Ykw1VDBwamZrdzdiZjlmM2dwbzg1NkZ1c2t3RGhSd2RvOTV5eEJFem5aM1RkM0JnV3p0ZXg3?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Economic Times",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-smc",
+   "published": "2026-12-19T08:29:11+00:00",
+   "fetched": "2026-12-19T09:48:08.880336+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "8c3918955c8d8e60",
    "src_group": null,
@@ -2873,6 +2927,33 @@
    "score": 2.5
   },
   {
+   "id": "a38de6782a697601",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "4 Premier Bank officials face travel ban - New Age BD",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1tVWJ5WnhOcDRLOWFJSnNFRmp4M2VvaU9xWE9CQmRfMGNpMWgwRjlVVFh1cTN5eWY5aG9hNG0tODFOZGIwNWpRMnZnZkxzWGtHVHctck1YS0RCNWVzRlR5dC12T21hV0pNZEtkdGlnUmstNkk?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "New Age BD",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-18T13:15:00+00:00",
+   "fetched": "2026-12-19T09:48:08.880336+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
    "id": "a0becd1aae0dead8",
    "src_group": "tay-nghe",
    "src_country": "US",
@@ -4274,6 +4355,33 @@
    "visas": [],
    "groups": [
     "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "98143446323cab00",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Australian migration declines further after government cutbacks - The Straits Times",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVEJKLUFNa2d6U29jLWJ0VTVzWkY2alZTcEU4eHpsaTJ6UXdNV2hlOGdFdnZsOGczOE9XbkVpbTVBeXhCa190bkw3VW1vakpaWnYxRXNFU3BPUUFLWGpzSDRIQmhpcm14MGZFaURnU2NvRGcwV2xoZzBtdnRCVG1scUVZeU9YRTFNSTNNeVhrZDZUaFZVR2U4NTctSU11d29iZUlMb0wyd3I2YXpFNFE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Straits Times",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-2",
+   "published": "2026-12-18T01:17:00+00:00",
+   "fetched": "2026-12-19T09:48:08.880336+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
    ],
    "lang": "en",
    "policy": false,
@@ -32251,6 +32359,35 @@
    "score": -1.5
   },
   {
+   "id": "fa129f3174aee64c",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada Names 5 Categories of Foreign Workers Eligible for New 2027 Permanent Residence Initiative - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUGE4djFCeFNCNWtPeGhoVzhwQU1qZ3gzaVpOMGhTVS1Eb2hyRVc1LTdGLVJsak1sX1oxZnNUdjRYZFpET0ZtM2RLTHhwYXQwTHEtcC1sM3hHeUk5UkJjN3BDMGo2Q0FXU1ZGa3A4aVRXVGt3M1lSWDkyVHJfeENKOWZlb3lNdnpsaTBqRHVTMmV3elJ4blAtbTlqZDZzc1ctQTNuNGlYTDg4aGVsUmpGNUVaUlljUEE2Vzhza0dkaw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-startup",
+   "published": "2026-12-09T08:00:00+00:00",
+   "fetched": "2026-12-19T09:48:08.880336+00:00",
+   "visas": [
+    "pr-citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "903002b9d077f3a2",
    "src_group": null,
    "src_country": "EU",
@@ -56998,6 +57135,37 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "21213bcfd5c90a7f",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Hill Times: ‘Strange bedfellows’: Conservatives and NDP take aim at Liberals’ immigration levels plan - www.jennykwanndp.ca",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNM3pVdl9sNnpxd3RjLW5oZXJmWEpET2MyelNBWWxvbHMwM0ZLemd4TV91NEJsWDAzamkxMnRWaTlYenNwMFBNWHlOV0FCbmZLY0FoTmgxV0RFQ3llaTRVS0ZfQjhIYnZVM001VkRobnBham9rRV9JRnNhd0gtUlRQRjZkUVNWOFhDVXVfN1lMeUxYeFNNX3ozano4RktGMUpRWThNOUVlQ3IzNmRCMlNMSlAzU01IOEVnUGw4TVlGUWk1Zw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "www.jennykwanndp.ca",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-pr-citizenship",
+   "published": "2026-12-02T08:00:00+00:00",
+   "fetched": "2026-12-19T09:48:08.880336+00:00",
+   "visas": [
+    "pr-citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [
+    "ca-levels-plan"
+   ],
+   "si": true,
+   "score": 4.5
   },
   {
    "id": "964503d4125d57ad",
