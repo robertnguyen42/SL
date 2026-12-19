@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:34:27.875053+00:00",
+ "updated": "2026-12-19T06:06:10.969184+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -406,7 +406,7 @@
    "id": "ca-travel-vn",
    "name": "Google News – Du lịch CA cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 5
+   "count": 4
   },
   {
    "id": "eu-travel-vn",
@@ -490,7 +490,7 @@
    "id": "au-graduate",
    "name": "Google News – Úc – 485 · Tốt nghiệp ở lại làm việc",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "id": "au-investor",
@@ -502,13 +502,13 @@
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
    "ok": true,
-   "count": 15
+   "count": 16
   },
   {
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
    "ok": true,
-   "count": 15
+   "count": 16
   },
   {
    "id": "au-citizenship",
@@ -592,7 +592,7 @@
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
    "ok": true,
-   "count": 11
+   "count": 12
   },
   {
    "id": "us-student",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 31
+   "count": 29
   },
   {
    "id": "us-visa-bulletin",
@@ -633,8 +633,8 @@
   {
    "id": "us-sheet-chung-1",
    "name": "Sheet – Mỹ – Chung các loại (1)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-sheet-tay-nghe-1",
@@ -693,8 +693,8 @@
   {
    "id": "ca-work",
    "name": "Google News – Canada – Work Permit · Lao động",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-family",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 37
+   "count": 36
   },
   {
    "id": "eu-golden-visa",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 34
+   "count": 35
   },
   {
    "id": "eu-student",
@@ -784,7 +784,7 @@
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 30
+   "count": 29
   },
   {
    "id": "eu-family",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 32
+   "count": 31
   },
   {
    "id": "nz-family",
@@ -963,8 +963,8 @@
   {
    "id": "cb-antigua",
    "name": "Google News – Caribe – Antigua & Barbuda · CBI",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "cb-st-lucia",
@@ -986,6 +986,31 @@
   }
  ],
  "items": [
+  {
+   "id": "58de82cf091b9546",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia issues separate family visa processing directions for partner, child and parent applicants - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNbkJYZll3TjhVYUZLcFFtMEFkTXpjOWVObUF2TGRqNWR1ZjJFelhCODk2QXh1LXN5eEZVX3kzUnZoZ3c1YWZ2YlhtYkg0MkxHU0pSWUVZbFJHaFNGTmplUEQzdTdUaG96TG12WE50MFU0N2dOQWpvaFl2RWV2cEFVb0hOSC13Mm9MZnl2bXAtdENVMHU3dEFhcHJYVjdpZVN4WlItY0VEWE13Z3RpR3pkUUhkZnk3VDRCaDNuZnoxYkFNQzUwLUpDa0NyTkVsRU1LVXg5dnVYME9FdTU5MHRiWVVuT2ZIN1A2NWQ0R1FKT1hNbmRuRkt0OXRVOEdaUU54VGE3TmlKSdIBhwJBVV95cUxNbkJYZll3TjhVYUZLcFFtMEFkTXpjOWVObUF2TGRqNWR1ZjJFelhCODk2QXh1LXN5eEZVX3kzUnZoZ3c1YWZ2YlhtYkg0MkxHU0pSWUVZbFJHaFNGTmplUEQzdTdUaG96TG12WE50MFU0N2dOQWpvaFl2RWV2cEFVb0hOSC13Mm9MZnl2bXAtdENVMHU3dEFhcHJYVjdpZVN4WlItY0VEWE13Z3RpR3pkUUhkZnk3VDRCaDNuZnoxYkFNQzUwLUpDa0NyTkVsRU1LVXg5dnVYME9FdTU5MHRiWVVuT2ZIN1A2NWQ0R1FKT1hNbmRuRkt0OXRVOEdaUU54VGE3TmlKSQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Economic Times",
+   "country": "AU",
+   "type": "news",
+   "source": "au-partner",
+   "published": "2026-12-19T05:38:00+00:00",
+   "fetched": "2026-12-19T06:06:10.969184+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "f02f30f06d1eaaa5",
    "src_group": null,
