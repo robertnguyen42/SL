@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T04:28:57.473801+00:00",
+ "updated": "2026-12-19T04:30:56.528049+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -382,7 +382,7 @@
    "id": "cb-gov",
    "name": "Đơn vị CBI chính phủ Caribe (Grenada, St Kitts, Antigua, St Lucia, Dominica)",
    "ok": true,
-   "count": 5
+   "count": 6
   },
   {
    "id": "cb-en",
@@ -411,8 +411,8 @@
   {
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
-   "ok": true,
-   "count": 38
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-travel-vn",
@@ -429,14 +429,14 @@
   {
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
-   "ok": true,
-   "count": 30
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch AU",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-du-lich-vi",
@@ -483,8 +483,8 @@
   {
    "id": "au-student",
    "name": "Google News – Úc – 500 · Du học",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-graduate",
@@ -502,7 +502,7 @@
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
    "ok": true,
-   "count": 15
+   "count": 14
   },
   {
    "id": "au-parent",
@@ -591,8 +591,8 @@
   {
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
-   "ok": true,
-   "count": 11
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-student",
@@ -675,14 +675,14 @@
   {
    "id": "ca-pnp",
    "name": "Google News – Canada – PNP · Đề cử tỉnh bang",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
    "ok": true,
-   "count": 18
+   "count": 17
   },
   {
    "id": "ca-student",
@@ -807,8 +807,8 @@
   {
    "id": "eu-sheet-chung-1",
    "name": "Sheet – Châu Âu – Chung các loại (1)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-sheet-chung-2",
@@ -922,7 +922,7 @@
    "id": "ae-sheet-chung-2",
    "name": "Sheet – Dubai (UAE) – Chung các loại (2)",
    "ok": true,
-   "count": 4
+   "count": 3
   },
   {
    "id": "ae-sheet-dau-tu-1",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "cb-grenada",
@@ -987,35 +987,6 @@
  ],
  "items": [
   {
-   "id": "112bb1fb3ef38792",
-   "src_group": "chung",
-   "src_country": "EU",
-   "title": "EU Blue Card in France Without a Degree: Which IT Jobs Qualify for the Three-Year Experience Route Since December 2026 - Hassan KOHEN",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWlRpbG5DNHFxSTFLUUIwZUtWX29FUkw0OVYyYUlVcU0zUnZkQmdpU3l4eW1jdFhNNXRDV2phbDc4M2hWSjlYdlgxRkhVY1poOVBndS01bEdha2lOYnN4TkFWVlo3WUcxRVZqR2pJeHRKaW5MMmFhUVJ1bnZCc3Rrd3VCY1RiNi1WU1NXUTB3YTV4ZV9HcEVKMDdMT1ZudEFG?oc=5",
-   "summary": "",
-   "src_summary": false,
-   "publisher": "Hassan KOHEN",
-   "country": "EU",
-   "type": "news",
-   "source": "eu-sheet-chung-1",
-   "published": "2026-12-19T04:17:39+00:00",
-   "fetched": "2026-12-19T04:28:57.473801+00:00",
-   "visas": [
-    "blue-card"
-   ],
-   "groups": [
-    "chung"
-   ],
-   "lang": "en",
-   "policy": false,
-   "direction": null,
-   "prio": true,
-   "tier": "press",
-   "programs": [],
-   "si": false,
-   "score": 1.5
-  },
-  {
    "id": "11cdd61d62a93711",
    "src_group": null,
    "src_country": "CA",
@@ -1028,7 +999,7 @@
    "type": "news",
    "source": "ca-family",
    "published": "2026-12-19T04:09:09+00:00",
-   "fetched": "2026-12-19T04:28:57.473801+00:00",
+   "fetched": "2026-12-19T04:30:56.528049+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -1053,7 +1024,7 @@
    "type": "news",
    "source": "us-sheet-chung-1",
    "published": "2026-12-19T03:15:40+00:00",
-   "fetched": "2026-12-19T03:25:19.588580+00:00",
+   "fetched": "2026-12-19T04:30:56.528049+00:00",
    "visas": [
     "green-card"
    ],
@@ -1082,38 +1053,13 @@
    "type": "news",
    "source": "ca-student",
    "published": "2026-12-19T03:00:00+00:00",
-   "fetched": "2026-12-19T03:25:19.588580+00:00",
+   "fetched": "2026-12-19T04:30:56.528049+00:00",
    "visas": [
     "student"
    ],
    "groups": [
     "khac"
    ],
-   "lang": "en",
-   "policy": false,
-   "direction": null,
-   "prio": false,
-   "tier": "press",
-   "programs": [],
-   "si": false,
-   "score": 0.0
-  },
-  {
-   "id": "dfdfd18db217c1ee",
-   "src_group": null,
-   "src_country": "EU",
-   "title": "Global migration: The map is changing. - Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBaYmNfXy1iMWF3R29HV0hTS01PUldrWU8wMUtZaURwenlFX2haTWw4Q2pFYmg2VVpOejFPR0oxeU1adS04VDhOV0pQc0FZMzhGNTFoUVlib2R3RndVYzU4Z1BGaVcxRmxnOEk2V2dn?oc=5",
-   "summary": "",
-   "src_summary": false,
-   "publisher": "Vietnam.vn",
-   "country": "EU",
-   "type": "news",
-   "source": "eu-family",
-   "published": "2026-12-19T02:57:16+00:00",
-   "fetched": "2026-12-19T04:28:57.473801+00:00",
-   "visas": [],
-   "groups": [],
    "lang": "en",
    "policy": false,
    "direction": null,
@@ -1135,8 +1081,8 @@
    "country": "US",
    "type": "news",
    "source": "us-sheet-chung-1",
-   "published": "2026-12-19T02:23:59+00:00",
-   "fetched": "2026-12-19T02:53:30.675340+00:00",
+   "published": "2026-12-19T02:46:10+00:00",
+   "fetched": "2026-12-19T04:30:56.528049+00:00",
    "visas": [
     "green-card"
    ],
@@ -1153,6 +1099,35 @@
    "score": 1.5
   },
   {
+   "id": "3189dc99a18224f4",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "Establishment Labs Holdings (ESTA) Jumps 4.5%, GF Score 76/100 - GuruFocus",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdWJIMFhLSUxrMkJiSmtMVE9VTVVkbE1GdG9IdDFTdHRFRnJqUTczZnI1alJneW5sWjRDb1N2d0FjNUxpNjZIZk0wTmF2N2RjWEtMR2VvUEZIb3RWMG9VdlNQckViWFBlTjNLT2JoaDZXWENuNXZ0QUFOQnRuQTdib1pLUzFWWmZkeTJzXzI2TWsyOGVZQk0tWXZnWQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "GuruFocus",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-19T01:32:12+00:00",
+   "fetched": "2026-12-19T04:30:56.528049+00:00",
+   "visas": [
+    "visitor"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "5677a451eba84893",
    "src_group": null,
    "src_country": "US",
@@ -1165,7 +1140,7 @@
    "type": "news",
    "source": "us-citizenship",
    "published": "2026-12-19T00:11:23+00:00",
-   "fetched": "2026-12-19T01:18:04.439946+00:00",
+   "fetched": "2026-12-19T04:30:56.528049+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -1381,7 +1356,7 @@
    "type": "news",
    "source": "au-sheet-chung-1",
    "published": "2026-12-18T21:12:55+00:00",
-   "fetched": "2026-12-19T02:53:30.675340+00:00",
+   "fetched": "2026-12-19T04:30:56.528049+00:00",
    "visas": [],
    "groups": [
     "chung"
@@ -1464,7 +1439,7 @@
    "type": "news",
    "source": "us-h1b",
    "published": "2026-12-18T20:45:11+00:00",
-   "fetched": "2026-12-19T00:46:17.183920+00:00",
+   "fetched": "2026-12-19T04:30:56.528049+00:00",
    "visas": [
     "eb-work",
     "h1b"
@@ -3423,7 +3398,7 @@
    "type": "news",
    "source": "us-en",
    "published": "2026-12-18T06:59:16+00:00",
-   "fetched": "2026-12-19T01:49:52.316736+00:00",
+   "fetched": "2026-12-19T04:30:56.528049+00:00",
    "visas": [
     "citizenship"
    ],
@@ -3483,7 +3458,7 @@
    "type": "news",
    "source": "nz-residence",
    "published": "2026-12-18T06:40:59+00:00",
-   "fetched": "2026-12-19T03:25:19.588580+00:00",
+   "fetched": "2026-12-19T04:30:56.528049+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -36045,7 +36020,7 @@
    "type": "news",
    "source": "au-sheet-khac-1",
    "published": "2026-12-08T06:28:53+00:00",
-   "fetched": "2026-12-19T02:53:30.675340+00:00",
+   "fetched": "2026-12-19T04:30:56.528049+00:00",
    "visas": [
     "citizenship"
    ],
