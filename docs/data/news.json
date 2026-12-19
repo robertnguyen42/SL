@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T09:48:08.880336+00:00",
+ "updated": "2026-12-19T09:50:21.048749+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 32
+   "count": 31
   },
   {
    "id": "au-travel-vn",
@@ -448,7 +448,7 @@
    "id": "eu-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch EU",
    "ok": true,
-   "count": 6
+   "count": 4
   },
   {
    "id": "nz-du-lich-vi",
@@ -502,7 +502,7 @@
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
    "ok": true,
-   "count": 18
+   "count": 17
   },
   {
    "id": "au-parent",
@@ -556,13 +556,13 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 37
+   "count": 38
   },
   {
    "id": "au-sheet-khac-1",
@@ -592,7 +592,7 @@
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
    "ok": true,
-   "count": 12
+   "count": 9
   },
   {
    "id": "us-student",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "id": "us-visa-bulletin",
@@ -663,8 +663,8 @@
   {
    "id": "us-sheet-khac-2",
    "name": "Sheet – Mỹ – Khác (2)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-express-entry",
@@ -681,8 +681,8 @@
   {
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
-   "ok": true,
-   "count": 15
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-student",
@@ -717,14 +717,14 @@
   {
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-sheet-tay-nghe-1",
    "name": "Sheet – Canada – Tay nghề (1)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-sheet-tay-nghe-2",
@@ -747,8 +747,8 @@
   {
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
-   "ok": true,
-   "count": 35
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-golden-visa",
@@ -784,7 +784,7 @@
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "id": "eu-family",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 31
+   "count": 30
   },
   {
    "id": "nz-family",
@@ -922,7 +922,7 @@
    "id": "ae-sheet-chung-2",
    "name": "Sheet – Dubai (UAE) – Chung các loại (2)",
    "ok": true,
-   "count": 4
+   "count": 3
   },
   {
    "id": "ae-sheet-dau-tu-1",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "cb-grenada",
@@ -987,6 +987,31 @@
  ],
  "items": [
   {
+   "id": "315751054ef67255",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "US tightens citizenship process with new requirement for foreign applicants - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaWlkVU0yV2FFdWVPVDdDenVrTV8wQlpfUmd0U1NyUzFYLVJvM1h6Y1lCS0JLZ1JUaE5iT3dGS1p2d0I0aUtDSjZjZnhfdng4cWZyZTlGRlJOSjgtNjZLdkk1NkxWVmZoaFIzVDhPaWs4M1l3QUFVZTZPNTNNOHJNTjVob0hMNGlXOWltUjd6UUtaQldtMjF5ZkN5WDE3RzA1LXhhakh2cE1uRjlDamtBZEJXTQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "US",
+   "type": "news",
+   "source": "nz-residence",
+   "published": "2026-12-19T09:48:07+00:00",
+   "fetched": "2026-12-19T09:50:21.048749+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
    "id": "3827cd2a12a41ebd",
    "src_group": null,
    "src_country": "CB",
@@ -999,7 +1024,7 @@
    "type": "news",
    "source": "cb-grenada",
    "published": "2026-12-19T09:31:47+00:00",
-   "fetched": "2026-12-19T09:48:08.880336+00:00",
+   "fetched": "2026-12-19T09:50:21.048749+00:00",
    "visas": [
     "grenada"
    ],
@@ -1016,31 +1041,6 @@
    "score": 4.5
   },
   {
-   "id": "3d73fa778bfd519f",
-   "src_group": null,
-   "src_country": "NZ",
-   "title": "Australia and New Zealand - Which countries are easiest for Indians to get Permanent Residency in 2027? - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPcFdFYTUzMU15ZVdvaXZiZjhBaHg1ZFRSWjV3eWNjbGpmNVp0c25WaHUydk9uNHFIeUpROG9tMFJOaXZ3QTVaa2IzX09UTmdhSG5McFF5RUJrakVTemRGZFRwSjNuN1oxRFVGSzB0Mm92NXhoRUl5bEQ5NnJ2TFcyRzVlYkFSR3lLVGNIUGZFUGFRd3g3b24wOVB1MEpoTnhBTlJQXzRNalJxZ1M1Wm9iZGxJTElaZ1ZJUUF1bnV5Ykw1VDBwamZrdzdiZjlmM2dwbzg1NkZ1c2t3RGhSd2RvOTV5eEJFem5aM1RkM0JnV3p0ZXg3?oc=5",
-   "summary": "",
-   "src_summary": false,
-   "publisher": "The Economic Times",
-   "country": "NZ",
-   "type": "news",
-   "source": "nz-smc",
-   "published": "2026-12-19T08:29:11+00:00",
-   "fetched": "2026-12-19T09:48:08.880336+00:00",
-   "visas": [],
-   "groups": [],
-   "lang": "en",
-   "policy": false,
-   "direction": null,
-   "prio": false,
-   "tier": "press",
-   "programs": [],
-   "si": false,
-   "score": 0.0
-  },
-  {
    "id": "8c3918955c8d8e60",
    "src_group": null,
    "src_country": "US",
@@ -1053,7 +1053,7 @@
    "type": "news",
    "source": "us-travel-vn",
    "published": "2026-12-19T07:39:16+00:00",
-   "fetched": "2026-12-19T07:41:18.113521+00:00",
+   "fetched": "2026-12-19T09:50:21.048749+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -1066,19 +1066,19 @@
    "score": 0.0
   },
   {
-   "id": "58de82cf091b9546",
+   "id": "9c7fdd55bc985177",
    "src_group": null,
    "src_country": "AU",
    "title": "Australia issues separate family visa processing directions for partner, child and parent applicants - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNbkJYZll3TjhVYUZLcFFtMEFkTXpjOWVObUF2TGRqNWR1ZjJFelhCODk2QXh1LXN5eEZVX3kzUnZoZ3c1YWZ2YlhtYkg0MkxHU0pSWUVZbFJHaFNGTmplUEQzdTdUaG96TG12WE50MFU0N2dOQWpvaFl2RWV2cEFVb0hOSC13Mm9MZnl2bXAtdENVMHU3dEFhcHJYVjdpZVN4WlItY0VEWE13Z3RpR3pkUUhkZnk3VDRCaDNuZnoxYkFNQzUwLUpDa0NyTkVsRU1LVXg5dnVYME9FdTU5MHRiWVVuT2ZIN1A2NWQ0R1FKT1hNbmRuRkt0OXRVOEdaUU54VGE3TmlKSdIBhwJBVV95cUxNbkJYZll3TjhVYUZLcFFtMEFkTXpjOWVObUF2TGRqNWR1ZjJFelhCODk2QXh1LXN5eEZVX3kzUnZoZ3c1YWZ2YlhtYkg0MkxHU0pSWUVZbFJHaFNGTmplUEQzdTdUaG96TG12WE50MFU0N2dOQWpvaFl2RWV2cEFVb0hOSC13Mm9MZnl2bXAtdENVMHU3dEFhcHJYVjdpZVN4WlItY0VEWE13Z3RpR3pkUUhkZnk3VDRCaDNuZnoxYkFNQzUwLUpDa0NyTkVsRU1LVXg5dnVYME9FdTU5MHRiWVVuT2ZIN1A2NWQ0R1FKT1hNbmRuRkt0OXRVOEdaUU54VGE3TmlKSQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNblBHRnNTbm9ZZnRkOVhfYU9YOVJTUzdBR0tYR0pXeHBuUFpFbGRkXzdhdjNIMmRSb2E2dWJKb3ZnTFJVUWR6RWhBODQ4UFdNT08xV2VrQnFUMG84LXRrMXNoQXAyTEZxcVRvSmczOGpGa0x0Vy1YQTM4Zi15U0dJb1dhZEx1ZFNscm9aR21OdzdWYi13RGMwb2E3a2wxRDM1SjdYT0gtRlNDbklXY0h1LXhfdjU1Zk94YllfNm9WTEZybmc0UmpuLWhzSGlWRVBSUlRtVml1NDNnYzZFdkVfY1VCaHFBWFNIZkJJaVg4dFpBNWRGckZ5Vm9WWkRad01MeFHSAYcCQVVfeXFMTW5CWGZZd044VWFGS3BRbTBBZE16YzllTm1BdkxkajVkdWYyRXpYQjg5NkF4dS1zeXhGVV95M1J2aGd3NWFmdmJYbWJINDJMR1NKUllFWWxSR2hTRk5qZVBEM3U3VGhvekxtdlhOdDBVNDdnTkFqb2hZdkVldnBBVW9ITkgtdzJvTGZ5dm1wLXRDVTB1N3RBYXByWFY3aWVTeFpSLWNFRFhNd2d0aUd6ZFFIZGZ5N1Q0QmgzbmZ6MWJBTUM1MC1KQ2tDck5FbEVNS1V4OXZ1WDBPRXU1OTB0YllVbk9mSDdQNjVkNEdRSk9YTW5kbkZLdDl0VThHWlFOeFRhN05pSkk?oc=5",
    "summary": "",
    "src_summary": false,
    "publisher": "The Economic Times",
    "country": "AU",
    "type": "news",
    "source": "au-partner",
-   "published": "2026-12-19T05:38:00+00:00",
-   "fetched": "2026-12-19T06:06:10.969184+00:00",
+   "published": "2026-12-19T05:38:04+00:00",
+   "fetched": "2026-12-19T09:50:21.048749+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -1327,7 +1327,7 @@
    "type": "news",
    "source": "eu-family",
    "published": "2026-12-19T02:57:16+00:00",
-   "fetched": "2026-12-19T05:34:27.875053+00:00",
+   "fetched": "2026-12-19T09:50:21.048749+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -4378,7 +4378,7 @@
    "type": "news",
    "source": "au-sheet-chung-2",
    "published": "2026-12-18T01:17:00+00:00",
-   "fetched": "2026-12-19T09:48:08.880336+00:00",
+   "fetched": "2026-12-19T09:50:21.048749+00:00",
    "visas": [],
    "groups": [
     "chung"
@@ -8105,7 +8105,7 @@
    "type": "news",
    "source": "us-citizenship",
    "published": "2026-12-17T08:00:00+00:00",
-   "fetched": "2026-12-19T07:41:18.113521+00:00",
+   "fetched": "2026-12-19T09:50:21.048749+00:00",
    "visas": [
     "citizenship"
    ],
@@ -15290,7 +15290,7 @@
    "type": "news",
    "source": "nz-student",
    "published": "2026-12-15T07:31:52+00:00",
-   "fetched": "2026-12-19T08:44:42.628351+00:00",
+   "fetched": "2026-12-19T09:50:21.048749+00:00",
    "visas": [
     "student"
    ],
@@ -44482,6 +44482,39 @@
    "score": 0.0
   },
   {
+   "id": "58e5062a345245c2",
+   "src_group": null,
+   "src_country": "US",
+   "title": "US green card backlog: 77,329 Indian applications pending, EB-2, EB-3 category crosses 42,000 - Business Today",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUjF3UHVlVEJCanNWSVhVb3hTVHhucmg0ZVNmRVk2bkN0ejNORVJhdVVVZlNqUWFxQjNqR2thcm5kTlRlWjh0STFkREllbHpyc1VhM3VBWlBwcGlKNG5oaVRxaDNpcEFRdVUwZGJKVDE4VzFLT25DVGtuZFM0TEUxWWpVR29CRlllc2p2VkJkVWxrT3QyOHoyTHFsekpPLXlCRFpzZE5jQWhiMUNGWHc1NFlTdTNvU0R6bEthc2x4X0pCcDhDZm5YeUlrb3dkUnFPeFE3TDF1QXlpVEhWa3dfTTJzR0TSAeoBQVVfeXFMT2IwZlZRNmY5bVE1bm9IUzdNRFVHbU9XVmZwazhLemlrSjhWTTdMVnYwWjNJMEtFcXVRZC1tRm82YXJCRW5nTExoeDY5bFUzSkRPbndRbHZ5UjRUYVRpQzUwV2M0cWZRUjVwU2k4aWF2THhwYWJ0Mm9MVUpqUjdXNGthcjRNMm1xMVQyYlFCVTE2RWJXbEUtOFVkVktOYUJxWlpldHVmeDJzTkxqS1pZX1c5bDVKVHU2c1pUOS1GMU9YS2luRXM3S2Q1VFJndDRxcnpaeDRIYmxKZFp4eWZ3VjVSaEpNTFY1SDFn?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Business Today",
+   "country": "US",
+   "type": "news",
+   "source": "us-eb-work",
+   "published": "2026-12-05T08:00:00+00:00",
+   "fetched": "2026-12-19T09:50:21.048749+00:00",
+   "visas": [
+    "eb-work",
+    "green-card"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "us-eb3"
+   ],
+   "si": true,
+   "score": 3.5
+  },
+  {
    "id": "448c6cb7cca98719",
    "src_group": null,
    "src_country": "CB",
@@ -53015,7 +53048,7 @@
    "type": "news",
    "source": "eu-student",
    "published": "2026-12-03T08:00:00+00:00",
-   "fetched": "2026-12-19T08:44:42.628351+00:00",
+   "fetched": "2026-12-19T09:50:21.048749+00:00",
    "visas": [
     "student"
    ],
@@ -57149,7 +57182,7 @@
    "type": "news",
    "source": "ca-pr-citizenship",
    "published": "2026-12-02T08:00:00+00:00",
-   "fetched": "2026-12-19T09:48:08.880336+00:00",
+   "fetched": "2026-12-19T09:50:21.048749+00:00",
    "visas": [
     "pr-citizenship"
    ],
@@ -67595,7 +67628,7 @@
    "type": "news",
    "source": "eu-family",
    "published": "2026-11-30T08:00:00+00:00",
-   "fetched": "2026-12-19T07:09:35.486175+00:00",
+   "fetched": "2026-12-19T09:50:21.048749+00:00",
    "visas": [
     "family"
    ],
