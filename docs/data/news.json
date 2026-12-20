@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T15:44:24.818683+00:00",
+ "updated": "2026-12-20T16:16:16.403918+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -345,8 +345,8 @@
   {
    "id": "au-gov-minister",
    "name": "Bộ trưởng Nội vụ / Di trú Úc",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-gov-uscis",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 35
+   "count": 34
   },
   {
    "id": "nz-travel-vn",
@@ -489,8 +489,8 @@
   {
    "id": "au-graduate",
    "name": "Google News – Úc – 485 · Tốt nghiệp ở lại làm việc",
-   "ok": true,
-   "count": 15
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-investor",
@@ -537,8 +537,8 @@
   {
    "id": "au-sheet-tay-nghe-1",
    "name": "Sheet – Úc – Tay nghề (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 10
   },
   {
    "id": "au-sheet-tay-nghe-2",
@@ -550,7 +550,7 @@
    "id": "au-sheet-tay-nghe-3",
    "name": "Sheet – Úc – Tay nghề (3)",
    "ok": true,
-   "count": 2
+   "count": 3
   },
   {
    "id": "au-sheet-tay-nghe-4",
@@ -645,8 +645,8 @@
   {
    "id": "us-sheet-dau-tu-1",
    "name": "Sheet – Mỹ – Đầu tư (1)",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-sheet-dau-tu-2",
@@ -658,7 +658,7 @@
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "us-sheet-khac-2",
@@ -784,7 +784,7 @@
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 38
+   "count": 39
   },
   {
    "id": "eu-family",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 31
+   "count": 30
   },
   {
    "id": "nz-smc",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -986,6 +986,62 @@
   }
  ],
  "items": [
+  {
+   "id": "139ba8e83f276677",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Cyberattack strikes Australia’s Home Affairs department - Taipei Times",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE10SjN6Y3d4WDlqa0J0MUsxRXVEd2lWSWNXV2ZUTTcxdExlbUFwbEtQMXNnT3lxRGJQWmRFSG1sVGtZYk1aVThiVkVvMURzM29DelFXVWoyMUljVEx0eUxucU8zVHRJdUxHcW9iTFAycWRHWkxRZzV1bQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Taipei Times",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-20T16:00:00+00:00",
+   "fetched": "2026-12-20T16:16:16.403918+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "34aa1f8220f6fff4",
+   "src_group": "dau-tu",
+   "src_country": "AE",
+   "title": "Abu Dhabi Golden Visa: 6 Requirements Skilled Workers Must Meet for 10-Year Residency - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdm8yaEtRLVI2blZRNXdLeTNUSlo0bEd2d1I4NUFTcGFHakFmVUMtN05vdG9QdUZZMTVYdl9ad0ZJVGZhcG9SbHlqakxIc29sV05UaFFZbGNEYTFJZ3BWRWk1b19GNzNKOUdOcVBMTVhYb2xpeW9GN1JyUXp2T3dldkpCNXhidEdpX20taFY2eUhBX1BMZGpkV0ZtNUhQTEN0RmU3RVJBR2o1aDAwVktudg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "AE",
+   "type": "news",
+   "source": "ae-sheet-dau-tu-1",
+   "published": "2026-12-20T15:45:25+00:00",
+   "fetched": "2026-12-20T16:16:16.403918+00:00",
+   "visas": [
+    "golden-visa"
+   ],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "ae-golden-visa"
+   ],
+   "si": true,
+   "score": 3.5
+  },
   {
    "id": "5ddb07324c946c04",
    "src_group": null,
@@ -1124,6 +1180,31 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "a46dc71665c607f4",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia's Home Affairs department takes online forms offline after a cyberattack - Startup Fortune",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVlpjb3c3dTBlZnZrS3ZzTDBTeXluNUtjRldvWUgwakVUYW96UFJHcUtHYWpVYVlYQWtGaGk0Z2pOWVN4bmo0b3ZrVWlSWU9JNzIweGhQck42Mk1tLUJ6ZVpxWXJoNTZWSXdhY19hbGlUYXJlaXNLOF9kUTdyazhIb3dtWHhaRWNaM3dSVThGenBaWXFwdzE0R3dMNUtQSHpNRk1IS2RaY001eVNVNnc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Startup Fortune",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-20T11:58:16+00:00",
+   "fetched": "2026-12-20T16:16:16.403918+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "ba45cf1332578373",
