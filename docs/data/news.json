@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T22:39:50.697318+00:00",
+ "updated": "2026-12-20T23:11:36.151779+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -453,8 +453,8 @@
   {
    "id": "nz-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch NZ",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-du-lich-vi",
@@ -508,7 +508,7 @@
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
    "ok": true,
-   "count": 12
+   "count": 13
   },
   {
    "id": "au-citizenship",
@@ -538,7 +538,7 @@
    "id": "au-sheet-tay-nghe-1",
    "name": "Sheet – Úc – Tay nghề (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-sheet-tay-nghe-2",
@@ -759,8 +759,8 @@
   {
    "id": "eu-citizenship-investment",
    "name": "Google News – Châu Âu – Quốc tịch đầu tư (Malta…)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-blue-card",
@@ -825,8 +825,8 @@
   {
    "id": "eu-sheet-dau-tu-2",
    "name": "Sheet – Châu Âu – Đầu tư (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 1
   },
   {
    "id": "eu-sheet-khac-1",
@@ -986,6 +986,33 @@
   }
  ],
  "items": [
+  {
+   "id": "bd2ffd2a1852ce0c",
+   "src_group": "khac",
+   "src_country": "EU",
+   "title": "AMLA Draft Risk Guidelines: Residence Seekers, EUR 50M Test - Outbound Investment Group",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWk56Zm45OGd1Z2UzWXZkczNRdEhicnQyT0dfNF9qX0IzNGVndDdxVjBJb2JJTTU4d09mUmpOcHlEYklqT1YxR3FMdXhEU2ZscUJaTnNyY3ZpOGZScGo0MHBidnBtRnFWdFVrcFplLVJoZjNjRUM4ektrZG5NRUZpSFd1ai1laG5zUGh6UkxDVTl4VjFEdDVIVVhHMXhlOHhXaTVn?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Outbound Investment Group",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-khac-2",
+   "published": "2026-12-20T22:49:41+00:00",
+   "fetched": "2026-12-20T23:11:36.151779+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "9972a0a6e092726f",
    "src_group": null,
@@ -1319,6 +1346,35 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "61b40b31f2b8b640",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Parent visas are a cost that Australia cannot bear - MacroBusiness",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRVB3TmRJSlA1bDBGQlRsOGcwSDNXTlJKSTFETWlBcTFCTkF6Q3liYWxrOU96bTFiUHQ2aU5FTkx3RnZjVUZjVzhKUGVReVVNZnRkRXBMYnZJSXBHLWZfVXNvYmw2THZhUWtXQ1pmTUdNeGlrbkdhRXlmd2szVVNyY0hYRlVWRzdlbkZ3Z3RaRjlLS3l0TDBJ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "MacroBusiness",
+   "country": "AU",
+   "type": "news",
+   "source": "au-parent",
+   "published": "2026-12-20T12:00:57+00:00",
+   "fetched": "2026-12-20T23:11:36.151779+00:00",
+   "visas": [
+    "parent"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "a46dc71665c607f4",
@@ -2013,6 +2069,35 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "a070daff45a3cdb4",
+   "src_group": "chung",
+   "src_country": "US",
+   "title": "Rossville man demanding answers after husband detained by ICE during green card interview - Local 3 News",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPVTZXaUo1LUtLLXNrTVdSUUpSVkh1VGRfWDVMY0NJQnB5UUt5em9wWmxDSGtuOUo0LUpOd3lKY0R5YlJpNnQ3VHRsNHVpRThQb0MyUWJpZWpZMHlldnJzX25mcFVlMWY4RkU2YXZuWmk4S0VBZDBjWGJsUWN0b2VsQ053alN4SWNGNkoyNEtKZHNtcU96c3RoTjF2SlhUNDg3U285b0prWm9iUWtqWks0OElsWGpPSGpqMXU4M2xta3J1Rm1ZQ2w4eVU0bS1obFVnMHBsZko4dnlYVm9ZOXRBNzhWbnd3NmR1OEVWdkR2eUd5YVUzX0QtT0F0VU9OaGZMMnZsdUdxNnc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Local 3 News",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-chung-1",
+   "published": "2026-12-20T02:53:00+00:00",
+   "fetched": "2026-12-20T23:11:36.151779+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
   },
   {
    "id": "1f6d0b18985837d1",
@@ -15464,6 +15549,33 @@
    ],
    "si": true,
    "score": 6.0
+  },
+  {
+   "id": "a91267ae1485c5b8",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Sri Lanka extends deadline for offshore bid round - Upstream Online",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZzAtSWI5ZXJOczdqR0JDR21CTlhYa3p5aGcyWXhEcmp0aVVybXpMa3pXUnYwUnp2MHk4bnBKT29hX2duLWlkeU5wTkNFN3RhYnR5MGx3TS1KRlB5MlFCMHhlQ2NWbEpJMUxRSmoxNXpPbTFoSk5ULVhjcF8zODNqZ05mOHE0YWZMVXBTczR6MThkNUQtampWaGQzbnpTaGRFX0VOQmxSdw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Upstream Online",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-1",
+   "published": "2026-12-16T02:34:28+00:00",
+   "fetched": "2026-12-20T23:11:36.151779+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "5b2463f7c8193a43",
