@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T20:32:52.744236+00:00",
+ "updated": "2026-12-20T21:04:37.021785+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -682,7 +682,7 @@
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
    "ok": true,
-   "count": 16
+   "count": 17
   },
   {
    "id": "ca-student",
@@ -730,7 +730,7 @@
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 23
+   "count": 24
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -856,7 +856,7 @@
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
    "ok": true,
-   "count": 28
+   "count": 27
   },
   {
    "id": "nz-investor",
@@ -891,14 +891,14 @@
   {
    "id": "nz-residence",
    "name": "Google News – New Zealand – Thường trú – Quốc tịch",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-sheet-chung-1",
    "name": "Sheet – New Zealand – Chung các loại (1)",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-sheet-tay-nghe-1",
@@ -933,8 +933,8 @@
   {
    "id": "ae-sheet-dau-tu-2",
    "name": "Sheet – Dubai (UAE) – Đầu tư (2)",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-sheet-khac-1",
@@ -945,8 +945,8 @@
   {
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "cb-grenada",
@@ -957,8 +957,8 @@
   {
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "cb-antigua",
@@ -969,8 +969,8 @@
   {
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
-   "ok": true,
-   "count": 29
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "cb-dominica",
@@ -986,6 +986,60 @@
   }
  ],
  "items": [
+  {
+   "id": "9972a0a6e092726f",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "US border deal: why a caretaker signing risks NZ visa waiver - B2B News",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSUNybkR2TWFHaFhrY25VTGRzMVlua0xySUFtaklUa0FDNmNOTnlxUlgzTG1xWlBxZl9xTHJTdlJja1ZsZGd2M2lGcjNwbXBlRzh3dzQtaWJPWkNMYXYzMHVFN3YzYjM3aVQtYzB5YmZhd21ZMW90LWpXRVFKN0JwSXpyV19uSk5veUg4VWhNdUw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "B2B News",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-20T20:43:16+00:00",
+   "fetched": "2026-12-20T21:04:37.021785+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "ccc8827e48a21269",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Portugal accelerates skilled migrant entry due to labour shortages - European Interest",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZEZ6dzVybjVsUWhWWG5fV1FHNFlHeG9kYmduVzZod2N6QWtHVl93SU15RlRPOXVYQW9KLUlMX3NON2dqZ3Yzb20wNEVPQjdVX3VRb29mWTRob1lFTVBtclVrVGRxLThkbzdZdmxULWtYNWdIWHE2dXdyMVBtVWNBZ2VjUFZLTF9hZnZBS0Zma1pWYldtakRDcno5QngzRjZf?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "European Interest",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-family",
+   "published": "2026-12-20T20:32:38+00:00",
+   "fetched": "2026-12-20T21:04:37.021785+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "732862683097deb0",
    "src_group": "tay-nghe",
