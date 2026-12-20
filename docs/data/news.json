@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T00:13:36.222989+00:00",
+ "updated": "2026-12-20T00:45:21.091324+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -549,8 +549,8 @@
   {
    "id": "au-sheet-tay-nghe-3",
    "name": "Sheet – Úc – Tay nghề (3)",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-tay-nghe-4",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 30
+   "count": 29
   },
   {
    "id": "us-visa-bulletin",
@@ -615,8 +615,8 @@
   {
    "id": "us-green-card",
    "name": "Google News – Mỹ – Thẻ xanh – Điều chỉnh tình trạng",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-citizenship",
@@ -856,7 +856,7 @@
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
    "ok": true,
-   "count": 20
+   "count": 21
   },
   {
    "id": "nz-investor",
@@ -904,7 +904,7 @@
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -970,7 +970,7 @@
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "cb-dominica",
@@ -986,6 +986,31 @@
   }
  ],
  "items": [
+  {
+   "id": "7ec013f3c6e88a73",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more - The Guardian",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTGpuSF9qRmdDczB3M0FuaWNZN3RMV0lvSERQRFBGcnlueURySVVoYjJnQVVHdExHRDJDOFRHZ09XN01hRkw3N3lva3Y3TU9HU2xneU9HZ3hvWVcxZXNLMG8yT0FhNTREeS1IRkd2dnRTT2pQSXp0TW9fR0loNHZSaUk5anZ1TjV3WFlocm0xb2VNbHYwT25YTHFZSzVJWlpBbTY2ZTQybnNscEo4YXQ4VE5OMTNRSGR1Um50SVJfVzFUNEE4S0JjQ1JrRXFEMEZrdVdFMDF3ZHVrN3Bud1VF?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Guardian",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-20T00:31:00+00:00",
+   "fetched": "2026-12-20T00:45:21.091324+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "e9a1524786ba986b",
    "src_group": "tay-nghe",
@@ -1014,6 +1039,31 @@
    "programs": [],
    "si": false,
    "score": 4.0
+  },
+  {
+   "id": "6e8a2c7d8dd1a9b0",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia’s Home Affairs Unit Hacked in Non-Stop Wave of Attacks - Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR0ZhNTdsdGJ5V1VVYlZjREl6UE1td2JLSF9ubEFSaURmNGFjMzJmWmxzRHNMRmtEQUpNcC1aYnBrb2d0cHZycmFpWGN5MGFWczJiUHhHbF90MVk4a0tzMTBiUXFfVThTbFB1b1NwNDRrR3hpYnlUU19yUUYybXdfcmR6V21YZzlZSjBOSF9raFpTY3UtaEplZ1ZoWTg4T29tbTlhQ0NscTg2SXAzYVVxWGEzLVQ1Zw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Bloomberg",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-19T23:47:27+00:00",
+   "fetched": "2026-12-20T00:45:21.091324+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "44ec1efada8f082c",
