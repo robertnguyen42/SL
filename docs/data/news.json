@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T23:13:31.007792+00:00",
+ "updated": "2026-12-20T23:45:24.069835+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -453,8 +453,8 @@
   {
    "id": "nz-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch NZ",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "ae-du-lich-vi",
@@ -538,7 +538,7 @@
    "id": "au-sheet-tay-nghe-1",
    "name": "Sheet – Úc – Tay nghề (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "au-sheet-tay-nghe-2",
@@ -573,8 +573,8 @@
   {
    "id": "us-eb5",
    "name": "Google News – Mỹ – EB-5 · Đầu tư định cư",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-eb-work",
@@ -718,7 +718,7 @@
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
    "ok": true,
-   "count": 40
+   "count": 39
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 30
+   "count": 29
   },
   {
    "id": "nz-smc",
@@ -856,7 +856,7 @@
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
    "ok": true,
-   "count": 28
+   "count": 27
   },
   {
    "id": "nz-investor",
@@ -873,14 +873,14 @@
   {
    "id": "nz-student",
    "name": "Google News – New Zealand – Du học NZ",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "nz-family",
@@ -916,7 +916,7 @@
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 24
+   "count": 25
   },
   {
    "id": "ae-sheet-chung-2",
@@ -958,7 +958,7 @@
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
    "ok": true,
-   "count": 40
+   "count": 36
   },
   {
    "id": "cb-antigua",
@@ -1093,6 +1093,31 @@
    "score": 0.0
   },
   {
+   "id": "c769ced8b743783d",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "ESTA Jan 2027 62.500 put (ESTA270115P00062500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5seGtITGxjQWhfSXhodXN6Tkl3c0ttVTdIODdkME9yQTR3a0tlZGw4LW45Zk9nc3VNdlJqa1pfYXNTY2YtcmpDMFVfM0JwWmNGZUhXcGhGczAyVE52TExGNXE4MUE0UQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yahoo! Finance Canada",
+   "country": "CA",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-20T20:25:25+00:00",
+   "fetched": "2026-12-20T23:45:24.069835+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "ce6146f000016ded",
    "src_group": "khac",
    "src_country": "US",
@@ -1146,6 +1171,31 @@
    "direction": null,
    "prio": true,
    "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "fc0439a8d0c920ab",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "ESTA Jan 2027 70.000 call (ESTA270115C00070000) stock price, news, quote and history - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnZWM3NU5PTVJCaFo2N0xSUmEyTGNMZW4xSkNNbTZlaHBsV2xlTkludG5xTlVnT1ZQejVaS2lVdWlSUW9qSHN6blhvV0YtU0FzNjk4cUFnT2xvM1lyWXliV3ppai1Ndw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yahoo Finance UK",
+   "country": "EU",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-20T19:41:24+00:00",
+   "fetched": "2026-12-20T23:45:24.069835+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
    "programs": [],
    "si": false,
    "score": 0.0
@@ -6086,6 +6136,37 @@
    "score": 3.0
   },
   {
+   "id": "396c79a25d14c61b",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Latvia Golden Visa: Requirements and Benefits - IMI Daily",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tSEl1VHk1ZU1pZHJtOHpRa09LUjdJZTJwdEJsMnZyV3V6YXVZR3lrRVI2UmY4NjFfVXJuLW5wX0FYU1VFRDBVcnNTcS1YY1FOemJkbGhWejdyc3ZfSlNnSWhIWmRyZHc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "IMI Daily",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-golden-visa",
+   "published": "2026-12-18T08:00:00+00:00",
+   "fetched": "2026-12-20T23:45:24.069835+00:00",
+   "visas": [
+    "golden-visa"
+   ],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [
+    "eu-golden-visa"
+   ],
+   "si": true,
+   "score": 2.0
+  },
+  {
    "id": "d20370cfadf318d8",
    "src_group": null,
    "src_country": "CA",
@@ -10703,6 +10784,33 @@
    ],
    "groups": [
     "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "326701fc2a3745f8",
+   "src_group": "khac",
+   "src_country": "EU",
+   "title": "ECB Interest Rate Decision on 17 December 2026: Is the Hike to 2.75% Already Priced In? - Admirals",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUi04NWxaWGZWdVVRR2x6VGlzMWxFNzNqX2Ntc1p4T2s0QUEyTGNnOGFSSElpYVM3NWViZDVONGk1RVJaNVNZZGRFd0JnaWFNQmNHRUJVRG5NN1FxWHdBaVhRWnd5dkxaVUhrSTdfalZRbDdSaFhxS3VjZndDR05FbW9uelNSeFRTSnB2VUhsUWtxNTQzaGZnMEVta1dMZWlDX20wSWZMWQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Admirals",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-khac-1",
+   "published": "2026-12-17T08:00:00+00:00",
+   "fetched": "2026-12-20T23:45:24.069835+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
    ],
    "lang": "en",
    "policy": false,
