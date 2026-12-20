@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T14:40:36.428708+00:00",
+ "updated": "2026-12-20T15:12:29.669408+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -369,8 +369,8 @@
   {
    "id": "ca-gov-canada",
    "name": "Canada.ca – Di trú",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 3
   },
   {
    "id": "ae-wam",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 33
+   "count": 32
   },
   {
    "id": "au-travel-vn",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 36
+   "count": 35
   },
   {
    "id": "nz-travel-vn",
@@ -501,14 +501,14 @@
   {
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 18
   },
   {
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 12
   },
   {
    "id": "au-citizenship",
@@ -562,7 +562,7 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 37
+   "count": 38
   },
   {
    "id": "au-sheet-khac-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 34
+   "count": 35
   },
   {
    "id": "eu-golden-visa",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 33
+   "count": 32
   },
   {
    "id": "eu-student",
@@ -856,7 +856,7 @@
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "id": "nz-investor",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "nz-family",
@@ -904,7 +904,7 @@
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
    "ok": true,
-   "count": 15
+   "count": 16
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -987,6 +987,35 @@
  ],
  "items": [
   {
+   "id": "5ddb07324c946c04",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "English Tests for Work Visas Can Take Over the Kitchen Table - Vocal",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdHhwekw0ekpyQTRkemxpSXBrdkxCSDdqOUJJSHgtaWFrT0tVSkN3OGR1ODhtdWxfcjAzd2hDbGdXa1ZpVDRwRGctU2E4dUYxcERqSWdzVjU3N20zMUZzNVFyWU1INlJDWDRfdl85bDhjS2pVbXVFVHpKUXUzckktcmtTYU5ncnlJNi1DTnVwR1M2Zw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Vocal",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-20T15:04:32+00:00",
+   "fetched": "2026-12-20T15:12:29.669408+00:00",
+   "visas": [
+    "aewv"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
    "id": "36a0ef9ba8a23b17",
    "src_group": "dau-tu",
    "src_country": "AE",
@@ -1041,6 +1070,31 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "890d8e95e242ae7d",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Cyber Attacks Australia: Home Affairs Hit. Who Is Responsible, and How Can Canberra Respond? - Diplomacy and Law",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11WW02Ry1ZZGpwckJNWllYNVBnUHM0aUtQUWxobXVHMFJGOVNneWZIeERnZDM0dV9ZNjNLZ2h3eTJLZW1GUEF1YjNKdXJ6T0FDLVV1bDlDZWRWc29wNlM5OW0tZk9vRDJZU1g3cA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Diplomacy and Law",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-20T13:04:51+00:00",
+   "fetched": "2026-12-20T15:12:29.669408+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "ba45cf1332578373",
@@ -38286,6 +38340,37 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "35215f6cb052201c",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "New Zealand eases investor visa rules: PR possible with Rs 5 cr investment | Immigration News - Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNVg3RFRhLWQtdzIyeVUxNkRHMXd4RzNHUVhLY0ljbDRzTlZTczJUVG9Id2l0OUNXcXhOekV2bjAyOFh6TG1ydFVkMFpOREVyRXRueXozV0hBSHlzNnhiZ1d0eXN6OU8yd2ZobFoxRkJRTWVXY0tZQzBGbV9yOXBublJuM0dRdTJ2Nk1mWXdVaUJub2YyRmRGdGZHYVN4NHZuOU1fQk1TVmJaWnpOWFUzYTJXQnVfTUVPaXhzV0N3dDR5elNuTjVwQlZ6SU9kSTgxenBueVJB?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Business Standard",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-residence",
+   "published": "2026-12-08T08:00:00+00:00",
+   "fetched": "2026-12-20T15:12:29.669408+00:00",
+   "visas": [
+    "investor"
+   ],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "nz-aip"
+   ],
+   "si": true,
+   "score": 6.0
   },
   {
    "id": "e4a5b132de8c9b72",
