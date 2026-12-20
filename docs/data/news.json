@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T16:16:16.403918+00:00",
+ "updated": "2026-12-20T16:48:07.802030+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -345,8 +345,8 @@
   {
    "id": "au-gov-minister",
    "name": "Bộ trưởng Nội vụ / Di trú Úc",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 10
   },
   {
    "id": "us-gov-uscis",
@@ -376,7 +376,7 @@
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
    "ok": true,
-   "count": 21
+   "count": 22
   },
   {
    "id": "cb-gov",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 32
+   "count": 30
   },
   {
    "id": "au-travel-vn",
@@ -489,8 +489,8 @@
   {
    "id": "au-graduate",
    "name": "Google News – Úc – 485 · Tốt nghiệp ở lại làm việc",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 15
   },
   {
    "id": "au-investor",
@@ -562,13 +562,13 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 37
+   "count": 38
   },
   {
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 24
+   "count": 25
   },
   {
    "id": "us-eb5",
@@ -645,8 +645,8 @@
   {
    "id": "us-sheet-dau-tu-1",
    "name": "Sheet – Mỹ – Đầu tư (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "us-sheet-dau-tu-2",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 32
+   "count": 31
   },
   {
    "id": "eu-student",
@@ -784,7 +784,7 @@
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 39
+   "count": 38
   },
   {
    "id": "eu-family",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "cb-grenada",
@@ -1582,6 +1582,33 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "cd52dba0167e04d2",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "US court says travel ban discriminates against Muslims - Yeni Safak English",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUUU1YXZ2QWVmNE1pOHhxY1dBZ25PeDZ5WXhjS2huVm5aTHE2a2d6N3pfbklPWDRhTnpPWlA1R2VOVnVVOWNwclVsYkItWGY3dHhuemVyVjloYmI2NTBPWFBSOVRuWDRSakNYMDVBUl9BS2lRRVZiX0NzV1VwMkJrVGJtTUEzLUxGdGNYWmhYd2Q2MmtUbHZwTQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yeni Safak English",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-20T07:50:40+00:00",
+   "fetched": "2026-12-20T16:48:07.802030+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "ad4975026ad0e3d4",
