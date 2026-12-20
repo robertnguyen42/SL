@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:02:05.961433+00:00",
+ "updated": "2026-12-20T05:33:56.175409+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -376,7 +376,7 @@
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
    "ok": true,
-   "count": 20
+   "count": 21
   },
   {
    "id": "cb-gov",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 34
+   "count": 32
   },
   {
    "id": "au-travel-vn",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 29
+   "count": 31
   },
   {
    "id": "au-du-lich-vi",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 33
+   "count": 35
   },
   {
    "id": "eu-student",
@@ -856,7 +856,7 @@
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
    "ok": true,
-   "count": 25
+   "count": 26
   },
   {
    "id": "nz-investor",
@@ -986,6 +986,31 @@
   }
  ],
  "items": [
+  {
+   "id": "69310d760a191ca2",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia’s Home Affairs department says hit by ‘cyber incident’ - Arab News",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWVZldjlEdFNuVk5TMVhFWThnbk1WWm5aVUtxNUd1SnFOelAtbG1sWWtoZDRHdi1HbFVjU0YwbmlHSm9XUXpIeWpLREFOaEQxRlRiVDVKS2hIU3lDaDZrNFFBVlB6TXJZTHJyenV5RDZCV3JVdEFCLUhBVHJMOC1kMUFzWkx3cHlscjhfaVdrRGFwd0NyUjBCX013cXhPWkZWN3c?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Arab News",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-20T05:16:55+00:00",
+   "fetched": "2026-12-20T05:33:56.175409+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "de6a6906809fa7d6",
    "src_group": null,
@@ -2142,6 +2167,35 @@
    ],
    "si": true,
    "score": 6.0
+  },
+  {
+   "id": "31b89a5946548539",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "South Korea considers new Korean language requirement for international students’ part-time jobs - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNemh6UllFZVU5Tjhkd0l1VGVsWXRXUU12UXB6aUV6MlBaUzRpQll5c1ZPTGx4dEhULWFxeEtwSURuSEhvYVVQUVBubk94Z0tEZVpURnkzaWptc09UdEJ5QVplQU5wcV9SRUhKbElBODNZNWZqTHU1OUR2MkxHQ2g0MzJxaVhXbXpxVlF0d253Ni1PTTd1Q0M5aHoxQmpPTWprd0RlQjAwU1dWZl9zRDEzYUNiZXl4bW50LTdLaWpCYmNfUGM0czN3ZFhXbEVRbURVbDFtM0V6QVdfYXc1UjctR29VUWs0MGdoUjJTazQwaFTSAfYBQVVfeXFMT1Uwby1zQlJ1TFlWaVB6WTJJajJ4NURBbDl3QUlZZDN1QTgwdnlIUG1yemNXQmlJRGN3WE9maDliZFpHQV8xYzVwR2xXNjB2YkRUdFR5WndVbjdib0NIUTF5NDM3RWljUVlyLUw2LUpXZDc0SzNJTXJSMkNlbUtnSm9pTTBzUFJ1ZmR1dzc0ZmhiNmRJc0VCYnBMZFpINm1Da2xHOWlVcWRIUmhXRFlVcWEtdmJEbHFoam9FY244NkNPTUZ1Z082OEQ0dVR3LWRrOTBxTDVHczF6RFFUUlRZZDFTeDJxN2pBaXVPRDJPb0hiUUVTVmh3?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Economic Times",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-student",
+   "published": "2026-12-19T06:17:05+00:00",
+   "fetched": "2026-12-20T05:33:56.175409+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "9c7fdd55bc985177",
@@ -9178,6 +9232,33 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "eb23fc7c001f811b",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "Finland tightens student visa rules, adds language test and family reunification wait - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbG5PS0Z2Qm9iTE8yOFVRV2FtNGxCWHhwWTluRFBqd05yRU5Ma3FZakE1c1BXd3BCeUR5Ty01bUU3NFZTTHRwa2tsbW5BcWI2eVJnQUhkczZQQzZYVjY0VTZlMzRzMWJEdk95bzAxOWE5MW9XRTJxeVpYT0lIWFI0ajgtM0ItX3AzVDlOM3cwdVVnQ3plLWRfeUs1NlBzOG53UWEtM3FzU25QX1hVcWpHVUwyNVpJb2dCbkN0WUdoZ3k2Y2k5LTdlSFhiUkx4c3JnSjN2cnkzajVYYlVuTVpLeXlR0gHnAUFVX3lxTE03ZDNIX3Y0UXc0blZCMHpGWE5sX0I5OVFuNGRSQkxJMnNhcVVTUURxTzZ1TlNPdUo0WVJ0ZjhvR3RpR2p3ZlNweTMwQmtVUFpDa2V0R2pVSWZ2X3ZkNTJ1VE5oX0k0Rmc1Q1ZoajJoanFVaDYyU2VuNkd6R3ItWS16eWxfcDNtZHBrbTNyd2tCT0VERnVZNDA3R2ZNekU0c00tZTAzRGw3bXVOZXdFZzNnbHBGNG5rZVhoTXJsSUZBWHVMck1jYnJKaXMxMTJuUGcwakYwYjVCRWs2WlZiVnhDcmRCZTdrTQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Economic Times",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-student",
+   "published": "2026-12-17T08:57:57+00:00",
+   "fetched": "2026-12-20T05:33:56.175409+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "a8986640216e6131",
