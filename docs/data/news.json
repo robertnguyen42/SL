@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T12:30:57.437848+00:00",
+ "updated": "2026-12-20T12:33:06.519545+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -400,7 +400,7 @@
    "id": "au-travel-vn",
    "name": "Google News – Du lịch AU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 5
+   "count": 4
   },
   {
    "id": "ca-travel-vn",
@@ -747,8 +747,8 @@
   {
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
-   "ok": true,
-   "count": 34
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-golden-visa",
@@ -765,8 +765,8 @@
   {
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 17
   },
   {
    "id": "eu-work",
@@ -838,7 +838,7 @@
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "id": "eu-sheet-khac-3",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "cb-grenada",
@@ -999,7 +999,7 @@
    "type": "news",
    "source": "eu-sheet-khac-2",
    "published": "2026-12-20T10:59:42+00:00",
-   "fetched": "2026-12-20T11:27:04.638234+00:00",
+   "fetched": "2026-12-20T12:33:06.519545+00:00",
    "visas": [],
    "groups": [
     "khac"
@@ -1026,7 +1026,7 @@
    "type": "news",
    "source": "au-en",
    "published": "2026-12-20T10:56:02+00:00",
-   "fetched": "2026-12-20T11:27:04.638234+00:00",
+   "fetched": "2026-12-20T12:33:06.519545+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -1051,7 +1051,7 @@
    "type": "news",
    "source": "eu-sheet-chung-1",
    "published": "2026-12-20T10:39:00+00:00",
-   "fetched": "2026-12-20T10:55:08.822835+00:00",
+   "fetched": "2026-12-20T12:33:06.519545+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -1076,7 +1076,7 @@
    "type": "news",
    "source": "eu-schengen",
    "published": "2026-12-20T10:28:58+00:00",
-   "fetched": "2026-12-20T11:27:04.638234+00:00",
+   "fetched": "2026-12-20T12:33:06.519545+00:00",
    "visas": [
     "schengen"
    ],
@@ -1105,7 +1105,7 @@
    "type": "news",
    "source": "au-en",
    "published": "2026-12-20T09:43:45+00:00",
-   "fetched": "2026-12-20T11:27:04.638234+00:00",
+   "fetched": "2026-12-20T12:33:06.519545+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -1130,7 +1130,7 @@
    "type": "news",
    "source": "au-en",
    "published": "2026-12-20T09:08:25+00:00",
-   "fetched": "2026-12-20T09:19:17.608245+00:00",
+   "fetched": "2026-12-20T12:33:06.519545+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -1155,7 +1155,7 @@
    "type": "news",
    "source": "au-en",
    "published": "2026-12-20T08:32:28+00:00",
-   "fetched": "2026-12-20T09:19:17.608245+00:00",
+   "fetched": "2026-12-20T12:33:06.519545+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -1180,7 +1180,7 @@
    "type": "news",
    "source": "ae-sheet-dau-tu-1",
    "published": "2026-12-20T08:28:51+00:00",
-   "fetched": "2026-12-20T08:47:19.144224+00:00",
+   "fetched": "2026-12-20T12:33:06.519545+00:00",
    "visas": [
     "golden-visa"
    ],
@@ -1211,7 +1211,7 @@
    "type": "news",
    "source": "ae-sheet-chung-1",
    "published": "2026-12-20T08:24:37+00:00",
-   "fetched": "2026-12-20T08:47:19.144224+00:00",
+   "fetched": "2026-12-20T12:33:06.519545+00:00",
    "visas": [
     "visit"
    ],
@@ -1241,7 +1241,7 @@
    "type": "news",
    "source": "au-en",
    "published": "2026-12-20T08:07:50+00:00",
-   "fetched": "2026-12-20T09:19:17.608245+00:00",
+   "fetched": "2026-12-20T12:33:06.519545+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -1266,7 +1266,7 @@
    "type": "news",
    "source": "nz-aewv",
    "published": "2026-12-20T08:07:47+00:00",
-   "fetched": "2026-12-20T08:15:22.859503+00:00",
+   "fetched": "2026-12-20T12:33:06.519545+00:00",
    "visas": [
     "smc",
     "residence"
@@ -1297,7 +1297,7 @@
    "type": "news",
    "source": "au-student",
    "published": "2026-12-20T08:07:03+00:00",
-   "fetched": "2026-12-20T08:15:22.859503+00:00",
+   "fetched": "2026-12-20T12:33:06.519545+00:00",
    "visas": [
     "student"
    ],
@@ -1317,7 +1317,7 @@
    "id": "8fc82dfb778fda7c",
    "src_group": null,
    "src_country": "AU",
-   "title": "Cyberattack hits Australia's Home Affairs department - DW.com",
+   "title": "Cyberattack hits Australia's Home Affairs Department - DW.com",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLVlfeVhFVkdJSnF2N3JRd1F6LXJsOENscWRlcTMwWFNPc1pUZ0JDU0IwaDJDMVM3TGFzempyR0x3X0J0R292RDgyeUYxOW5KN0lMSHFseUV4M0ZuSWlxdFVTNkNfT2NhTGExV25xNzhhazlBSlVWOV91VWRPWFNUSml30gGCAUFVX3lxTE5jcU5wTlhLbTdhY2ZzVHNFQVVpV0F5bnpIZ3BuampqcDZ6VEw1em9yS2t1UEQ4VnRHdzd1aWsyU2EyaDlYT3BSTG5hYlo2REZwNUFGQkh6NnFqYm44aG53aXBJY1I1QlBTQUVuQ3FleDI1d0dkZC1iclJhUEVfMXVaWWc?oc=5",
    "summary": "",
    "src_summary": false,
@@ -1326,7 +1326,7 @@
    "type": "news",
    "source": "au-en",
    "published": "2026-12-20T08:01:14+00:00",
-   "fetched": "2026-12-20T09:19:17.608245+00:00",
+   "fetched": "2026-12-20T12:33:06.519545+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -1351,7 +1351,7 @@
    "type": "news",
    "source": "eu-student",
    "published": "2026-12-20T07:49:16+00:00",
-   "fetched": "2026-12-20T08:15:22.859503+00:00",
+   "fetched": "2026-12-20T12:33:06.519545+00:00",
    "visas": [
     "student"
    ],
@@ -1562,7 +1562,7 @@
    "type": "news",
    "source": "au-en",
    "published": "2026-12-20T01:44:08+00:00",
-   "fetched": "2026-12-20T11:59:02.877799+00:00",
+   "fetched": "2026-12-20T12:33:06.519545+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -1998,7 +1998,7 @@
    "type": "news",
    "source": "eu-sheet-chung-1",
    "published": "2026-12-19T21:32:31+00:00",
-   "fetched": "2026-12-20T08:15:22.859503+00:00",
+   "fetched": "2026-12-20T12:33:06.519545+00:00",
    "visas": [
     "schengen"
    ],
@@ -2218,7 +2218,7 @@
    "type": "news",
    "source": "us-sheet-khac-2",
    "published": "2026-12-19T16:30:28+00:00",
-   "fetched": "2026-12-20T08:15:22.859503+00:00",
+   "fetched": "2026-12-20T12:33:06.519545+00:00",
    "visas": [],
    "groups": [
     "khac"
@@ -30383,6 +30383,31 @@
    "programs": [],
    "si": false,
    "score": -1.5
+  },
+  {
+   "id": "cbf45673b5564282",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Portugal extends citizenship timeline for most foreign residents to 10 years - Aaj English TV",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSmJlR2hqU180eWViTlQ5VC04X2VuNmdlTTl1Z0tValJLY1RSUnVFUkdiZWU4WmtWR2FILUx5VmRWZHFGai1tUFJTNXZOR0pXdE5RVGlacl85ZXI5a2dFRFUzOHVpZGdOYUNrSVN2RkNLVUdDMXJiNnlIZ3UzYzVJMkJZT05uVmt6VS1uN3dmLVBVUTlTV2N4UERTWk1iVkFmMlhNekNHZnA1Vlg1U1VsemtYaFLSAVNBVV95cUxQcWpjS2ZoUVZQYjNISlNTX25WeWhZRm5Yb1R5WmZXOWUyN3FWZV9ZaV9VOHJoaVVmUlR3NUV3VnFlaDJ0OTZSRGhpZGhOUnRzTXE1VQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Aaj English TV",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-digital-nomad",
+   "published": "2026-12-10T08:56:23+00:00",
+   "fetched": "2026-12-20T12:33:06.519545+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "8b939c45a5464046",
@@ -98987,7 +99012,7 @@
    "type": "news",
    "source": "ca-pr-citizenship",
    "published": "2026-11-22T08:00:00+00:00",
-   "fetched": "2026-12-20T11:27:04.638234+00:00",
+   "fetched": "2026-12-20T12:33:06.519545+00:00",
    "visas": [
     "pr-citizenship"
    ],
