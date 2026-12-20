@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:41:51.009427+00:00",
+ "updated": "2026-12-20T00:13:36.222989+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -556,7 +556,7 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-sheet-dau-tu-1",
@@ -592,7 +592,7 @@
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "id": "us-student",
@@ -730,13 +730,13 @@
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 24
+   "count": 23
   },
   {
    "id": "ca-sheet-dau-tu-1",
    "name": "Sheet – Canada – Đầu tư (1)",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "id": "ca-sheet-dau-tu-2",
@@ -986,6 +986,35 @@
   }
  ],
  "items": [
+  {
+   "id": "e9a1524786ba986b",
+   "src_group": "tay-nghe",
+   "src_country": "AU",
+   "title": "190 Visa Victoria 2026-27: 900 Places, New Fees and Hard Facts - NRI Affairs",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1aNW9xYUJ3WHNfUXE0dkkyaElQakZqNWlydXd0YXFuVGJHX0JNWXU5MkJCbjBqQmVpQ1lJNk8wNHBCUnhpRGdacW1QRmNIRTBKUkZTNkViMVdTMWdsc3gwQWdYcw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "NRI Affairs",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-tay-nghe-1",
+   "published": "2026-12-19T23:50:00+00:00",
+   "fetched": "2026-12-20T00:13:36.222989+00:00",
+   "visas": [
+    "skilled"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
   {
    "id": "44ec1efada8f082c",
    "src_group": "chung",
@@ -54079,6 +54108,35 @@
    "source": "eu-student",
    "published": "2026-12-03T08:00:00+00:00",
    "fetched": "2026-12-19T09:50:21.048749+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "0550c5420579f640",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Senate Rejects Bid to Overturn Fixed-Stay Rule for International Students, 46-52 - CASRAI",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ3NWVmE3RUFKNjREUjZzV2dCbnY4T1BXNHFJa0Q3RGpFU0Q4ejVYN3JmQ0VDUG5fZVZ1SVNIc0VCamI5LW16YXUza3AtSFc3YnhQamxwUlpUVUtXSDh3RUVHeFVOSWFua0R4Y0VtdTNvdXkwZ2RXZWZEWHRZSm96SVJGZ0psQkotcmNoMjZ3?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "CASRAI",
+   "country": "US",
+   "type": "news",
+   "source": "us-student",
+   "published": "2026-12-03T08:00:00+00:00",
+   "fetched": "2026-12-20T00:13:36.222989+00:00",
    "visas": [
     "student"
    ],
