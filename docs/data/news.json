@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T07:43:27.451606+00:00",
+ "updated": "2026-12-20T08:15:22.859503+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -340,13 +340,13 @@
    "id": "au-gov-immi",
    "name": "Home Affairs Úc – Tin di trú",
    "ok": true,
-   "count": 10
+   "count": 8
   },
   {
    "id": "au-gov-minister",
    "name": "Bộ trưởng Nội vụ / Di trú Úc",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "us-gov-uscis",
@@ -370,7 +370,7 @@
    "id": "ca-gov-canada",
    "name": "Canada.ca – Di trú",
    "ok": true,
-   "count": 4
+   "count": 3
   },
   {
    "id": "ae-wam",
@@ -400,7 +400,7 @@
    "id": "au-travel-vn",
    "name": "Google News – Du lịch AU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 6
+   "count": 5
   },
   {
    "id": "ca-travel-vn",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 37
+   "count": 35
   },
   {
    "id": "nz-travel-vn",
@@ -424,7 +424,7 @@
    "id": "ae-travel-vn",
    "name": "Google News – Du lịch AE cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 6
+   "count": 7
   },
   {
    "id": "us-du-lich-vi",
@@ -502,13 +502,13 @@
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
    "ok": true,
-   "count": 19
+   "count": 18
   },
   {
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
    "ok": true,
-   "count": 14
+   "count": 12
   },
   {
    "id": "au-citizenship",
@@ -543,8 +543,8 @@
   {
    "id": "au-sheet-tay-nghe-2",
    "name": "Sheet – Úc – Tay nghề (2)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-tay-nghe-3",
@@ -562,13 +562,13 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 37
+   "count": 38
   },
   {
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 26
+   "count": 25
   },
   {
    "id": "us-eb5",
@@ -603,8 +603,8 @@
   {
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
-   "ok": true,
-   "count": 28
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-visa-bulletin",
@@ -639,8 +639,8 @@
   {
    "id": "us-sheet-tay-nghe-1",
    "name": "Sheet – Mỹ – Tay nghề (1)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-sheet-dau-tu-1",
@@ -651,14 +651,14 @@
   {
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
-   "ok": true,
-   "count": 4
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-sheet-khac-2",
@@ -682,7 +682,7 @@
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
    "ok": true,
-   "count": 17
+   "count": 16
   },
   {
    "id": "ca-student",
@@ -705,8 +705,8 @@
   {
    "id": "ca-pr-citizenship",
    "name": "Google News – Canada – Thường trú (PR) – Quốc tịch",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-sheet-chung-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "id": "eu-golden-visa",
@@ -766,7 +766,7 @@
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
    "ok": true,
-   "count": 21
+   "count": 17
   },
   {
    "id": "eu-work",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "id": "nz-family",
@@ -910,7 +910,7 @@
    "id": "nz-sheet-dau-tu-1",
    "name": "Sheet – New Zealand – Đầu tư (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "ae-sheet-chung-1",
@@ -940,7 +940,7 @@
    "id": "ae-sheet-khac-1",
    "name": "Sheet – Dubai (UAE) – Khác (1)",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   {
    "id": "ae-sheet-khac-2",
@@ -986,6 +986,95 @@
   }
  ],
  "items": [
+  {
+   "id": "8a4d210acea8327b",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "New Zealand lists conditions for Straight to Residence Visa; fee from NZD $6,450 - GistReel",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdWZPalNfOUJ2SGl1bUwxb2cxREthdkprdWV3X1ZGV2lwU05XM01Bc2xFM1NIb09WaVA2QXVwRlFscElzS2JFdjNrRVpFZG9VTXBUR2RNeFhXWERabmhaUnpvdlpMbDJPNWxwRDhiVGtKYzB1dTFOUldYSldPOGlyaUtRWXZKTmJfaUFZNGxYR1lqLVE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "GistReel",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-aewv",
+   "published": "2026-12-20T08:07:47+00:00",
+   "fetched": "2026-12-20T08:15:22.859503+00:00",
+   "visas": [
+    "smc",
+    "residence"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
+  {
+   "id": "91380744c843f59d",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia visa processing times November 2026: Student visas take 14 days, skilled work visas 57 days - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOcWhLZWVpaU5vaktPRGk4NGxKNm1zZENkM2xya1lBTDhJbFpOS21RRWFETTlLd1JycTREenkzb0J3aGdsUHE1YVJZUlhPak1NSGQzZ04xNkxuVTVKcWZZSzJGMDV0aDg0dHZyVjY2OV9iblAwS3dXUUhmcGxMaVlKYUdQMC1qWjh3TkVPVnFaazV6YksxV0dTUGVlV3RqT28wLWJ3ZlNoZEFERU4wM29yQVoxbFVlUlJ0WW1XYU9XclZxb3JfWmNkVmsydE4ySHVKbU5Da3NWbnlTd2VIQjUxYlYtb1dSU3VlclJUTkxOOHdlVmJzc1hOWFdIM1lkRmZfQ0HSAYcCQVVfeXFMT1lUQkhubGZPRlBmNWJJS3R3RTI4YndjLXVtaVFtdWlPelRoazFOT20tZzRuQl9xUE5GUVF6TU42SVpvSTg2UUVQcFZ3RTRPTkJQTWtQUXJqTXl5OUN4Tk9qaDgtdjduQlNvRjlqdFloS2c1MVplMFRTdkhLUkpmMWE0YzZsRGQ1MXdpRlA1T2xEcGR5aXVfQXEzeGFhYXhmamdDNHpEZkZxWFNOWjQ1ak9qZnlaTlMycTk2b09nSFJidjRnR0xVbVJvaXRBZ0tUS3RWLVVDWVNNRTVVX2hFazlmazc4aGFQZDVvRl8yXzRzeVlSQzFCOVk0dmxMWEdXVUVkbHdRc2c?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Economic Times",
+   "country": "AU",
+   "type": "news",
+   "source": "au-student",
+   "published": "2026-12-20T08:07:03+00:00",
+   "fetched": "2026-12-20T08:15:22.859503+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "ad4975026ad0e3d4",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "British universities can no longer take international students for granted - Al Jazeera",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSElUc04tSjMySW5JWUlheFg0cm42WlJUSlRBWFkwUlQ0eGFnM1BiMUVmSkZvVkZRSUlwRHR5dlFEMWJrM1VtMDV2UDZMblVvYWhrRlRta19FamszNE5RWVhUcEJiTGVuVjc0QkNVQUZpYmstVDZPYUxhdFpRT0Q5aUkzaVQxSjVkTVFndC1nbmN1b3V2SGtMU2RULTNvRmVYMnYwQ3J0YzZCTng5Tk02WTVvTGRpRVoxb0lXUtIBwgFBVV95cUxOOERqM1lNMVFYMzFQNVlJTnRTemhhd2I1d2xPZVB4LWEtSnVlanJ3RldGT0lGZm9xd2NBQ3hKWlVSVmt4N2F2LUswVU9XV2I1XzVHQWhqQW5yclE2cFFJclhUcHhOTGMtajB5eVdEZ29yeHdyb0dKQ3E0UUFmWThuNnJuczN3UF9ZWHY5NFBxRnNpV1llYmM2RjBXYzF4WTBHZ1Z4YWpsTHJtU1RKN1J4aEU2ZUxQOVdfWUJuZ0tCRU5Ddw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Al Jazeera",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-student",
+   "published": "2026-12-20T07:49:16+00:00",
+   "fetched": "2026-12-20T08:15:22.859503+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "a37d0c0296a2c52d",
    "src_group": null,
@@ -1551,6 +1640,35 @@
    "score": 4.0
   },
   {
+   "id": "4bd5c71a030024d6",
+   "src_group": "chung",
+   "src_country": "EU",
+   "title": "Russians Applying for Schengen Visas Must Now Show Their Employment Record Under EU Ban on Combatants - SchengenVisaInfo",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVDFsS3hoek1SQWFZNHlHRm9pd0IxQVZmdUJlbHRySHV1b1ZJQi1BNWFiNnFjSW42cVdtOEVpQ01uQ0liNHN1Y25rU3FrY2JZLXUyX0FDTTVDOFIzQ2wxUXBRcnIxUGRIYXFTVDRxbmJJaS1CN1NVTVh6WUY5YVQxZFBlNWFKRUIzZkJmYjkzVlJxQVJ1MWtkei1TNVE1eHRyNDh4MktFN1NKdUhhbEtSdFgzN3hUY0J5OUhtVDJmaHc4SnNJY19hWDI5QTF6RDZWRnc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "SchengenVisaInfo",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-chung-1",
+   "published": "2026-12-19T21:32:31+00:00",
+   "fetched": "2026-12-20T08:15:22.859503+00:00",
+   "visas": [
+    "schengen"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 1.0
+  },
+  {
    "id": "866342e03fc270c3",
    "src_group": null,
    "src_country": "US",
@@ -1740,6 +1858,33 @@
    "programs": [],
    "si": false,
    "score": 1.5
+  },
+  {
+   "id": "70ef15bebb2e8aab",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "US Supreme Court allows full enforcement of travel ban - Yeni Safak English",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcFRfZnpDc3N2XzJDMU9mMlRla0hwWFplZEoyUThZSFcyWGlfUDNkRmsyUjk3VHZ2dENtU0g3ZW42Sm5YS2V6b2RVb3oxbU1ocWhRX0g5UnhKWHFOV0QtSkRDeWdycVE3M0sxc1JYRTVnQUp2QjhxLUFvR09KSWZWZThpTUlWRmlqQ1d4WkNOSEhlbC00SlZXeg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yeni Safak English",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-19T16:30:28+00:00",
+   "fetched": "2026-12-20T08:15:22.859503+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "83306d521f6eec8a",
