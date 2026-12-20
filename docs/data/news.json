@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:19:59.601973+00:00",
+ "updated": "2026-12-20T17:51:51.599699+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -532,7 +532,7 @@
    "id": "au-sheet-chung-3",
    "name": "Sheet – Úc – Chung các loại (3)",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "id": "au-sheet-tay-nghe-1",
@@ -562,13 +562,13 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 38
+   "count": 36
   },
   {
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 25
+   "count": 24
   },
   {
    "id": "us-eb5",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 29
+   "count": 28
   },
   {
    "id": "us-visa-bulletin",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 35
+   "count": 36
   },
   {
    "id": "eu-golden-visa",
@@ -784,7 +784,7 @@
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 38
+   "count": 39
   },
   {
    "id": "eu-family",
@@ -819,8 +819,8 @@
   {
    "id": "eu-sheet-dau-tu-1",
    "name": "Sheet – Châu Âu – Đầu tư (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-sheet-dau-tu-2",
@@ -843,8 +843,8 @@
   {
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 31
   },
   {
    "id": "nz-smc",
@@ -904,7 +904,7 @@
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
    "ok": true,
-   "count": 16
+   "count": 15
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -939,14 +939,14 @@
   {
    "id": "ae-sheet-khac-1",
    "name": "Sheet – Dubai (UAE) – Khác (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 2
   },
   {
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "cb-grenada",
@@ -1155,6 +1155,37 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "57c44bace0772745",
+   "src_group": "dau-tu",
+   "src_country": "EU",
+   "title": "Top 5 Residency by Investment Consultants for Jordanians... - www.jordannews.jo",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQ3E0X3dPdWpqX2JfWDFuN0h3em5hMUtCTVBkYjdrQnVvRE9wMmZONGJWeC1GZFJReWlDR2xab2dyeDhYa2NyWmEtenZBREdPTkRPSm1ndzhtR2JfcGw2WWtfeHdJWGNvWjlpOFoyNWZOeS03cDF1VTVoODFFWmZQMkw5U3NMVGFOQ2w0d0xvREoxTlUyS2FDR09Wa2dNRlRjYW02MzBfdw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "www.jordannews.jo",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-dau-tu-1",
+   "published": "2026-12-20T13:08:51+00:00",
+   "fetched": "2026-12-20T17:51:51.599699+00:00",
+   "visas": [
+    "golden-visa"
+   ],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "eu-golden-visa"
+   ],
+   "si": true,
+   "score": 3.5
   },
   {
    "id": "890d8e95e242ae7d",
@@ -15248,6 +15279,31 @@
    "score": 2.5
   },
   {
+   "id": "c077fa30c8045aa8",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Recognising skilled migrants to benefit housing delivery - Australian Conveyancer",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVUI3eFlGV3c0VjdKUFduOFRBN1NwWFhwUXhBSHU0WW5Wb2JXM2g1TVhCeHBqVF9mM2VlRU1jZ1M0R3JZUXVpdG5wSHB2Vk4xNVZsenJvcFQ2dlpFOXI1Q1h2ZjFTQjl2LUxCeldPRjd5UEZiNUpHY1ZXU19RWU1hb0Z1c1p3LXJPUVY3N05MNDFsLXgyX1RudWJ3SWtQelp4Y1B1Y0lGZWlRUQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Australian Conveyancer",
+   "country": "AU",
+   "type": "news",
+   "source": "au-skilled",
+   "published": "2026-12-16T00:00:00+00:00",
+   "fetched": "2026-12-20T17:51:51.599699+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "94156e4592aa327c",
    "src_group": "chung",
    "src_country": "US",
@@ -17885,6 +17941,31 @@
    ],
    "si": true,
    "score": 3.5
+  },
+  {
+   "id": "76e39f5fde5bacfb",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Europe’s new migration bargain: work here, grow old elsewhere - Financial Times",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5tTWhLRHg0WU52MDljYl9qVzNFa3piU1JjSWVHQ0Q0UVQ4WUdNdTFDdVIzdS0wWWR6SWR6aTl3bTN6UlFpOEZ6cTF5RmlTaGxibHJDdDJSUVlqT19iZ0paa1lIcmNCaXlKeDgtZmtfWHg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Financial Times",
+   "country": "EU",
+   "type": "news",
+   "source": "au-citizenship",
+   "published": "2026-12-15T05:05:32+00:00",
+   "fetched": "2026-12-20T17:51:51.599699+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "2d87f1a9532691dc",
