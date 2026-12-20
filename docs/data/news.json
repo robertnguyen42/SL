@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T10:55:08.822835+00:00",
+ "updated": "2026-12-20T11:27:04.638234+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 35
+   "count": 36
   },
   {
    "id": "nz-travel-vn",
@@ -550,7 +550,7 @@
    "id": "au-sheet-tay-nghe-3",
    "name": "Sheet – Úc – Tay nghề (3)",
    "ok": true,
-   "count": 6
+   "count": 3
   },
   {
    "id": "au-sheet-tay-nghe-4",
@@ -562,7 +562,7 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 38
+   "count": 39
   },
   {
    "id": "au-sheet-khac-1",
@@ -705,8 +705,8 @@
   {
    "id": "ca-pr-citizenship",
    "name": "Google News – Canada – Thường trú (PR) – Quốc tịch",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-sheet-chung-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 35
+   "count": 34
   },
   {
    "id": "eu-golden-visa",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 32
+   "count": 31
   },
   {
    "id": "eu-student",
@@ -856,7 +856,7 @@
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "id": "nz-investor",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "cb-grenada",
@@ -987,6 +987,58 @@
  ],
  "items": [
   {
+   "id": "ba45cf1332578373",
+   "src_group": "khac",
+   "src_country": "EU",
+   "title": "AMLA consults on unified EU guidelines for risk factors and suspicious activity - INSIGHT EU MONITORING",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWFQ2R0RmRFdjQVpkOFd0Q3BnRGFrcnIwTlNESnpITDZHd285MGotam1YYmxZSU1VSmVmQnFzcWVDZjRyNDZwdXBUcUZfQjhwR1lNbE9jZFlWSDlxV3RMRHBqbGU0VkUtWmhvdXc0aTQ4M1NPakdrZHpqcWtBMVpFdmdrdmlYWDB4ckgySzROWmJDbWpBVWZWZUJhSWZmM1lFVDlZcFJlRVpRVTdGVHBxNHdGckw3SFdvS0stWG5xajJfSmJ1R1ZiSW54SHdMb2Y0RDlfY1I3VzI5LTRqMTRYVQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "INSIGHT EU MONITORING",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-khac-2",
+   "published": "2026-12-20T10:59:42+00:00",
+   "fetched": "2026-12-20T11:27:04.638234+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "c1298d79f6af907c",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia's home affairs department hit by cyberattack - Euronews.com",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQazdGUzZsc3cydlBJbmdFS09aOVNCdVp1LW95R3RrU3poc1luV19GWFJZMkZrYmRYNy1hUnUxQzFRb3o1ajJjejZDU3VYS0RnbGZKX0V6aDlnejZJTVlnZGxuUVdyenhURXY4d2ZQYVVISVRiSEZ2OEZyTG4xZjlSVmNkb04yNFBKM1VWRjNVS3NjWTg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Euronews.com",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-20T10:56:02+00:00",
+   "fetched": "2026-12-20T11:27:04.638234+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "54514f761c8cf11d",
    "src_group": "chung",
    "src_country": "EU",
@@ -1000,6 +1052,60 @@
    "source": "eu-sheet-chung-1",
    "published": "2026-12-20T10:39:00+00:00",
    "fetched": "2026-12-20T10:55:08.822835+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "5c7a910de2761d82",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "ETIAS Is Now Planned for April to June 2027 - IMI Daily",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBlZllLcW1SVzcxVFhWcHo1RnNjNXBiUUx3RFp4RmZWY1ljLTZSbXgwdnJJY0JFYnl2amNYbUtwNTFrOVNKWVpkUUVJR0dxZEZRTmZNVDI3ZzVRZXc1bU1WNlYwMzZqdmwxRU9LMjZ0YW5GUVU?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "IMI Daily",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-schengen",
+   "published": "2026-12-20T10:28:58+00:00",
+   "fetched": "2026-12-20T11:27:04.638234+00:00",
+   "visas": [
+    "schengen"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": -1.5
+  },
+  {
+   "id": "92fbb13c81221bb1",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia’s home affairs department hit by cyberattack amid wave of breaches - Yahoo News New Zealand",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdmY0d20xcVlCNDBJLXpPaDIzdkFBN3V3S2M4MUJEWHpLUnZnZ2RSQm1BY2NncHZvWEdOYmxmZVhKdUJQVDhYbXVYcDB4VmlzdjJsU3I1XzRuOG5nZDI3Z2ZVMlZlcHREYk5Ma3VLRDJjSjZ2X29TVWgyN2QxSEptMl9xVDk?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yahoo News New Zealand",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-20T09:43:45+00:00",
+   "fetched": "2026-12-20T11:27:04.638234+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -98813,6 +98919,37 @@
    "programs": [],
    "si": false,
    "score": -1.5
+  },
+  {
+   "id": "386c077600705cdf",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Conservatives to put forward motion to reject Liberals’ new immigration levels plan - Toronto Sun",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOX0VEWERzYlRkdnR2RmoxSUM5d1VjNlozOU91NWFDMjJIOTFXU1pFTFotdzRKaHBOV05XaHUyOEZfRlVxNUJXNU5FRlRIdzN0aTRnMGdfbVRJVERyU1NCTlkzLWR6SFlmNmhsOWt3RmY3aE53c0JJa1VjX0plZ1QwMFREblM4NEl1ZWxPTF9XdVk5LTU1ajJfZ0FCcmJWSGc1aU52cUVOaENTQlZfWFlfWWpGVGV3NjFVemc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Toronto Sun",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-pr-citizenship",
+   "published": "2026-11-22T08:00:00+00:00",
+   "fetched": "2026-12-20T11:27:04.638234+00:00",
+   "visas": [
+    "pr-citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [
+    "ca-levels-plan"
+   ],
+   "si": true,
+   "score": 4.5
   },
   {
    "id": "fa94391069af127e",
