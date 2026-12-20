@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T23:11:36.151779+00:00",
+ "updated": "2026-12-20T23:13:31.007792+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 32
+   "count": 31
   },
   {
    "id": "au-travel-vn",
@@ -550,7 +550,7 @@
    "id": "au-sheet-tay-nghe-3",
    "name": "Sheet – Úc – Tay nghề (3)",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   {
    "id": "au-sheet-tay-nghe-4",
@@ -658,7 +658,7 @@
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "us-sheet-khac-2",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 31
+   "count": 30
   },
   {
    "id": "eu-student",
@@ -856,7 +856,7 @@
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
    "ok": true,
-   "count": 27
+   "count": 28
   },
   {
    "id": "nz-investor",
@@ -873,14 +873,14 @@
   {
    "id": "nz-student",
    "name": "Google News – New Zealand – Du học NZ",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 30
+   "count": 29
   },
   {
    "id": "nz-family",
@@ -999,7 +999,7 @@
    "type": "news",
    "source": "eu-sheet-khac-2",
    "published": "2026-12-20T22:49:41+00:00",
-   "fetched": "2026-12-20T23:11:36.151779+00:00",
+   "fetched": "2026-12-20T23:13:31.007792+00:00",
    "visas": [],
    "groups": [
     "khac"
@@ -1079,6 +1079,35 @@
    "fetched": "2026-12-20T21:04:37.021785+00:00",
    "visas": [
     "work"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "ce6146f000016ded",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "ESTA270115P00060000 Interactive Stock Chart | ESTA Jan 2027 60.000 put Stock - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1peDQ2anhBWlgzQWlqQ3JibUpOVVY5dnRUdFp0THpTYU1CN050TGZ0cE9rR2F4ZzhRMUJtRHRqN09SN1Y3VWtoU3JoWGtZd3NoT2lodW1uY2xuN3UtbEpSNw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yahoo Finance",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-20T20:23:56+00:00",
+   "fetched": "2026-12-20T23:13:31.007792+00:00",
+   "visas": [
+    "visitor"
    ],
    "groups": [
     "khac"
@@ -1360,7 +1389,7 @@
    "type": "news",
    "source": "au-parent",
    "published": "2026-12-20T12:00:57+00:00",
-   "fetched": "2026-12-20T23:11:36.151779+00:00",
+   "fetched": "2026-12-20T23:13:31.007792+00:00",
    "visas": [
     "parent"
    ],
@@ -2083,7 +2112,7 @@
    "type": "news",
    "source": "us-sheet-chung-1",
    "published": "2026-12-20T02:53:00+00:00",
-   "fetched": "2026-12-20T23:11:36.151779+00:00",
+   "fetched": "2026-12-20T23:13:31.007792+00:00",
    "visas": [
     "green-card"
    ],
@@ -6044,7 +6073,7 @@
    "type": "news",
    "source": "au-en",
    "published": "2026-12-18T08:00:00+00:00",
-   "fetched": "2026-12-20T22:39:50.697318+00:00",
+   "fetched": "2026-12-20T23:13:31.007792+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
