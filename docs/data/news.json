@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:04:37.021785+00:00",
+ "updated": "2026-12-20T21:36:22.679232+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -856,7 +856,7 @@
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
    "ok": true,
-   "count": 27
+   "count": 28
   },
   {
    "id": "nz-investor",
@@ -891,14 +891,14 @@
   {
    "id": "nz-residence",
    "name": "Google News – New Zealand – Thường trú – Quốc tịch",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "nz-sheet-chung-1",
    "name": "Sheet – New Zealand – Chung các loại (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "nz-sheet-tay-nghe-1",
@@ -933,8 +933,8 @@
   {
    "id": "ae-sheet-dau-tu-2",
    "name": "Sheet – Dubai (UAE) – Đầu tư (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "ae-sheet-khac-1",
@@ -945,8 +945,8 @@
   {
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 10
   },
   {
    "id": "cb-grenada",
@@ -957,8 +957,8 @@
   {
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "cb-antigua",
@@ -969,8 +969,8 @@
   {
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 29
   },
   {
    "id": "cb-dominica",
@@ -1000,6 +1000,31 @@
    "source": "nz-en",
    "published": "2026-12-20T20:43:16+00:00",
    "fetched": "2026-12-20T21:04:37.021785+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "6c91abd65cb82f13",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Home Affairs Cyber Incident Forces Government Services Offline - Australian Cyber Security Magazine",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWjRzdWRYUFJCbWttVEhxWmRKbS1QYWVhdms0RWxCb0JLOVdsMUh5TklqOC1HeDRydURMdGhqRVBaS0twZUV5WWE5N3AyejFYQnBmdUhYT0VTWUZCQmY4dUpidV9GTlBFR1RyRzhnRnVISlFRYkMtS2E4ZWZ5NmJrY1h5MENZbXpqUDY3OThPTEpxQ2FySkhrT2VHZEU4bTJlbHh3cjRudnNCNjAzVUQ0?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Australian Cyber Security Magazine",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-20T20:40:47+00:00",
+   "fetched": "2026-12-20T21:36:22.679232+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -1752,6 +1777,35 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "d1b9cba33a81a6dd",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Bill that caps international students in NCAA passes U.S. Senate - Sportsnet.ca",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaEI2RmtOQlN4MjVlLXczVEJHVGRCZzNyR3VDbGs5dnYzM1laeTBiOUNuRlBpdXh1ODJmVFRMVVRhdVh4RUhLUWNJZG1yc1Y5ck8zR1RyS1VtV09mUnpVVnBxaG1VdmhHa3VQTlUzdzhwUlJ2MHdGUHhlMUt6eGhpeWlndV83M0p4VnpUa3RJdkVIZkc5ZWxtMFN3dXYxS2ViZVRrcWk4VVQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Sportsnet.ca",
+   "country": "US",
+   "type": "news",
+   "source": "ca-student",
+   "published": "2026-12-20T07:03:00+00:00",
+   "fetched": "2026-12-20T21:36:22.679232+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "a37d0c0296a2c52d",
