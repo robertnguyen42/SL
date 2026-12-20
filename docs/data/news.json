@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T15:12:29.669408+00:00",
+ "updated": "2026-12-20T15:44:24.818683+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -537,8 +537,8 @@
   {
    "id": "au-sheet-tay-nghe-1",
    "name": "Sheet – Úc – Tay nghề (1)",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-tay-nghe-2",
@@ -562,7 +562,7 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 38
+   "count": 37
   },
   {
    "id": "au-sheet-khac-1",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "id": "nz-smc",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "cb-grenada",
@@ -1070,6 +1070,35 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "079f7433a7038148",
+   "src_group": "chung",
+   "src_country": "AE",
+   "title": "How to Renew Your Emirates ID: Steps, Fees and Late Fines - Legal Desire",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ibmJxYzVTaHNHTkNiZFlvS2szRHVUU3hTYUZHQUFZMFVZMTFET3B4RGljMThIc1l2cDRfbjkzaXVNR2J2a18wNGlwbkMxbkplTE5zWg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal Desire",
+   "country": "AE",
+   "type": "news",
+   "source": "ae-sheet-chung-1",
+   "published": "2026-12-20T13:27:56+00:00",
+   "fetched": "2026-12-20T15:44:24.818683+00:00",
+   "visas": [
+    "residence"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "890d8e95e242ae7d",
