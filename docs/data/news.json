@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:54:05.583924+00:00",
+ "updated": "2026-12-20T18:25:52.068582+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -333,8 +333,8 @@
   {
    "id": "nz-en",
    "name": "Google News – NZ Immigration",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-gov-immi",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "id": "nz-travel-vn",
@@ -562,7 +562,7 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 36
+   "count": 38
   },
   {
    "id": "au-sheet-khac-1",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 31
+   "count": 30
   },
   {
    "id": "nz-smc",
@@ -856,7 +856,7 @@
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
    "ok": true,
-   "count": 31
+   "count": 30
   },
   {
    "id": "nz-investor",
@@ -23479,6 +23479,33 @@
    ],
    "groups": [
     "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "0266e14826fe7e29",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Belarus Entry Visa: 7 Documents Foreigners Must Submit for Applications - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSjdrRmhuTEs1OEFrVXlKX2x0bGdxUEN0Vm9DX1cwcUE2SW5COWRWMFMwaWJoLUhwanBzV2M4OGxhVGpFdkRpaTBOV2pPOWtDX3hkMGtCTlQtRTNhV2lFdW5yaVZSQ0RtWm9zOGY5YTlHYzVZMDBwTHRaT2NPWmVMZThNbXhMT3dkUFpQd1FUck1pWWM5Zlh1QzFZXzNvZw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-2",
+   "published": "2026-12-12T08:00:00+00:00",
+   "fetched": "2026-12-20T18:25:52.068582+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
    ],
    "lang": "en",
    "policy": false,
