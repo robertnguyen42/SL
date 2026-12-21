@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:00:05.449150+00:00",
+ "updated": "2026-12-21T19:31:53.745789+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -405,26 +405,26 @@
   {
    "id": "ca-travel-vn",
    "name": "Google News – Du lịch CA cho công dân Việt Nam / ĐNA",
-   "ok": true,
-   "count": 4
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
-   "ok": true,
-   "count": 29
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-travel-vn",
    "name": "Google News – Du lịch NZ cho công dân Việt Nam / ĐNA",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-travel-vn",
    "name": "Google News – Du lịch AE cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 5
+   "count": 7
   },
   {
    "id": "us-du-lich-vi",
@@ -550,13 +550,13 @@
    "id": "au-sheet-tay-nghe-3",
    "name": "Sheet – Úc – Tay nghề (3)",
    "ok": true,
-   "count": 2
+   "count": 5
   },
   {
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "au-sheet-dau-tu-1",
@@ -568,7 +568,7 @@
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 25
+   "count": 35
   },
   {
    "id": "us-eb5",
@@ -657,8 +657,8 @@
   {
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 9
   },
   {
    "id": "us-sheet-khac-2",
@@ -705,8 +705,8 @@
   {
    "id": "ca-pr-citizenship",
    "name": "Google News – Canada – Thường trú (PR) – Quốc tịch",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-sheet-chung-1",
@@ -730,7 +730,7 @@
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 23
+   "count": 24
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 35
+   "count": 34
   },
   {
    "id": "eu-golden-visa",
@@ -759,20 +759,20 @@
   {
    "id": "eu-citizenship-investment",
    "name": "Google News – Châu Âu – Quốc tịch đầu tư (Malta…)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
    "ok": true,
-   "count": 15
+   "count": 16
   },
   {
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 36
+   "count": 35
   },
   {
    "id": "eu-student",
@@ -783,8 +783,8 @@
   {
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-family",
@@ -807,8 +807,8 @@
   {
    "id": "eu-sheet-chung-1",
    "name": "Sheet – Châu Âu – Chung các loại (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-sheet-chung-2",
@@ -831,8 +831,8 @@
   {
    "id": "eu-sheet-khac-1",
    "name": "Sheet – Châu Âu – Khác (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-sheet-khac-2",
@@ -844,13 +844,13 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 35
+   "count": 34
   },
   {
    "id": "nz-smc",
    "name": "Google News – New Zealand – Skilled Migrant · Định cư tay nghề",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "nz-aewv",
@@ -867,8 +867,8 @@
   {
    "id": "nz-business",
    "name": "Google News – New Zealand – Doanh nhân · Business Investor",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 3
   },
   {
    "id": "nz-student",
@@ -891,14 +891,14 @@
   {
    "id": "nz-residence",
    "name": "Google News – New Zealand – Thường trú – Quốc tịch",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "nz-sheet-chung-1",
    "name": "Sheet – New Zealand – Chung các loại (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "nz-sheet-tay-nghe-1",
@@ -909,8 +909,8 @@
   {
    "id": "nz-sheet-dau-tu-1",
    "name": "Sheet – New Zealand – Đầu tư (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 10
   },
   {
    "id": "ae-sheet-chung-1",
@@ -921,8 +921,8 @@
   {
    "id": "ae-sheet-chung-2",
    "name": "Sheet – Dubai (UAE) – Chung các loại (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 3
   },
   {
    "id": "ae-sheet-dau-tu-1",
@@ -939,8 +939,8 @@
   {
    "id": "ae-sheet-khac-1",
    "name": "Sheet – Dubai (UAE) – Khác (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 2
   },
   {
    "id": "ae-sheet-khac-2",
@@ -951,8 +951,8 @@
   {
    "id": "cb-grenada",
    "name": "Google News – Caribe – Grenada · CBI",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "cb-st-kitts",
@@ -986,6 +986,35 @@
   }
  ],
  "items": [
+  {
+   "id": "ccf78ee533fe4b01",
+   "src_group": "chung",
+   "src_country": "CA",
+   "title": "Canada lists 9 categories of foreigners who will not be granted citizenship - Yen News",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPREUydklwUHZzOGpLNzNTeE1EV3Q2WGVWMG1mSFlJUmNyZ3JyY3ZXOFhUNXJOT3ZoMVAwWWR6SnhYQl9mSUw3NFNPOVItWXNKLW01MjR6RWdwcnR2Z1Nadm1sWkp0TTU2MjVqZ3c2SXR3VUZHYXFrT2l1Q1pKeUFibTE1SHVyamV4MEtobGYwQQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yen News",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-chung-2",
+   "published": "2026-12-21T19:17:17+00:00",
+   "fetched": "2026-12-21T19:31:53.745789+00:00",
+   "visas": [
+    "pr-citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "ad6e0d12e3799741",
    "src_group": null,
@@ -1061,6 +1090,33 @@
    "fetched": "2026-12-21T19:00:05.449150+00:00",
    "visas": [],
    "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "728dea011b3d2480",
+   "src_group": "chung",
+   "src_country": "EU",
+   "title": "Foreign Office issues new warning to UK tourists over EU border errors - The Independent",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdnhuTzhvd2gyRFhvNmViekVGSlVsNVAzWEJjUjBBaEdRY19VNTJaVHhGM3FNd2MzellsYVlCeUJMaUFyVFNHQUhEaHdzX3h3NjYwemdmX3BTejQtYWJGSnVLSXdTcXJldElWa2g2WjVRRGtORnQ3OGQ0NmZrdTUwVnpwU0hCT3Z4Q0o4UDROSVFzcmVPZF9JSE5USWMwT3pHMFNUbTlTdDlzTXM?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Independent",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-chung-1",
+   "published": "2026-12-21T17:44:00+00:00",
+   "fetched": "2026-12-21T19:31:53.745789+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
    "lang": "en",
    "policy": false,
    "direction": null,
@@ -2424,6 +2480,35 @@
    "fetched": "2026-12-21T17:56:31.002788+00:00",
    "visas": [],
    "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "a37a3696a8c7efde",
+   "src_group": "khac",
+   "src_country": "AU",
+   "title": "Canadian Visitor Visa Refusal for Insufficient Family Ties: What an Important Federal Court Decision Reveals - Legal Service India",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVlcza1Y3bEdKMG9rUFUtTU9xWjV1RHhEY0toZ2NENy1oNmw0NEtUZi1LaVROZUl4a0l2MWJUMnJmbnJvNThTNEE3eVJfR3loOGtTUHdNVkxEYUx3ckJ2RTZXUFlCMk9vTFFONFJlUDlzc3hWSlBCaUhXT2pwQzVEMlJLQ202ZGp0aFREMzNGOEJuenlEcXZlMWlGQ2pQYmNGOFpWYmVZelI1dDd0TWJidE0zM0NJSWV2ZE0yTE9qclJBQ1JzbVpmSUlZLXBqWmxfZ2x6WmhmczBrd2cxZG52dG5qRDV5QVNTMEZWODdR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal Service India",
+   "country": "CA",
+   "type": "news",
+   "source": "au-sheet-khac-1",
+   "published": "2026-12-21T05:45:07+00:00",
+   "fetched": "2026-12-21T19:31:53.745789+00:00",
+   "visas": [
+    "visitor"
+   ],
+   "groups": [
+    "khac"
+   ],
    "lang": "en",
    "policy": false,
    "direction": null,
@@ -3990,6 +4075,31 @@
    "source": "au-en",
    "published": "2026-12-20T05:01:27+00:00",
    "fetched": "2026-12-20T07:11:28.539149+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "25d91c2c0aad41a5",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "US citizenship applicants must disclose five years of phone numbers, including relatives' records - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOSUFKRnIyUnRyMzUxeHljWnpuMVNEZ3NqVDhRWnlrXzdybkhaeExBVC1BM0dZV3N2cjk2c1dNLWxQVnhtTV9PemQ3WHlvczY5akg3UjlaZElXS3M0dC1WbkxucVJhdXM0RXVGZy1jdWoyLUNCc0FkMi1sZmdDWUN1ZDNnZ1QzZzlOdF9EN0NQdUY3amdMMzBZLWo4UVRiZWMyeWozMS1RWEZUMGhzMkdTaFFhUDZkYVoyYWlBUF94Y1prcHlQSmJmblBlVHRpWkJKeUpfbWNfNy04anloRWc3VXVoM2ZxYTFYQzBSY1BIaXVHY1FLTzBiSk8zSlBIVDdwLTNNWdIBigJBVV95cUxPbTc4aWlwM3RrN0tHSWNGY2IyR2lUX0xiaFF1S2RWS201TVlFYzI0X1RSZ05pMVgxTjlGR25QS2dLR2N0M0RLU0QzZ251UUtTMkFPdzRyeWQtaVhNNVZLcmhzNHVZUEVhbnZIZW8yTEF6SmZEbmZFbWtzU0NCM2tSQjZtdm1LLUlySVlUejBJZThmNmFoWlRkY3dLZ3dhX21aX1d4YVRQV2RiUENIcXNBXy1USU1fbzdzOG9PeFFaZWxXT280Tm1SaWJMU2ZyV1ByWV8xaXNwVWJ4TDI5RFRlclVicXpqQ180cWNVQlZJclZFc3BzZW9NRmduLTFxZFNrenVMcEI2MXRsQQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Economic Times",
+   "country": "US",
+   "type": "news",
+   "source": "au-citizenship",
+   "published": "2026-12-20T04:57:15+00:00",
+   "fetched": "2026-12-21T19:31:53.745789+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -34102,6 +34212,35 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "86e96bf2049b96cd",
+   "src_group": "khac",
+   "src_country": "AU",
+   "title": "UK Blocks Eritreans From Visitor Visas Over Deportation Dispute - Demokratis.co.id",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9JZEFqNmNJMjZHU3BoVDBjeVN2aWExb2p6QnI5aXZ2YURrZkdZVXM4WS1fS0NKZG82M24zZml1TDlqU2swX0JfQ2E4R3ppd20xdHc2d05sTFpCbk5tRy0tZkQyQ2xqLVdQb21IMnRhNA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Demokratis.co.id",
+   "country": "EU",
+   "type": "news",
+   "source": "au-sheet-khac-1",
+   "published": "2026-12-10T08:00:00+00:00",
+   "fetched": "2026-12-21T19:31:53.745789+00:00",
+   "visas": [
+    "asylum-policy"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "e94051dbccd41245",
