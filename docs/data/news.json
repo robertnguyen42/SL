@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T23:45:24.069835+00:00",
+ "updated": "2026-12-21T00:17:15.617682+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 31
+   "count": 30
   },
   {
    "id": "au-travel-vn",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 33
+   "count": 32
   },
   {
    "id": "nz-travel-vn",
@@ -525,8 +525,8 @@
   {
    "id": "au-sheet-chung-2",
    "name": "Sheet – Úc – Chung các loại (2)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-chung-3",
@@ -573,8 +573,8 @@
   {
    "id": "us-eb5",
    "name": "Google News – Mỹ – EB-5 · Đầu tư định cư",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-eb-work",
@@ -718,7 +718,7 @@
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
    "ok": true,
-   "count": 39
+   "count": 40
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -766,13 +766,13 @@
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
    "ok": true,
-   "count": 17
+   "count": 16
   },
   {
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "id": "eu-student",
@@ -916,7 +916,7 @@
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 25
+   "count": 24
   },
   {
    "id": "ae-sheet-chung-2",
@@ -958,7 +958,7 @@
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
    "ok": true,
-   "count": 36
+   "count": 39
   },
   {
    "id": "cb-antigua",
@@ -987,6 +987,60 @@
  ],
  "items": [
   {
+   "id": "ae48e5d6accbdfe0",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "eu-LISA keeps 2027 ETIAS target, subject to preconditions - ETIAS.com",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNEdTZHdTT0l1U0U1NmdtYkVRYUYwNTJScEE5NVBORmg1WDJqN3ZhWGcxdzRKUnd6NHJwRFljTE0xRERHSWgxV1lzX3VYN19meG1yVWxlVHBoZWViNzhuS2VXckJsTHIxVEQ4VjVSaGM5eDFfWWNGbEwwOW1mVEJJWDk0MW9PSTZGZ284bA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "ETIAS.com",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-schengen",
+   "published": "2026-12-21T00:04:47+00:00",
+   "fetched": "2026-12-21T00:17:15.617682+00:00",
+   "visas": [
+    "schengen"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": -1.5
+  },
+  {
+   "id": "3a5b9b57cf4f7748",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Cyberattack disrupts Australian Home Affairs online services - Ticker News",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSFVHb21fRkoxbXN6Uk1vSW5leEszRnZnQlUwT19sdU50SXVfcmdUelQybnNQUGo1NEx5ZkpIQzFleFBZQTljeXZJaEU3dUNrcXNSc3JTenRuYjhSX1Q5clZIQkFzVmUxNGx4eXhCN3JET3F5Q3RQRHlPc1VQdzg2V2lxbGU2VEJVVGtj?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Ticker News",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-20T23:52:31+00:00",
+   "fetched": "2026-12-21T00:17:15.617682+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "bd2ffd2a1852ce0c",
    "src_group": "khac",
    "src_country": "EU",
@@ -1004,6 +1058,31 @@
    "groups": [
     "khac"
    ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "50c5b6c4986ce2a7",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "Japan Working Holiday Visa for New Zealanders: 2027 Guide - pvtistes.net",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBQY0d1RmhqeHBpbWxUSDhNdmw0Rl80ZU54dUI1TmtnY0xPeUxuOGR1Q0pTSTFENnZ2MGZ4T3NGM2hudnhwWkh3cEJ5QlZzV2dqUEdQSjRSMXdqTjU0R2RhU0p0R2hXeEUwVkJqclFzWG1VSHZQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "pvtistes.net",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-20T22:29:16+00:00",
+   "fetched": "2026-12-21T00:17:15.617682+00:00",
+   "visas": [],
+   "groups": [],
    "lang": "en",
    "policy": false,
    "direction": null,
@@ -3682,6 +3761,35 @@
    "score": 1.5
   },
   {
+   "id": "b7b4eca331f2dd29",
+   "src_group": null,
+   "src_country": "US",
+   "title": "U.S. Senate Rejects Effort to Block Fixed Stay Limits for International Students - INDIA New England News",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWHluYk8xMUZ1YjA0LWUweTI3TEl3UnE4OTNXSVhtLXFGZzR2dTFkRXJIcW5YY3AtLVhFRGZ3LUFRcHlMRlZmcUdNNTNsSEkzcjY0eHQyS3dZdmxqazRHeE02TVpPZlVILV9FSmlXRVdsblliR1RiZEhEVDlBM3ZRR2tIX2lHX2M2US1IX0tHX2FYT056dDhTMkMwWGFSRTN0R0dseS1vWUI0dmFi?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "INDIA New England News",
+   "country": "US",
+   "type": "news",
+   "source": "us-student",
+   "published": "2026-12-19T02:10:21+00:00",
+   "fetched": "2026-12-21T00:17:15.617682+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
    "id": "3189dc99a18224f4",
    "src_group": "khac",
    "src_country": "US",
@@ -3788,6 +3896,35 @@
    "programs": [],
    "si": false,
    "score": 1.5
+  },
+  {
+   "id": "215a41a2255ef4f1",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Global Immigration Partners Publishes 2027 Guidance on E-2 Visa Business Eligibility and Investment Requirements - The Courier-Journal",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPZGV4SktKRVZrZk8yMG51UzhXNlFlXzZybnVoQmc3dnFFRDVUX1FpMTBtZ1JicERIeHNCS2xqVUJFRmUtNURQZmJfTTR3Nl9HOU9HNzFNYzA2aXcwc01nbzFhN01jazZEWk02OGlhQjJ3Q1JQUHJJUXpSclZTUVRJa2hmaXdkSHdEYmhEOGtvRXo1andtcjRlVko3N2N3WjZtNHB3aWJxWDJUQTM2d1RhTE1ENzlNLXN3aUNUQl9FbzdTdkZscWxqR004S3RaMVQ0eC1qX0djS3R4Tmw1a19PUDlaXzEyNGZVNllZZC1EeGVub0FKWUxhVnhGbzNGU2o3QXc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Courier-Journal",
+   "country": "US",
+   "type": "news",
+   "source": "us-l1-e2",
+   "published": "2026-12-18T21:47:04+00:00",
+   "fetched": "2026-12-21T00:17:15.617682+00:00",
+   "visas": [
+    "l1-e2"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "193d94450d2183aa",
