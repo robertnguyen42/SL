@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T12:33:08.773055+00:00",
+ "updated": "2026-12-21T13:04:58.273544+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 30
+   "count": 29
   },
   {
    "id": "au-travel-vn",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 29
+   "count": 35
   },
   {
    "id": "nz-travel-vn",
@@ -471,8 +471,8 @@
   {
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
-   "ok": true,
-   "count": 9
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-skilled",
@@ -538,7 +538,7 @@
    "id": "au-sheet-tay-nghe-1",
    "name": "Sheet – Úc – Tay nghề (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-sheet-tay-nghe-2",
@@ -562,13 +562,13 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 36
+   "count": 35
   },
   {
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 23
+   "count": 24
   },
   {
    "id": "us-eb5",
@@ -784,7 +784,7 @@
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 39
+   "count": 40
   },
   {
    "id": "eu-family",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 39
+   "count": 40
   },
   {
    "id": "nz-family",
@@ -958,7 +958,7 @@
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
    "ok": true,
-   "count": 35
+   "count": 38
   },
   {
    "id": "cb-antigua",
@@ -986,6 +986,33 @@
   }
  ],
  "items": [
+  {
+   "id": "2997e6b2e8a3bad9",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Carpentaria Marine Expands Fleet with New Offshore Support Vessel - Offshore Engineer Magazine",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRlE5UmM2blZ5SGNrWlhIV2FHSVNIVjVlQkNiQWVFRkh0RGpQaEtPT0ZjQ1M0THpPa3Boc2VTYnVtdnVkNkhrOTgtVjNoanRsYkVPalJSOHBKUmNWeU5QT3E0ZEJwdnQ5OTFLakdOLWVJbGhiZlNZOWVGVEsyOS1seDUwQ1FGa3dyb2I2aHUzNHdFNE55SjVtZUtZLUhmdE4xOUl6LURR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Offshore Engineer Magazine",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-1",
+   "published": "2026-12-21T12:39:56+00:00",
+   "fetched": "2026-12-21T13:04:58.273544+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
   {
    "id": "ae70b19b1a17f6f4",
    "src_group": "chung",
@@ -1100,6 +1127,33 @@
    "programs": [],
    "si": false,
    "score": 1.5
+  },
+  {
+   "id": "9faf3e8698efbabd",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Military shoots down onshore wind on Baltic Sea's largest island: 'Complete disaster' - Recharge News",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcTlDTWxJTDNYYjhVV04wSTVsMkRQLTBuQ2pmMmhvdlBfVFhzek92dDVUejUzdHJoc21wY2RveHJtc2NkTHFaUWZmbHVNMU9uT3ZCZXl3V05xWlZwb09nUDY1Q19wN01WbXpoWHl0VVFoNmh4STBrYkR5TEZjT1ltanNCSDNFOUNLNHNtZk5Oc2N4LXNpdDNveXplR1FScFVqd2MwMmRUMWhTTmhaSHRjMmt5VVgtS0lzVDlnYWJnNEdfOE1uTkp2WFdUR3Z4VDdaRFJJcA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Recharge News",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-1",
+   "published": "2026-12-21T11:10:52+00:00",
+   "fetched": "2026-12-21T13:04:58.273544+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "5c17d3320255b62b",
@@ -304488,35 +304542,6 @@
    "tier": "gov",
    "programs": [],
    "si": false
-  },
-  {
-   "id": "86377c613c90101f",
-   "src_group": null,
-   "src_country": "NZ",
-   "title": "Eligible occupations for the SMC Trades and Technician pathway - Immigration New Zealand",
-   "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOT3dCVUZaUnJzc2ExQVNyd3NsdDVpQmNmQXNhT0NPZ1piQ25oclZMR1l1TzA4NFlZVDdNTHZMTE9RdDU2cklIQU5PbVdaYVNabnpvR1FId1lMZzBLVVZlRjd1V2ZvN3kyZWRELXV0M00wamNkOWlGMHpRdzdzQmcwVXE4OGVpamNLeno2MjVBZ3BHZVMyZmpaZTNLODhxOXJ6SE1pVzU0Q29JYXdIeENWRENrOTk3Y0ZJRmZOMVhobDlKbldROHRmWXhJb1JDOHdxTm5TYWhFb1JxU0VKZGtVaC11QmZtdUVxNlotdGRKTEJldjhxRFBmeGd4RTR2bFYzMUgxUDIzZ0hBUHdzN185YXJNVU9peEZ0S0ZNN2dVZy1CQ0NQcThENjJEQXZzLUxpQ1hscTRiYVYzX3N3X2F1M3R3?oc=5",
-   "summary": "",
-   "src_summary": false,
-   "publisher": "Immigration New Zealand",
-   "country": "NZ",
-   "type": "official",
-   "source": "nz-gov",
-   "published": "2026-08-23T13:04:41+00:00",
-   "fetched": "2026-11-18T18:07:49.901291+00:00",
-   "visas": [
-    "smc"
-   ],
-   "groups": [
-    "tay-nghe"
-   ],
-   "lang": "en",
-   "policy": true,
-   "direction": null,
-   "prio": true,
-   "tier": "gov",
-   "programs": [],
-   "si": false,
-   "score": 7.0
   }
  ]
 }
