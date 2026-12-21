@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T06:09:31.295925+00:00",
+ "updated": "2026-12-21T06:41:16.725419+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 31
+   "count": 32
   },
   {
    "id": "nz-travel-vn",
@@ -562,7 +562,7 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 37
+   "count": 36
   },
   {
    "id": "au-sheet-khac-1",
@@ -658,7 +658,7 @@
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "id": "us-sheet-khac-2",
@@ -856,7 +856,7 @@
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
    "ok": true,
-   "count": 25
+   "count": 24
   },
   {
    "id": "nz-investor",
@@ -957,8 +957,8 @@
   {
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 39
   },
   {
    "id": "cb-antigua",
@@ -969,8 +969,8 @@
   {
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
-   "ok": true,
-   "count": 29
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "cb-dominica",
@@ -1407,6 +1407,31 @@
    "source": "au-en",
    "published": "2026-12-20T20:40:47+00:00",
    "fetched": "2026-12-20T21:36:22.679232+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "355c6fb7602c5290",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "ESTA Jan 2027 67.500 put (ESTA270115P00067500) stock price, news, quote and history - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9jaDNoYmwwQ0Nwcjh5aVQ2ZnVVZ3Q2NWFzd2cyRWZkbXNwUlE3dF9NazFERmlMQkZoU2lOUG9aS0JKQ3RoMlFaVG9LT0FERWpKLVF1RF9GQUdsYXY2ZHVJWWRTVHZrdw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yahoo Finance UK",
+   "country": "EU",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-20T20:36:48+00:00",
+   "fetched": "2026-12-21T06:41:16.725419+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
