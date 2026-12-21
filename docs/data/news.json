@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T07:44:47.959569+00:00",
+ "updated": "2026-12-21T08:16:33.215268+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -340,13 +340,13 @@
    "id": "au-gov-immi",
    "name": "Home Affairs Úc – Tin di trú",
    "ok": true,
-   "count": 7
+   "count": 6
   },
   {
    "id": "au-gov-minister",
    "name": "Bộ trưởng Nội vụ / Di trú Úc",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "us-gov-uscis",
@@ -369,14 +369,14 @@
   {
    "id": "ca-gov-canada",
    "name": "Canada.ca – Di trú",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 4
   },
   {
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
    "ok": true,
-   "count": 23
+   "count": 22
   },
   {
    "id": "cb-gov",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 31
+   "count": 30
   },
   {
    "id": "nz-travel-vn",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 31
+   "count": 30
   },
   {
    "id": "au-du-lich-vi",
@@ -495,8 +495,8 @@
   {
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "au-partner",
@@ -543,8 +543,8 @@
   {
    "id": "au-sheet-tay-nghe-2",
    "name": "Sheet – Úc – Tay nghề (2)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-tay-nghe-3",
@@ -556,7 +556,7 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-sheet-dau-tu-1",
@@ -568,7 +568,7 @@
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 25
+   "count": 23
   },
   {
    "id": "us-eb5",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 35
+   "count": 33
   },
   {
    "id": "eu-golden-visa",
@@ -784,7 +784,7 @@
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 40
+   "count": 39
   },
   {
    "id": "eu-family",
@@ -801,8 +801,8 @@
   {
    "id": "eu-uk",
    "name": "Google News – Châu Âu – Anh (UK) · Skilled Worker, Du học, ILR",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-sheet-chung-1",
@@ -837,26 +837,26 @@
   {
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 11
   },
   {
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 31
+   "count": 30
   },
   {
    "id": "nz-smc",
    "name": "Google News – New Zealand – Skilled Migrant · Định cư tay nghề",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
    "ok": true,
-   "count": 24
+   "count": 23
   },
   {
    "id": "nz-investor",
@@ -867,8 +867,8 @@
   {
    "id": "nz-business",
    "name": "Google News – New Zealand – Doanh nhân · Business Investor",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 3
   },
   {
    "id": "nz-student",
@@ -885,8 +885,8 @@
   {
    "id": "nz-family",
    "name": "Google News – New Zealand – Bảo lãnh gia đình · Parent Boost",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 7
   },
   {
    "id": "nz-residence",
@@ -915,8 +915,8 @@
   {
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 23
   },
   {
    "id": "ae-sheet-chung-2",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -939,14 +939,14 @@
   {
    "id": "ae-sheet-khac-1",
    "name": "Sheet – Dubai (UAE) – Khác (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 2
   },
   {
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "cb-grenada",
@@ -957,8 +957,8 @@
   {
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 38
   },
   {
    "id": "cb-antigua",
@@ -986,6 +986,65 @@
   }
  ],
  "items": [
+  {
+   "id": "18bbcde76d02cfca",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "New Zealand extends post-study work visa to more foreign graduates - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNc1ZESHVIY0g5SUt2cy15TG03VjQ0ZTREQXpLek4wMDBFWUNTR05aUGRORDJrTEVsekdrcUJoaHRlWWZwVS1jel9QUXRxWWdweWJia3pQWVdUYUhWbHNMZjZrSlllMTVsSmdqSXZyUDhPYkY2RVV0eV9nSDdBUFdyZUg5MDdGTXRnRUFaTFZxQ3BKSmdqOXh1VWIxQQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-student",
+   "published": "2026-12-21T08:14:07+00:00",
+   "fetched": "2026-12-21T08:16:33.215268+00:00",
+   "visas": [
+    "aewv",
+    "post-study"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "d63c825ec899e886",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "Turkiye Citizenship by Investment: 1 Property Route, 5 Money Routes, and a New Permit for Smaller Investors - stupidDOPE",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOclo1c3NiU01kYnp0Q0RmckdHOGpWb0NkanJaVm5rd0ZPcUI3cGhyUVV2U2hYYkxadFlXVGR0VnloSUpoVEJUZHlyZ01MMlpaRWZ6cEJ0VXhDTVZnWVdlNkxxZ1NqWTR2cFRlbnQ4RkFiQjMtTXRJMEhVSzZmN0EtN1hwazMybWRnMlJyS3N1V0k1cmhMTk85YnZDVVRDNkdaU0NiNlMxSlZvMXBydVBONFl6QWVJeVRaaktYSHkxNVlzMEk4dEtuQ2hkNmNwbFBtR0E?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "stupidDOPE",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-investor",
+   "published": "2026-12-21T08:00:59+00:00",
+   "fetched": "2026-12-21T08:16:33.215268+00:00",
+   "visas": [
+    "residence"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "a3271d33cfd7a965",
    "src_group": "dau-tu",
@@ -15081,6 +15140,35 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "40c3fcaff7e64d4f",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "Huntington Green List Lacks Inspection Records for 47 Units - cwibc.co.id",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHOTlPUklneU1lZ3hIb0lkLUw3SEhheVJMcUp6NVl2ZWdLVzRYMTVTbG1JYzZ6Q1NEWXlMbEJEZG0xZGk0OUlKNkUxd2N1UDdrQTNxQlpOQWRFNjlfcmY1VHJ3WEJocEpLUTg5ald6Mks?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "cwibc.co.id",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-smc",
+   "published": "2026-12-16T12:06:56+00:00",
+   "fetched": "2026-12-21T08:16:33.215268+00:00",
+   "visas": [
+    "smc"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
   },
   {
    "id": "42a18532b321db97",
@@ -94416,6 +94504,31 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "729a9a6347724059",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Why Ottawa’s latest immigration targets don’t tell the full story: Nino Melikidze and Steven Paolasini for Inside Policy - The Macdonald-Laurier Institute",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQY0tkVjF4ejhSQTJQVFhkMmN5bU1xeEZtSlpOWW5TSl9KdU9oQUtJdXlINnZwcE95V2l1MUo1eVNFazJJWkE4VGFuTmJOOUdKV0hNOXA4QkpxS3I0Tkt4VG9nNTMtNGtQRGIxaUVydVl3bk9GcExBTnZkQzlKUHNBRkpxaWJKUXFieUdYaWJDbEM2LVloY3owMHJWekRpV0hUZXFxTXZFSUluNDdKdl9xYkRtZVEtcUR1UVdhVlRLc1l0bTNWMHBBXzFPUzR2dVBrY0otX2tzczBNdWR2SDVv?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Macdonald-Laurier Institute",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-startup",
+   "published": "2026-11-24T08:00:00+00:00",
+   "fetched": "2026-12-21T08:16:33.215268+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "083c428e070bee1f",
