@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T10:25:46.133903+00:00",
+ "updated": "2026-12-21T10:57:36.021140+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -327,8 +327,8 @@
   {
    "id": "nz-gov",
    "name": "Immigration New Zealand",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "nz-en",
@@ -369,8 +369,8 @@
   {
    "id": "ca-gov-canada",
    "name": "Canada.ca – Di trú",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 4
   },
   {
    "id": "ae-wam",
@@ -435,8 +435,8 @@
   {
    "id": "au-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch AU",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "ca-du-lich-vi",
@@ -718,7 +718,7 @@
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
    "ok": true,
-   "count": 38
+   "count": 40
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -766,13 +766,13 @@
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
    "ok": true,
-   "count": 15
+   "count": 16
   },
   {
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "id": "eu-student",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "id": "nz-smc",
@@ -856,7 +856,7 @@
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
    "ok": true,
-   "count": 22
+   "count": 21
   },
   {
    "id": "nz-investor",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 35
+   "count": 36
   },
   {
    "id": "nz-family",
@@ -904,7 +904,7 @@
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -915,14 +915,14 @@
   {
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 23
   },
   {
    "id": "ae-sheet-chung-2",
    "name": "Sheet – Dubai (UAE) – Chung các loại (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 3
   },
   {
    "id": "ae-sheet-dau-tu-1",
@@ -951,8 +951,8 @@
   {
    "id": "cb-grenada",
    "name": "Google News – Caribe – Grenada · CBI",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "cb-st-kitts",
@@ -1014,6 +1014,33 @@
    "programs": [],
    "si": false,
    "score": 4.0
+  },
+  {
+   "id": "9b9435e4a0957aa2",
+   "src_group": null,
+   "src_country": "CB",
+   "title": "Global Mobility As An Asset Class: Inside The Top Five Citizenship By Investment Programs In 2026 - Mena FN",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaHBVS3hFQnYtNmY3Q1FHN3YtazFPWlN0Q293Z2NvS1hxUWlxRFZOWGx2enNZMGRMRUN2X2l4UzlOODA2RU9SZzM2T3lkNmlPQ3Vrd1B1cmlzc3MzeGtTZXFKOXZ2THgwc3dNbGlscGVsR0ZQR21OWWtZYloxaVVHNUgyTFlDTy1jYm9lSFhxeHVwdDVMeHozY1MtQkhGdEhUQUJmZWQzdWd5Sl9vckVvVEh0ZWxudDJ3VmxiR1h3OWpqX0ln?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Mena FN",
+   "country": "CB",
+   "type": "news",
+   "source": "cb-en",
+   "published": "2026-12-21T10:15:18+00:00",
+   "fetched": "2026-12-21T10:57:36.021140+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [
+    "cb-cbi"
+   ],
+   "si": true,
+   "score": 4.5
   },
   {
    "id": "fb26b9bc9b104d77",
@@ -11321,6 +11348,31 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "0b0ca827b9ce7e7c",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Thailand Visa Requirements: From Short Stays to 20-Year Residency - Nomad Capitalist",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB5UkNPNVlFZzBWcjhaN2JkUW92ZGNEb0cxRkxFNTJfdmV3Z1BzZkxQdmRLMEQ5VmRyLVh0cVpYa0VwWDNfOXIxaGVIdUxjRmxYdWJNc1pBVldqTzJfUGxOQWlYaVpJYlE5Q0RycFU1SThYdF9vS2JDakRB?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Nomad Capitalist",
+   "country": "US",
+   "type": "news",
+   "source": "us-visitor",
+   "published": "2026-12-17T10:15:57+00:00",
+   "fetched": "2026-12-21T10:57:36.021140+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": -1.5
   },
   {
    "id": "99d334587cb3b9e3",
