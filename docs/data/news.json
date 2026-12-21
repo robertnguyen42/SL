@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T13:04:58.273544+00:00",
+ "updated": "2026-12-21T13:36:50.253431+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 35
+   "count": 29
   },
   {
    "id": "nz-travel-vn",
@@ -448,7 +448,7 @@
    "id": "eu-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch EU",
    "ok": true,
-   "count": 6
+   "count": 7
   },
   {
    "id": "nz-du-lich-vi",
@@ -471,8 +471,8 @@
   {
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 9
   },
   {
    "id": "au-skilled",
@@ -513,8 +513,8 @@
   {
    "id": "au-citizenship",
    "name": "Google News – Úc – Quốc tịch – Thường trú (PR)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-chung-1",
@@ -538,7 +538,7 @@
    "id": "au-sheet-tay-nghe-1",
    "name": "Sheet – Úc – Tay nghề (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "au-sheet-tay-nghe-2",
@@ -561,8 +561,8 @@
   {
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
-   "ok": true,
-   "count": 35
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-khac-1",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "id": "us-visa-bulletin",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 33
+   "count": 40
   },
   {
    "id": "eu-student",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 34
+   "count": 22
   },
   {
    "id": "nz-smc",
@@ -904,7 +904,7 @@
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -12370,6 +12370,35 @@
    "score": 0.0
   },
   {
+   "id": "e767169c73091064",
+   "src_group": "tay-nghe",
+   "src_country": "CA",
+   "title": "LION E-Mobility AG (LMIA.F) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1bXZiTUVENERxamNNUTJzZTdsSENvRDVBUTlVVHBPSF9kUkRWMW5ISk04Q3I5WDREeHV6VkU4TC1xZU9tZ0RXY01KMzlzN3owbmwzUGVjd2JsQWJtWXpVbkh1cDY?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yahoo! Finance Canada",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-tay-nghe-2",
+   "published": "2026-12-17T07:00:48+00:00",
+   "fetched": "2026-12-21T13:36:50.253431+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
    "id": "d3f8ce8bafdccc92",
    "src_group": null,
    "src_country": "NZ",
@@ -23335,6 +23364,37 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "e16e6efe89505a13",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Refugees in Tajikistan no longer need a work permit. What does this change? - Азия-Плюс",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTEtrd0QzbWc0SmpMSXc2bjNSUW5tWG8zYTF2djdmcUFXNGNmRHhic0h4QlBZR19DNFpwMjBiY2RMeGNxM2NUbzFaQlVMaU9vd2hpU0lFdDZ0eVR1dVU2Tjh0Z0tMNld6amc1V2Y1MXYtT0dySW5XaFd0UTFyZUN0RTVSd0dGUDBSbkxabFd2ODFEdXRCMGtIak1RTFRyYVdsZWZFcGtiVGhxZVBnQnpz?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Азия-Плюс",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-work",
+   "published": "2026-12-14T05:30:02+00:00",
+   "fetched": "2026-12-21T13:36:50.253431+00:00",
+   "visas": [
+    "work",
+    "asylum-policy"
+   ],
+   "groups": [
+    "chung",
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "7192efdc163a1f8e",
@@ -86795,6 +86855,31 @@
    "score": 0.0
   },
   {
+   "id": "b93f97766fde7dff",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Net migration drops to lowest outside Covid in nearly 30 years – but 137k fewer Brits now living in the UK, figures show - The Sun",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZ0c0SUNsRzYzRTl5YlFNcnZTQU42Y1VTSUx5SEtOMzRSVHE4NS1RcjNzbXpvOGU0a05fR1d0UG1iSlVISURnZ3VEa3ByNmF5aTVZcXVIUkVQYlZWS0Vla2tRdnlBLUtSU2pQdkU1alZmSUNoT2pMYkwwRFRRUHVnbUt2Rkp3QQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Sun",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-work",
+   "published": "2026-11-26T08:00:00+00:00",
+   "fetched": "2026-12-21T13:36:50.253431+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "39a007df45010fcd",
    "src_group": null,
    "src_country": "US",
@@ -99479,6 +99564,56 @@
    "groups": [
     "chung"
    ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "81cd6a748b1aad0e",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Jockey Detained by ICE in Ocean City Held Valid Work Permit - immigration-analytics.com",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcXpfR0h3X2RNTVpNVm5MQlZnNzRmMUYzamx6R2hET010bjdwU2J5cTZ6eWZwOW5NV0VYQ1BpZ0phNExubGhRN24wSWpTRzJmWVN5SjNpNkdZeHJnMWFndTliOFRTTm5TVHg1RzZzbmNQWDZoTDZsUWpwTURMY1FHd0lCckNFUVU?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "immigration-analytics.com",
+   "country": "US",
+   "type": "news",
+   "source": "eu-work",
+   "published": "2026-11-23T08:00:00+00:00",
+   "fetched": "2026-12-21T13:36:50.253431+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "92014afa30b1a7a6",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "ICE detains a 22-year-old Catalan student in the United States despite having a visa valid until 2029 - Demócrata",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQzBuaG43ZjBuc1JERlE1S2ZmZTRuZEl1LU1wNFJaX1VUcE96ZDlFOGEyUEVFeEZBVERqNTJOUkM1Y3RUc0lfWjc1SUdibmZlOXBHUHdaMmVrNXU3OVRKRF9EUjJ6R0stNkIwemEtdUQ3N2lZYmdKQzNlQ251cTNWNkVWM25JbUg3U0JEUGo2ZXZMVFFPQVNpa2ZweUQtY0xJOWdBQ2NzX2wwYXJxb00tcWVLNmtDUzI3NW1CLXoybk9kS3NuajFZQU9qWXpBd212cjBVSmV6eG4yZEho0gHiAUFVX3lxTE5DYWdINFJacE5QRmhXcTd3UWpNWlhpLXIyWmFiVnBmcFI4SkhIRnI0ZUQ0WmV3UWZDRDdIazdXMkp4X1FGQzVnNUo3MTFNU1AzYmVnVXVveG1Rei1uTW1xOTVLd09vYTBDeEpJRWJsWmg5NmxQV2ZFTno1dUFYNlY2cVhOT3NRMkRIcDgyamJQc2RGMEZQT1hJUEc1XzNHeFgyWjZCS0N5MUFXbE5PcHhxclc2dWs0R1hxYW1GTDdHUU1xX0lVeVpTNWVIZzhkaVJBeGNkUTNPM2JWVDVsTnBpd3c?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Demócrata",
+   "country": "US",
+   "type": "news",
+   "source": "eu-student",
+   "published": "2026-11-23T08:00:00+00:00",
+   "fetched": "2026-12-21T13:36:50.253431+00:00",
+   "visas": [],
+   "groups": [],
    "lang": "en",
    "policy": false,
    "direction": null,
