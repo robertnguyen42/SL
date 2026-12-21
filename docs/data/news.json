@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T04:32:09.921071+00:00",
+ "updated": "2026-12-21T04:34:12.326028+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -609,8 +609,8 @@
   {
    "id": "us-visa-bulletin",
    "name": "Google News – Mỹ – Visa Bulletin · Lịch chiếu khán",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-green-card",
@@ -663,8 +663,8 @@
   {
    "id": "us-sheet-khac-2",
    "name": "Sheet – Mỹ – Khác (2)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-express-entry",
@@ -856,7 +856,7 @@
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
    "ok": true,
-   "count": 25
+   "count": 26
   },
   {
    "id": "nz-investor",
@@ -999,7 +999,7 @@
    "type": "news",
    "source": "nz-investor",
    "published": "2026-12-21T04:18:27+00:00",
-   "fetched": "2026-12-21T04:32:09.921071+00:00",
+   "fetched": "2026-12-21T04:34:12.326028+00:00",
    "visas": [
     "investor"
    ],
@@ -1030,7 +1030,7 @@
    "type": "news",
    "source": "nz-en",
    "published": "2026-12-21T04:06:00+00:00",
-   "fetched": "2026-12-21T04:32:09.921071+00:00",
+   "fetched": "2026-12-21T04:34:12.326028+00:00",
    "visas": [
     "student"
    ],
@@ -1057,7 +1057,7 @@
    "type": "news",
    "source": "ae-sheet-chung-1",
    "published": "2026-12-21T03:01:21+00:00",
-   "fetched": "2026-12-21T03:28:27.741472+00:00",
+   "fetched": "2026-12-21T04:34:12.326028+00:00",
    "visas": [],
    "groups": [
     "chung"
@@ -1084,7 +1084,7 @@
    "type": "news",
    "source": "eu-du-lich-vi",
    "published": "2026-12-21T02:47:22+00:00",
-   "fetched": "2026-12-21T02:56:35.849225+00:00",
+   "fetched": "2026-12-21T04:34:12.326028+00:00",
    "visas": [],
    "groups": [],
    "lang": "vi",
@@ -1111,7 +1111,7 @@
    "type": "news",
    "source": "eu-work",
    "published": "2026-12-21T02:45:16+00:00",
-   "fetched": "2026-12-21T04:32:09.921071+00:00",
+   "fetched": "2026-12-21T04:34:12.326028+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -1136,7 +1136,7 @@
    "type": "news",
    "source": "us-eb5",
    "published": "2026-12-21T01:13:33+00:00",
-   "fetched": "2026-12-21T04:00:19.727930+00:00",
+   "fetched": "2026-12-21T04:34:12.326028+00:00",
    "visas": [
     "eb5"
    ],
@@ -1227,7 +1227,7 @@
    "type": "news",
    "source": "au-en",
    "published": "2026-12-21T00:00:00+00:00",
-   "fetched": "2026-12-21T01:52:52.602249+00:00",
+   "fetched": "2026-12-21T04:34:12.326028+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -8493,7 +8493,7 @@
    "type": "news",
    "source": "us-en",
    "published": "2026-12-17T19:02:25+00:00",
-   "fetched": "2026-12-21T01:52:52.602249+00:00",
+   "fetched": "2026-12-21T04:34:12.326028+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
