@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T00:17:15.617682+00:00",
+ "updated": "2026-12-21T00:49:07.777657+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -525,8 +525,8 @@
   {
    "id": "au-sheet-chung-2",
    "name": "Sheet – Úc – Chung các loại (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "au-sheet-chung-3",
@@ -544,13 +544,13 @@
    "id": "au-sheet-tay-nghe-2",
    "name": "Sheet – Úc – Tay nghề (2)",
    "ok": true,
-   "count": 40
+   "count": 0
   },
   {
    "id": "au-sheet-tay-nghe-3",
    "name": "Sheet – Úc – Tay nghề (3)",
    "ok": true,
-   "count": 2
+   "count": 3
   },
   {
    "id": "au-sheet-tay-nghe-4",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "nz-smc",
@@ -916,7 +916,7 @@
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 24
+   "count": 25
   },
   {
    "id": "ae-sheet-chung-2",
@@ -1216,6 +1216,31 @@
    "groups": [
     "khac"
    ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "6c46134c8855f950",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Home Affairs \"non-core online services\" hit by cyber attack - iTnews",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMXVCSjVCcEZFUGZNLXVuc1c5aXFWVjY5TlJCZlZWTlptcjdWMHJWYlFZcU0wX3VXcy03WjY1VW5PUGwxRE1jSGhEQXhuZXBUZEcyZXlkQ0dTSm03SFhwbWVrcXExUjR5SVZ4WGtFbnFsVjRUR29BUVBORlozdHN1NmlMYWtKZ2lSMVZxVlZmY0R2NTBncDFoNVZfdw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "iTnews",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-20T19:53:00+00:00",
+   "fetched": "2026-12-21T00:49:07.777657+00:00",
+   "visas": [],
+   "groups": [],
    "lang": "en",
    "policy": false,
    "direction": null,
