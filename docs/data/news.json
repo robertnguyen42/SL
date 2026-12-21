@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T14:40:26.093486+00:00",
+ "updated": "2026-12-21T15:12:14.583014+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -303,8 +303,8 @@
   {
    "id": "us-en",
    "name": "Google News – US Immigration",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-gov",
@@ -375,8 +375,8 @@
   {
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
-   "ok": true,
-   "count": 22
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "cb-gov",
@@ -472,7 +472,7 @@
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "au-skilled",
@@ -550,7 +550,7 @@
    "id": "au-sheet-tay-nghe-3",
    "name": "Sheet – Úc – Tay nghề (3)",
    "ok": true,
-   "count": 2
+   "count": 5
   },
   {
    "id": "au-sheet-tay-nghe-4",
@@ -603,8 +603,8 @@
   {
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 30
   },
   {
    "id": "us-visa-bulletin",
@@ -615,8 +615,8 @@
   {
    "id": "us-green-card",
    "name": "Google News – Mỹ – Thẻ xanh – Điều chỉnh tình trạng",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-citizenship",
@@ -706,7 +706,7 @@
    "id": "ca-pr-citizenship",
    "name": "Google News – Canada – Thường trú (PR) – Quốc tịch",
    "ok": true,
-   "count": 40
+   "count": 39
   },
   {
    "id": "ca-sheet-chung-1",
@@ -759,8 +759,8 @@
   {
    "id": "eu-citizenship-investment",
    "name": "Google News – Châu Âu – Quốc tịch đầu tư (Malta…)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-blue-card",
@@ -831,14 +831,14 @@
   {
    "id": "eu-sheet-khac-1",
    "name": "Sheet – Châu Âu – Khác (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
    "ok": true,
-   "count": 11
+   "count": 12
   },
   {
    "id": "eu-sheet-khac-3",
@@ -904,7 +904,7 @@
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -951,8 +951,8 @@
   {
    "id": "cb-grenada",
    "name": "Google News – Caribe – Grenada · CBI",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "cb-st-kitts",
@@ -986,6 +986,64 @@
   }
  ],
  "items": [
+  {
+   "id": "5bf4aa8e362b78a6",
+   "src_group": "chung",
+   "src_country": "US",
+   "title": "Pending Green Card Cases: Swiss Spouse Leaves, California Man Freed - immigration-analytics.com",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY0lqR251OFhRems5cWNXVXpsd0hRNThxaTE0dUZwdUNzd3FCcEF5bzF0azBJN19yelNCczlLWDZpUGpsOWpYc0RpM3pMbXZnbVB2aFNYZnpRRzA3SjJad1N6NUdCR2xsYkhWYzFkTHEtX21XWmE3dS1UTVpvR1lSWW1mb3g4aHhFc1VJ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "immigration-analytics.com",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-chung-1",
+   "published": "2026-12-21T14:59:49+00:00",
+   "fetched": "2026-12-21T15:12:14.583014+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "87afa7ddfad875fc",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Green card for Cubans | What USCIS requires beyond one year of physical presence in the United States and how to prove entry - El Cronista",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOaGhSM1g3bmE5Z0txbTlHdFhmbnktM3ZLWS1Kc3hWRkNXQWt3REtqelhJbTRWeS04eDN1bm1EVGFjOEEzOUNyQzlGbVpRV3E1a0NucWYzaXZsakR6UFRUaklOdFU0aEQySS1ScW5MWjZYZTR5N0hUa0tkT3hZTTdQNnBLaTR3RmE0YVJRTVFPeF9XdWNyQm5KWjFLYzlydFZ2MWo5dWswQlJkUUFrNENQREVfODdCcFRuWHN0TTVfYVRBWUoyMVJacXpBc3FGOU8xN0ZhenVMdGdXUG5fdXJDUXRjZ29uTl9mRWZZVGZsM0NEZjduMFE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "El Cronista",
+   "country": "US",
+   "type": "news",
+   "source": "us-green-card",
+   "published": "2026-12-21T14:32:05+00:00",
+   "fetched": "2026-12-21T15:12:14.583014+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
   {
    "id": "10a41280393288d5",
    "src_group": "dau-tu",
@@ -1532,6 +1590,31 @@
    "source": "au-en",
    "published": "2026-12-21T08:48:00+00:00",
    "fetched": "2026-12-21T09:53:50.377902+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "1f7f70dad7ab285d",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Germany expects record 6.5 GW net addition of onshore wind capacity in 2026 - Windtech International",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNX19RN1dYZUNJcTBnYjd5QmtBTUFqVnhtYklaRTlMc2JBVHoyMnAzVWl1d3NIU1VBYndlaVdhRlpDNGN4ZVRaVl9kN3h2Ymc4QUtKN0g4MXdfUHRpRExtb2MtZEdkQVJPbll6eTFoMHlZbnlPdDZEajctUmQtWW1DakE2Y1Npc0E4YmZ5MTNSampENWxUd3hFUWY4TmxvUThrMW1YR3g1ZDNJRmNISUlkN012aDBtUGg5bTViQW8wZHhfeVhLZzk0?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Windtech International",
+   "country": "EU",
+   "type": "news",
+   "source": "au-sheet-chung-1",
+   "published": "2026-12-21T08:42:20+00:00",
+   "fetched": "2026-12-21T15:12:14.583014+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -7551,6 +7634,35 @@
    ],
    "si": true,
    "score": 2.0
+  },
+  {
+   "id": "6c38eaa5fcfeba3b",
+   "src_group": "chung",
+   "src_country": "EU",
+   "title": "IATA and ACI Europe demand EU fix Schengen EES queues before summer 2027 - Air Traveler Club",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUzVLSG5WUGZqUXF6azFkaTBYYzFkT0gzVnQ2MWF2anVjR2FCVVZ4VTk5V2RnRjhRR3RIREJwdV9Nd2ZvQ2lhUTFjaEstVUQxQzgxQ3FIeGFNU2kyS2IxekhEZG1ieHltWmJYSTltd3ZRYTJMZER6R19Kcy1xUE9FSGppeV91Qmw0S2R0cGotbkNOV3h6WTRFOW1DYXQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Air Traveler Club",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-chung-1",
+   "published": "2026-12-18T07:20:07+00:00",
+   "fetched": "2026-12-21T15:12:14.583014+00:00",
+   "visas": [
+    "schengen"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "d20370cfadf318d8",
