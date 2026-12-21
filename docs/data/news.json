@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T01:21:00.093518+00:00",
+ "updated": "2026-12-21T01:52:52.602249+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -303,8 +303,8 @@
   {
    "id": "us-en",
    "name": "Google News – US Immigration",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-gov",
@@ -369,8 +369,8 @@
   {
    "id": "ca-gov-canada",
    "name": "Canada.ca – Di trú",
-   "ok": true,
-   "count": 3
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-wam",
@@ -382,7 +382,7 @@
    "id": "cb-gov",
    "name": "Đơn vị CBI chính phủ Caribe (Grenada, St Kitts, Antigua, St Lucia, Dominica)",
    "ok": true,
-   "count": 5
+   "count": 6
   },
   {
    "id": "cb-en",
@@ -699,8 +699,8 @@
   {
    "id": "ca-family",
    "name": "Google News – Canada – Bảo lãnh gia đình",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-pr-citizenship",
@@ -747,8 +747,8 @@
   {
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 36
   },
   {
    "id": "eu-golden-visa",
@@ -766,7 +766,7 @@
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
    "ok": true,
-   "count": 16
+   "count": 17
   },
   {
    "id": "eu-work",
@@ -856,7 +856,7 @@
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
    "ok": true,
-   "count": 27
+   "count": 26
   },
   {
    "id": "nz-investor",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "cb-grenada",
@@ -1045,6 +1045,31 @@
    "programs": [],
    "si": false,
    "score": -1.5
+  },
+  {
+   "id": "a82954236455fb43",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Watch Australia’s Home Affairs Unit Hacked in Wave of Attacks - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVk5vY1k4TjQtbmd6MzFYVFJvUXFyclhXbERNS2EwNkFNLUVLdG5FZmJzenVsNE55T3o0ZHduMGxEU2RZTlpFeGd6OGV0TDROZlM1Q0JxcU90LVhUMUliRjRkN2tOMUtPTEFfUlRBd2w1ODZCTVNwXzEwYW52a2pnYWpwUWhoNHRVdTE4Mk5Vb0ItcXBiT2hOa2pVNkJqUzNsdlhFSmtacFBtT01pbVFZ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Bloomberg.com",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-21T00:00:00+00:00",
+   "fetched": "2026-12-21T01:52:52.602249+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "3a5b9b57cf4f7748",
@@ -8234,6 +8259,31 @@
    "programs": [],
    "si": false,
    "score": 1.5
+  },
+  {
+   "id": "0b21ae1262b4282a",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Under a new USCIS update, immigrants must report address changes within 10 days or face fines of up to $5,000 and 30 days in prison - El Cronista",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNN2tQUXFpYzNCbzJ3Q1hCUnU2ajdLeUU0Nkd3NWIxZjFsZ3BwUW1CcV9PNlZZc05IekQ2ZjQ0TWtXa2g1aUtEUzhQTGNYazlhVk5kZ0pXdWJhRk9TbEhMc29oU2czZXJkTTFPS1pkTjJSaVpiUFFBVVpwUHFWd1ZaUnNQOUJ2aHYtQXFhT0NjdnJuOHQwYnVLT0J2bVk1YlVnLXlSbFRBMEphS3MxTlc4QllzOXYxbFMyMDdreWxfVjJ4Rjg2WXprYjVKQ014SkRpcU1tMWJLUk1xSXFYVXk0eVlPdGVvcGhaUzZSMWVUVzB4UXhfbHVCNFNnc0I5QQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "El Cronista",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-17T19:02:25+00:00",
+   "fetched": "2026-12-21T01:52:52.602249+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "74826a1a03c72d8e",
