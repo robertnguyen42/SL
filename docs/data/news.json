@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T02:24:44.108058+00:00",
+ "updated": "2026-12-21T02:56:35.849225+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -375,8 +375,8 @@
   {
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 22
   },
   {
    "id": "cb-gov",
@@ -448,7 +448,7 @@
    "id": "eu-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch EU",
    "ok": true,
-   "count": 5
+   "count": 6
   },
   {
    "id": "nz-du-lich-vi",
@@ -658,7 +658,7 @@
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "us-sheet-khac-2",
@@ -766,13 +766,13 @@
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
    "ok": true,
-   "count": 16
+   "count": 17
   },
   {
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 29
   },
   {
    "id": "eu-student",
@@ -801,8 +801,8 @@
   {
    "id": "eu-uk",
    "name": "Google News – Châu Âu – Anh (UK) · Skilled Worker, Du học, ILR",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-sheet-chung-1",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "id": "nz-smc",
@@ -861,8 +861,8 @@
   {
    "id": "nz-investor",
    "name": "Google News – New Zealand – Active Investor Plus · Đầu tư",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "nz-business",
@@ -904,7 +904,7 @@
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
    "ok": true,
-   "count": 13
+   "count": 12
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -986,6 +986,33 @@
   }
  ],
  "items": [
+  {
+   "id": "a24075217a13b1fd",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Châu Âu siết chặt quy định cấp thị thực Schengen cho công dân Nga - VOV.VN",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeEN3X3VPQm5JVGpDdy03dDlzdGxMaDl1OE5KdTB3WjJVVVVVWmJ5U3BHaGkwRmhuQWg2TkswUFYzWElndnhKNmxEOFphTkYtSk12dFh5Yk1KYXdMaWx0RHF4YXBScGhiNU5NVHcwenpTOHFBUTRvVjdJSFNMeVFORkd1Z2toQTd4TXYyWGhiajBIZHMxc3FSSy1sLWJGNnNNTVFyX2NmZTM?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "VOV.VN",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-du-lich-vi",
+   "published": "2026-12-21T02:47:22+00:00",
+   "fetched": "2026-12-21T02:56:35.849225+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "vi",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [
+    "travel-eu"
+   ],
+   "si": true,
+   "score": 4.5
+  },
   {
    "id": "22efe80c706fbf19",
    "src_group": "chung",
