@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T18:28:18.021131+00:00",
+ "updated": "2026-12-21T19:00:05.449150+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 27
+   "count": 29
   },
   {
    "id": "au-travel-vn",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "id": "nz-travel-vn",
@@ -424,7 +424,7 @@
    "id": "ae-travel-vn",
    "name": "Google News – Du lịch AE cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 7
+   "count": 5
   },
   {
    "id": "us-du-lich-vi",
@@ -466,7 +466,7 @@
    "id": "au-skills-in-demand",
    "name": "Google News – Úc – 482 · Tay nghề tạm trú (Skills in Demand)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-employer",
@@ -538,7 +538,7 @@
    "id": "au-sheet-tay-nghe-1",
    "name": "Sheet – Úc – Tay nghề (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "au-sheet-tay-nghe-2",
@@ -568,7 +568,7 @@
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 24
+   "count": 25
   },
   {
    "id": "us-eb5",
@@ -592,7 +592,7 @@
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "us-student",
@@ -657,8 +657,8 @@
   {
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
-   "ok": true,
-   "count": 9
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-sheet-khac-2",
@@ -705,8 +705,8 @@
   {
    "id": "ca-pr-citizenship",
    "name": "Google News – Canada – Thường trú (PR) – Quốc tịch",
-   "ok": true,
-   "count": 39
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-sheet-chung-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 33
+   "count": 35
   },
   {
    "id": "eu-golden-visa",
@@ -759,20 +759,20 @@
   {
    "id": "eu-citizenship-investment",
    "name": "Google News – Châu Âu – Quốc tịch đầu tư (Malta…)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
    "ok": true,
-   "count": 16
+   "count": 15
   },
   {
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 40
+   "count": 36
   },
   {
    "id": "eu-student",
@@ -783,8 +783,8 @@
   {
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-family",
@@ -807,8 +807,8 @@
   {
    "id": "eu-sheet-chung-1",
    "name": "Sheet – Châu Âu – Chung các loại (1)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-sheet-chung-2",
@@ -831,8 +831,8 @@
   {
    "id": "eu-sheet-khac-1",
    "name": "Sheet – Châu Âu – Khác (1)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-sheet-khac-2",
@@ -849,8 +849,8 @@
   {
    "id": "nz-smc",
    "name": "Google News – New Zealand – Skilled Migrant · Định cư tay nghề",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-aewv",
@@ -867,8 +867,8 @@
   {
    "id": "nz-business",
    "name": "Google News – New Zealand – Doanh nhân · Business Investor",
-   "ok": true,
-   "count": 3
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-student",
@@ -891,14 +891,14 @@
   {
    "id": "nz-residence",
    "name": "Google News – New Zealand – Thường trú – Quốc tịch",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-sheet-chung-1",
    "name": "Sheet – New Zealand – Chung các loại (1)",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-sheet-tay-nghe-1",
@@ -909,8 +909,8 @@
   {
    "id": "nz-sheet-dau-tu-1",
    "name": "Sheet – New Zealand – Đầu tư (1)",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-sheet-chung-1",
@@ -921,8 +921,8 @@
   {
    "id": "ae-sheet-chung-2",
    "name": "Sheet – Dubai (UAE) – Chung các loại (2)",
-   "ok": true,
-   "count": 3
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-sheet-dau-tu-1",
@@ -939,8 +939,8 @@
   {
    "id": "ae-sheet-khac-1",
    "name": "Sheet – Dubai (UAE) – Khác (1)",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-sheet-khac-2",
@@ -951,14 +951,14 @@
   {
    "id": "cb-grenada",
    "name": "Google News – Caribe – Grenada · CBI",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
    "ok": true,
-   "count": 38
+   "count": 39
   },
   {
    "id": "cb-antigua",
@@ -986,6 +986,35 @@
   }
  ],
  "items": [
+  {
+   "id": "ad6e0d12e3799741",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Families fear 'blanket' visitor visa refusals keeping them apart - ABC News & Headlines – Australian Broadcasting Corporation",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaXJockpibjdERFlMeWtPOUplWllHVXdqcHdkNjJlSU4tYmdZVUY2N3JfZU9NRW5BaWp3RWtxSXprWjA0M3k0bEhyaVd1c3JPLVAzU2RXMEtnX0k3Rm5VTExzdlFnUmg2TkJacEc2REN3cndOYXlvNFp0dENDS0lLRU1ySWs2eHdELTRyOHRBOFhqTTB4cW9lVGhjLWM?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-21T18:54:03+00:00",
+   "fetched": "2026-12-21T19:00:05.449150+00:00",
+   "visas": [
+    "visitor"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "9d915c0e1fce2685",
    "src_group": "dau-tu",
@@ -1015,6 +1044,31 @@
    ],
    "si": true,
    "score": 6.0
+  },
+  {
+   "id": "699426f96a4a270a",
+   "src_group": "khac",
+   "src_country": "CA",
+   "title": "UK ETA Needed From Ireland or No Automatic Entry After Jan. 5 - deeparrival.com",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOLUxZNzhUYXVDXzFkSWZ0Q1JzLVhVNG50ME5rYTM1YmtnbXJ4TmpzMmwzbndnbE9IUHJFN2w1SjUxWG1ZQkJ6UDFOTUJrSWVZQXc3dFQyalQtQTRrdGpnX2RiT1pEWkhKZXhyV1dpQnA3N0k1ZnQyX2s3azE3Q1EtNWt2NA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "deeparrival.com",
+   "country": "EU",
+   "type": "news",
+   "source": "ca-sheet-khac-1",
+   "published": "2026-12-21T17:53:45+00:00",
+   "fetched": "2026-12-21T19:00:05.449150+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "c0b21ff884d9a573",
@@ -1304,6 +1358,39 @@
    "programs": [],
    "si": false,
    "score": 1.5
+  },
+  {
+   "id": "4a68286b4e7b4d88",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Insights | DOL Final Rule Significantly Raises Prevailing Wage Levels for H-1B, H-1B1, E-3, and PERM Filings, Effective February 9, 2027 - Dorsey & Whitney LLP",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNSmlhVS1jbVFGUDk4U21MaUhjaUkwblBmaWFUMVRFcEhEUXZ0VU1kUVk5YmotMld3ejRlWmlfUGs5Y1llM2dCUEVCaUxEZjFOSzlqLWFsXzZUby1udFFrRWtzbXdxX2Jha2VrTWxvNVlScllDMmNSMmw0b2JCbEJkRzFtS3NtWVdDM2NSaGYtaDNaUGplTUo3M19BcXQ3OU9pWmhQNnNTV3U5bXhlT0lmYXVPbno5ME9Jb0FzQzBSTk54cTZrdmk0MzhPQ3YzSmVNYnBTcHB6dWpnQUVKb0k1N0drWjRoaFE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Dorsey & Whitney LLP",
+   "country": "US",
+   "type": "news",
+   "source": "us-h1b",
+   "published": "2026-12-21T14:58:39+00:00",
+   "fetched": "2026-12-21T19:00:05.449150+00:00",
+   "visas": [
+    "eb-work",
+    "h1b"
+   ],
+   "groups": [
+    "tay-nghe",
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [
+    "us-eb3"
+   ],
+   "si": true,
+   "score": 4.5
   },
   {
    "id": "87afa7ddfad875fc",
@@ -7161,6 +7248,33 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "3d13d0da3f02513e",
+   "src_group": "chung",
+   "src_country": "CA",
+   "title": "PEI Introduces New Restrictions On Non-Resident Property Purchases From January 2027 - Immigration.ca",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRWgwSHFMeEh3d2dtUGFaaW1DeU8xdzZQa19XeHVtZTJYWHFpb1hnS0U3ZTJzTTU1N0N4REpkT3NJZXVvejc2S0hMZmpzQ3laRjRRMU9RRFdLY3BxZVdqQmVHMnFjNlIzWFVvUEdvNF8xY1pQMTdEdk5meGVUN0owZXlyVS1qd1R2UmhNZldaNmxwb2xCZXRzeTk1QXFOYm9kSWFqcVBOZEZya0lU?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Immigration.ca",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-chung-2",
+   "published": "2026-12-18T14:00:00+00:00",
+   "fetched": "2026-12-21T19:00:05.449150+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 1.0
   },
   {
    "id": "eb1730299ecc784a",
