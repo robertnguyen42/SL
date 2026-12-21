@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:06:00.212766+00:00",
+ "updated": "2026-12-21T05:37:45.383687+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -382,7 +382,7 @@
    "id": "cb-gov",
    "name": "Đơn vị CBI chính phủ Caribe (Grenada, St Kitts, Antigua, St Lucia, Dominica)",
    "ok": true,
-   "count": 6
+   "count": 5
   },
   {
    "id": "cb-en",
@@ -423,8 +423,8 @@
   {
    "id": "ae-travel-vn",
    "name": "Google News – Du lịch AE cho công dân Việt Nam / ĐNA",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 7
   },
   {
    "id": "us-du-lich-vi",
@@ -705,8 +705,8 @@
   {
    "id": "ca-pr-citizenship",
    "name": "Google News – Canada – Thường trú (PR) – Quốc tịch",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-sheet-chung-1",
@@ -741,8 +741,8 @@
   {
    "id": "ca-sheet-dau-tu-2",
    "name": "Sheet – Canada – Đầu tư (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "ca-sheet-khac-1",
@@ -825,8 +825,8 @@
   {
    "id": "eu-sheet-dau-tu-2",
    "name": "Sheet – Châu Âu – Đầu tư (2)",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-sheet-khac-1",
@@ -843,8 +843,8 @@
   {
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
-   "ok": true,
-   "count": 31
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-smc",
@@ -904,7 +904,7 @@
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
    "ok": true,
-   "count": 12
+   "count": 11
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -916,7 +916,7 @@
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 25
+   "count": 24
   },
   {
    "id": "ae-sheet-chung-2",
@@ -970,7 +970,7 @@
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
    "ok": true,
-   "count": 30
+   "count": 29
   },
   {
    "id": "cb-dominica",
@@ -1114,6 +1114,33 @@
    "fetched": "2026-12-21T04:34:12.326028+00:00",
    "visas": [],
    "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "9ec14461e1954f10",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "InfraRed acquires 220 MW of onshore wind from Northland Power in New York - energynews.pro",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQV29QVmZFVF85cjZlbkJGZjdhblFnY0tmdVNvQlY2UklQNDNUV3BleWpaQVcyNE1MM0RScXNGamUzaGZLdG95T3hsenAxSFI4cDI3ZDZ2VE92OTJzWnV2ajVsZGRNY1FrdFBtdzRvbUZsNTV6NkdBcVBTcU42SS15emJuOHQwN1lIaDhuZ3VFVXNaQ05jdGZfTzEzOEpLb2hJ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "energynews.pro",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-1",
+   "published": "2026-12-21T02:02:02+00:00",
+   "fetched": "2026-12-21T05:37:45.383687+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
    "lang": "en",
    "policy": false,
    "direction": null,
@@ -1305,6 +1332,31 @@
    "source": "nz-en",
    "published": "2026-12-20T22:29:16+00:00",
    "fetched": "2026-12-21T00:17:15.617682+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "08f4d03be4e99312",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "ESTA Jan 2027 62.500 put (ESTA270115P00062500) Seasonal returns chart - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80bWdlbkhPek9OalI3RGl3SUpMWGZLb2s2R2VmQXgydHFHMmF4anM5a2xxRG5vRmI1bDY4N2I3d1dSNDNJNkZYOXkwcDRSeDBDVXpsc1c4WlgzU2dKaGJJcDJGa2I5bnJ6Rkk3S2ZXSkJ5T3lrbHc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yahoo Finance UK",
+   "country": "EU",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-20T21:38:57+00:00",
+   "fetched": "2026-12-21T05:37:45.383687+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
