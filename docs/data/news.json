@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T09:51:52.645138+00:00",
+ "updated": "2026-12-21T09:53:50.377902+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -813,8 +813,8 @@
   {
    "id": "eu-sheet-chung-2",
    "name": "Sheet – Châu Âu – Chung các loại (2)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-sheet-dau-tu-1",
@@ -837,8 +837,8 @@
   {
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 11
   },
   {
    "id": "eu-sheet-khac-3",
@@ -999,7 +999,7 @@
    "type": "news",
    "source": "eu-sheet-khac-3",
    "published": "2026-12-21T09:37:54+00:00",
-   "fetched": "2026-12-21T09:51:52.645138+00:00",
+   "fetched": "2026-12-21T09:53:50.377902+00:00",
    "visas": [
     "digital-nomad"
    ],
@@ -1028,7 +1028,7 @@
    "type": "news",
    "source": "au-skilled",
    "published": "2026-12-21T08:56:08+00:00",
-   "fetched": "2026-12-21T09:20:03.921210+00:00",
+   "fetched": "2026-12-21T09:53:50.377902+00:00",
    "visas": [],
    "groups": [
     "tay-nghe"
@@ -1057,7 +1057,7 @@
    "type": "news",
    "source": "au-en",
    "published": "2026-12-21T08:48:00+00:00",
-   "fetched": "2026-12-21T09:20:03.921210+00:00",
+   "fetched": "2026-12-21T09:53:50.377902+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -1073,16 +1073,16 @@
    "id": "18bbcde76d02cfca",
    "src_group": null,
    "src_country": "NZ",
-   "title": "New Zealand extends post-study work visa to more foreign graduates - Legit.ng",
+   "title": "New Zealand Allows More Foreign Graduates to Qualify for Post-Study Work Visas - Legit.ng",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNc1ZESHVIY0g5SUt2cy15TG03VjQ0ZTREQXpLek4wMDBFWUNTR05aUGRORDJrTEVsekdrcUJoaHRlWWZwVS1jel9QUXRxWWdweWJia3pQWVdUYUhWbHNMZjZrSlllMTVsSmdqSXZyUDhPYkY2RVV0eV9nSDdBUFdyZUg5MDdGTXRnRUFaTFZxQ3BKSmdqOXh1VWIxQQ?oc=5",
    "summary": "",
    "src_summary": false,
    "publisher": "Legit.ng",
    "country": "NZ",
    "type": "news",
-   "source": "nz-student",
+   "source": "nz-en",
    "published": "2026-12-21T08:14:07+00:00",
-   "fetched": "2026-12-21T08:16:33.215268+00:00",
+   "fetched": "2026-12-21T09:53:50.377902+00:00",
    "visas": [
     "aewv",
     "post-study"
@@ -1112,7 +1112,7 @@
    "type": "news",
    "source": "nz-investor",
    "published": "2026-12-21T08:00:59+00:00",
-   "fetched": "2026-12-21T08:16:33.215268+00:00",
+   "fetched": "2026-12-21T09:53:50.377902+00:00",
    "visas": [
     "residence"
    ],
@@ -1141,7 +1141,7 @@
    "type": "news",
    "source": "au-sheet-tay-nghe-2",
    "published": "2026-12-21T08:00:00+00:00",
-   "fetched": "2026-12-21T08:48:16.974054+00:00",
+   "fetched": "2026-12-21T09:53:50.377902+00:00",
    "visas": [],
    "groups": [
     "tay-nghe"
@@ -1170,7 +1170,7 @@
    "type": "news",
    "source": "ae-sheet-khac-2",
    "published": "2026-12-21T07:49:57+00:00",
-   "fetched": "2026-12-21T08:48:16.974054+00:00",
+   "fetched": "2026-12-21T09:53:50.377902+00:00",
    "visas": [],
    "groups": [
     "khac"
@@ -5270,6 +5270,31 @@
    "programs": [],
    "si": false,
    "score": -1.5
+  },
+  {
+   "id": "b5b685ef3f3ec927",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Majority of permanent migrants a federal budget drain - The Institute Of Public Affairs",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZUxGY2pvNHhGMHRCdmtvVnlrT3FramliZEpOc3lyN2U5VDBLeUQwOVlXV21HbzRXdWw4WXFDdmlocGVNNmU5cG0wUzM0cWVJZnFYbDZpU3V0c1VFZFFoS01PTlJhM0JnOWM1ZXp2UDJpTWV2S2tXR1pPUHZKQ2dBNW9GSzVVR2NnZ05Ld0VOREhnRTRicnoySWtVRXFYNGplWTJqanQyLWRWWFU3cUN3?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Institute Of Public Affairs",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-18T18:02:13+00:00",
+   "fetched": "2026-12-21T09:53:50.377902+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "49610ba046c8f4a2",
@@ -15320,7 +15345,7 @@
    "type": "news",
    "source": "nz-smc",
    "published": "2026-12-16T12:06:56+00:00",
-   "fetched": "2026-12-21T08:16:33.215268+00:00",
+   "fetched": "2026-12-21T09:53:50.377902+00:00",
    "visas": [
     "smc"
    ],
@@ -16018,7 +16043,7 @@
    "type": "news",
    "source": "us-sheet-khac-2",
    "published": "2026-12-16T08:00:00+00:00",
-   "fetched": "2026-12-21T08:48:16.974054+00:00",
+   "fetched": "2026-12-21T09:53:50.377902+00:00",
    "visas": [],
    "groups": [
     "khac"
@@ -41897,6 +41922,35 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "0ac072949bdadaba",
+   "src_group": "chung",
+   "src_country": "EU",
+   "title": "Germany | Updated EU Blue Card salary thresholds effective Jan. 1, 2027 - BAL Immigration Law",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcnh4OC1OVUVlblItc25iM250R0UzZmF2QlEtcXpGOVpxaFkyNDR3TmQyX3BUeWkyUFdPcTh4dDM1cjd0T0NQWGFjSFdSZlNKXzJTTlZ2MzBYT2NfZGhBMmh5dkl4Wnc0Nnh5ZkVBdWtMOExucnpTUTRiSkNYWE5FekFySHJJa0lVQjZ5V3Z0eS1WYnlpY0stY0VBdUwyc2JMRTJJcGllNVo?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "BAL Immigration Law",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-chung-1",
+   "published": "2026-12-07T19:39:13+00:00",
+   "fetched": "2026-12-21T09:53:50.377902+00:00",
+   "visas": [
+    "blue-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "277e246b21874e20",
@@ -94711,7 +94765,7 @@
    "type": "news",
    "source": "ca-startup",
    "published": "2026-11-24T08:00:00+00:00",
-   "fetched": "2026-12-21T08:16:33.215268+00:00",
+   "fetched": "2026-12-21T09:53:50.377902+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
