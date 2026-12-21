@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:42:42.763499+00:00",
+ "updated": "2026-12-21T23:14:29.182313+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -424,7 +424,7 @@
    "id": "ae-travel-vn",
    "name": "Google News – Du lịch AE cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "id": "us-du-lich-vi",
@@ -466,13 +466,13 @@
    "id": "au-skills-in-demand",
    "name": "Google News – Úc – 482 · Tay nghề tạm trú (Skills in Demand)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "au-skilled",
@@ -538,7 +538,7 @@
    "id": "au-sheet-tay-nghe-1",
    "name": "Sheet – Úc – Tay nghề (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-sheet-tay-nghe-2",
@@ -556,25 +556,25 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 36
+   "count": 35
   },
   {
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 35
+   "count": 32
   },
   {
    "id": "us-eb5",
    "name": "Google News – Mỹ – EB-5 · Đầu tư định cư",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-eb-work",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "id": "us-visa-bulletin",
@@ -838,7 +838,7 @@
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
    "ok": true,
-   "count": 14
+   "count": 13
   },
   {
    "id": "eu-sheet-khac-3",
@@ -856,7 +856,7 @@
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
    "ok": true,
-   "count": 18
+   "count": 17
   },
   {
    "id": "nz-investor",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 38
+   "count": 37
   },
   {
    "id": "nz-family",
@@ -958,7 +958,7 @@
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
    "ok": true,
-   "count": 38
+   "count": 39
   },
   {
    "id": "cb-antigua",
@@ -986,6 +986,33 @@
   }
  ],
  "items": [
+  {
+   "id": "eb259bc57f807d4d",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Offshore infrastructure supports diverse shark and ray communities in Gippsland Basin - The Australian Institute of Marine Science | AIMS",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaW9MV1I4UUtyaDVLZjh0UjZYVnB4dFVBWUdkRWU3MTlLZF9vbnZsbDNGRlppZXVyeGlzWFloNWZjLTBkVzFPblVmX3N4cTJ0M21rV20yYWNtN0ZTU1oxODdDdDJKbTdlNzkwR1JwV0dSQVB6ZXFRZ1Bud2Q4X1RYdVRMV1plNVRvSDNwNHhaVG5YNDVqSGQ4YzZDYjJuU2taZXhRSlFvTV9aZG96b1d5SHFQZUpmNjgzQ1p0SS05UjFHM1NraXp2cm14aGJrbV9Zc21iRVVhQ0Vudw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Australian Institute of Marine Science | AIMS",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-1",
+   "published": "2026-12-21T22:50:15+00:00",
+   "fetched": "2026-12-21T23:14:29.182313+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "0c9a55ae0ebca652",
    "src_group": null,
@@ -1043,6 +1070,35 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "6df4eb0ede0989cd",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia - Study Abroad 2027: 7 countries changing Student Visa And Work rules - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaDZja2dSc0FTT0lsR2tVMWVYaDY2ZUt3TndubGI0VTRrV0JNR1JuVXNxZ1lLOEZqMC1OTVB0MW1fVWY3NmFzMFphdnhzNHp2YWxtalAyQ2g2d1JnNTZ5QzhkTVItajZvVXJJR2R5VllwVzI2a1lTZ2dDQk9YeWdKUDNnY3BuQlBkVEFRSGVlUnpyb1pFdUxPeHV4ZzVRaW1TLUR4ZGdYMFJfcGo1b2k3VGVsZkt1Z2lkWlJBOVVMUzFmWGh1QW9tZkhUNEJCc2t2dU9NVw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Economic Times",
+   "country": "AU",
+   "type": "news",
+   "source": "au-student",
+   "published": "2026-12-21T21:50:31+00:00",
+   "fetched": "2026-12-21T23:14:29.182313+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
   },
   {
    "id": "7193b894be6209b9",
