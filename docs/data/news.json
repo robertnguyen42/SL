@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T13:36:50.253431+00:00",
+ "updated": "2026-12-21T14:08:37.410547+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -513,8 +513,8 @@
   {
    "id": "au-citizenship",
    "name": "Google News – Úc – Quốc tịch – Thường trú (PR)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "au-sheet-chung-1",
@@ -525,8 +525,8 @@
   {
    "id": "au-sheet-chung-2",
    "name": "Sheet – Úc – Chung các loại (2)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-chung-3",
@@ -543,8 +543,8 @@
   {
    "id": "au-sheet-tay-nghe-2",
    "name": "Sheet – Úc – Tay nghề (2)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-tay-nghe-3",
@@ -561,8 +561,8 @@
   {
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 36
   },
   {
    "id": "au-sheet-khac-1",
@@ -592,7 +592,7 @@
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "us-student",
@@ -675,8 +675,8 @@
   {
    "id": "ca-pnp",
    "name": "Google News – Canada – PNP · Đề cử tỉnh bang",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-startup",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 40
+   "count": 33
   },
   {
    "id": "eu-student",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 22
+   "count": 34
   },
   {
    "id": "nz-smc",
@@ -986,6 +986,58 @@
   }
  ],
  "items": [
+  {
+   "id": "2ac64ed9b649f39b",
+   "src_group": "khac",
+   "src_country": "EU",
+   "title": "Central Bank of Ireland Backs New EU Anti-Money Laundering Bill to Strengthen Financial Integrity - FF News",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQU5aaW41U0ktU0RwV2pTUUlDUlhwM3pXcGctM2tzY2VQRkZST0dVODNyVkZKZndmTjVvSDM3TzZyVWdfTlFxcUdDYjFuaXhNQmJiWlMzYVNRZmR6a045RjRzNWg3LVVxZzdYUWd5Q3BKeFJfNmdHSjA4M0dQNmxrcV9nZ2ZydWQ4SGRLN2Z5SFE4R1JmVVA5d0JNZjRGWUF2UFdkREVHRmJIdDZYMDJldEZuUQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "FF News",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-khac-2",
+   "published": "2026-12-21T13:48:15+00:00",
+   "fetched": "2026-12-21T14:08:37.410547+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "3e839a5608f9a8ed",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "Italy Ended Unlimited Citizenship by Descent: Who Still Qualifies in 2027 - stupidDOPE",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVGJNRzlhTTdfU25iam8xbWctVkE2VUg3OXBPNlo5RUg1T0J5bVVyTlpWcmRjeXEzaE5GR0ZSdXlGYkdLWWFJbHlwQXl6NUVjWGdlZ0wtTHRscHIxQmZvdWwwWk9tdWFTS0EyUVVlR1hQbHpVY2F5bTJhVjNnTTNzek9idkg4NVIxYUZCdk1reDZOb2Q2UWxVeW9XQ3IteXBYLW5ZaFNOaw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "stupidDOPE",
+   "country": "EU",
+   "type": "news",
+   "source": "nz-investor",
+   "published": "2026-12-21T13:37:44+00:00",
+   "fetched": "2026-12-21T14:08:37.410547+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "2997e6b2e8a3bad9",
    "src_group": "chung",
