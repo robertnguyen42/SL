@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T12:23:53.164757+00:00",
+ "updated": "2026-12-22T15:01:31.138774+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -339,14 +339,14 @@
   {
    "id": "au-gov-immi",
    "name": "Home Affairs Úc – Tin di trú",
-   "ok": true,
-   "count": 7
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-gov-minister",
    "name": "Bộ trưởng Nội vụ / Di trú Úc",
    "ok": true,
-   "count": 9
+   "count": 12
   },
   {
    "id": "us-gov-uscis",
@@ -369,8 +369,8 @@
   {
    "id": "ca-gov-canada",
    "name": "Canada.ca – Di trú",
-   "ok": true,
-   "count": 4
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-wam",
@@ -393,14 +393,14 @@
   {
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
-   "ok": true,
-   "count": 29
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-travel-vn",
    "name": "Google News – Du lịch AU cho công dân Việt Nam / ĐNA",
-   "ok": true,
-   "count": 5
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-travel-vn",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "id": "nz-travel-vn",
@@ -423,14 +423,14 @@
   {
    "id": "ae-travel-vn",
    "name": "Google News – Du lịch AE cho công dân Việt Nam / ĐNA",
-   "ok": true,
-   "count": 7
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
-   "ok": true,
-   "count": 29
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-du-lich-vi",
@@ -441,8 +441,8 @@
   {
    "id": "ca-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch CA",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-du-lich-vi",
@@ -472,13 +472,13 @@
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "au-skilled",
    "name": "Google News – Úc – 189 / 190 / 491 · Tay nghề độc lập & đề cử",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-student",
@@ -490,7 +490,7 @@
    "id": "au-graduate",
    "name": "Google News – Úc – 485 · Tốt nghiệp ở lại làm việc",
    "ok": true,
-   "count": 16
+   "count": 15
   },
   {
    "id": "au-investor",
@@ -513,8 +513,8 @@
   {
    "id": "au-citizenship",
    "name": "Google News – Úc – Quốc tịch – Thường trú (PR)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-chung-1",
@@ -525,8 +525,8 @@
   {
    "id": "au-sheet-chung-2",
    "name": "Sheet – Úc – Chung các loại (2)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-chung-3",
@@ -537,8 +537,8 @@
   {
    "id": "au-sheet-tay-nghe-1",
    "name": "Sheet – Úc – Tay nghề (1)",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-tay-nghe-2",
@@ -568,7 +568,7 @@
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 26
+   "count": 25
   },
   {
    "id": "us-eb5",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 10
+   "count": 11
   },
   {
    "id": "us-sheet-khac-1",
@@ -735,8 +735,8 @@
   {
    "id": "ca-sheet-dau-tu-1",
    "name": "Sheet – Canada – Đầu tư (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 1
   },
   {
    "id": "ca-sheet-dau-tu-2",
@@ -765,14 +765,14 @@
   {
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 15
   },
   {
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 34
+   "count": 35
   },
   {
    "id": "eu-student",
@@ -819,8 +819,8 @@
   {
    "id": "eu-sheet-dau-tu-1",
    "name": "Sheet – Châu Âu – Đầu tư (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-sheet-dau-tu-2",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 32
+   "count": 31
   },
   {
    "id": "nz-smc",
@@ -958,7 +958,7 @@
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
    "ok": true,
-   "count": 40
+   "count": 39
   },
   {
    "id": "cb-antigua",
@@ -986,6 +986,143 @@
   }
  ],
  "items": [
+  {
+   "id": "f7d75a872c788284",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "US Raises Immigration Fees for Asylum Applicants, Parole, Temporary Protection Holders - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOT1FXRWpDMllPdTNTNUdRMnVFUldyYkVFWGZNRm41UDNSMUozeVBCOHBDWVpYYmlqUmtmMVMtckl2aFdTQlFKWm5OUUloNFd1V0hleGJySEg1T0hHS2Vmek0wanp3WUxkZWhmYTduUVlWRVlqOUVMcDJ0Y0VZTnRPYTd0OFljQXc5X2h0R2hGNnJkT3MwUExXLTBfbERrQW9iVnJaZFk1TGpQOWRGVkFrTmZFR2dwMEE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "US",
+   "type": "news",
+   "source": "nz-residence",
+   "published": "2026-12-22T14:48:17+00:00",
+   "fetched": "2026-12-22T15:01:31.138774+00:00",
+   "visas": [
+    "asylum"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "102a3f29f6ba68c7",
+   "src_group": "chung",
+   "src_country": "CA",
+   "title": "New Brunswick Issues 627 Invitations Across Three December 2026 Immigration Rounds - Immigration.ca",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOY0lnaHNlakticDR0UUMtbklDZzViMUtqU0ZMMmR4dEU2OFNvVm83TnJqakUzVkpPWVRZV1dwTERvYXBpRUh6TnREV0xCOUtqRDFtR1VnTENGUVFuMVVpcEFMSGRxOEdsYm5vMFVWXzJsdkJFMXZiV0w2UUtjMkRfMkp0LXg1R3JrTUloVE1KX1NGMTdOTEdPSFhKQ3Y2c2F5?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Immigration.ca",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-chung-2",
+   "published": "2026-12-22T14:11:38+00:00",
+   "fetched": "2026-12-22T15:01:31.138774+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": -1.5
+  },
+  {
+   "id": "070b0e1e422d3c69",
+   "src_group": "chung",
+   "src_country": "CA",
+   "title": "Canada Extends Refugee Sponsorship Pause Until 2028 And Raises Sponsorship Agreement Holder Cap By 60% - Immigration.ca",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdWFYcWdzMk42YWlXS3Jlc0NKVFh0QVhEUmtFaXhTU29ONVFyNlpGc1hlQlplbW9qYnF6bVFvY2V3OW90TUlmY18xNzE1aVVUMElNUkpBUHoxbTBnSXg0c0k1SlpMM1p1aS1iYUhPOTFKOVJtNTVUSkxsV3BsOHg3RGJkbEU5VmNjMTZUcnNJM2dEbmpzUDFaanBETko1UElWcVBoU3ozTlZOS0YyTlVadkNOQ2lNZlhJak52X016cHVtbDQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Immigration.ca",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-chung-2",
+   "published": "2026-12-22T14:00:00+00:00",
+   "fetched": "2026-12-22T15:01:31.138774+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 1.0
+  },
+  {
+   "id": "bac0f7565010d882",
+   "src_group": "dau-tu",
+   "src_country": "AE",
+   "title": "ED raids premises of ex-Punjab Cricket Association president over suspected foreign transactions - The New Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdnJRbEh1ZGFrM192dkJ6Z3JDNjc0VjNhaUNQM0hfNThIaXlaZ3I1NTVGaUc2bm1aVVVyVWhmc0t2M2ZLZEdKb3pvXzVkVUZ1NzFYTm13X3RvdTltMUNWQzZoNGZnX2hscWFzRllONzByOWRZLVdFYXVodzVUZHJKd1JBZWowRF9UYUtsNG1HekxzS0lreklDZnhWUjU0UWJoNkk5b3dkSjU5QlJfVmFaM1BLYTlOaE80MW1VS2k0Q1hYVFpPVEh2WG0tN3h6SHNwRHMwWGlOWDd3VktKQTh4WWU4NFJHZWVtYzE40gH4AUFVX3lxTE9pTlRqaGRGOGtOMTFJT1lxM05MRnFDVlB6Zy1HcUR4VEsxdkJIQ2thSTZLamVjQXp5aEx4UFF2MnI2TjRsMTdRSnFyUTBsb2lsUVd3b2FMWlhfTHJmd0ExZF9NYVBHNm1JZDBCZTdBX0tMVnJJZWpkMlpyMC12d19sTG5aS01qdEhxZFpoV2tJQ2ZidG83XzhLaTRPWVBaUEdwVDZQenA3QlpYazduRzUxNWZ4UUNWRTF2VDNXM1h4WnhXakd5dVZlMFZFRnZLa0N2d3FRMzNNMlFrdk1sTTRXREg2RWFqdmJOb0hFaEQtd0E0dnRxaGlD?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The New Indian Express",
+   "country": "AE",
+   "type": "news",
+   "source": "ae-sheet-dau-tu-1",
+   "published": "2026-12-22T13:55:23+00:00",
+   "fetched": "2026-12-22T15:01:31.138774+00:00",
+   "visas": [],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "e522ae11a30adfdb",
+   "src_group": "khac",
+   "src_country": "AE",
+   "title": "Residential plot of land in Burj Khalifa area mortgaged for Dhs462 million - Gulf Today",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOR3pFcTFnNHJUZWVLSkRCYm9RZmx0MndIa1hScDg1SF9CLUdmUVFIVHpJZVlRYl83OHhkMmJoZ2wzSW84NmdYaXJIbTNxZlppMHhSMUdZeGo0SVdQUndfQkc5RDN5V3ZfR0o5ZldaX3FiMmpmZTRRY0dzV2ctbktUVl9FbnBZT3lwNVhDRGhpMElsV25NeW5iMTRrdDg2YU5pRmJNY0dqZTBoT3kzR2RjZGZqT2NyQQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Gulf Today",
+   "country": "AE",
+   "type": "news",
+   "source": "ae-sheet-khac-2",
+   "published": "2026-12-22T13:38:12+00:00",
+   "fetched": "2026-12-22T15:01:31.138774+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "f9031a1c4b84d8e7",
    "src_group": null,
@@ -1094,6 +1231,35 @@
    ],
    "groups": [
     "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "da2887f913c01864",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "UK Names Degree, Part-Time and Other Courses Eligible for Student Visas - Yen News",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPd0FnNUNGQzZuZk83WHpjTnZMcXF3a1dIel9iNEkzVFI4bmJBdnZ2WmNRWV95UDdQc3F1aHdHd2g2ODlhSXhqaHlkbVBxcmZaUlV6ZjZGZ2tiRmdsS25qOEcxUklDYjJHWUpVQnZCMEtETGZzS2szVE5ZekswNW9BZ0dVWUFLdXJqcU4wUEM4c0o3R28?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yen News",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-student",
+   "published": "2026-12-22T10:45:22+00:00",
+   "fetched": "2026-12-22T15:01:31.138774+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
    ],
    "lang": "en",
    "policy": false,
@@ -1438,6 +1604,33 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "1e91c1fb885daa96",
+   "src_group": "khac",
+   "src_country": "EU",
+   "title": "ECB Interest Rate Forecast 2027: Banks See 2.50 to 3.00 Percent - AktienCheck.de",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBTWlVLUHBuV0Rfd2ZLSDhXNlJLdXhwY3BDdkFqTkpEWTlvT2xUZU1Nd2xJc3BFWWxMcHhYRlQ5aWxzYldwVjBKR1NKeFlwZ2tfRVQ3YnBmcXBWMXJHNDZJaDhiUzNGZw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "AktienCheck.de",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-khac-1",
+   "published": "2026-12-22T07:12:56+00:00",
+   "fetched": "2026-12-22T15:01:31.138774+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "392b675ee0a85a3a",
