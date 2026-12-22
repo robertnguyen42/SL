@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T08:40:31.983267+00:00",
+ "updated": "2026-12-22T09:12:26.244048+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 29
+   "count": 28
   },
   {
    "id": "au-travel-vn",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "id": "nz-travel-vn",
@@ -423,8 +423,8 @@
   {
    "id": "ae-travel-vn",
    "name": "Google News – Du lịch AE cho công dân Việt Nam / ĐNA",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 7
   },
   {
    "id": "us-du-lich-vi",
@@ -543,8 +543,8 @@
   {
    "id": "au-sheet-tay-nghe-2",
    "name": "Sheet – Úc – Tay nghề (2)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-tay-nghe-3",
@@ -555,8 +555,8 @@
   {
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
-   "ok": true,
-   "count": 7
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-dau-tu-1",
@@ -567,8 +567,8 @@
   {
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
-   "ok": true,
-   "count": 26
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-eb5",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 4
+   "count": 5
   },
   {
    "id": "us-sheet-khac-1",
@@ -730,7 +730,7 @@
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 21
+   "count": 22
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 32
+   "count": 29
   },
   {
    "id": "eu-golden-visa",
@@ -856,7 +856,7 @@
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
    "ok": true,
-   "count": 15
+   "count": 14
   },
   {
    "id": "nz-investor",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 11
+   "count": 9
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -969,8 +969,8 @@
   {
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
-   "ok": true,
-   "count": 32
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "cb-dominica",
@@ -986,6 +986,62 @@
   }
  ],
  "items": [
+  {
+   "id": "e41e474a578afb33",
+   "src_group": "chung",
+   "src_country": "CA",
+   "title": "New Canada-India immigration pact will enable faster visa processing: IRCC - Yahoo News Canada",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQU0w1N0pjS2IzOGp1YW5IWXNPM3lSMEU0RDFJTFRpMTRQeDRVcURSbW9lcWZZcGd6UUFBb0VsVzdsWXk3MlZVV2pZWGhzZ3NNSDNXS1BDa2h3aVF5aGc0bVZQWXlSRzU0R2c3b2NBejcxUmJZSGs3ME1RSDNDTTczSk9pNA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yahoo News Canada",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-chung-1",
+   "published": "2026-12-22T09:00:00+00:00",
+   "fetched": "2026-12-22T09:12:26.244048+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "41229d6306a00229",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "UK Lists Degree, Part-Time and Other Courses Eligible for Student Visas - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPLU9RX2JKYVpWQ3A5Wng4eVV2TnVwR0pwMEpOamVVSnQySUswa1VteXd3ZzdLUk1xMnh2d0NsZjRKYzB5M0lyaXJyOTBkTXVZVEU4eHkyZXNFYW1BX21QcExzQTh3WUw4TGFpZTA1bjM4SEtBNXBXQzUyWmRPSW9qNFF6Rm92Tjc3T3dWNjJiYTlxbkVsSE84?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-student",
+   "published": "2026-12-22T08:52:16+00:00",
+   "fetched": "2026-12-22T09:12:26.244048+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "1f5bcac834e577ea",
    "src_group": null,
@@ -4369,6 +4425,31 @@
    "source": "us-sheet-khac-2",
    "published": "2026-12-20T19:41:24+00:00",
    "fetched": "2026-12-20T23:45:24.069835+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "6daa9ae1f4d990c8",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "Committing to US border deal under caretaker government risks constitutional breach - expert - RNZ",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdFJnU0x6VmhEd0QxRXpPMm81VlA5a2RMRUZyZVBDWFFtMnlmTUd6VEgtQ2RzYnBfdTVOdm9WOHNoS3NwQ0tQQzkyS2R3b2w2NFYyUXJJSzJKVnFJV1l0WWVaZFRCb1FvYzQteTQ4X0hteFJOR1NNZTRlVTdhN2NOQXZBdk1scE9VY2syalVPcGFjZWl6cmxPUTktQl9fbWthN0tBWi0tUnVhYWZrVUxvWWU5RXF2eE55ZFlxNFp6TjJaOFBETVg4dmhIMXFfclk?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "RNZ",
+   "country": "US",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-20T18:05:44+00:00",
+   "fetched": "2026-12-22T09:12:26.244048+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
