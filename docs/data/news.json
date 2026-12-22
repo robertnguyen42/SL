@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T11:20:02.868871+00:00",
+ "updated": "2026-12-22T11:52:00.493296+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -340,13 +340,13 @@
    "id": "au-gov-immi",
    "name": "Home Affairs Úc – Tin di trú",
    "ok": true,
-   "count": 6
+   "count": 7
   },
   {
    "id": "au-gov-minister",
    "name": "Bộ trưởng Nội vụ / Di trú Úc",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "us-gov-uscis",
@@ -406,7 +406,7 @@
    "id": "ca-travel-vn",
    "name": "Google News – Du lịch CA cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 3
+   "count": 1
   },
   {
    "id": "eu-travel-vn",
@@ -472,7 +472,7 @@
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "au-skilled",
@@ -490,7 +490,7 @@
    "id": "au-graduate",
    "name": "Google News – Úc – 485 · Tốt nghiệp ở lại làm việc",
    "ok": true,
-   "count": 15
+   "count": 16
   },
   {
    "id": "au-investor",
@@ -502,7 +502,7 @@
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
    "ok": true,
-   "count": 18
+   "count": 19
   },
   {
    "id": "au-parent",
@@ -562,7 +562,7 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 36
+   "count": 35
   },
   {
    "id": "au-sheet-khac-1",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 29
+   "count": 28
   },
   {
    "id": "us-visa-bulletin",
@@ -652,13 +652,13 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 9
   },
   {
    "id": "us-sheet-khac-2",
@@ -693,8 +693,8 @@
   {
    "id": "ca-work",
    "name": "Google News – Canada – Work Permit · Lao động",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-family",
@@ -729,8 +729,8 @@
   {
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 21
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -741,14 +741,14 @@
   {
    "id": "ca-sheet-dau-tu-2",
    "name": "Sheet – Canada – Đầu tư (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 26
+   "count": 28
   },
   {
    "id": "eu-golden-visa",
@@ -765,8 +765,8 @@
   {
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 15
   },
   {
    "id": "eu-work",
@@ -813,14 +813,14 @@
   {
    "id": "eu-sheet-chung-2",
    "name": "Sheet – Châu Âu – Chung các loại (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-sheet-dau-tu-1",
    "name": "Sheet – Châu Âu – Đầu tư (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-sheet-dau-tu-2",
@@ -838,7 +838,7 @@
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
    "ok": true,
-   "count": 11
+   "count": 12
   },
   {
    "id": "eu-sheet-khac-3",
@@ -873,14 +873,14 @@
   {
    "id": "nz-student",
    "name": "Google News – New Zealand – Du học NZ",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 39
   },
   {
    "id": "nz-family",
@@ -903,8 +903,8 @@
   {
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 10
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -916,7 +916,7 @@
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 21
+   "count": 22
   },
   {
    "id": "ae-sheet-chung-2",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 11
+   "count": 12
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -939,8 +939,8 @@
   {
    "id": "ae-sheet-khac-1",
    "name": "Sheet – Dubai (UAE) – Khác (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 2
   },
   {
    "id": "ae-sheet-khac-2",
@@ -986,6 +986,37 @@
   }
  ],
  "items": [
+  {
+   "id": "8ddc78db35c872fc",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Green card for foreign students? US Bill seeks to protect OPT programme - Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYjRSc3EtSTF2NnRWYVo5dTE5UUdzNnJ0X0ZPb29vSlg1Wjc5QU9sX0RFdzkxS2xCVktfTW1haHVXYmhBOE11QnJRTGI0SlljLWhyMW5hbExWZWZkbHhUWEZSNUFra0padm1zdWdoNFdqbS1BZ0laQW4zSGZldjYzTXd3UUN5dE9hNEcxWGVZMkNUWDBQUDVnbzhIeTRac0NPX2VyTnJrRUFYSHFUYlNyVDVnYkZ5QlR4RGRlbmFjcDRvQkVueGdycFhoS1pSRGdDOUHSAdcBQVVfeXFMTkc2clpZRW52MzU1cHNaQzhkcXFPQ2dPQWJZOV9KWURObXFtdEdKN0lLd3doMWtOVnp3Z1lQMGxodGFzRG81N1EyaDJHS0JrTktHOGI0dmlNeG1Sa25ESndJemE5TnJPU0NzZVhDcHNhMDBUTmFJYjk1N1Y4M2tNVWxQRVZIZWM2QnhQUlVhSzdrUDgyQWdvS1dPQzNIOEFEckdUb25LQUJlUk00VmZ0NjNlRE15NVpBZ1pfM1duWG50QlhOM3hYdmdkUmtoN0ZOSnhhaXpGWjQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Business Standard",
+   "country": "US",
+   "type": "news",
+   "source": "us-student",
+   "published": "2026-12-22T11:41:28+00:00",
+   "fetched": "2026-12-22T11:52:00.493296+00:00",
+   "visas": [
+    "student",
+    "green-card"
+   ],
+   "groups": [
+    "chung",
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
   {
    "id": "c294de131a4a9e14",
    "src_group": null,
@@ -1068,6 +1099,33 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "874254033da52140",
+   "src_group": "dau-tu",
+   "src_country": "AE",
+   "title": "The 2027 UAE Capital Playbook: Navigating CARF Crypto Reporting, 162,500 New Dubai Homes, And Sovereign Residency - Mena FN",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbWowWENsVEV2OHVFSE1GU0E1LTZLdi01aHFNWlh2VG8zU1NYVHZ1SEhqeTl0VDRBQzB2ZjAwaUV5bkdsbTh2cU9pM3V2N0Z6RzFEOWJ6aHk2M19FanFCQWpweDVTOGZOZkVsb2dJekxKTXhBc0swcmZFX09LVjdhRVhpeDJ2bHhMMkRsYmVMOXdaQUc0cFJlVUd2T2tXRWRGckJTMzhrVi1VVVZFcVNPNmFCYjVMXzE2NVB3cDhCYVZYdTFCRUlJNjZOdnZlMlU1Mjc5R3pR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Mena FN",
+   "country": "AE",
+   "type": "news",
+   "source": "ae-sheet-dau-tu-1",
+   "published": "2026-12-22T10:15:30+00:00",
+   "fetched": "2026-12-22T11:52:00.493296+00:00",
+   "visas": [],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
   },
   {
    "id": "c5d7d5c519c26b29",
