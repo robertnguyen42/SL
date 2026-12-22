@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:55:51.819002+00:00",
+ "updated": "2026-12-22T22:27:43.276837+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 28
+   "count": 30
   },
   {
    "id": "au-travel-vn",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 32
+   "count": 33
   },
   {
    "id": "nz-travel-vn",
@@ -568,7 +568,7 @@
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 23
+   "count": 25
   },
   {
    "id": "us-eb5",
@@ -592,7 +592,7 @@
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "us-student",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 31
+   "count": 32
   },
   {
    "id": "eu-golden-visa",
@@ -807,8 +807,8 @@
   {
    "id": "eu-sheet-chung-1",
    "name": "Sheet – Châu Âu – Chung các loại (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-sheet-chung-2",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 38
+   "count": 39
   },
   {
    "id": "nz-family",
@@ -958,7 +958,7 @@
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
    "ok": true,
-   "count": 39
+   "count": 38
   },
   {
    "id": "cb-antigua",
@@ -986,6 +986,153 @@
   }
  ],
  "items": [
+  {
+   "id": "081f3d7fd7e597e5",
+   "src_group": null,
+   "src_country": "US",
+   "title": "January 2027 Visa Bulletin – Advancement Across Employment-Based Categories, Final Action Date for EB-3 China Advances Significantly - Fragomen",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOVW9XVDJKZld5SVJLZkNoTFU1cW15bUs0MEdabDR4dklyOXY4UmljZkRKRGNiWUtKUVFQWXRPUEpQbWJGODlDQU05WW5hT2ZtdjhfTktvTWR3eHE0R0xwNzJQVmNaNjFHaExiSGNNVU9OV2xZRXdsT1RPZjhTd3BpckRwSldLdmRVT0NSeF84T2YtbHAzdF9ydjk0MGVuRDR1Vk5JUWVMSm1wT3RZRlRLTloxc3o1VnRVRlBPYkhLcndqWUhSVV9IMzNVU1RhMlVPeUtLZkxyQkhqSmdycTVkeU42NmhndjF2czJHVlJyVmNYS0gwdmEzLWc1MXdnbm1tNHM2WWdaVkF1N0tqMnl3?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Fragomen",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-22T22:25:20+00:00",
+   "fetched": "2026-12-22T22:27:43.276837+00:00",
+   "visas": [
+    "eb-work",
+    "visa-bulletin"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [
+    "us-eb3",
+    "us-visa-bulletin"
+   ],
+   "si": true,
+   "score": 4.5
+  },
+  {
+   "id": "5a4e142d9b2a3395",
+   "src_group": "chung",
+   "src_country": "EU",
+   "title": "Poland's EU Long-Term Residence Permit: What Counts Towards the Five-Year Requirement? - Fragomen",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRXVFb1FEQlpXOFVBbm04T1N1RHZMSGppSmQ1WUhINTdwa09PcnpoNC1YbUI3NEctS2xiWlU5M3hlTEQ4d1FtTGdRSlNEWmg0c0RvdFFoTDBoV3JQSEV0VkhpN3RreWlhS2hJYVJNSHl4d1h5Z2p1SDU5VGJGSUxfSjllUHAzdFU5Wk9XTnJ6YXlxWTk2WTU4TUQtRzJ1UVhNVlJpMDUzLXRmbFJ6UjZjcERlQmo0VWdJWDlieGs5WQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Fragomen",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-chung-2",
+   "published": "2026-12-22T22:23:20+00:00",
+   "fetched": "2026-12-22T22:27:43.276837+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": -1.5
+  },
+  {
+   "id": "78bd10089fc4ff73",
+   "src_group": "tay-nghe",
+   "src_country": "CA",
+   "title": "Canada invites 500 foreigners in 1 occupation to apply for permanent residency - Yen News",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUEZjMFczaTR5aU9XT3pJZk5wTC1neTc4Qjd6T0JsMnRmLURlcUs3ZTQyeTJjQnF5S20zVDhpN0pMYmNzREdRS2Z6YS13N0VBY3dzd3d0MnBCRE5JeWNOOXlBVmZIY0NIelg2cEZacjk0OUVGSVkzQnZzYTdWWFQtS0Y0Qm8wX0N4aU5TT29TVWNOd0FEcV9SYm9BRlJLWUdfVTFPYlNXeDUzd0RzRUR5VWNn?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yen News",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-tay-nghe-1",
+   "published": "2026-12-22T22:18:07+00:00",
+   "fetched": "2026-12-22T22:27:43.276837+00:00",
+   "visas": [
+    "pr-citizenship"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "1b96d010c784c948",
+   "src_group": null,
+   "src_country": "US",
+   "title": "By USCIS order, this group of permanent residents cannot renew their green card with Form I-90 and risks losing status - El Cronista",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPb3lvc1Q2QVgxdEZKUjhQNURISkhITldqWjNPNkxJc2RKbm9vVHNpZi1BWTlEWGRGU2JMMG5IMnN4cWU3cmRWWUoycWViX0YwM2tLSzIzSUUyTEladVV6TEVHS043X2xOMDZKeGFPQkc2YmNNNS0zal9fX2g0aUlUZ3BtMWJucGl4MHdJUHBCREMybXJsVEp2dHFwVlQzazJRc2ZOOWdRdm1uMEtiNEtSNy1KeHcxa2IySkE1SDNmUm05NUdUbU9oT0NMdksyYXpPR1dpMEo0Um9GcEpNN0lWT0lpRjRQUEE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "El Cronista",
+   "country": "US",
+   "type": "news",
+   "source": "us-green-card",
+   "published": "2026-12-22T22:07:00+00:00",
+   "fetched": "2026-12-22T22:27:43.276837+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "953ca4353c7013ab",
+   "src_group": "tay-nghe",
+   "src_country": "US",
+   "title": "Three immigration issues for logistics employers in 2027 - JD Supra",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcUtzUDdZWFBHN0NQOTRGNkhGVHBhNFI5Y1VHZzZqdkJoSW5DNm80aGFWRldPdDFNY1R1NURpUHlhbUJoWGZEOEZGdzRtMEtLaWU5NzdqY3dHazU3dVBXWjNGM2s4MnB0VTEwWXltSngtLU5oS1kya3p2ejFzYUgyMldJZklEeUtR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "JD Supra",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-tay-nghe-1",
+   "published": "2026-12-22T21:57:55+00:00",
+   "fetched": "2026-12-22T22:27:43.276837+00:00",
+   "visas": [],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
   {
    "id": "2fb61dba0b82a519",
    "src_group": "tay-nghe",
@@ -1488,6 +1635,35 @@
    "direction": "siet",
    "prio": false,
    "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "56860fa33383a5db",
+   "src_group": "chung",
+   "src_country": "EU",
+   "title": "France | EU Blue Card eligibility expanded for certain IT professionals - BAL Immigration Law",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaXBEQktmR1NFZ2RDZG5jdVZpNFpVWjFRdGFud2ItRlBvOEZDYWxDMjZrMV9tZGtncUtHMnFjRzRWSlB1LVVUd0pZNTN6eXFPN0ZkaEVlQ0licFZSc2ZNZjFpbjVvaGdUU1F1QUpjUS01dzZISG1jN3VGa19PTmw0TGhwN3hZQldYUld1YVhNZ096WjRyQnZOUFBRdjhpWGJqVWpIVjlBaFN1VGc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "BAL Immigration Law",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-chung-1",
+   "published": "2026-12-22T17:24:40+00:00",
+   "fetched": "2026-12-22T22:27:43.276837+00:00",
+   "visas": [
+    "blue-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
+   "prio": true,
+   "tier": "agency",
    "programs": [],
    "si": false,
    "score": 2.5
@@ -2265,6 +2441,35 @@
    "programs": [],
    "si": false,
    "score": 1.5
+  },
+  {
+   "id": "b82d2381e4efc82b",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "EU’s ETIAS launch now planned for April–June 2027 - Travel Tomorrow",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPX191bnl3Z2NXa3Y5OHFxTUJEWlBLdFdOZ095Ump4RUFsV0FkSnI5dENDZTF3aW9qaExsbGxOOG5EXzFWMGEzbGRLbEJ4RmNOOFNlM25iQzR5WkhhaW1Vb1VCYnFiY3gybDVIbE5XaDF2TjNqUkVuQXVkTjRKX21TaEVn?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Travel Tomorrow",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-schengen",
+   "published": "2026-12-22T09:58:57+00:00",
+   "fetched": "2026-12-22T22:27:43.276837+00:00",
+   "visas": [
+    "schengen"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "af473fde5c4eafb0",
