@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T07:36:43.796590+00:00",
+ "updated": "2026-12-22T08:08:36.504702+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -327,8 +327,8 @@
   {
    "id": "nz-gov",
    "name": "Immigration New Zealand",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "nz-en",
@@ -369,14 +369,14 @@
   {
    "id": "ca-gov-canada",
    "name": "Canada.ca – Di trú",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 4
   },
   {
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 22
   },
   {
    "id": "cb-gov",
@@ -411,8 +411,8 @@
   {
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 29
   },
   {
    "id": "nz-travel-vn",
@@ -429,8 +429,8 @@
   {
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 28
   },
   {
    "id": "au-du-lich-vi",
@@ -448,7 +448,7 @@
    "id": "eu-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch EU",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "id": "nz-du-lich-vi",
@@ -465,8 +465,8 @@
   {
    "id": "au-skills-in-demand",
    "name": "Google News – Úc – 482 · Tay nghề tạm trú (Skills in Demand)",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-employer",
@@ -501,14 +501,14 @@
   {
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
-   "ok": true,
-   "count": 19
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
    "ok": true,
-   "count": 14
+   "count": 13
   },
   {
    "id": "au-citizenship",
@@ -525,8 +525,8 @@
   {
    "id": "au-sheet-chung-2",
    "name": "Sheet – Úc – Chung các loại (2)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-chung-3",
@@ -549,26 +549,26 @@
   {
    "id": "au-sheet-tay-nghe-3",
    "name": "Sheet – Úc – Tay nghề (3)",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 37
+   "count": 35
   },
   {
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 28
+   "count": 26
   },
   {
    "id": "us-eb5",
@@ -592,7 +592,7 @@
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "id": "us-student",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 4
+   "count": 5
   },
   {
    "id": "us-sheet-khac-1",
@@ -682,7 +682,7 @@
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
    "ok": true,
-   "count": 17
+   "count": 16
   },
   {
    "id": "ca-student",
@@ -730,7 +730,7 @@
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 23
+   "count": 21
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 33
+   "count": 30
   },
   {
    "id": "eu-golden-visa",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 36
+   "count": 35
   },
   {
    "id": "eu-student",
@@ -807,14 +807,14 @@
   {
    "id": "eu-sheet-chung-1",
    "name": "Sheet – Châu Âu – Chung các loại (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-sheet-chung-2",
    "name": "Sheet – Châu Âu – Chung các loại (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-sheet-dau-tu-1",
@@ -838,13 +838,13 @@
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
    "ok": true,
-   "count": 14
+   "count": 13
   },
   {
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 38
+   "count": 33
   },
   {
    "id": "nz-smc",
@@ -904,19 +904,19 @@
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "nz-sheet-dau-tu-1",
    "name": "Sheet – New Zealand – Đầu tư (1)",
    "ok": true,
-   "count": 10
+   "count": 8
   },
   {
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 22
+   "count": 21
   },
   {
    "id": "ae-sheet-chung-2",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "cb-grenada",
@@ -1096,6 +1096,35 @@
    "programs": [],
    "si": false,
    "score": 4.0
+  },
+  {
+   "id": "a41d225e44aa6a3a",
+   "src_group": "chung",
+   "src_country": "EU",
+   "title": "Thai traveller with valid Schengen visa refused boarding at Suvarnabhumi - Thaiger",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQWRjUG5CRjhfdnYzdFk3dTFQRXYtX1B1ckdmVVFHbXNzRGFRV0M4a21YOU9teFNyZzUtT3gtNHU4b3BJU3NZSWstcVdJdjR3WnVEMnhTaktOSGN1bWpMV3BYX0x4ZzY3QWhzc2k4anZLc2ZnUUNqZmR0cmFDRWdLUzYySU5CdWhqWmdkSVJhWE5RVDV3X3J6eDVpVWdlTnM5?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Thaiger",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-chung-1",
+   "published": "2026-12-22T06:44:52+00:00",
+   "fetched": "2026-12-22T08:08:36.504702+00:00",
+   "visas": [
+    "schengen"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "5a07e7af40d2bf76",
@@ -1291,6 +1320,35 @@
    "score": 4.0
   },
   {
+   "id": "58c5942681112e20",
+   "src_group": "tay-nghe",
+   "src_country": "AU",
+   "title": "Foreign business schools eye India as US, UK tighten student visa rules - CNBC TV18",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMzRzX2FvTnQ5UVpzRjdWVDQwbkhwenYzRmZIcU1ZVG5kUk1uY1NKYjFzLU1qV1pBRjZDazEyQmZqcjQxWXJpdV9XSDZ1SWVXS2F2ckpPOG9wU2k3bzk5NkthU0szRXRBSS1oblRBcDlQMVl3R2dscnBVVlE3UjJ0TjI4Unl0SjA0Ujdnbm9NSkxrOFhxdG9DZFBaX0F2ZFl1NjlibDNuS1BqU3JQT2JYRVZvRmXSAboBQVVfeXFMUEZKbE9XTWk5ZENzdzJBOXFSSldoUHU4eHNXUXVpOEs3dG5yMnVpWFVXbDEycGIxOVY5ems2aWdjMGpyYWlEd3hUa1NwSFNwSUJCSW5zd2lQdzdHQW9kZ3pFQURQUk1scHRpNktkRjBhaWVqX2F3OHhET3lJRmtLeWFUak5nMWtUX2tNYUowY3RuMXhRT1lveC1MMTZnRXhKM19WS2p4YUJhZFlzMVJVQ2ZWSU9NcE85LXp3?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "CNBC TV18",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-tay-nghe-2",
+   "published": "2026-12-22T03:07:42+00:00",
+   "fetched": "2026-12-22T08:08:36.504702+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
+  {
    "id": "ad190ec12e59371c",
    "src_group": null,
    "src_country": "AU",
@@ -1306,6 +1364,35 @@
    "fetched": "2026-12-22T07:04:51.300474+00:00",
    "visas": [],
    "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "a01c9f8d35e70056",
+   "src_group": "chung",
+   "src_country": "EU",
+   "title": "Two Weeks or Two Months? Getting a Schengen Visa from Dubai in 2027 - Abu Dhabi City Guide",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRnJEUW9UVUlGTkNvSk5pclF6MzdCdzc1MDN1MVFQekFUT1h5N0ZlT2JqQ1NncXduNlpzRkhyQ1VDeXBXYzFDM3poZWlWRkoxWi1VVUJFUkZ4WHlmZXV2bG9rdTBlSDRNUFk2T0NKSm9vXy0wRTNCYmM0aFNZMGdrYjhKeHp3bi1QYUlXcmxpeG5YSkdQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Abu Dhabi City Guide",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-chung-1",
+   "published": "2026-12-22T02:33:56+00:00",
+   "fetched": "2026-12-22T08:08:36.504702+00:00",
+   "visas": [
+    "schengen"
+   ],
+   "groups": [
+    "chung"
+   ],
    "lang": "en",
    "policy": false,
    "direction": null,
@@ -1354,6 +1441,56 @@
    "source": "us-sheet-khac-2",
    "published": "2026-12-22T02:19:25+00:00",
    "fetched": "2026-12-22T07:36:43.796590+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "489885e55b527643",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "CXB RENT 2018-ESTA (21339628.MC) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1VWDNCTFVzTWtRVVVCNVNSQ01qbUVWTjZGUWdyekVVbGs5blY0eHc3UDBWWWwzY3FhMG0xNHh4a3BkbXJ0amVsVjZqUmpSSmY4a0FpOHFRM294MUdVVVFLcWF4MWc3ekpKLXVV?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yahoo! Finance Canada",
+   "country": "CA",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-22T01:16:26+00:00",
+   "fetched": "2026-12-22T08:08:36.504702+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "3ff3920d508e039e",
+   "src_group": null,
+   "src_country": "US",
+   "title": "USCIS Benefits Hold Appeal: 20 States Urge First Circuit to Affirm - immigration-analytics.com",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPS1E4X3c4QkdRM1Q4V2xNWXYyLTBsSnNWbmxQd1ltSjBNWEVMaTFXQmJmTWFCby1ldEZCR2xVbmpLNVZpZXJOa3NwTWRrZy1sQWQ5eXpQbFFzdlRLN01lazFGcWw2ZDZ2NmNkMmtSVkJqalVRQVpiWDNhVGJZcS1aaGpwTDl2Qi1MSEs1MUlLTQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "immigration-analytics.com",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-22T00:15:03+00:00",
+   "fetched": "2026-12-22T08:08:36.504702+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -1783,6 +1920,35 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "9e8d6e721c2547e1",
+   "src_group": "tay-nghe",
+   "src_country": "AU",
+   "title": "1st Circ. Tosses Appeal In Expired Harvard Student Visa Ban - Law360",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc3VETlplb09lNXp4NC16d3JGUHBlOFpoRFc2T3E4MVJyNWY0YkRQaEVQeEpUcUNSRWZyc2gxUThiaXdfT3dUeGNoZlV3VEx6WHdEbFZCbkhtQ3NzOTdoRnI2Rkt3ZzFvdDJBQzZHMVVhUVVjSWFzcWR5d0ZuMTNOWG9DaDFldENzMFVBSlFXbmpMMzZfeDFYUUt1ZF9Dc1BVZWVFVF85SEZZY2xYZGxCRtIBVkFVX3lxTE8zdm5nYmtfc1JLdmppQ2dVZU14dGlXTjhHc19QaUIwWUVkNWFPeUZWbzZiOWdPU3FTbnNYY2I2UVFMWVcxMGV1TklEcmtTaHNRM3AxNE9B?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Law360",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-tay-nghe-2",
+   "published": "2026-12-21T18:43:55+00:00",
+   "fetched": "2026-12-22T08:08:36.504702+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
   },
   {
    "id": "9d915c0e1fce2685",
@@ -3338,6 +3504,39 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "07b7d2cc4a483099",
+   "src_group": null,
+   "src_country": "US",
+   "title": "PERM Suspension and H-1B Revocation: Why Sponsor Probes Reach Workers - immigration-analytics.com",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeHdhcGY3dmp0dXpxQ2k4aDgtd1BkUHljSDZrdTNEYVNEazRjTTljSG4xbjVYTFhOVmNJamZESUVyb2RMUUJ0VE9VWVJtcW9faWx6YmxfdmtoX1RFcmM1anRLY2NKTkVvZE81R1lOUWR3ZjlGZnppQl9PNzhRMW5BbTFpTUVxUExOZmlhb0VCeE1HMG1QWk9vcHowSHJ1dw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "immigration-analytics.com",
+   "country": "US",
+   "type": "news",
+   "source": "us-eb-work",
+   "published": "2026-12-21T05:59:25+00:00",
+   "fetched": "2026-12-22T08:08:36.504702+00:00",
+   "visas": [
+    "eb-work",
+    "h1b"
+   ],
+   "groups": [
+    "tay-nghe",
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "us-eb3"
+   ],
+   "si": true,
+   "score": 6.0
   },
   {
    "id": "a37a3696a8c7efde",
@@ -6048,6 +6247,31 @@
    "score": 2.5
   },
   {
+   "id": "19693f17d9daf070",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "US adds phone number disclosure to conditions for foreigners seeking citizenship - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVXNoeUthcEJYUTNDX3FjeGJwaF9uWkpwRnlwV29TZWlGN3NGdjdyTW94SjRwU3JEZlVWQ3RWMTQ0VnpLMHVaaVdrZnBHcjlBd1A5LWFad1l3V1BsM21OSnkwaG9pbWpsMDhWWC0tQkZoVXpEcGF4R3l4RUtSZl9UNmNyZnk2ekNvWDhBWXRHYUVpSDh0bEJuOWx3UHFfRFlsWnVRc0ZnODJITU5U?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "US",
+   "type": "news",
+   "source": "nz-residence",
+   "published": "2026-12-19T11:48:27+00:00",
+   "fetched": "2026-12-22T08:08:36.504702+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "dc188d077ffe9f57",
    "src_group": "chung",
    "src_country": "CA",
@@ -7202,6 +7426,35 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "dab39864dc9f08ae",
+   "src_group": null,
+   "src_country": "US",
+   "title": "New U.S. Citizenship Form Requires Green Card Applicants to Disclose Social Media Handles - International Business Times",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2UXRlVlYySXNhZFdHVVYzWk1DMk5ZN19TdVluMkNSQ2xHakEzZWhiZXBhcVRVX3ZZMEc3aFM3NUFabUROTHpKa1J4UGNYc2dTeEtTOFBQZ3JqWHpvcm5jZTFUUHNzb1F2M3p1UWZR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "International Business Times",
+   "country": "US",
+   "type": "news",
+   "source": "us-citizenship",
+   "published": "2026-12-18T19:38:10+00:00",
+   "fetched": "2026-12-22T08:08:36.504702+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
   },
   {
    "id": "6f72053e708e2316",
@@ -8951,6 +9204,33 @@
    "score": 6.0
   },
   {
+   "id": "24a21ab247eb089d",
+   "src_group": "chung",
+   "src_country": "CA",
+   "title": "Canada suspends visas for residents of DR Congo, South Sudan, Uganda over Ebola - Punch Newspapers",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcTVOSEdYRWIyUXpiYUhlT3FGNk5sS0xGa19DcTN0T2ZXdk5aTUkzYlNSVHppNjJpc3o4Nm1yZHd6MWRmSjRBcUdzV0NZUXB6Ym0wcEU3a21NYVlnQWQ1WHRFbi1fUmN2emZkS0VNbFowbl9HU2xEeFZaYV8yN25Ib1FIdW9mbGZvTmItQjU2UEFOQUlqMzNaVVRPTXVvMHc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Punch Newspapers",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-chung-1",
+   "published": "2026-12-18T10:09:38+00:00",
+   "fetched": "2026-12-22T08:08:36.504702+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
    "id": "46087ba349e32cfb",
    "src_group": "tay-nghe",
    "src_country": "AU",
@@ -9177,6 +9457,35 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "3cf6fb23037fee5b",
+   "src_group": null,
+   "src_country": "US",
+   "title": "USCIS Reaches H-1B Cap For FY 2015 And Conducts Lottery - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdGxEWmFKd2RDUU9wekN0T1F3RlpjMm8xcG1OV1JNUWxNR3RadXFSZ2JxMGdKLUJjejZleWgzandscWhFeVYxalBXSlBjZjVudGs4enlBRTBNUU96dXN4T3MybGd6MnJtQXNuNy16eVg0aDM3V3NYNnZaYTJYTm4wUFlOLU8wc1J1Q3Q5ZzJlY2k0U3VENlh3WGVfZ2JSX0FPdXNEV0diYWJqSmQtQnNfTmxTdi1JbDFMNndj?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal 500",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-18T08:54:06+00:00",
+   "fetched": "2026-12-22T08:08:36.504702+00:00",
+   "visas": [
+    "h1b"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "b8062ebe751ac69d",
@@ -60130,6 +60439,31 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "b03725ae4bf0420c",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "India Proposes Free Tourist E-Visas for Citizens of All 11 ASEAN Countries - US-ASEAN Business Council",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQem5xSHBaRW1CTGFXMnlvR090M21tR1YxU0JpNWpOTDJSRFg5Uzl5emVkRWtyS2pZSWZVOEQ1Z2lYVTRvOEpoXzZ0SE1fdUl2bDR0WEg2blRjZWRWeVllMTN6Tmp1dW1Nd1RQaEJOWm4yU0lqSUs3Nk9ORjZkNEwwb1NlWnJ4aDAzU1NUbVJJY3lHVW5zVktVMDBCdHpVOGQ5?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "US-ASEAN Business Council",
+   "country": "US",
+   "type": "news",
+   "source": "eu-travel-vn",
+   "published": "2026-12-03T08:00:00+00:00",
+   "fetched": "2026-12-22T08:08:36.504702+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "97a8a76a6f45e0b2",
