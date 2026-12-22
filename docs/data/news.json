@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T08:08:36.504702+00:00",
+ "updated": "2026-12-22T08:40:31.983267+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "id": "au-travel-vn",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 29
+   "count": 28
   },
   {
    "id": "nz-travel-vn",
@@ -423,14 +423,14 @@
   {
    "id": "ae-travel-vn",
    "name": "Google News – Du lịch AE cho công dân Việt Nam / ĐNA",
-   "ok": true,
-   "count": 7
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "id": "au-du-lich-vi",
@@ -453,8 +453,8 @@
   {
    "id": "nz-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch NZ",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-du-lich-vi",
@@ -465,8 +465,8 @@
   {
    "id": "au-skills-in-demand",
    "name": "Google News – Úc – 482 · Tay nghề tạm trú (Skills in Demand)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 10
   },
   {
    "id": "au-employer",
@@ -501,8 +501,8 @@
   {
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 18
   },
   {
    "id": "au-parent",
@@ -525,8 +525,8 @@
   {
    "id": "au-sheet-chung-2",
    "name": "Sheet – Úc – Chung các loại (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "au-sheet-chung-3",
@@ -549,8 +549,8 @@
   {
    "id": "au-sheet-tay-nghe-3",
    "name": "Sheet – Úc – Tay nghề (3)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 2
   },
   {
    "id": "au-sheet-tay-nghe-4",
@@ -592,7 +592,7 @@
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "id": "us-student",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 5
+   "count": 4
   },
   {
    "id": "us-sheet-khac-1",
@@ -682,7 +682,7 @@
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
    "ok": true,
-   "count": 16
+   "count": 17
   },
   {
    "id": "ca-student",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 30
+   "count": 32
   },
   {
    "id": "eu-golden-visa",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 35
+   "count": 34
   },
   {
    "id": "eu-student",
@@ -958,7 +958,7 @@
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
    "ok": true,
-   "count": 39
+   "count": 40
   },
   {
    "id": "cb-antigua",
@@ -986,6 +986,67 @@
   }
  ],
  "items": [
+  {
+   "id": "1f5bcac834e577ea",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "IRCC Reviews Express Entry Draw #458 CEC Glitch (Dec 11) - ImmigCanada Immigration Consulting Services",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZDlwcFJfa0t1UTFuSzZXOUlMTmJvU0NCMEpaUEowaEpNUkJkUTJMOVMwNW5rdTdJSFZnWXNNaXJ5dERZRmNnTUtkaWFkVXd4NG1xOVhPbVZxVHpfNlRoWVdaR3gyNzhUMDhaZDNMNmR6eTZJQTlHTzhCSTZGSVpRd0dSaHc4V1ZLY1JnclBoZ3RJemRTYTRONEJUZnEtNXZpSGtR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "ImmigCanada Immigration Consulting Services",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-express-entry",
+   "published": "2026-12-22T08:39:04+00:00",
+   "fetched": "2026-12-22T08:40:31.983267+00:00",
+   "visas": [
+    "express-entry"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [
+    "ca-express-entry"
+   ],
+   "si": true,
+   "score": 4.5
+  },
+  {
+   "id": "3754b998407c9e1d",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "What are the EU Entry/Exit System errors? Foreign Office warns some Britons are wrongly logged as overstaying - Nacionale",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONXVrOFJ2VURrcWRKNEVNNEl2SHkzMFRUOThBUFR1TVN6dnlkVXo2Smo0cVp3dHd5OTBVTE9FMkp6U3ZFRVI5QWE1cUstZmZtZ2FEbHM5bjJNd3RCdmx3eTQwV1NvYXRXaTFqdGk0aDhMSHozWHlOSmxCZHZSbDl4SVMyVGdKV3ZFN0dRdnFzQmVQTUM2SXZVQ2JvUFBNLU5hY3lZclAtOFBzWF9QY0JGTzR4eEZZV2l6TGwwTHJVc2E?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Nacionale",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-schengen",
+   "published": "2026-12-22T08:30:29+00:00",
+   "fetched": "2026-12-22T08:40:31.983267+00:00",
+   "visas": [
+    "schengen"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "7e29ca902a379a16",
    "src_group": "chung",
@@ -1142,6 +1203,33 @@
    "fetched": "2026-12-22T07:04:51.300474+00:00",
    "visas": [],
    "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "8791e4665d4d0bbc",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Australia says 'offshore' cybercriminals are behind series of hacks - DW.com",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYjJIU21hS0tHb0lXd1M0ZGRzQVlIc2ZfcjhBWFJadTAwdGlFQTFxNWk5SzVrTFpZWC1XRXNhNll1UDFVUkdKUW9wOFY4UmlfM1BXbThsX1d5UGpHU096MWtDeWJXcWFSa3VWa3R1M0JEQmc3LVR4ZjFjMFE4T21KX0RCLWNSS0pNcGdpMVFvN3E3YWdXTWpuWXQ2b3pGMzjSAZ8BQVVfeXFMTmh4dkZnaVgwNnpCT2lGVUVjMFcyd3BrR1ROZVZnTHFtSnozeVVYZmxMSUdzZ2M2Nmp2cjNBTDh4ZkJJRktKbDBBeXhmYWxabzFuU0lBV2RJZXVGeVZ6VmpoUldTTEVRMnlNSHFWbk9BNDRNWHk1dXFHOTRkWjRnWERqWm15UlBZVDNhY2R5aWZQQVZWNjNYdC0xZ0s2dFlF?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "DW.com",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-1",
+   "published": "2026-12-22T05:30:11+00:00",
+   "fetched": "2026-12-22T08:40:31.983267+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
    "lang": "en",
    "policy": false,
    "direction": null,
@@ -2148,6 +2236,33 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "1dc358da9551097c",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Mỹ tạm dừng phỏng vấn visa trên toàn cầu - Znews",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEdTludENIVHNPVVcybkhxT010TVJpRlJJR2V4WFRnaDBMNnBzaVEyQTE5TDkyZS1ORm9vc0NwWEhaSzQ1LW9xMF81Z0taaE1hTUpGZllIN2ZiQ1VTNWwxNnp0OEo5NlVuZGZGYnd3dzNkUmxmTWo1TXhadDRBUjA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Znews",
+   "country": "US",
+   "type": "news",
+   "source": "us-du-lich-vi",
+   "published": "2026-12-21T16:18:06+00:00",
+   "fetched": "2026-12-22T08:40:31.983267+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "vi",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [
+    "travel-us"
+   ],
+   "si": true,
+   "score": 4.5
   },
   {
    "id": "29be3840cff77a81",
@@ -8312,6 +8427,35 @@
    "score": 1.5
   },
   {
+   "id": "c28f3fdc8766d12c",
+   "src_group": null,
+   "src_country": "CB",
+   "title": "Portugal Citizenship Rules : New Regulation Takes Effect on January 1, 2027 - Get Golden Visa",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB1YUhpVnJDOU5ka0RiUGNOYjl2M3lSOTRnN2dmeTZMRE5rX1BCY1ZZSWs4amRkdkIxcnEtQmY1MTFHaGhEYzYzcVA2UWdqNGVlcDJfbHU0V0s5V1ZGQlhtR0pDbGFCZHk2b01LaEJmNm1TdXZWbHZR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Get Golden Visa",
+   "country": "EU",
+   "type": "news",
+   "source": "cb-grenada",
+   "published": "2026-12-18T15:09:49+00:00",
+   "fetched": "2026-12-22T08:40:31.983267+00:00",
+   "visas": [
+    "golden-visa"
+   ],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
    "id": "d33bd7bf18930da5",
    "src_group": "chung",
    "src_country": "CA",
@@ -9139,6 +9283,33 @@
    "programs": [],
    "si": false,
    "score": 4.0
+  },
+  {
+   "id": "0265082a8b5b4fd0",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Dogger Bank A Completes Offshore Transmission Asset Sale - Offshore Engineer Magazine",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWEFIZmRzZTFET1Q4d0pPdEJIeUFBaVRodHAxNkVobTEwQVRuYndHVXYzZkN3MlY2SUJFNEp2LVZDSHd4eHlfOThEZ0x4cXNRSU1oSUpiVzJyN1NTME9zSi16Zk0zQVc4UDJVdk8wTHR5enFlSkQ4RTdLNE5JLW9DUV9iSnRBWHkzTVpKdFJYNkotSnJfSEJPd01n?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Offshore Engineer Magazine",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-1",
+   "published": "2026-12-18T10:44:20+00:00",
+   "fetched": "2026-12-22T08:40:31.983267+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "345a93700109928f",
