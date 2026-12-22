@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:01:31.138774+00:00",
+ "updated": "2026-12-22T15:33:20.101141+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -339,8 +339,8 @@
   {
    "id": "au-gov-immi",
    "name": "Home Affairs Úc – Tin di trú",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 7
   },
   {
    "id": "au-gov-minister",
@@ -369,8 +369,8 @@
   {
    "id": "ca-gov-canada",
    "name": "Canada.ca – Di trú",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 4
   },
   {
    "id": "ae-wam",
@@ -393,14 +393,14 @@
   {
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 28
   },
   {
    "id": "au-travel-vn",
    "name": "Google News – Du lịch AU cho công dân Việt Nam / ĐNA",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 6
   },
   {
    "id": "ca-travel-vn",
@@ -423,14 +423,14 @@
   {
    "id": "ae-travel-vn",
    "name": "Google News – Du lịch AE cho công dân Việt Nam / ĐNA",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 7
   },
   {
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 28
   },
   {
    "id": "au-du-lich-vi",
@@ -441,8 +441,8 @@
   {
    "id": "ca-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch CA",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "eu-du-lich-vi",
@@ -477,8 +477,8 @@
   {
    "id": "au-skilled",
    "name": "Google News – Úc – 189 / 190 / 491 · Tay nghề độc lập & đề cử",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "au-student",
@@ -513,8 +513,8 @@
   {
    "id": "au-citizenship",
    "name": "Google News – Úc – Quốc tịch – Thường trú (PR)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "au-sheet-chung-1",
@@ -525,8 +525,8 @@
   {
    "id": "au-sheet-chung-2",
    "name": "Sheet – Úc – Chung các loại (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "au-sheet-chung-3",
@@ -537,8 +537,8 @@
   {
    "id": "au-sheet-tay-nghe-1",
    "name": "Sheet – Úc – Tay nghề (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 10
   },
   {
    "id": "au-sheet-tay-nghe-2",
@@ -658,7 +658,7 @@
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "us-sheet-khac-2",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 35
+   "count": 34
   },
   {
    "id": "eu-student",
@@ -904,7 +904,7 @@
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -986,6 +986,83 @@
   }
  ],
  "items": [
+  {
+   "id": "8dae19b97eab49c2",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Japa 2027: 4 Countries publish Skilled Work Visa routes for Nigerians - GistReel",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNVRTMFB5ay1HVDZUV29keDBMY0taaUp6ektQMm9UUlJHVWZqYUJIY2QwTThHOE5CS2Zia1RnVDZON0t6YW5rTVhTMmd4MHpCeDRJWUZaRXFibG9mWnphQW9waG9GRmZ2Z3J2T0pDbVBaaTFxeUI5eENpSG1CSHdNN0hQQ2xmenNBYWJ0S3FtMA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "GistReel",
+   "country": "AU",
+   "type": "news",
+   "source": "au-skills-in-demand",
+   "published": "2026-12-22T15:03:55+00:00",
+   "fetched": "2026-12-22T15:33:20.101141+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "00eab8476e922892",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Going abroad got costlier in 2026: Visa fee hikes, new rules and easier entry for Indians - Business Today",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSVU2V29hYWs3YzJ1WDE3UkhlQkFrbFB4UkNzdnYtX3ZDTXR3SUo3NGtpMlJnMjdrR2g3VjZkWnc0aDY3RVhIWFdGN3JrTDNFaGJDcWV6NG5FbW91T0VxNTFqaDhLWDhQQnFwY0lFZ1JLVTVydFMtMi1fQW9KRUZ6SGI4M2o1WENGNnhFOVFNc2xYM1BIWGRvdS1aOGZNV2RaWmpPX29lZnpKLWhGY1M2Q1NqRzBRQW1qZTNLSVVQY2ZpaUlneWNWQmY5MEExS0ZpUTZra0JtRDNPajB10gHiAUFVX3lxTE1jRThZc2ZKX21yX2lGZVhHMG5Ra2lVdng3b3FITnlRWThrdW1Pak5OX196WHpPRGZXaDltTGg3bTllOGlPVlc2eVNuaHdtV1FTQUs5aE5ySjNoVHBOUUxKb2wxdHJ5azJGd09FVDVOZDRMNkhPUWtYbTNqMEEwaVpUMEE1cTZ6eEdjWmJWXzkwTjBTQUVRaEZRQ0FiVnl5NUIzd1A5anFLU0xHTjc3RFlhclZCSDJBc0xzcjdhN2hKSFdjWmJYNUM5azM4WnBaTjk1MU8xYWU5LV9leWVqR0xfNXc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Business Today",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-2",
+   "published": "2026-12-22T15:02:45+00:00",
+   "fetched": "2026-12-22T15:33:20.101141+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "61170fdeaeee97e5",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "Immigration lawyers say tougher regime on residence appeals ‘disturbing’, but minister stands her ground - Stuff",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWTFXRXNEVVJPVlljelRrd1M3X3JsUmozbVlVUVpOSmIyNkp6UU10N19pbXpKcVBjNEl4bDBnR0JzSXR0R01neXpwbTNCb2preVZ1dFA4WEZGbkt5Z3lxQmtOOWVVM3FPdmo1NzZ0bE9WdlA2RHpDR1drSV94ZzhNekVQdmRySmYyOGIxaEszUDZPREFaNF9RTHVJaU5jSEo4NUlHbjZ6UGZ3ZTdFR1M4cjI2Skg2alc5N3Z4MUpCQmpyZlBWbHV2Z3FxLW9QSDRRRFE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Stuff",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-22T15:00:00+00:00",
+   "fetched": "2026-12-22T15:33:20.101141+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
   {
    "id": "f7d75a872c788284",
    "src_group": null,
