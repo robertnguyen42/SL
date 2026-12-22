@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T01:24:53.737932+00:00",
+ "updated": "2026-12-22T02:10:01.068002+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -304,7 +304,7 @@
    "id": "us-en",
    "name": "Google News – US Immigration",
    "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-gov",
@@ -580,7 +580,7 @@
    "id": "us-eb-work",
    "name": "Google News – Mỹ – EB-1 / EB-2 / EB-3 · Định cư diện việc làm",
    "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-h1b",
