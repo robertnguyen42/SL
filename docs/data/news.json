@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T03:39:39.424267+00:00",
+ "updated": "2026-12-22T04:24:09.543739+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -358,7 +358,7 @@
    "id": "us-gov-state",
    "name": "Bộ Ngoại giao Mỹ – Visa Bulletin & thị thực",
    "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-gov-dol",
@@ -370,7 +370,7 @@
    "id": "ca-gov-canada",
    "name": "Canada.ca – Di trú",
    "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "id": "ae-wam",
@@ -610,7 +610,7 @@
    "id": "us-visa-bulletin",
    "name": "Google News – Mỹ – Visa Bulletin · Lịch chiếu khán",
    "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "id": "us-green-card",
@@ -850,7 +850,7 @@
    "id": "nz-smc",
    "name": "Google News – New Zealand – Skilled Migrant · Định cư tay nghề",
    "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-aewv",
