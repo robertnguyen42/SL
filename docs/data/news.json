@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T07:04:51.300474+00:00",
+ "updated": "2026-12-22T07:36:43.796590+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -327,8 +327,8 @@
   {
    "id": "nz-gov",
    "name": "Immigration New Zealand",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-en",
@@ -375,8 +375,8 @@
   {
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
-   "ok": true,
-   "count": 22
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "cb-gov",
@@ -411,8 +411,8 @@
   {
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
-   "ok": true,
-   "count": 29
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-travel-vn",
@@ -429,8 +429,8 @@
   {
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
-   "ok": true,
-   "count": 30
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-du-lich-vi",
@@ -562,7 +562,7 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 36
+   "count": 37
   },
   {
    "id": "au-sheet-khac-1",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "id": "us-visa-bulletin",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 5
+   "count": 4
   },
   {
    "id": "us-sheet-khac-1",
@@ -729,14 +729,14 @@
   {
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 23
   },
   {
    "id": "ca-sheet-dau-tu-1",
    "name": "Sheet – Canada – Đầu tư (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 1
   },
   {
    "id": "ca-sheet-dau-tu-2",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 34
+   "count": 33
   },
   {
    "id": "eu-golden-visa",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 37
+   "count": 36
   },
   {
    "id": "eu-student",
@@ -783,8 +783,8 @@
   {
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-family",
@@ -813,8 +813,8 @@
   {
    "id": "eu-sheet-chung-2",
    "name": "Sheet – Châu Âu – Chung các loại (2)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-sheet-dau-tu-1",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "cb-grenada",
@@ -986,6 +986,87 @@
   }
  ],
  "items": [
+  {
+   "id": "7e29ca902a379a16",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Australia says ‘offshore’ criminals behind cyberattacks - A News",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX0xiRmtnM0pDdUp5VVlRSE9lcGNvWTNENXRsRnJ0MUtiT2I4aDBuUkpXeDhMaG5COVI5TkpzdmFvUi1kTFB1OEpkNlRxRDFTWVJkNWJzREVJWDRzNlEwWlpVX18wWnVJZDViMVZJZnJTeHZrNEpfQ1lBNW5LNENjOEcwRURZNEtqWG4tZkpiS0h6cHFYWnNqZ29Qa9IBoAFBVV95cUxQcm1FOW9GSlZVSkZKYTRkOGh1RmlzbzMwSk9EeGVKclpPNVdza01wQlVJQWxYLUxiYVlOX1Z5XzNHbWpTOUdrbDd1NGFqQzU2MVd4TUhqZmVWb2tadlFXSUw0UWhvMy0yaUFjdjhXSXc3YmJKNGE4Q1gyaXAxT2Z5ejUyQlVod3R4LVVCUU90aGVFSnZEaUo5YWJkWGNZWFFT?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "A News",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-1",
+   "published": "2026-12-22T07:25:10+00:00",
+   "fetched": "2026-12-22T07:36:43.796590+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "ff35ecfa420e9cd7",
+   "src_group": "chung",
+   "src_country": "AE",
+   "title": "Digital Emirates ID and passport attesting just got faster in the UAE - Time Out Abu Dhabi",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQT21IckVwbURaWkRpLUh5Y0gwcWdnQjIzQ29YcmhQVFdjRnZPdGF5cDFodURoSURSVlJVUWNtRTh1ZjJ5N1dlUWVLa2RZTklFcmtGX3FaeUJneWhJSXF0aEViUVNYdTRMdjhrUXkyeTZXOHEtdHdNSVVLbUVlbjU0cXVtOW9ZdVRWcVFmNFFR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Time Out Abu Dhabi",
+   "country": "AE",
+   "type": "news",
+   "source": "ae-sheet-chung-1",
+   "published": "2026-12-22T07:21:48+00:00",
+   "fetched": "2026-12-22T07:36:43.796590+00:00",
+   "visas": [
+    "residence"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "392b675ee0a85a3a",
+   "src_group": null,
+   "src_country": "US",
+   "title": "DW News. . Booking a visa appointment for Europe is free. Yet some applicants pay agents up to €1,000 to secure one. Bots snatch up appointment slots, resellers flip them for profit, and travelers with urgent plans often feel they have little choice but to pay. #dwbusiness - Facebook",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNYTJyV2sxWHN6dEJfTmxEa1RiZ083aW5YWXFadDJCNWJ5S3c0ZGhwc1MtX2xDN2xINFJIRkVMOF9hZFdoVjktR2JMLVRLamhoQ21BWTJRSXVrczVqSXpFN2d5bE10c1VZSmY4a01NRXl4cFkxQUtvcmRvZUJ2QUJjMkQ2cFdLekkwYW8xNU1UdEdOX0Q0bU8wcnRBa3Z3LUFMSDZ3R2NCSGFBZ28wbVBTRjBwbUNfczQwRVRyMzc4ZEJmblJ6cnRKVEs0UklwcjJDejRSSnE0ZkhuZ2FDR2Y2M3Bn?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Facebook",
+   "country": "EU",
+   "type": "news",
+   "source": "us-visitor",
+   "published": "2026-12-22T07:03:05+00:00",
+   "fetched": "2026-12-22T07:36:43.796590+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
   {
    "id": "d0ee3b4a2575c143",
    "src_group": null,
@@ -1248,6 +1329,31 @@
    "source": "nz-en",
    "published": "2026-12-22T02:28:11+00:00",
    "fetched": "2026-12-22T07:04:51.300474+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "d962d752d2551672",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "ESTA Jan 2027 65.000 call (ESTA270115C00065000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xOXVFcDFkbEdreXA5aFZJaXdoWktrc0JYa0lxRHFYVHlFVVExYWRKX1kyMVBDanc0c1I0bWo2ZGtKdGRaTVNGMGRkcVZCLURQd3hMNDVvbnRPYXhXWkZrUHl5dGozQQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yahoo! Finance Canada",
+   "country": "CA",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-22T02:19:25+00:00",
+   "fetched": "2026-12-22T07:36:43.796590+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -18413,6 +18519,35 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "3de1bd34bcc9b86d",
+   "src_group": "tay-nghe",
+   "src_country": "AU",
+   "title": "France Student Visa 2027: Fees, Requirements & Process - Shiksha.com",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMW5QQk9tSUs2SDM2OG1xN3pYN1JPWHBUbFlCM0lyN0xMU2dhUnVnZlUxUW41QVBkX0tqLVZqc0J2QW5fWV9CajVwa1M2WVdsdE9KeFE4VkNzOUtNMFhMa3MyUHRQUWc0M2hqb3JJWDJZRklfMkNQZmZ1OGV5QVU4bFRDai0?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Shiksha.com",
+   "country": "EU",
+   "type": "news",
+   "source": "au-sheet-tay-nghe-2",
+   "published": "2026-12-16T08:00:00+00:00",
+   "fetched": "2026-12-22T07:36:43.796590+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "f62f9969a55d25cc",
@@ -42725,6 +42860,35 @@
    "score": 6.0
   },
   {
+   "id": "efb7aba8738a9f4c",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "UK University Loses Licence, Foreign Graduates Risk Losing Post-Study Work Visa - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT096T1NjRUNnS3hMY2tIbTdJU0hkSzJVNUNUSXF5bU5sMG1QUWdxVE5CZmEyZy0zV3RpWXQzR0RQYnZ5N2NOQXVwNlotbEN1T01Ud20wNGI5ZldhdTB6cU1CU3NNclZDNWZqWnUzb05WSjFxd3NfMW1UMHFnVC1Hb0E1eE5iWEJMRkl6SjNjQkEyR092d2lHQ1Q5SDJvQTNlRUt5cGtXRllZYS1jLUZjeU5ZZGg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-student",
+   "published": "2026-12-08T08:00:00+00:00",
+   "fetched": "2026-12-22T07:36:43.796590+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "e4a5b132de8c9b72",
    "src_group": null,
    "src_country": "EU",
@@ -64102,6 +64266,35 @@
    ],
    "si": true,
    "score": 4.5
+  },
+  {
+   "id": "520731af93ee7bb0",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Why US Expats Are Moving to Europe: The Different Pressures Behind the Same Migration Trend - Get Golden Visa",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Nc19JWmRtX1V2NC0yc3YxT1c4RTYzVmsyTkdrNzZJWlZHb3B4V1ZnY2hzYUZaeFkwVW9tWDVfOFVkMk5QSEtQb2lkNlhkNFJoWldXc1BoLWl1RjlzTXFxWGpDNHYzdVVnMThabw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Get Golden Visa",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-golden-visa",
+   "published": "2026-12-02T08:00:00+00:00",
+   "fetched": "2026-12-22T07:36:43.796590+00:00",
+   "visas": [
+    "golden-visa"
+   ],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "964503d4125d57ad",
