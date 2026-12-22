@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T05:54:29.226591+00:00",
+ "updated": "2026-12-22T07:04:51.300474+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -291,8 +291,8 @@
   {
    "id": "au-en",
    "name": "Google News – Australia Immigration",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-gov",
@@ -303,8 +303,8 @@
   {
    "id": "us-en",
    "name": "Google News – US Immigration",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-gov",
@@ -327,665 +327,1017 @@
   {
    "id": "nz-gov",
    "name": "Immigration New Zealand",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "nz-en",
    "name": "Google News – NZ Immigration",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "au-gov-immi",
    "name": "Home Affairs Úc – Tin di trú",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 6
   },
   {
    "id": "au-gov-minister",
    "name": "Bộ trưởng Nội vụ / Di trú Úc",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 9
   },
   {
    "id": "us-gov-uscis",
    "name": "USCIS – Newsroom",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 17
   },
   {
    "id": "us-gov-state",
    "name": "Bộ Ngoại giao Mỹ – Visa Bulletin & thị thực",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "us-gov-dol",
    "name": "Bộ Lao động Mỹ – H-1B / PERM",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "ca-gov-canada",
    "name": "Canada.ca – Di trú",
    "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 22
   },
   {
    "id": "cb-gov",
    "name": "Đơn vị CBI chính phủ Caribe (Grenada, St Kitts, Antigua, St Lucia, Dominica)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 6
   },
   {
    "id": "cb-en",
    "name": "Google News – Quốc tịch đầu tư Caribe",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 28
   },
   {
    "id": "au-travel-vn",
    "name": "Google News – Du lịch AU cho công dân Việt Nam / ĐNA",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 5
   },
   {
    "id": "ca-travel-vn",
    "name": "Google News – Du lịch CA cho công dân Việt Nam / ĐNA",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 3
   },
   {
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 29
   },
   {
    "id": "nz-travel-vn",
    "name": "Google News – Du lịch NZ cho công dân Việt Nam / ĐNA",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 2
   },
   {
    "id": "ae-travel-vn",
    "name": "Google News – Du lịch AE cho công dân Việt Nam / ĐNA",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 7
   },
   {
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 30
   },
   {
    "id": "au-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch AU",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "ca-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch CA",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "eu-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch EU",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 7
   },
   {
    "id": "nz-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch NZ",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "ae-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch AE",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "au-skills-in-demand",
    "name": "Google News – Úc – 482 · Tay nghề tạm trú (Skills in Demand)",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 10
   },
   {
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 9
   },
   {
    "id": "au-skilled",
    "name": "Google News – Úc – 189 / 190 / 491 · Tay nghề độc lập & đề cử",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "au-student",
    "name": "Google News – Úc – 500 · Du học",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "au-graduate",
    "name": "Google News – Úc – 485 · Tốt nghiệp ở lại làm việc",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 15
   },
   {
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 19
   },
   {
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 14
   },
   {
    "id": "au-citizenship",
    "name": "Google News – Úc – Quốc tịch – Thường trú (PR)",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "au-sheet-chung-1",
    "name": "Sheet – Úc – Chung các loại (1)",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "au-sheet-chung-2",
    "name": "Sheet – Úc – Chung các loại (2)",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "au-sheet-chung-3",
    "name": "Sheet – Úc – Chung các loại (3)",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 3
   },
   {
    "id": "au-sheet-tay-nghe-1",
    "name": "Sheet – Úc – Tay nghề (1)",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 10
   },
   {
    "id": "au-sheet-tay-nghe-2",
    "name": "Sheet – Úc – Tay nghề (2)",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "au-sheet-tay-nghe-3",
    "name": "Sheet – Úc – Tay nghề (3)",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 2
   },
   {
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 8
   },
   {
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 36
   },
   {
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 28
   },
   {
    "id": "us-eb5",
    "name": "Google News – Mỹ – EB-5 · Đầu tư định cư",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-eb-work",
    "name": "Google News – Mỹ – EB-1 / EB-2 / EB-3 · Định cư diện việc làm",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-h1b",
    "name": "Google News – Mỹ – H-1B · Lao động chuyên môn",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 7
   },
   {
    "id": "us-student",
    "name": "Google News – Mỹ – F-1 / J-1 · Du học – Trao đổi",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 28
   },
   {
    "id": "us-visa-bulletin",
    "name": "Google News – Mỹ – Visa Bulletin · Lịch chiếu khán",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-green-card",
    "name": "Google News – Mỹ – Thẻ xanh – Điều chỉnh tình trạng",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-citizenship",
    "name": "Google News – Mỹ – Nhập tịch – Quốc tịch",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-visitor",
    "name": "Google News – Mỹ – B1/B2 · Du lịch – Công tác",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-sheet-chung-1",
    "name": "Sheet – Mỹ – Chung các loại (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-sheet-tay-nghe-1",
    "name": "Sheet – Mỹ – Tay nghề (1)",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-sheet-dau-tu-1",
    "name": "Sheet – Mỹ – Đầu tư (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 5
   },
   {
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 9
   },
   {
    "id": "us-sheet-khac-2",
    "name": "Sheet – Mỹ – Khác (2)",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-express-entry",
    "name": "Google News – Canada – Express Entry · Tay nghề liên bang",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-pnp",
    "name": "Google News – Canada – PNP · Đề cử tỉnh bang",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 17
   },
   {
    "id": "ca-student",
    "name": "Google News – Canada – Study Permit · Du học",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-work",
    "name": "Google News – Canada – Work Permit · Lao động",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-family",
    "name": "Google News – Canada – Bảo lãnh gia đình",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-pr-citizenship",
    "name": "Google News – Canada – Thường trú (PR) – Quốc tịch",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-sheet-chung-1",
    "name": "Sheet – Canada – Chung các loại (1)",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-sheet-tay-nghe-1",
    "name": "Sheet – Canada – Tay nghề (1)",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-sheet-dau-tu-1",
    "name": "Sheet – Canada – Đầu tư (1)",
    "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-sheet-dau-tu-2",
    "name": "Sheet – Canada – Đầu tư (2)",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 34
   },
   {
    "id": "eu-golden-visa",
    "name": "Google News – Châu Âu – Golden Visa · Đầu tư cư trú",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-citizenship-investment",
    "name": "Google News – Châu Âu – Quốc tịch đầu tư (Malta…)",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 15
   },
   {
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 37
   },
   {
    "id": "eu-student",
    "name": "Google News – Châu Âu – Du học châu Âu",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-family",
    "name": "Google News – Châu Âu – Đoàn tụ gia đình",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-schengen",
    "name": "Google News – Châu Âu – Schengen · Du lịch, ETIAS/EES",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-uk",
    "name": "Google News – Châu Âu – Anh (UK) · Skilled Worker, Du học, ILR",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-sheet-chung-1",
    "name": "Sheet – Châu Âu – Chung các loại (1)",
    "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-sheet-chung-2",
    "name": "Sheet – Châu Âu – Chung các loại (2)",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-sheet-dau-tu-1",
    "name": "Sheet – Châu Âu – Đầu tư (1)",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-sheet-dau-tu-2",
    "name": "Sheet – Châu Âu – Đầu tư (2)",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "eu-sheet-khac-1",
    "name": "Sheet – Châu Âu – Khác (1)",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 14
   },
   {
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 38
   },
   {
    "id": "nz-smc",
    "name": "Google News – New Zealand – Skilled Migrant · Định cư tay nghề",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 15
   },
   {
    "id": "nz-investor",
    "name": "Google News – New Zealand – Active Investor Plus · Đầu tư",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "nz-business",
    "name": "Google News – New Zealand – Doanh nhân · Business Investor",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 3
   },
   {
    "id": "nz-student",
    "name": "Google News – New Zealand – Du học NZ",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 39
   },
   {
    "id": "nz-family",
    "name": "Google News – New Zealand – Bảo lãnh gia đình · Parent Boost",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 7
   },
   {
    "id": "nz-residence",
    "name": "Google News – New Zealand – Thường trú – Quốc tịch",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "nz-sheet-chung-1",
    "name": "Sheet – New Zealand – Chung các loại (1)",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 9
   },
   {
    "id": "nz-sheet-dau-tu-1",
    "name": "Sheet – New Zealand – Đầu tư (1)",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 10
   },
   {
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 22
   },
   {
    "id": "ae-sheet-chung-2",
    "name": "Sheet – Dubai (UAE) – Chung các loại (2)",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 3
   },
   {
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 11
   },
   {
    "id": "ae-sheet-dau-tu-2",
    "name": "Sheet – Dubai (UAE) – Đầu tư (2)",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "ae-sheet-khac-1",
    "name": "Sheet – Dubai (UAE) – Khác (1)",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 2
   },
   {
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 10
   },
   {
    "id": "cb-grenada",
    "name": "Google News – Caribe – Grenada · CBI",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 39
   },
   {
    "id": "cb-antigua",
    "name": "Google News – Caribe – Antigua & Barbuda · CBI",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 32
   },
   {
    "id": "cb-dominica",
    "name": "Google News – Caribe – Dominica · CBI",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "cb-regional",
    "name": "Google News – Caribe – Quy định chung CBI Caribe (ECCB, OECS, EU/Mỹ)",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 40
   }
  ],
  "items": [
+  {
+   "id": "d0ee3b4a2575c143",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "New Zealand expands Post-Study Work Visa eligibility; set rules for Nigerians - GistReel",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb3p4NGtZc0RmNHZaRzhmbThBTXptczdTZ2FIZGttMGVQVjV2ZEFTXy1nMDB5QjVnMU81OG1td28yX2Fyc01SNlJkSm9GbVR0UmhhdFo5S2tMOEp4Sm0yZnFPVVNGeEZ6X1FpbXlRUEl1aFZRQkhzM2NtVHo5UjkydkZGZUdGUklpZWMzYmxn?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "GistReel",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-post-study",
+   "published": "2026-12-22T06:58:58+00:00",
+   "fetched": "2026-12-22T07:04:51.300474+00:00",
+   "visas": [
+    "aewv",
+    "post-study"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
+  {
+   "id": "5a07e7af40d2bf76",
+   "src_group": null,
+   "src_country": "CB",
+   "title": "Top Brands Awards Names Vancis Capital Best Citizenship by Investment Company in Dubai for 2026 - EIN News",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObEtqT2JtOGVtRUN0bV9PNHFxLXhiU0NwaWpYMm5BOV9YTnhaMWNTOUg1LWxuZGl3NDhRckZnT2FkN1VidUNhTzkzbDFWMWxJZ1c4aWRTMDNBVVlyekxHV3lpVEpRZUJtRUNLUVRGUk5MTlI4a3pKUmVta25QanVLZzV5YzNkMzAxMW5tc0VDemZlUUNFVkMwa3NPeDFuLVZQT2U3NGFSY2R0SEJfdDdDUjVieXpfaTd0YlMydHpoX2R4SnpPYzg1YmpQRHhSamlSUjdn?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "EIN News",
+   "country": "AE",
+   "type": "news",
+   "source": "cb-en",
+   "published": "2026-12-22T05:47:00+00:00",
+   "fetched": "2026-12-22T07:04:51.300474+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "ba13d9121ae8fc44",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Australia says 'offshore', 'opportunistic' criminals behind cyberattacks - DW.com",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNX1VpemRmMU1UY3EwZE9zekxLN0s1Q1B6eXhaNzZMVWo2MXN6a3E2aEt3Yy0zd1dPSG5TTGN1YThFU0xieHhyQ2d0WjhQcDg2M1JVZUhyQ0VOeGl4dEdQa3VqMW1zbEk4M3pTTW9YalV3Ul9vbllUdDVYbzNldjlWalR2WmdHTGdBVWY2V1JDcll2WW9qRXM2TtIBmAFBVV95cUxOUmNvMGVOX011TThtM2VGblFKN254emNCVWxLRVVGSFh3VlZvSTNsbkdiSmltamw5cm9qVmRqSFRrODVjV1BUbDJ4eDlKNUlGd1E3b2pDYjVpb1hNblNFVUpzbUZVb1I1eXlYTDZSQkR3TnlVLW9OeF9TR212R2c3Ry1TTWRCbmFvbEdqRmMxUFJaV0dINlE3Tw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "DW.com",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-1",
+   "published": "2026-12-22T04:53:30+00:00",
+   "fetched": "2026-12-22T07:04:51.300474+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "5b9c33444d995deb",
+   "src_group": null,
+   "src_country": "US",
+   "title": "India waives tourist e-visa fee for all 11 ASEAN countries - PRESS Insider",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03RWZJX3NRX2Y0RGd0Z1Y3TEg0c0poWXRFM3FGM05HS3lKelVuYmdUWDNBWk5ESGNELWJxaVZzRjRmSXpYNE45NFVWcEtDZ3JUV1YwVTNLQWg3MDFoVngtcDBSRzI4eFd5ZFEwTDZublgxR3RzVmZ4ZllwRHBWVVk?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "PRESS Insider",
+   "country": "US",
+   "type": "news",
+   "source": "us-travel-vn",
+   "published": "2026-12-22T04:49:31+00:00",
+   "fetched": "2026-12-22T07:04:51.300474+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "f6618b5c60a665cf",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "French student visa refused because enrolment closed: how to appeal with a confirmed deferred start - Hassan KOHEN",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdFRzVnlPZDd1QWxXYnZ6OXl5eVZIVkpNakVrQ2swRkZHc21hMmZzb2RSYXhrODBkYjI4anJnRkF0TnkxakpvRF9pUFpsNlgwc1BLRzYxOVlnVnUwSGUwTTkzdVBmZUlJWnBDaDAyaS1kU0k5WW1ldV9XTUZXZjZGaGZDZ3A3Ry03aUR0N0ZYWk44a2I3OFdhc1M1UQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Hassan KOHEN",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-student",
+   "published": "2026-12-22T04:28:50+00:00",
+   "fetched": "2026-12-22T07:04:51.300474+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "6bea8edb9936cdfc",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Australia’s Spy Chief Attributes Cyberattack Wave to Offshore Criminals: how 7 outlets framed it - NewsCord",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVW9pbmc2SUw3ZmVVbVBPQW9ZNUlyaDVKLUMwREhMZ3AzUmVFVUN6azg4Q25KRlo5a1FGODR0b0hmaVlXVGVoNXBSSEpsMkRGMElyU0YtXzlpRUZfdUgwcHhrVl9KRkxZSGpZT0oxTmlEcXZlN2N4TUFKdWhBMlp0dXc1U0ZoZTJKTVd4eXF0eldSc2pOcWZDTzU0MldkVEhYUXFBWTF4dUsyb282NUFQMUQtNFlPVEZJRTloRTFEeEprbmh3bGdXSTY5LUJiZjFfMzd1QzlUdkM1Q3Ay?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "NewsCord",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-1",
+   "published": "2026-12-22T04:22:47+00:00",
+   "fetched": "2026-12-22T07:04:51.300474+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "5a1e1f53de4c4780",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "ETIAS Is Not Open Yet: What 2027 Europe Moves Actually Require - stupidDOPE",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaC1fTnN4TTA3X2VCV3hYYXFzV205QU0xWHU1RUZtM3ROSDVTN2pOdnBsYmZQU3dYWVQxUXN1cVJERnV6ckM1LVRFa3NIMkpVUWlVUHlWYkRGS2V3TzFhQklTSzIwU2tsdWVkc2d0bk9RZDNsOUlaZVFLc090Y2U3X1hYV3ZtY2JkV0lXY25zanhUT09mamMySA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "stupidDOPE",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-schengen",
+   "published": "2026-12-22T03:52:41+00:00",
+   "fetched": "2026-12-22T07:04:51.300474+00:00",
+   "visas": [
+    "schengen"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "cf3c5e7bd1eb354b",
+   "src_group": "chung",
+   "src_country": "US",
+   "title": "Somali refugees up for deportation as advocates say Trump admin slows green card approvals - Daily Gate City",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOdmFxa0FBU01XVzB1bmVwRFRjV3h1cnYyUjhwa25GbVhPampOYnlkY0JTc1hiZUkyV3A0U2FhN1lkSFV0VlZoTkJDeEl5N2dzQnRoLS01QlFPRkJYNzFPMnRfenl3ZXJjQVpyV0N4aGR3SmRwUm1ZaFhOcWxpWWltRXR1b3N4eWh6b0ZaMzFLTkNZbHNDaTlMcV9lMlc5YTA0ZEoya3FYcS11Y29Ebzd5dUl1bjdER3JOUWJCbmhjUFkzbi1oczdLM1B3X3VCRWc5VVRmVkh2UmxoeGpkUjVxLTNTTUJUYVBjSkQyVVBEeTNNOFNzdGdidXJBbHM2ZFlXcHNGS09TMlczMERRY3dz?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Daily Gate City",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-chung-1",
+   "published": "2026-12-22T03:19:25+00:00",
+   "fetched": "2026-12-22T07:04:51.300474+00:00",
+   "visas": [
+    "green-card",
+    "asylum"
+   ],
+   "groups": [
+    "chung",
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
+  {
+   "id": "ad190ec12e59371c",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia visa-hopping curbs hit students’ further study plan - The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNd2VNZlFlWmRBNHRldndPQ1hHRXJZcDJ3aTVkSUFWQ0FCTi1GSWw1T3FYSmhEZGtscXUxQUJRZ2tLWDRQQlE4M1YzMUFidlFvNy1iNzlYSm40S0hZMGc5Y0NqbGlicVRWWU54R1d1U0tqUHpTVkxiRTRXX0JtelRsOEZWOHlFRXBxSl91ZXBYRmlUTm1SSW1zUTNRZUVkMG5Mdm8taW5VbnpHRF9XUFJIMngtQ2NrUV9TY2tEMjE2TmpiWWhmbUxrWV9LVkZCM1RCRkE00gHYAUFVX3lxTFBldV9MUEM0c0hSREl3em9MWlo5MjhvWEhsd093Wm5PVFFDNTBzdDkwdzJGVjZ1RzI2dWo1M1pFeEJkZG9LM3R1akdWY1BrTGhmQkYyZ1haYTJyeU1PVklGaV9MZ09TeWRaR2xkV0VQRVJrbjNXRzN3c1lyRFdrdFRQN2xuOEpENkFKUDgteHVRMV9DWllxWkFfOC1zRnA3QlQ5cmprRmdUZjFvV3A5ci1EZVp0MzlINVdKX0EtTlZmNEl0Ul9fNjc1c2laWEVBQUplSnNIak5tdQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Times of India",
+   "country": "AU",
+   "type": "news",
+   "source": "au-graduate",
+   "published": "2026-12-22T02:44:00+00:00",
+   "fetched": "2026-12-22T07:04:51.300474+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "ea37cfb17b2a75d8",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "Sweden Working Holiday Visa for New Zealanders: 2027 Guide - pvtistes.net",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56RzAzWXBtVFgxVFBzS3ExM1B1c0lyUy1sOTlpeEFhX1J2a1UyZTFrQjhtcXNacUJxVkFZQ1VZc1Jjc2tPUzRLRGtsS1YzVVRjYUFiUV9LRlFDRUxuWjRlQldVeHZEU3VWUVVwZ2VaMlljNVhFZmc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "pvtistes.net",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-22T02:28:11+00:00",
+   "fetched": "2026-12-22T07:04:51.300474+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "560379346e4e930f",
+   "src_group": "chung",
+   "src_country": "US",
+   "title": "Green card holders and citizenship applicants face revised regulations - Caribbean Life News",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5KMW45NGpVVTJMUVNXVHZPUnFQdE5CZG80ZUxMV1kzU0lNU0Q3aXpYN0tOc2NxWC10ZTBNTWt2dFpVWVB3eEtWVmZjQlVUR2VCX3RlSE9MSkl4QTI0QmNXMnluQlFZdGhKZld4bURQSHUwbmNaVkVaLWNPY09wUQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Caribbean Life News",
+   "country": "CB",
+   "type": "news",
+   "source": "us-sheet-chung-1",
+   "published": "2026-12-21T23:51:07+00:00",
+   "fetched": "2026-12-22T07:04:51.300474+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "811564ccd91588b3",
+   "src_group": "chung",
+   "src_country": "US",
+   "title": "Green Card Lottery: Where Things Stand Amid Conflicting Court Rulings - Newsweek",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObGdLSDdERnkybHEyWWZtVEVhcmR3ZUNTNlIxa21fX1hfRjhpdGRnZ3k0ZTNTWDBheVlrZ1BPOEtTUGlvekRVSlgwZ0FnOGxIeHlQVnFpd2JOVVdGMzZzbkdLWnR0d0N5SkItWmp3OHpnVWJsdnlIdXBXV2M1WVRsOE95UUtzczhmajVxcA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Newsweek",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-chung-1",
+   "published": "2026-12-21T23:19:00+00:00",
+   "fetched": "2026-12-22T07:04:51.300474+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "3133db286ca26a7b",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia Cyberattacks: What We Know as Home Affairs, Kmart and Aldi Report Incidents - Around Prague",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTzVRRXR1c0d5UVlEcTdoNjFXRjJaR01ldU9ZLWFLcUp0S0MwMk5QMkxYajdOSU9Lbm4yeGhRTnVkVGhLc09QdGZUSGZLTWpobXl6Qm53QU1ESlVnZTdleVp6LXBUSkh1MjRfaEt3QkNSR1ZBTlN6NXVMbi03Ylh4ZGpQWENjdjNIWEI1TWMwY1J1c0phTkw3OWZtemtlTmI2ajZGcG9kVnd6eFN5WU43Yg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Around Prague",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-21T22:56:16+00:00",
+   "fetched": "2026-12-22T07:04:51.300474+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "eb259bc57f807d4d",
    "src_group": "chung",
@@ -1012,6 +1364,31 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "8ddd14ce63b6eec2",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Could the Ceuta crisis reshape Spain’s and Europe’s migration policies? - Latest news from Azerbaijan",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNN1JlVTVXaFliNW9CQm15bHk2STBfNUhEMjJaVjZ1VzJSdGJBY2daSHhSLVRGYXQ5OG1WMTJoaW9Td2hGTFRBa055WDlQcTlfcVhEc0l0UDJ6SmxTX2VBeTNoMnY3QmhOa0VYa0xTWURqUTgySHJwS3E5eHQ1Z3NCUkEtR1RySjA4RjlSbG02YXZlUVE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Latest news from Azerbaijan",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-family",
+   "published": "2026-12-21T22:44:52+00:00",
+   "fetched": "2026-12-22T07:04:51.300474+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "0c9a55ae0ebca652",
@@ -1922,6 +2299,33 @@
    "score": 0.0
   },
   {
+   "id": "240fbbb6a7696145",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Notice of Race published for JOG 2027 Coastal and Offshore Series events - Sail-World.com",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOM0NuM3ozMi00ZGxsODNKNWhESFhKRHFqSDA3dDJkdGZBNXdnVVpxRGNhb2ZaYlZpMzR0Ulp4eDEycldkbmlmOVc3RHFEZnp6LXZpX0RNUTZBZDc4SzZwUmZwUlJBQXFheEE0bVpJLWZzQ3EtYzZFbGpuRjRmUkdIcG05dTFfWXRRWnh3?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Sail-World.com",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-1",
+   "published": "2026-12-21T13:32:00+00:00",
+   "fetched": "2026-12-22T07:04:51.300474+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "c65e73e9360659a0",
    "src_group": null,
    "src_country": "US",
@@ -2023,6 +2427,33 @@
    "visas": [],
    "groups": [
     "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "f8f03078cb363bf1",
+   "src_group": "khac",
+   "src_country": "AE",
+   "title": "Dubai Real Estate in 2026: How AI and Digital Property Data Are Transforming Investment Decisions - Business News This Week",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSVpUdDBoNXhsMy1vRFNuU2tYSmg0NzFUQkFRdkh6bUxvZ25yR0pSX3BnWndHbTEyU2dqS1VQQ3RDY1lWVDZRN0c5M1EwUGRaUjcxVWVYZEdGRmNKdkVPei1VbjE4WlFkNHgwZ0k3cnZtYUw4QnFDSE9QZTltcEcwcURJTi1PN1lKbVBpRHBKeTZ3RHpMTlYwM21jN1Rwb3pMLVk0NktTUEdiMjhzMllKWm5IMWV5LTFURDJ6SzU1anBZZW1iZVdRUlRSVmhWUFNnemtGTlBpVHA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Business News This Week",
+   "country": "AE",
+   "type": "news",
+   "source": "ae-sheet-khac-2",
+   "published": "2026-12-21T12:08:43+00:00",
+   "fetched": "2026-12-22T07:04:51.300474+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
    ],
    "lang": "en",
    "policy": false,
@@ -2749,6 +3180,35 @@
    "score": 3.5
   },
   {
+   "id": "89df94ccf73d7940",
+   "src_group": "chung",
+   "src_country": "US",
+   "title": "Green card holders must now reveal relatives' phone numbers for citizenship - Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSGtDbGF3WVdrcW1HcWprTWUxeXVsQkhJV1RiNmxMWlUyYUZLbXdYanM3SUw3eFZKQlg3elFvZ2xFbVZRTWlWQzhTQW1ERHlzSFRaTEtYTWM3VWRzSWViOVF1YW9PTWN4RjNSdzdnUFV3TGtEY21BdW9MaTNtRFJhbTlIbXQ2clFCbTIxT1pxSTlOYXBEQUpEZ0JjbXl4ajBNdXZuaG5acVhIY0RyTkEzSVVjTUVENXJseWljUG03bjYyWkJmbGpvSlQxLVVaLWh3dXlydkgtc9IB3AFBVV95cUxNc2sxcHN5T2ZUY3BpQWs0TTNUaGJkYXB3aTN2dHpvaFAxM0lGN3l6UlllQlZHak5SVWFaemxEOWg0dEQ4cVNZQ3otR0FNZlNsQmlHSFM3UG9Wem15SUpNSEFpSF9GSlRiY25QbHlaRkZFOTUxMVZGNDBtdWo5LVo5WTZFVkppd2pTUW9sdTBqcHFIaGtQejY4UFhmVmJPMGRxdEV1TW5uN3RzWXNPMDJWWHRDdEJ2czRDSHRVUzBWTnpNZFBQdFFNZlZpMW94SzN4RHRkanBqaUdBZGVy?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Business Standard",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-chung-1",
+   "published": "2026-12-21T06:38:20+00:00",
+   "fetched": "2026-12-22T07:04:51.300474+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
    "id": "baab90e0dd20f808",
    "src_group": null,
    "src_country": "US",
@@ -2938,6 +3398,33 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "89488e7ecca80818",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "State Dept memo shows unconstitutionality of Trump travel ban: ACLU - Yeni Safak English",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPamYyUlpWWDVkYjh1Ui1ETFZneTh2b2NRYXpBQnhUN092YkVRbWNSbW5IejBuSGtlR0pDU2FiWlRWanBCS29wcFBDS2daX2kxekdwVGRGWGlFbDlCaVhZLTBlWThjZzRHYkZYemZoYlUyeEctUU9kaWprVC1jZzhENzZvaUc1SWZ6dGloT0FLb2VnelMwTFJDRXN4LWJJMXRSc1h4M3FaRE4?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yeni Safak English",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-21T02:06:09+00:00",
+   "fetched": "2026-12-22T07:04:51.300474+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "9ec14461e1954f10",
@@ -4294,6 +4781,31 @@
    "programs": [],
    "si": false,
    "score": 4.0
+  },
+  {
+   "id": "7237b429e2483966",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Report claims most permanent migrant visa groups drain federal budget - Daily Mail",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbjNRT1ZnRXdIYnJ6T2JuNk9vUzh2MjJfSS1XTFFkQmh6LU5Uc3Q2MTdPRVBkSUFKbWNNbW84a2R5WEplT3g3M21CeHd5Y0J3OUtIdWF0ZHlHR0w5QlY1bW1RckstajdiOVlfUFp3RVA5VnlPQkkwblY5dTFxV1A0SlVQWl9HQ1BXOC1UNXMyM2tHMkpGZUVtWEhTTUlYSUo0TFJCcV8tOS14Q0dI?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Daily Mail",
+   "country": "AU",
+   "type": "news",
+   "source": "au-parent",
+   "published": "2026-12-20T06:26:29+00:00",
+   "fetched": "2026-12-22T07:04:51.300474+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "7bab9a3f66636797",
@@ -5920,6 +6432,31 @@
    "score": 0.0
   },
   {
+   "id": "f0f76ee00e84beb5",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "ESTA Dec 2026 72.500 call (ESTA261218C00072500) interactive stock chart - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE11MldTUHIxeFgwcFB5QnZianlZcy1vTTQ1UXd5bkJFc2NHUDNwVGJUd29FaklkclZ6aUMxSHFPRXVrQjR6enZQc0wtdG5MamJNU2ZTTzlXc3BJbGQ1RmFrX003cHJFd2JWbkFzNU5n?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yahoo Finance UK",
+   "country": "EU",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-19T03:16:43+00:00",
+   "fetched": "2026-12-22T07:04:51.300474+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "0ebbfd717b90373e",
    "src_group": "chung",
    "src_country": "US",
@@ -7003,6 +7540,31 @@
    "source": "au-citizenship",
    "published": "2026-12-18T17:32:07+00:00",
    "fetched": "2026-12-18T23:10:43.749581+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "d860efcff00397f4",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Britain’s Shocking Migrant Crime Figures Should Alarm Everyone - Newsweek",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbzU3MjBBM2FleUxnRVQ3Sk1NY0ZtOUQ4cnBNNEw1MFdLQ1pWV0NPSV9tTkJKWlpSZzRxdHltTDFqNWd6VHFDUUxVR2ctS1RYSDhyLWYxM1lvaVdZLWN3cm1CYURxRU9WZXR4MENKcW1SMjFPRnlXNC1uU0Y5eTNldkphNk5XRnpJaE5GTHJqZGdXZG5UTnJ3a0s3MA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Newsweek",
+   "country": "EU",
+   "type": "news",
+   "source": "au-citizenship",
+   "published": "2026-12-18T17:23:00+00:00",
+   "fetched": "2026-12-22T07:04:51.300474+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -17822,6 +18384,35 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "c1696b68e54afdd7",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Green Card Sponsorship Is about to Get a Lot More Challenging | Publications | Insights - Faegre Drinker Biddle & Reath LLP",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMHRlNVZEWDU0Q056Y0xmNHh1ZEUxTU5GZU9kRUlkZFVHQWxLaEJRT0lsZ0V4azhVc0VTd3ZZbm8xTUtPVk1Yc0N1MHp1LXVtVXppWUNUMkpHd2t5TThNWEFwZ1E1X3gtendycm9Rc1dsZmZsQzUzQTV2WnJQelNCUjA1NkExMm45cmxhVVMtczA3NUhiWGtwRC03bHpudndFNmlFeTNpajlNclhKaUctcUVxRVEtX3RTUS02OU00anVoZw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Faegre Drinker Biddle & Reath LLP",
+   "country": "US",
+   "type": "news",
+   "source": "us-eb-work",
+   "published": "2026-12-16T08:00:00+00:00",
+   "fetched": "2026-12-22T07:04:51.300474+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "f62f9969a55d25cc",
@@ -34544,6 +35135,31 @@
    "groups": [
     "chung"
    ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "f86762ec07d3efd3",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Construction jobs shielded as visa rules tightened further - BBC",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52YklvZ1F1ZHJpdEs3QmM5WUR1Z3NkclVsWFBWMjBtd2lGZlZyTVBGb3pjOUJFN2F2RUpvMEhjSjZNQV96c19pZFBDZ2sxVzJYZEFJcGJ6YWV2LUk?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "BBC",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-uk",
+   "published": "2026-12-10T08:00:00+00:00",
+   "fetched": "2026-12-22T07:04:51.300474+00:00",
+   "visas": [],
+   "groups": [],
    "lang": "en",
    "policy": true,
    "direction": "siet",
@@ -306001,77 +306617,6 @@
     "chung",
     "tay-nghe"
    ],
-   "tier": "gov",
-   "programs": [],
-   "si": false
-  },
-  {
-   "id": "df224442d2812429",
-   "title": "Group and Tour Escort visitor visa applications now on enhanced Immigration Online - Immigration New Zealand",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRFg2T3p5Y2JWQzVlOTZwbDBHakY5Yk5xZ0ZxUFp0Vkx3TktSQkxNV1BqTHI1ZGh4SG9LdW1vb3JtajVRWkdIZllhWU0zUUd1Tm1Cel9RdXJvbk5QZ3B3WTRid0tQdExyY3dzTHhkSWdmRjNiLWlyLU1vdTQ3VzM2SG9CblkzVWJFX2pORENpYkx2cmVqRVd1TmpTR3RBTkREM1ZBOGhSa0t2WVZxUmY3U1FoNWZ2Z2I5eXc0RXV2Rkp3Vk5NbUZzLTFvc0xfc1dzWTA4aC13?oc=5",
-   "summary": "Group and Tour Escort visitor visa applications now on enhanced Immigration Online Immigration New Zealand",
-   "publisher": "Immigration New Zealand",
-   "country": "NZ",
-   "type": "official",
-   "source": "nz-gov",
-   "published": "2026-08-24T07:00:00+00:00",
-   "fetched": "2026-10-05T02:21:52.485743+00:00",
-   "visas": [
-    "visitor"
-   ],
-   "lang": "en",
-   "policy": true,
-   "direction": null,
-   "prio": false,
-   "score": 5.5,
-   "groups": [],
-   "tier": "gov",
-   "programs": [],
-   "si": false
-  },
-  {
-   "id": "4025df95cc0e5f5f",
-   "title": "A16.1 General Instructions for the order of processing visa applications (24/08/2026) - Immigration New Zealand",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vMWthLUllQlFvM1ZrckZ2WEVDcXVUTWdJRWc4MDNCNmVCbzlublE3VXJnSUdNeE5IVkFZMG1pX2JieVJ3dGNpVTBMUEcxbjJLV09Bdk5lY0wxYmRHeEZkSw?oc=5",
-   "summary": "A16.1 General Instructions for the order of processing visa applications (24/08/2026) Immigration New Zealand",
-   "publisher": "Immigration New Zealand",
-   "country": "NZ",
-   "type": "official",
-   "source": "nz-gov",
-   "published": "2026-08-24T07:00:00+00:00",
-   "fetched": "2026-10-05T13:49:03.115534+00:00",
-   "visas": [],
-   "lang": "en",
-   "policy": true,
-   "direction": null,
-   "prio": false,
-   "score": 5.5,
-   "groups": [],
-   "tier": "gov",
-   "programs": [],
-   "si": false
-  },
-  {
-   "id": "ef19c0c5941867c6",
-   "src_group": null,
-   "src_country": "NZ",
-   "title": "Amendment Circular No. 2026-23 - Immigration New Zealand",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdm91azE0WGlWS0xpQ1hhYXNhV19DN1QyMHBfWUVkTGM2WjVfSUh5eFpRM3A3eWxnSS1ha1hzTFV4Y214SWViZ0ZrWUhnOTJoZlV5X0xncTJnUzZ0a3RyTlRFSmNGZXdCT01jaHM2UktRalMwdFIzZUl2RWI3b2RRakxNYUo5YWR3V1VhRUlEMTFNZGJ2SkxDOVYtMFAyZTFuY2dXS2pB?oc=5",
-   "summary": "",
-   "src_summary": false,
-   "publisher": "Immigration New Zealand",
-   "country": "NZ",
-   "type": "official",
-   "source": "nz-gov",
-   "published": "2026-08-24T07:00:00+00:00",
-   "fetched": "2026-10-22T20:06:20.767055+00:00",
-   "visas": [],
-   "groups": [],
-   "lang": "en",
-   "policy": true,
-   "direction": null,
-   "prio": false,
-   "score": 5.5,
    "tier": "gov",
    "programs": [],
    "si": false
