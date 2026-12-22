@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T18:44:06.933873+00:00",
+ "updated": "2026-12-22T19:15:53.948794+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -411,14 +411,14 @@
   {
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
-   "ok": true,
-   "count": 31
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-travel-vn",
    "name": "Google News – Du lịch NZ cho công dân Việt Nam / ĐNA",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-travel-vn",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "id": "au-du-lich-vi",
@@ -483,8 +483,8 @@
   {
    "id": "au-student",
    "name": "Google News – Úc – 500 · Du học",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-graduate",
@@ -603,8 +603,8 @@
   {
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 29
   },
   {
    "id": "us-visa-bulletin",
@@ -639,8 +639,8 @@
   {
    "id": "us-sheet-tay-nghe-1",
    "name": "Sheet – Mỹ – Tay nghề (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-sheet-dau-tu-1",
@@ -658,7 +658,7 @@
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "us-sheet-khac-2",
@@ -699,8 +699,8 @@
   {
    "id": "ca-family",
    "name": "Google News – Canada – Bảo lãnh gia đình",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-pr-citizenship",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 31
+   "count": 32
   },
   {
    "id": "eu-golden-visa",
@@ -765,8 +765,8 @@
   {
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
-   "ok": true,
-   "count": 15
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-work",
@@ -801,8 +801,8 @@
   {
    "id": "eu-uk",
    "name": "Google News – Châu Âu – Anh (UK) · Skilled Worker, Du học, ILR",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-sheet-chung-1",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 33
+   "count": 32
   },
   {
    "id": "nz-smc",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "cb-grenada",
@@ -1095,6 +1095,35 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "edfed9c5825259ab",
+   "src_group": "chung",
+   "src_country": "EU",
+   "title": "The EU has called on Italy, France, and Greece to implement the entry/exit system. Brunner: “The time for delays is over” - Eunews",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOc1p6U1ZQc010ZGdEOXVmbUJyMUVWSWoxYWhwREJzX04xaENQa1Z2bTRYVElMZDVvYlB6dExobGpMQUlzSERKUlhiRkgyVWdtMUxIQ0JMeWVhOWxidWxCdk1RTjlYRUo2WGFoMGNNNlJpVlNvUDl2RW5yYmY0S1NMNi0tVjZHa1hzemRhNFk2WmFlYk1pTFRDN1RBZ2lBMlo1NWFBMm9IWnFYdExBclk1a3VOaHV4N2JINGw3U1VWOENkcjJzR0U0dHZDOHp4UFdCYjdiTjlfeDRoaXZxanVYZlBtdXJkOTQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Eunews",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-chung-1",
+   "published": "2026-12-22T17:26:48+00:00",
+   "fetched": "2026-12-22T19:15:53.948794+00:00",
+   "visas": [
+    "schengen"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "5fd46a0fbe50ac35",
