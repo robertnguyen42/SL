@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:47:41.296204+00:00",
+ "updated": "2026-12-22T20:19:27.451897+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -340,7 +340,7 @@
    "id": "au-gov-immi",
    "name": "Home Affairs Úc – Tin di trú",
    "ok": true,
-   "count": 6
+   "count": 5
   },
   {
    "id": "au-gov-minister",
@@ -358,7 +358,7 @@
    "id": "us-gov-state",
    "name": "Bộ Ngoại giao Mỹ – Visa Bulletin & thị thực",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "id": "us-gov-dol",
@@ -459,8 +459,8 @@
   {
    "id": "ae-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch AE",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-skills-in-demand",
@@ -562,13 +562,13 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 35
+   "count": 36
   },
   {
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 24
+   "count": 25
   },
   {
    "id": "us-eb5",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 30
+   "count": 29
   },
   {
    "id": "us-visa-bulletin",
@@ -652,13 +652,13 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 20
+   "count": 22
   },
   {
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "us-sheet-khac-2",
@@ -706,7 +706,7 @@
    "id": "ca-pr-citizenship",
    "name": "Google News – Canada – Thường trú (PR) – Quốc tịch",
    "ok": true,
-   "count": 40
+   "count": 38
   },
   {
    "id": "ca-sheet-chung-1",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "id": "nz-smc",
@@ -903,8 +903,8 @@
   {
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -986,6 +986,37 @@
   }
  ],
  "items": [
+  {
+   "id": "525b8eecca9dca31",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Visa Bulletin For January 2027 - U.S. Department of State (.gov)",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQV9VMHdHZHNwM0FYdXZ1dHpXUEZqX3k0dFZZN2N2U1hwRUJTNDI4T3F4d1pwSzZUTnJybG1mS1ZIbExwdDFlY013VXdUeG5DZTZ5WHFaam1SNDI2dFNtME50VmFwWDZkWHItM2RNZ3RoREdYdnNvRDBlalVBbWh2ZlZ6NUFLMGVpOUYtWThhM18tNnJxSlVlcWVYWE5rdEVsR2s0VXJwdnl1dC1pNFpvVTJUaw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "U.S. Department of State (.gov)",
+   "country": "US",
+   "type": "official",
+   "source": "us-gov-state",
+   "published": "2026-12-22T20:16:43+00:00",
+   "fetched": "2026-12-22T20:19:27.451897+00:00",
+   "visas": [
+    "visa-bulletin"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "gov",
+   "programs": [
+    "us-visa-bulletin"
+   ],
+   "si": true,
+   "score": 9.0
+  },
   {
    "id": "a85e40ec7b37ec7e",
    "src_group": "dau-tu",
@@ -1093,6 +1124,89 @@
    "programs": [],
    "si": false,
    "score": -1.5
+  },
+  {
+   "id": "9da529bb1603d37c",
+   "src_group": "khac",
+   "src_country": "EU",
+   "title": "Bill C-31 receives royal assent: Canada’s cryptoasset reporting framework and expanded common reporting standard take effect January 1, 2027 - Osler, Hoskin & Harcourt LLP",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNdVVIcUdvaldaZXU5ZE5CNGhXcFotQk9uVTZkOS1pQW1HTC03VkdJaUFxMEszbEc5cUhwUkdYOXNZNjltYjY4WnJITGtwa3NFSGJiWTN6S3ZJOWJlUFd2elptczU3azNlblltOGFrMDlMeEQ5R1U0NTNxajlzX0tnSmdtcFg4blpHV1hmME13REk3X1RVOFJ1bE50UGtmSVlmajducWJRTnFfVDVlVVVhbmt0VTFxQnJlVFNIaXdYQ3NNbFB1VXlxaXZjYzNJbEhoeFc2T3dhMUN4OWJqR0pXOV9TMFVUNi1Ba09iSEpTX3V2cXlwOHNlS1JQUmJuNE1IajFwTm9Sd2VVcm82?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Osler, Hoskin & Harcourt LLP",
+   "country": "CA",
+   "type": "news",
+   "source": "eu-sheet-khac-3",
+   "published": "2026-12-22T18:50:51+00:00",
+   "fetched": "2026-12-22T20:19:27.451897+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 1.0
+  },
+  {
+   "id": "03c388499d21bd14",
+   "src_group": "khac",
+   "src_country": "EU",
+   "title": "The Central Bank of the Russian Federation set the official euro exchange rate at 88.6137 rubles on December 23. - AKM.RU",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZzRlVThXVG5rMVNtUFRDNkFSRTdOZ0tReXM4R0lDcmVwYm1IdEpidDFGUVg1cjl0d1RBTl9CclRudTZtUGxreVpIQl9PbUZvQmJ2QTFCSkFCZm1LZjdpcW5LZmpTWmw0MHJGSzJ6clBnTHFUSnRMVjBaSTRzYTEwUjNGUDhVZ3pjXzl0SWx5RE9LOW5GWmxVbUR4QlNQS0ZFSW5BNjE1SER5WTJrQTVvOVBaMjdINjJvODdMUWFCRFh1U2lqUWRPQw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "AKM.RU",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-khac-1",
+   "published": "2026-12-22T18:46:46+00:00",
+   "fetched": "2026-12-22T20:19:27.451897+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "736c0c2bdb2f3677",
+   "src_group": null,
+   "src_country": "US",
+   "title": "EB-2 NIW Green Card Case Study: Tying a Telecommunications Engineer's Site-Level Work to a National Need - The National Law Review",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdVhicmFQd1RfQ0ZpbXBZQkdsTTB4ZUZrWDBxVEdsNHdVSDdKd2tqSGdFaUJIaEl5LW9IeC1GanhrZnB4NWwzTEs1RTVvakMzVjJRTTBzNDB0LUE3andjWEx3UW1udmRWLTBYUDlGcEl3VkgycEllaXc2c1B1MC1SQlhlNWVubWdWd1hNTVVTekhZZ01zNzVaUl9iU05Hejh2VjVXNzc4X2xKSDM4ZDZKLTQyN3nSAboBQVVfeXFMTXRFc0lLSDc5Z2tmZjhvSHE3R3NZRDhMamg2TXpBUXY5bHdrZk9UVlJ3T0JLcjJsZ1h2bllUUWZQODhmRms2UFdLU2ltd3g1QXNSR28zalk0ZmVJTDJ5TjdCTVNJQnBscTNZbnRNdG1LaE9SRkRqQjFyc2dBLW1XQzl1RkJDZkpDY0hCQmwtQmY0THJIbkhDN05LbXV2VDhOSk1FY3ZXMTFHNGhCcElPTlZjVHRfZE9tRm9R?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The National Law Review",
+   "country": "US",
+   "type": "news",
+   "source": "us-eb-work",
+   "published": "2026-12-22T18:22:57+00:00",
+   "fetched": "2026-12-22T20:19:27.451897+00:00",
+   "visas": [
+    "eb-work",
+    "green-card"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
   },
   {
    "id": "d5546d87b89431a6",
