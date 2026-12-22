@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:08:45.571239+00:00",
+ "updated": "2026-12-22T17:40:33.262810+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -387,8 +387,8 @@
   {
    "id": "cb-en",
    "name": "Google News – Quốc tịch đầu tư Caribe",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-travel-vn",
@@ -483,8 +483,8 @@
   {
    "id": "au-student",
    "name": "Google News – Úc – 500 · Du học",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-graduate",
@@ -501,8 +501,8 @@
   {
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
-   "ok": true,
-   "count": 19
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-parent",
@@ -555,8 +555,8 @@
   {
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
-   "ok": true,
-   "count": 7
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-dau-tu-1",
@@ -568,13 +568,13 @@
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 24
+   "count": 25
   },
   {
    "id": "us-eb5",
    "name": "Google News – Mỹ – EB-5 · Đầu tư định cư",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-eb-work",
@@ -652,13 +652,13 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 15
+   "count": 16
   },
   {
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "us-sheet-khac-2",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "id": "eu-golden-visa",
@@ -801,8 +801,8 @@
   {
    "id": "eu-uk",
    "name": "Google News – Châu Âu – Anh (UK) · Skilled Worker, Du học, ILR",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-sheet-chung-1",
@@ -843,8 +843,8 @@
   {
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 31
   },
   {
    "id": "nz-smc",
@@ -915,8 +915,8 @@
   {
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
-   "ok": true,
-   "count": 21
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-sheet-chung-2",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 12
+   "count": 13
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -958,7 +958,7 @@
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
    "ok": true,
-   "count": 39
+   "count": 38
   },
   {
    "id": "cb-antigua",
@@ -986,6 +986,33 @@
   }
  ],
  "items": [
+  {
+   "id": "ed91547947416c7d",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "Holiday Travel Ban Forces Texas HSBB Team To Quit Tournament - BroBible",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOektDeFNmWEFwc2pxUnh4Q3ZkZnNaSzNfMFZoYzhLdlJyQzVhMlFTUk92eEd6bDRVeWZjMTNIOWhqVXdKOUZ5VjlWVTJMemFUaENHSG1iT09UbDFQUkJ2R1hDQzU0WHlkQkY5d0d6QmRNLU9SeC1fdEZ0TGxxcUpON1BaYnkxY2RtdjR3TE5qeTlrM3pHQm5QRDZmNmt4R2FWLS0tandCbmh5SjVkZTBTNXN4bzI3bEdKa1IxbWk0by1KYnZDNGRnMg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "BroBible",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-22T17:32:22+00:00",
+   "fetched": "2026-12-22T17:40:33.262810+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
   {
    "id": "5f5f1341271e1e10",
    "src_group": "dau-tu",
@@ -1066,6 +1093,35 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "f894e22eabf47c8b",
+   "src_group": "tay-nghe",
+   "src_country": "US",
+   "title": "EB-2 NIW Approval for a Mexican Energy Data Engineer: Tying Each Method to a Problem - The National Law Review",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdEd6RmJjbmhiQ1dPWjctdjB5NkhJZDZGNklGMlVRN19GVWZ2MnM1ZnZHblNmdDh1Tl81ZVFra3lmN29DQ01paUhLT0RSTnVWUjBPaUdtVy10MWppVWlYNVhGcDY4V3FhUlRMN0cwU2hlWDdWR20tZ2JQUUVhUVpkUmVqQkJ4RElQamhHU28tMHhQOFFkWVkwc1gza0pQVmd5WHU0LXZZRFbSAa4BQVVfeXFMTWxwYkVnTi1TQ2JjTzFiMHBDczhDZzBNMGp1U2VvZTdVX0JVZVZ2ZHloQXpaOWRDRzdBZkctYXI5RUkxQkpjMU1XYnJYVmlCWmlrSk84UHlCcFhjR0EyMm1JVW5henREWDlmWjh1VTdab1p6RGFhaWhhN2UyRVE4Z3ZNR3pINW4tNkw1MjhNSG1GclJ3S3VFLTR4X1BId3diTFpQenp3ci1waXVqVkdR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The National Law Review",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-tay-nghe-1",
+   "published": "2026-12-22T15:35:54+00:00",
+   "fetched": "2026-12-22T17:40:33.262810+00:00",
+   "visas": [
+    "eb-work"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
   },
   {
    "id": "c85887bfb9de7494",
@@ -1340,6 +1396,31 @@
    "score": 0.0
   },
   {
+   "id": "394f582066af2180",
+   "src_group": null,
+   "src_country": "US",
+   "title": "USCIS Ombudsman’s Annual Report To Congress - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdElEWGlreUNSVmZfNVB0ZDRHTHVuOVV3QmZKa1ZRZjRVelg4TVo3MXhrd1J5bEpHaDhFMVd5eDIxb0JKSi1lSjJvYzRzeHBtR1I5clY3Si1OSnViblJ4WVVHUFM3V2IzeFB0MWthS1BUZVVuQXJjRnJRM3RQckxqU2l5XzVyR2RscWFNak9CMGJubU5oUFhnNHdQRWtGZk9CbDNCMlFPalZ2c2hLWXR6RXN1bGdkQQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal 500",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-22T12:39:15+00:00",
+   "fetched": "2026-12-22T17:40:33.262810+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "f9031a1c4b84d8e7",
    "src_group": null,
    "src_country": "EU",
@@ -1593,6 +1674,31 @@
    "programs": [],
    "si": false,
    "score": 1.5
+  },
+  {
+   "id": "af473fde5c4eafb0",
+   "src_group": "khac",
+   "src_country": "CA",
+   "title": "UK ETA Needed From Ireland: New Rule Starts January 5 - Travel Tourister",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOFNlSllVVzRoajB3a242YTFfeDhEQ01tNFlfMHl3aE4tamR4NHNxY0xrbWlvUnNCVUQ3d0hEQ0tHSU1FYWdra25VRmplQnpFMV8taS1sRUg2YmFISUlURlhIRUljT3E0dUZRYVU1bHpJczd3eldpdm9aeDdtbE05RG9wcTE4ZnlTOGY3NEk5X293RExOZXlGTEoyRXRWQQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Travel Tourister",
+   "country": "EU",
+   "type": "news",
+   "source": "ca-sheet-khac-1",
+   "published": "2026-12-22T09:49:52+00:00",
+   "fetched": "2026-12-22T17:40:33.262810+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "0a3b9414262727dd",
@@ -13737,6 +13843,31 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "09a307dcadc85e87",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "New Zealand Changes Crew Visa Applications in January 2027 - Erickson Immigration Group",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObWgtYVozUHJPVXF0OS1RZXNlV19JbWEwZ19jSWZuOU9sS2RueVYzUGJBcXkzenlDcUlxZjd6UWd1RzNrMkVucUhzMktubDFKUVR5UUVFS2dOSXVuV0JOS0x0N1I2VWNpRGd3OFVIM3U3V2hubkhJMUxEekljZkFfWDJPYkY?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Erickson Immigration Group",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-17T14:20:50+00:00",
+   "fetched": "2026-12-22T17:40:33.262810+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": -1.5
   },
   {
    "id": "b1ced26090b0ef20",
