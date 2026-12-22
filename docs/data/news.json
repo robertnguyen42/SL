@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:40:33.262810+00:00",
+ "updated": "2026-12-22T18:12:19.989823+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -340,7 +340,7 @@
    "id": "au-gov-immi",
    "name": "Home Affairs Úc – Tin di trú",
    "ok": true,
-   "count": 7
+   "count": 6
   },
   {
    "id": "au-gov-minister",
@@ -387,14 +387,14 @@
   {
    "id": "cb-en",
    "name": "Google News – Quốc tịch đầu tư Caribe",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "id": "au-travel-vn",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 31
+   "count": 32
   },
   {
    "id": "nz-travel-vn",
@@ -483,8 +483,8 @@
   {
    "id": "au-student",
    "name": "Google News – Úc – 500 · Du học",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "au-graduate",
@@ -501,8 +501,8 @@
   {
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 19
   },
   {
    "id": "au-parent",
@@ -555,8 +555,8 @@
   {
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 7
   },
   {
    "id": "au-sheet-dau-tu-1",
@@ -573,8 +573,8 @@
   {
    "id": "us-eb5",
    "name": "Google News – Mỹ – EB-5 · Đầu tư định cư",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-eb-work",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 16
+   "count": 19
   },
   {
    "id": "us-sheet-khac-1",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 31
+   "count": 32
   },
   {
    "id": "nz-smc",
@@ -904,7 +904,7 @@
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -915,8 +915,8 @@
   {
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 21
   },
   {
    "id": "ae-sheet-chung-2",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "cb-grenada",
@@ -958,7 +958,7 @@
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
    "ok": true,
-   "count": 38
+   "count": 35
   },
   {
    "id": "cb-antigua",
@@ -987,6 +987,33 @@
  ],
  "items": [
   {
+   "id": "6da5e93d91cd4d75",
+   "src_group": "chung",
+   "src_country": "EU",
+   "title": "EU urges completion of digital border control system rollout — Anadolu - UA.NEWS",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYTBvQlpubFNTZzBpeVpjRXRvNWtvc2FhRnRySnM0MmRKM0hZUUxjdVRPX0NuVGQyRFQtcXV5Y2FhU3ZMTkhUeDE5MlBnaG05LVdqaVZITmQwSFNDVlRPeXFfczB5U3pva2s1ZW5oalFtZHMyenVGdXZ5ZWNBWGVjQlUzbUdUUUVOa2hPaHdxWjY3MHUweXltSkFDMzRYT0VOQ3NlaHhsam84OTdp?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "UA.NEWS",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-chung-1",
+   "published": "2026-12-22T18:01:12+00:00",
+   "fetched": "2026-12-22T18:12:19.989823+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "ed91547947416c7d",
    "src_group": "khac",
    "src_country": "US",
@@ -1014,6 +1041,31 @@
    "score": 2.5
   },
   {
+   "id": "c69ae778d1ddaa2b",
+   "src_group": "khac",
+   "src_country": "CA",
+   "title": "UK ETA Online Application: A Complete Step-by-Step Guide - TechBullion",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUW1WTEF2QzBrS3cyRzRxcGJYZXVYZllWbjhHS2R4YVZkS1l4eXlyMUtVRjN6SUQzVlhBdVNqTXowUXlIQWNJMTFaSDJ3MmZuSHV3NzZRZVpOQWl2aWJtbTVpbWd4X0ZHRXhGQk5nVFJRS3JJSDBVY3JoM0RtcVhVenlKdFgwODhTTnJUY2gwTjBZWjFCM0xv?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "TechBullion",
+   "country": "EU",
+   "type": "news",
+   "source": "ca-sheet-khac-1",
+   "published": "2026-12-22T16:42:26+00:00",
+   "fetched": "2026-12-22T18:12:19.989823+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "5f5f1341271e1e10",
    "src_group": "dau-tu",
    "src_country": "US",
@@ -1039,6 +1091,33 @@
    "programs": [],
    "si": false,
    "score": 4.0
+  },
+  {
+   "id": "5bbd6cc4a4561541",
+   "src_group": "chung",
+   "src_country": "EU",
+   "title": "Why British Travellers Are Facing Problems at EU Borders - EasternEye",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdUs3MThfWk1SMm9sVGh1V1lKaTI5SHdMUFN2eDJZRFdILWdTTXA2d3Q3Uk55b2pPeTdfdFRMYnk1Mm1MekhMVldBdDByS1YtWUpBSGY4eHZuNktlVVZiMG1FSHBHU3dUYjNua1RjM05SSS1nMkdBVlhDMFFkUWR6Qlp3UlA4TjNLakhfNHJaR3c2RERsdDVvc1c2U0xkR0o1d1E4eVJtVG1QNmFzd1ZjcklB?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "EasternEye",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-chung-1",
+   "published": "2026-12-22T16:20:48+00:00",
+   "fetched": "2026-12-22T18:12:19.989823+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "704130946a55f3b8",
@@ -3274,6 +3353,35 @@
    ],
    "si": true,
    "score": 4.5
+  },
+  {
+   "id": "0a46ced2a27ca6d9",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Our Amicus Brief in the Ninth Circuit H-1B Visa Fee Case - Reason Magazine",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNd0JLSnZ1WVlQVHpHSzh6Q3NVZm9DVDdCSElqQmZweEp1TXhGeWR3WldJQXN5NnlTTXB3WHI4dFFuLU5RTlFEdldhTXc4WlJZZEJnUGFkOHpKek9IZFJwY212Sm9TeWs3eENyTTFFeFVSUXZ3ajB1T29SUXI0aUNfeEZyNmdKdngzQ3JHNm94UDM3QW1SbHBQcnpn?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Reason Magazine",
+   "country": "US",
+   "type": "news",
+   "source": "us-h1b",
+   "published": "2026-12-21T15:51:32+00:00",
+   "fetched": "2026-12-22T18:12:19.989823+00:00",
+   "visas": [
+    "h1b"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "7a4b5a3d3b533aa0",
