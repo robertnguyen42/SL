@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T09:12:26.244048+00:00",
+ "updated": "2026-12-22T09:44:19.691243+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 28
+   "count": 27
   },
   {
    "id": "au-travel-vn",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "nz-travel-vn",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "au-du-lich-vi",
@@ -453,8 +453,8 @@
   {
    "id": "nz-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch NZ",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "ae-du-lich-vi",
@@ -543,8 +543,8 @@
   {
    "id": "au-sheet-tay-nghe-2",
    "name": "Sheet – Úc – Tay nghề (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "au-sheet-tay-nghe-3",
@@ -555,8 +555,8 @@
   {
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 7
   },
   {
    "id": "au-sheet-dau-tu-1",
@@ -567,8 +567,8 @@
   {
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 26
   },
   {
    "id": "us-eb5",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 29
+   "count": 28
   },
   {
    "id": "us-visa-bulletin",
@@ -658,7 +658,7 @@
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "us-sheet-khac-2",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 29
+   "count": 27
   },
   {
    "id": "eu-golden-visa",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 34
+   "count": 35
   },
   {
    "id": "eu-student",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 33
+   "count": 32
   },
   {
    "id": "nz-smc",
@@ -856,7 +856,7 @@
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "id": "nz-investor",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 39
+   "count": 38
   },
   {
    "id": "nz-family",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 9
+   "count": 11
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -958,7 +958,7 @@
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
    "ok": true,
-   "count": 40
+   "count": 39
   },
   {
    "id": "cb-antigua",
@@ -987,6 +987,33 @@
  ],
  "items": [
   {
+   "id": "0a3b9414262727dd",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "2026 brings costlier visas and rule changes for Indian travelers - NewsBytes",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcjd1YVBKcl9aNkZfaEhMNlVqMzNHYm1NTEZGX2wzMER6U0dqdHJqX2k4bjlvY09TYk5mekJlQjN0QnFEWXhMTVhTZTQxMlBKOENYZGhfSHpWQUpsV3FpNkVoWGNrYXZtM1d6UVdTRnRjSVVjSTR1aDhqU3hOU01yN25yMGJsQkl6TzRmUlB4b2dqcXp6dU84MGNsV05RTkRZcHVCd0dvcGQ2V09YOHc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "NewsBytes",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-2",
+   "published": "2026-12-22T09:17:25+00:00",
+   "fetched": "2026-12-22T09:44:19.691243+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
    "id": "e41e474a578afb33",
    "src_group": "chung",
    "src_country": "CA",
@@ -1007,6 +1034,33 @@
    "lang": "en",
    "policy": true,
    "direction": "noi",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "c4c0c07e50ec7966",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "The price of going abroad changed for Indians in 2026: Visa hikes, new rules and easier entry - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQa08yd3haM0hHUzZKV0x0UWJsZUl2Rk1iY2plZFdHMms0ZnlBX1hDM1Y5bnpscFUwY2IwazZGa3dzc0ZfejdxaVJqTElhNmxDZ29sdmxEYUEtcUxvS3RQUC16eEZZR19mOW9RT3p2d1JTdUFFWDJhS1IxUEMxOElwQ1VtU2Q4VGhsN0hTOUwxSE5tV00ycnRjSDZNMVZxY0NBRjZ6ZV8weUcyeGRWYUNQSEpja1g2ckJWUUZiWUJVRWE4bEI0NGJuaWt5Z1dHRDJLdUY1WERIQjI0OHdMTmhhVlJXcUdhRW1YU09n0gHwAUFVX3lxTFBGYWhCSXRiMmlIYzI0UnJYN2M5S2JtY3ZIekR5U0lneC1CWmRCYUlKRVhIdnhqYXRTMW1hMXFlWE1iaEdEMlpKSEtlNkk1X2lJUnBUOTJKM1J6b2pmZnU3VmVBekF4bXY4MGg2UDFYLUItVUttamtKdjR4REFJYUV6SmxFSS01bi1BVjhsU1dYT3l2UnU5Q1YtZFcxTWx4aUR4aHpaT0c0QXRDVGR0emlmUVViNnZDQUlNU0NLSGFJcFB4MTJGR3MxNVloQnFrbzYtdDNhenFZLU1zM2hXWGJ3aVcyaVZfaTJZNllIbUFvWg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Economic Times",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-2",
+   "published": "2026-12-22T08:58:58+00:00",
+   "fetched": "2026-12-22T09:44:19.691243+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
    "prio": false,
    "tier": "press",
    "programs": [],
