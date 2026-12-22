@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T02:55:13.053311+00:00",
+ "updated": "2026-12-22T03:39:39.424267+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -370,7 +370,7 @@
    "id": "ca-gov-canada",
    "name": "Canada.ca – Di trú",
    "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-wam",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "id": "au-travel-vn",
@@ -592,7 +592,7 @@
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
    "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "id": "us-student",
@@ -622,7 +622,7 @@
    "id": "us-citizenship",
    "name": "Google News – Mỹ – Nhập tịch – Quốc tịch",
    "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "id": "us-visitor",
@@ -868,7 +868,7 @@
    "id": "nz-business",
    "name": "Google News – New Zealand – Doanh nhân · Business Investor",
    "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "id": "nz-student",
