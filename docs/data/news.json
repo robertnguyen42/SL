@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:27:14.332339+00:00",
+ "updated": "2026-12-23T06:58:59.069602+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -291,8 +291,8 @@
   {
    "id": "au-en",
    "name": "Google News – Australia Immigration",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-gov",
@@ -418,7 +418,7 @@
    "id": "nz-travel-vn",
    "name": "Google News – Du lịch NZ cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 2
+   "count": 3
   },
   {
    "id": "ae-travel-vn",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 40
+   "count": 38
   },
   {
    "id": "au-partner",
@@ -508,7 +508,7 @@
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
    "ok": true,
-   "count": 14
+   "count": 13
   },
   {
    "id": "au-citizenship",
@@ -538,7 +538,7 @@
    "id": "au-sheet-tay-nghe-1",
    "name": "Sheet – Úc – Tay nghề (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-sheet-tay-nghe-2",
@@ -652,13 +652,13 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 26
+   "count": 25
   },
   {
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "us-sheet-khac-2",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 31
+   "count": 32
   },
   {
    "id": "eu-student",
@@ -904,7 +904,7 @@
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -958,7 +958,7 @@
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
    "ok": true,
-   "count": 38
+   "count": 37
   },
   {
    "id": "cb-antigua",
@@ -1597,6 +1597,40 @@
    "score": 4.0
   },
   {
+   "id": "dc218126d4ab01fa",
+   "src_group": null,
+   "src_country": "US",
+   "title": "United States: July 2024 Visa Bulletin – Retrogression In EB-3 Worldwide; Significant Advancement In EB-1 India And Modest Forward Movement In Most Other Categories - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQU1JzN1lMOWZqa0hfZXVBTzJpZFhXZ0pnUVFMZDB2R1BrdGNuRUdqUlhYVzhidzBPNE10MVdnaGYxc1ZIcGtPRE4ydlhYOV9iYjc1dS1mZFd4UFRFWGxaZEVoTHVweXdtMV9VWXV6VUI2NE5sTW9rYUZ3OTdfdEVtRE1DNlUtNXpZdFBnNGxoR1N5YURPeWloc1lWR25kZ0RPSjc1WUx5S3MtcExBY2RRMVpMbU9iT3RwdjRsTnhaRXRvWUdJWXNCeGlPZHhTNFd3c3FtX3V3X0pqSm9HUm1rY293VE12Z2RVTHJNaE16TVlYMkVwcEZhSlhOMGFKT0FuUUk1X0ZpeHFOZjk2YWVuU2pUU1h1blBYWTBrdVRKaXV4QUFudTIwT0RjMkFrbVA1aXRmLXVGZ1JhLS1hV0wwd2M4Y1NQTk12aW5oTXQ2c2huSUE3R1E?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal 500",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-22T21:26:13+00:00",
+   "fetched": "2026-12-23T06:58:59.069602+00:00",
+   "visas": [
+    "eb-work",
+    "visa-bulletin"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "us-eb3",
+    "us-visa-bulletin"
+   ],
+   "si": true,
+   "score": 6.0
+  },
+  {
    "id": "54261cee5d88d81b",
    "src_group": null,
    "src_country": "US",
@@ -1626,6 +1660,31 @@
    ],
    "si": true,
    "score": 2.0
+  },
+  {
+   "id": "6db221e5e5094b94",
+   "src_group": null,
+   "src_country": "US",
+   "title": "USCIS Announces The Release Of A New And Revised Form I-9 - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOd3Q5cDE2a2dZdm5LalRaWjBhWXpWQ3dzb3pIY0JQWmZGczB0NVhKNzBaU2FxaU9vTXFvM1U5WkVSUWZQbGZ2Qm5hcUFMVVoycElCcVRNNGZmd2ZrZ24zZ2hsUVNLYlp1eF94NWxseTVheTVFTmNiSmltMGFGOWtidWh3VTJvNmVUWkwzX0pfTnozV0k4R1piWW5oSHRnQU1KV1Nxc0hOdWszams1cS1CRHVsMzZfYWdkMlFLVHlB?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal 500",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-22T21:14:04+00:00",
+   "fetched": "2026-12-23T06:58:59.069602+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "609bfb7b9460ebcf",
@@ -1688,6 +1747,40 @@
    "score": 6.0
   },
   {
+   "id": "bd0db349ed1fa286",
+   "src_group": null,
+   "src_country": "US",
+   "title": "March 2020 Visa Bulletin: EB-3 Worldwide Retrogresses Immediately; Modest Advancement In Most Other Categories - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPZ2ljQjd1Z3owelRJRHFsU2VWOVF5ckFJWmdxUW1VZ1kxamtVa0x3ZVc3RjN5UnhydG1kWU5TMGFfUTR0QlluRTFIZDZDczNMVHAxcVhqMEM4cjZvNTZBVkYzTjE0MEJlRFZ1ZERueUFtWTktdzlfWWNWOEF6TG1Kc2wzMzBIVlFDSExYX0taekh1eFhON0lHWlY1N0RYeGpFTGdNZTlYWmVxc09UczZWNHlsUTNwZ2JzbldodFc3QnEwUDY0YzdqbWpaVnBPdWJDTFg3ZGlrNWVvNDl1U0FxMjJwR3dXemEwQzkySm5ndHd3ME5BZElkVVEwUG5WcFlXTDgw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal 500",
+   "country": "US",
+   "type": "news",
+   "source": "us-visa-bulletin",
+   "published": "2026-12-22T21:09:59+00:00",
+   "fetched": "2026-12-23T06:58:59.069602+00:00",
+   "visas": [
+    "eb-work",
+    "visa-bulletin"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "us-eb3",
+    "us-visa-bulletin"
+   ],
+   "si": true,
+   "score": 6.0
+  },
+  {
    "id": "22a8160d7af10494",
    "src_group": "tay-nghe",
    "src_country": "CA",
@@ -1731,6 +1824,31 @@
    "source": "us-en",
    "published": "2026-12-22T20:53:27+00:00",
    "fetched": "2026-12-22T22:59:34.662083+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "2951a7dc666f82db",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Notice From USCIS - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNGFhVS1ZeFdaeUYwT0tqb2hOX0JXLTlxZ1M1Vml3Rm10dGYyTEhKbGx6QUl2VlR4OGp3QmQxZ3dQcVJPam4yaE5OenpMVC1yTkgxSWhtc0pKOGd3RDVDdjd3TDBRakZYRENJRTVFTjVlbWFSSVNtcWl3cWZKSWhBbXNFSWU5aXBH?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal 500",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-22T20:37:45+00:00",
+   "fetched": "2026-12-23T06:58:59.069602+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
