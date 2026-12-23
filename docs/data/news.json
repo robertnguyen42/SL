@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T16:21:11.212305+00:00",
+ "updated": "2026-12-23T16:53:02.510367+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -418,7 +418,7 @@
    "id": "nz-travel-vn",
    "name": "Google News – Du lịch NZ cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   {
    "id": "ae-travel-vn",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 28
+   "count": 27
   },
   {
    "id": "au-du-lich-vi",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 36
+   "count": 40
   },
   {
    "id": "au-partner",
@@ -556,13 +556,13 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 7
+   "count": 6
   },
   {
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 35
+   "count": 34
   },
   {
    "id": "au-sheet-khac-1",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 24
+   "count": 26
   },
   {
    "id": "us-sheet-khac-1",
@@ -681,8 +681,8 @@
   {
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 17
   },
   {
    "id": "ca-student",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "eu-golden-visa",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 30
+   "count": 29
   },
   {
    "id": "eu-student",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "cb-grenada",
@@ -986,6 +986,91 @@
   }
  ],
  "items": [
+  {
+   "id": "11244c381bd60ab3",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Can an H-1B Employee Keep Working After 240 Days? - Reddy Neumann Brown PC",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcmtFY3lfVDdVU3IyWFpTVGhsSUVEZjFONDl2R3E4bVY5RXdOVk5KbDQzaUdZZjVYNVdsOFhGRzVWcGJXQWx1UFA3ZWc5cmxlZ0ljU1JrcklEZHVkelp0ejg3Y1N0SlFqaTh6T25LaUJMWWJTTUczWjNRM002WDZRdTNR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Reddy Neumann Brown PC",
+   "country": "US",
+   "type": "news",
+   "source": "us-h1b",
+   "published": "2026-12-23T16:52:30+00:00",
+   "fetched": "2026-12-23T16:53:02.510367+00:00",
+   "visas": [
+    "h1b"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": -1.5
+  },
+  {
+   "id": "90497ef6aecd6cf2",
+   "src_group": "dau-tu",
+   "src_country": "US",
+   "title": "Trump Gold Card results broken down in USCIS filing - Newsweek",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZnNtWjFzOU5jWlJKLUQ5V0NxYVdUZDZQNl92TEowQ2xfZDNuLXVEYl9URDAwN0VZSUxKRkdaNGRxRDIxVkhKbUlSdzE4ZE5RUGRIR1ZYSHBNQU9IRW1qYUMybmhVRkZIR2N6X2tEd3NCQUQyYy1jR01McU1LZldBNENEWlJ6N1ZrcDJIeWdLbXZuTzhjcHhr?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Newsweek",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-dau-tu-2",
+   "published": "2026-12-23T16:46:00+00:00",
+   "fetched": "2026-12-23T16:53:02.510367+00:00",
+   "visas": [],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "bcecf9203479e6d4",
+   "src_group": null,
+   "src_country": "CB",
+   "title": "Dominica Citizenship by Investment 2027: Economic Diversification Fund, Costs and Family Rules - stupidDOPE",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORnZ0YkNvbnFDZmZFV19NbUVaUXNZam94by1zOTV0MU1KSXctc2NrU0ZoWFVhWkVQV3pZOGNYR3Q1cnlDdThJbGJpWlhSeW02cmQzS1BwQk1iTGN2SFp6dUNEa29KOVg4bWR1SXNYMWJlcmRXV2dOeHlONDR3QndpbXd5UkZUNkRvS0NkbWM2enFyQmhiZFFIYnVTS1pOdWYtaVJUT2VUUU1hamhCekd1WHE2akRoakVCTVN4SmFacFZVUnJR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "stupidDOPE",
+   "country": "CB",
+   "type": "news",
+   "source": "cb-en",
+   "published": "2026-12-23T16:29:34+00:00",
+   "fetched": "2026-12-23T16:53:02.510367+00:00",
+   "visas": [
+    "dominica"
+   ],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "cb-cbi"
+   ],
+   "si": true,
+   "score": 6.0
+  },
   {
    "id": "029c362c89654a2d",
    "src_group": "tay-nghe",
@@ -1674,6 +1759,35 @@
    "programs": [],
    "si": false,
    "score": 1.0
+  },
+  {
+   "id": "68b29e82b0ef7786",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Green Card applicants risk 10-year ban: What new US guidance says - Firstpost",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYkRUSUdoNVBObW1ITzR4WExwUGdDNC1yZEN2Y1k2S1ZkYWVwRE5EVHNNN29OblhFZ3BkeXlTdmktYS1mQUdKeEg5Rnh6d2hMWVVEbnB3LWx2VUc5WU5mODByQi1rYnV6ZmpGTnA2eWprWjg0Wmo3dzZaVEpLcG41NXlQNlN2dEdnc1ZPZDkwbnpOajVTbU9GcTZOR3QtNnZwZ1dpS21XakU1bmNMTkRiUFYxSDhMUdIBuwFBVV95cUxQUFhwR2VJaWlBYkY3V2I1cHlrTkNQSTNxbnM4UlFMTlZOZEo4dGhUcWRkZERqOUUtdDZnLW9GcnRYZ29yWHNOUF9FcFhDYjJnWERyQjZ6QTM0SGs4NkY0TDNCRFpDNDRsYkp5bWFQNmNoMW94d3d2bDk3VEdrZklDZkNLVllucWsxRjMwMzkyOUU3S2dNLUVGMTVGblBzSFlSa0hLTFZVblFRdmlzMWIybVA2ZUlyMG9EZy1v?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Firstpost",
+   "country": "US",
+   "type": "news",
+   "source": "us-green-card",
+   "published": "2026-12-23T09:51:18+00:00",
+   "fetched": "2026-12-23T16:53:02.510367+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
   },
   {
    "id": "a668a69c2a910da4",
