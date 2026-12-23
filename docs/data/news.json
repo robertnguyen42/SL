@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T05:55:29.828917+00:00",
+ "updated": "2026-12-23T06:27:14.332339+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "id": "au-travel-vn",
@@ -495,8 +495,8 @@
   {
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "au-partner",
@@ -538,7 +538,7 @@
    "id": "au-sheet-tay-nghe-1",
    "name": "Sheet – Úc – Tay nghề (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "au-sheet-tay-nghe-2",
@@ -591,8 +591,8 @@
   {
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 9
   },
   {
    "id": "us-student",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 27
+   "count": 26
   },
   {
    "id": "us-sheet-khac-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 31
+   "count": 32
   },
   {
    "id": "eu-golden-visa",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 32
+   "count": 31
   },
   {
    "id": "eu-student",
@@ -915,14 +915,14 @@
   {
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 21
   },
   {
    "id": "ae-sheet-chung-2",
    "name": "Sheet – Dubai (UAE) – Chung các loại (2)",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   {
    "id": "ae-sheet-dau-tu-1",
@@ -939,8 +939,8 @@
   {
    "id": "ae-sheet-khac-1",
    "name": "Sheet – Dubai (UAE) – Khác (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 2
   },
   {
    "id": "ae-sheet-khac-2",
@@ -958,7 +958,7 @@
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
    "ok": true,
-   "count": 37
+   "count": 38
   },
   {
    "id": "cb-antigua",
@@ -1626,6 +1626,35 @@
    ],
    "si": true,
    "score": 2.0
+  },
+  {
+   "id": "609bfb7b9460ebcf",
+   "src_group": null,
+   "src_country": "US",
+   "title": "USCIS Issues H-1B Cap Registration Proposal - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNM09mSVJBSmw1OHJ5WU9zVHk0Uk4tSnVWRnZ3d0lIZF9jYkNLd0VkODNFYzExQkNOVHhQTy1mRDBOUFhLNmtIdEs2Q0hqRkpud1lYSE42cFMyVTNWX1o3QWFIdjdnQW5ycUJMYmQ3aEdac3kzVzVEbUhLNVlha044Vy1qT2JYdmJhYzhlN2pSTE1scVFjX3V2eFZfbm1PZ2dIM3FkUUlRZW1WbVU?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal 500",
+   "country": "US",
+   "type": "news",
+   "source": "us-h1b",
+   "published": "2026-12-22T21:11:28+00:00",
+   "fetched": "2026-12-23T06:27:14.332339+00:00",
+   "visas": [
+    "h1b"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "076e29411dc72754",
@@ -5492,6 +5521,35 @@
    "programs": [],
    "si": false,
    "score": 4.0
+  },
+  {
+   "id": "5a262ab08d2799cf",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "USCIS denies nearly 3 of every 4 EB-1A petitions as approval rate hits 27.7% - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNFA2VUVhQ0Z6VUR3VEhDWGZhTUpSdmo3SWxmUWZacGxXVkI3eV9IOFdfSWtMMXhSUzZXbENkOVd0aFhEU2JjRFVVQVl1QjQ1X3RHRTNqdmpBdDdoNXN6YXplUXlhRi0tOGg0WU1iNDZkc1hzWFlZaWRqYmJhblNFZ0tUcjhUemc4WXBnaF95UnR3VDJfUkNEdmR3SGk0Q0JLVi1LbVRqSnEzTGMyMU05Z1VrQ2ZzcmxOMVoxNFFSYVJzVDAtd0x0M0tJUGFPWm1aZkFkVdIB2gFBVV95cUxOLUhTWUNHdnJZUXY0QUZIc0dwNmdjZVlQSWJfMk90MEZXRm8zbDhfRXg2YXc5Q284d0FacWpoU3lpNzNMTlp0YnZCYmQweWdZTVNiWWx0dUQ1X3pveGxUTVZqRWtOMlV1Nnc0SlNmUWFma1RXOFYyUmlTbk9ka0Q1WkhIeE5ZeFZHLWxrOUpmemMzZjF3QzI3aU5NSFFNTzdaSXVxUEZXMl9xb1NyV213d1pkWkpkZV9zbERZSzhScldUN21KVmVLeFVDOUZDcXlOaVNpTExvd2Ezdw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Economic Times",
+   "country": "US",
+   "type": "news",
+   "source": "nz-residence",
+   "published": "2026-12-21T10:16:26+00:00",
+   "fetched": "2026-12-23T06:27:14.332339+00:00",
+   "visas": [
+    "eb-work"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
   },
   {
    "id": "9b9435e4a0957aa2",
@@ -12782,6 +12840,35 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "b2e0324bc048f6e6",
+   "src_group": null,
+   "src_country": "US",
+   "title": "US tightens citizenship screening; Green card holders must disclose five years of social media history fro - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPTUpjZVcxcDFYSGpSUEwwV0FXUEZSZmphSG9qSUtjd21ObzFiUk5JcmJVVzlnZ1NWbDlPRGpYR2t3Um1aM0Q5M2VBUGxTVnVhbjZ5RzFSUE0wSmpFazFjMDc0dXR6eWNuNWc5eXB5VWhoVjVfYWpnUkw3YV9uM3IzYTY3blRDd0wtUG1MeXpIdU5DdlhsNmdvLVQ5UXdmXzNwMEN1ZWZGdU9WNnlZaDY2MU5tVWcxY1dDSExlZnB0U21jRXh5OG5kZUlnRm9wVXdTNjRSY0VqSURDSkxfdjZhUURYV0VmMS1CUkcwek9YMXlvMl9XVGNxbmZCaWtrZlFEQWxBQ2V5RVDSAY4CQVVfeXFMTkxEOGNVeFZ5RGVIRUxPcFRVSVh6YWhWSW1LUHRTSG95TjZFQ0xsWEJzTWgzZHhEcEg0QVdnSFhmQXdtVldsQXVqNm41OHNCZDNjdUFZUG8tSkVPRmtvT0hIMEhiUVJDTS1ua3ZodklFQ3lOUUI2NENJZDFuTF9hYUt1Smpwa09fRkZacllfSjFFaTFIR3FfYVhYaHlteEtJSHZfVlNCMmhSSWgwVUNhTFlhY2l6SE9KOWdVbDFBdUFDN0x6TU1zdmoyTnR0V29WSkFMNkhHUEYtVGFIenhxVGljU0ZMTFF1U09PQlFhVDB5MGhlWDgxcTNJWnZmZnFlSUQ5MW42RXlHZENCYUd3?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Economic Times",
+   "country": "US",
+   "type": "news",
+   "source": "us-green-card",
+   "published": "2026-12-18T06:27:51+00:00",
+   "fetched": "2026-12-23T06:27:14.332339+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
   },
   {
    "id": "6f036f9137c1b104",
