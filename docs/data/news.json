@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T08:25:10.645444+00:00",
+ "updated": "2026-12-23T08:56:58.855581+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -369,8 +369,8 @@
   {
    "id": "ca-gov-canada",
    "name": "Canada.ca – Di trú",
-   "ok": true,
-   "count": 4
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-wam",
@@ -406,19 +406,19 @@
    "id": "ca-travel-vn",
    "name": "Google News – Du lịch CA cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 3
+   "count": 1
   },
   {
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 35
   },
   {
    "id": "nz-travel-vn",
    "name": "Google News – Du lịch NZ cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   {
    "id": "ae-travel-vn",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 23
+   "count": 24
   },
   {
    "id": "us-sheet-khac-1",
@@ -669,8 +669,8 @@
   {
    "id": "ca-express-entry",
    "name": "Google News – Canada – Express Entry · Tay nghề liên bang",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-pnp",
@@ -730,7 +730,7 @@
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 20
+   "count": 19
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "eu-golden-visa",
@@ -759,8 +759,8 @@
   {
    "id": "eu-citizenship-investment",
    "name": "Google News – Châu Âu – Quốc tịch đầu tư (Malta…)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-blue-card",
@@ -771,8 +771,8 @@
   {
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 31
   },
   {
    "id": "eu-student",
@@ -837,14 +837,14 @@
   {
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 11
   },
   {
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 32
+   "count": 33
   },
   {
    "id": "nz-smc",
@@ -861,8 +861,8 @@
   {
    "id": "nz-investor",
    "name": "Google News – New Zealand – Active Investor Plus · Đầu tư",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "nz-business",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "cb-grenada",
@@ -958,7 +958,7 @@
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
    "ok": true,
-   "count": 37
+   "count": 38
   },
   {
    "id": "cb-antigua",
@@ -986,6 +986,119 @@
   }
  ],
  "items": [
+  {
+   "id": "30c3a8b2b791ff70",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "Immigration weekly update: December 23, 2026 - Crown World Mobility",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNX3EzNkxXR1N6QXBNT2lyT2RXOTJKNDF4aXJYd1BpNFRqZENkMTFzRkhyNTlWek02TklneW5PTVp5SmlYSjBIbDFMNWRacW9RVlB3OTA1RUs2TGc1b3lIZHVPODBmNnBqRmV3TVRzTG9RbzFaUm0yejBmOVkxQVBCdTJseTc4eFlVYkhWNTVBWFM?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Crown World Mobility",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-23T08:48:50+00:00",
+   "fetched": "2026-12-23T08:56:58.855581+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "2f0662e493b762c9",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "StatCan Q3 2026: Record 206,060 Temp Resident Outflow - ImmigCanada Immigration Consulting Services",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZmc3WmtNOFJ4bzRyRjVuN0I4V2Y0c1RxaFdQd05XN0FRSTlYSkVWcnRCdlNqRl9HdkdjaEVYeUxXeG5JOE1xN0ItQ3J3VTZVNkJIT3RJWmRqNG5CSDZUM0hqSGM5OVN1YVBXY3pGM1hyekcwV0JZNFhyRE5uZlExT2I1UUxzQVA3MFI0OGF6b1dyYTR2RkFZ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "ImmigCanada Immigration Consulting Services",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-pr-citizenship",
+   "published": "2026-12-23T08:46:58+00:00",
+   "fetched": "2026-12-23T08:56:58.855581+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": -1.5
+  },
+  {
+   "id": "33dc99649c21968f",
+   "src_group": null,
+   "src_country": "US",
+   "title": "January 2027 Visa Bulletin Moves EB-2 Nine Months, EB-3 China 17 - immigration-analytics.com",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSG55SFNINnlJeVhqclNIVlNvTmI2d3IyRmhLQ3lDV2hLVDdyM19lVktFbWJBSXhhbnd5ZjVzM3AxUDdhRWQybDhTVGI4TFdtMUM3RHhrVEpSVldscVZUMm1JVFZ6QWd3TldpRWJRZnE3Z0R2eC1DSm5ieXozdUtFY2FfSW1nYUdPX0ViS1U0LXJvUQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "immigration-analytics.com",
+   "country": "US",
+   "type": "news",
+   "source": "us-eb-work",
+   "published": "2026-12-23T08:32:50+00:00",
+   "fetched": "2026-12-23T08:56:58.855581+00:00",
+   "visas": [
+    "eb-work",
+    "visa-bulletin"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "us-eb3",
+    "us-visa-bulletin"
+   ],
+   "si": true,
+   "score": 6.0
+  },
+  {
+   "id": "c9914fbca70d9185",
+   "src_group": "khac",
+   "src_country": "EU",
+   "title": "Office exodus gathers pace as thousands of Britons explore digital nomad visas - London Business News",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTnQ4VGZsZThuTXZZWHNqYXRTQmdKSHlxRlcwNHd5Y05DNHYzSmVxOGJERG1kVXY3dFozdHpFN3NialZvR05VbWluTFdfcG00RnJUNHFtc3pLaGtZWDdKZlp1VUFaLWNNOHZxVG5FN2ticGk4U3loN3RaSDNnRGk3cmdZUUJuWm1wQUxacm91dEI4VmpTd1hoRVBsUGZmZFZYYU9zMmVqZTZYR2trUjZVLQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "London Business News",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-khac-3",
+   "published": "2026-12-23T08:32:24+00:00",
+   "fetched": "2026-12-23T08:56:58.855581+00:00",
+   "visas": [
+    "digital-nomad"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "1187fd27c559a781",
    "src_group": null,
