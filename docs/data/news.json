@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T03:48:27.470024+00:00",
+ "updated": "2026-12-23T04:20:14.396247+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "au-travel-vn",
@@ -424,7 +424,7 @@
    "id": "ae-travel-vn",
    "name": "Google News – Du lịch AE cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 6
+   "count": 7
   },
   {
    "id": "us-du-lich-vi",
@@ -508,7 +508,7 @@
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
    "ok": true,
-   "count": 13
+   "count": 14
   },
   {
    "id": "au-citizenship",
@@ -568,7 +568,7 @@
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 24
+   "count": 23
   },
   {
    "id": "us-eb5",
@@ -663,8 +663,8 @@
   {
    "id": "us-sheet-khac-2",
    "name": "Sheet – Mỹ – Khác (2)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-express-entry",
@@ -717,8 +717,8 @@
   {
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -759,8 +759,8 @@
   {
    "id": "eu-citizenship-investment",
    "name": "Google News – Châu Âu – Quốc tịch đầu tư (Malta…)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-blue-card",
@@ -986,6 +986,35 @@
   }
  ],
  "items": [
+  {
+   "id": "32a79fc446d2e854",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Sri Lanka to tighten enforcement against tourist visa overstays and illegal tourism businesses - Travel Trade Journal",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPLUNGbWFqMFlSTWhVTFpRUVZaVTNlc19ETWZLb3BYOUtYLVpudDZVNWFWZUR6R1ZSM01EeXdQdEtaV2V3Nk5JbEV6UnJIOFVlZWo1RXAxTzdRU0JtUVktLUZ6Vkw3QzZPOEF1RDdnR3JqbGRoNlpfZ0RpdVdrQ3poZzFodFprQ3lEbER4SUV5WmN2TEYzREhMUUl6elVoazBUam5sQ3FPV0p4Nl9GX1Y0SjFVSzFlMDJ3UTFPbDFzYjNpQWJ6?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Travel Trade Journal",
+   "country": "US",
+   "type": "news",
+   "source": "us-travel-vn",
+   "published": "2026-12-23T03:30:12+00:00",
+   "fetched": "2026-12-23T04:20:14.396247+00:00",
+   "visas": [
+    "visitor"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
   {
    "id": "929c0fbe9948a2d4",
    "src_group": "chung",
@@ -2422,6 +2451,35 @@
    "programs": [],
    "si": false,
    "score": -1.5
+  },
+  {
+   "id": "bffff962ba66d37c",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Starting Jan. 19, Becoming a U.S. Citizen Requires the Expanded Form N-400—and It May Be Harder to Complete - Latin Times",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNLUZkSnpWWTluTml0VnVGbGlPLTYzQi1XdEV5bzJPR3FGX1hkNEJVQ1JhVl9RbThXVjJNYlZUZm9IZGZqUUNrSkl0UmJUVkdhdXhSWW1EVlVBSXlObTQ3bzFVclNsVElqUUFOMUlqdFBZSU9JTG1pY3VETklWNEExQmprYw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Latin Times",
+   "country": "US",
+   "type": "news",
+   "source": "us-citizenship",
+   "published": "2026-12-22T14:09:46+00:00",
+   "fetched": "2026-12-23T04:20:14.396247+00:00",
+   "visas": [
+    "citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "070b0e1e422d3c69",
@@ -8935,6 +8993,31 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "f861638c69977c74",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "7-in-10 permanent migrants a drain on federal budget - The Institute Of Public Affairs - IPA",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZkNUbHVRN3BISHVpOWU0YVJOR2JDRGJCYV84SGF3YklfeEVUenFGeGVOTzRxS1NHUE44Q3ItNzVKN2pjcGhoYjVmNDNNcy0zSkg0OEZHeElUVFBqcDB2T05nbmVhLTlNelkwYk92ZzB5dFRzdWFQQmNQT1hJdlZFTHU4Q3huR092THJidXZKZ2hWNmFYb0MzaGhSX09vdm1qaUVIT05B?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Institute Of Public Affairs - IPA",
+   "country": "AU",
+   "type": "news",
+   "source": "au-parent",
+   "published": "2026-12-19T08:00:00+00:00",
+   "fetched": "2026-12-23T04:20:14.396247+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "8c3918955c8d8e60",
