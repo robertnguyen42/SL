@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T20:35:47.421984+00:00",
+ "updated": "2026-12-23T21:07:39.713042+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -339,8 +339,8 @@
   {
    "id": "au-gov-immi",
    "name": "Home Affairs Úc – Tin di trú",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 5
   },
   {
    "id": "au-gov-minister",
@@ -381,8 +381,8 @@
   {
    "id": "cb-gov",
    "name": "Đơn vị CBI chính phủ Caribe (Grenada, St Kitts, Antigua, St Lucia, Dominica)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 7
   },
   {
    "id": "cb-en",
@@ -394,13 +394,13 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "id": "au-travel-vn",
    "name": "Google News – Du lịch AU cho công dân Việt Nam / ĐNA",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 6
   },
   {
    "id": "ca-travel-vn",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 40
+   "count": 39
   },
   {
    "id": "au-partner",
@@ -508,7 +508,7 @@
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
    "ok": true,
-   "count": 14
+   "count": 13
   },
   {
    "id": "au-citizenship",
@@ -562,13 +562,13 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 21
+   "count": 22
   },
   {
    "id": "us-eb5",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 31
+   "count": 32
   },
   {
    "id": "us-visa-bulletin",
@@ -807,8 +807,8 @@
   {
    "id": "eu-sheet-chung-1",
    "name": "Sheet – Châu Âu – Chung các loại (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-sheet-chung-2",
@@ -837,14 +837,14 @@
   {
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
-   "ok": true,
-   "count": 11
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 36
+   "count": 35
   },
   {
    "id": "nz-smc",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 32
+   "count": 33
   },
   {
    "id": "nz-family",
@@ -904,7 +904,7 @@
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -916,7 +916,7 @@
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 19
+   "count": 20
   },
   {
    "id": "ae-sheet-chung-2",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "cb-grenada",
@@ -987,6 +987,93 @@
  ],
  "items": [
   {
+   "id": "324bc20c3148052a",
+   "src_group": "tay-nghe",
+   "src_country": "US",
+   "title": "EB-2 NIW Approved Without an RFE for a Physician-Researcher: How the Petition Connected Early-Stage Research to Federal Priorities - The National Law Review",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWXFXaFRwUXIxQU1BSWJnNUZhMVZlSWVuQVFvajFUS2RtbFJwYktPSlVyTHZzVUZTLV81cG5fWlBnLUlMSVIyQW5PVy04SE1ubUNVSDRaUUpJdlpHRGRuWExjQUpvdUpWQlFCWTFyZEhGRHMwckJLZjBuWFZZbWpEaFM5SUw1YVJxalRFT1c2VVRkWV9tb3lwUWkwNGp0QzRhWnVpbHVwWDVIOWpSbjVXVzhR0gG3AUFVX3lxTE44b2ctLUJrcDVicmNVZjBudG1TZ2ZOQmVkTjlpQTdfaDJIVTh1TXdHY0dIMzFkMXhqSmNiRW0tcjBkekJyalpCU0dlRnpjRnNwZnZGaktDV0ZQbUcyWWpvQk5lMmFBWHZlU1lLMWVqdUdLQU9YTkd4d0pEdkNDQkZESnpMZzdRVjFuMGd4Z2lTMU9iSjBDWnJWNnh0OS1TXzZ5Q29IRjJodFZzUUhaQ3o5RC1rSVNrRQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The National Law Review",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-tay-nghe-1",
+   "published": "2026-12-23T21:00:00+00:00",
+   "fetched": "2026-12-23T21:07:39.713042+00:00",
+   "visas": [
+    "eb-work"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
+  {
+   "id": "64b408021dc338d5",
+   "src_group": null,
+   "src_country": "US",
+   "title": "EB-5’s $800,000 Minimum Rises to $937,500 on January 1 - The Detroit News",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU3lIdUR6eXh1TmpTX2hpSEhZbFBXN21NSHlhTnVvQURoOV9YbjZpdkhvQS1Ral92Mk1xUFJueVcxc29WN1FXcU5RemlnVFFDdDQ3VFFYbU9fTzZXU2drSE1jSzRURTBqdEJMaElpTDFLV1pTeXlsVTFyNG93Vkh2UkdCeTY3d0diT0RVaTl6UkFUVmdwYl9fQUVlNE5vczE5a0RMN05kQjU?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Detroit News",
+   "country": "US",
+   "type": "news",
+   "source": "us-eb5",
+   "published": "2026-12-23T20:52:04+00:00",
+   "fetched": "2026-12-23T21:07:39.713042+00:00",
+   "visas": [
+    "eb5"
+   ],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "us-eb5"
+   ],
+   "si": true,
+   "score": 3.5
+  },
+  {
+   "id": "d2d5cc51e6376d8f",
+   "src_group": "chung",
+   "src_country": "CA",
+   "title": "AI Helps Process Immigration Applications, but How Much Can Applicants Find Out About Its Use? - Frequency News",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBaQ09oa3VBMC1OaFNJTU03a0QxN050ekpLV1ZrVk5rbi1uX2J0Ymo0RWZyVTlnOEYta3dtZmJKZFNZa0ZOanlramFhRV9Tc1R5bnJV?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Frequency News",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-chung-1",
+   "published": "2026-12-23T20:39:00+00:00",
+   "fetched": "2026-12-23T21:07:39.713042+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "9370cf2cf96f18c5",
    "src_group": null,
    "src_country": "CA",
@@ -1016,6 +1103,31 @@
    "score": 1.5
   },
   {
+   "id": "ac3bc701957f6d4a",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Berkshire Immigrant Center directors discuss programs and new goals heading into organization’s 30th anniversary - The Berkshire Edge",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcl9UTXhDQ3BrXzU0amFibWtLVFZCOXdZQWh1cktKcGh1d3hOVXpKVzZXOTJzV29JWlc1ZW5aVnFDS3Vwd09qcUF1S0l0S2xBVkREUE1TcU9GQkxyRFZLY1Npd2thX3M0MlB5VVg1UC1JazdXczUyU2w4aVo5UnozbWVMaXZWNzQ2blRmNFF5M0NKN2RUaHNoUTl3aHNvZHFMckNfR3dwVkU4UWVCS0YzT1hxWkY2dmx6ZHdESHhaN2dMcFlxLVBhcVVVZlc4M1A0cW5oalZ5LVU?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Berkshire Edge",
+   "country": "US",
+   "type": "news",
+   "source": "us-family",
+   "published": "2026-12-23T19:43:49+00:00",
+   "fetched": "2026-12-23T21:07:39.713042+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
    "id": "e94e7b6bfe447b8f",
    "src_group": "chung",
    "src_country": "CA",
@@ -1043,6 +1155,37 @@
    "programs": [],
    "si": false,
    "score": -1.5
+  },
+  {
+   "id": "d1938f03ec0cbae2",
+   "src_group": null,
+   "src_country": "US",
+   "title": "The FP Visa Bulletin for January 2027: Dates for Filing Chart and an Employer’s Immigration Action Plan - Fisher Phillips LLP",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxON3pKY2g0RFNwVDR1QzJIQnJhUE9tY05sR0Fza2VrOXZBa0pBRXdNSldDOEVZdmJIYXUyQmxlcFRjNGFZZnRhOG9nQmpwdmsyQ2gxeU9vSmxBa2x2V0NpVFN6cnFfR1dxQmZMdlV3VzNiQzlhYnFNRWlRNGJZb0NCSk5nNWNNUDYyTFY2NnRCZFhicjQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Fisher Phillips LLP",
+   "country": "US",
+   "type": "news",
+   "source": "us-visa-bulletin",
+   "published": "2026-12-23T19:06:25+00:00",
+   "fetched": "2026-12-23T21:07:39.713042+00:00",
+   "visas": [
+    "visa-bulletin"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [
+    "us-visa-bulletin"
+   ],
+   "si": true,
+   "score": 4.5
   },
   {
    "id": "c0d34b51b3fb8254",
@@ -1104,6 +1247,64 @@
    ],
    "si": true,
    "score": 3.5
+  },
+  {
+   "id": "65e7ee07171f8070",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Is PERM Under Fire? Investigations And Proposed Rules - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaHBnZEJoVFpvS2VZZlk5d3dpclFvZ2RFS19EcDR5OEtGOVdFdmVYN0F3aW1oeDF6dUlVbWMwcmNrTXpYb3NjLXdZX21rdTFYcllIR2k3aXd1TjFPMEFTUWd1NURMNWhoMGhMeDVKaUcwTVlOMmtNNXBxZlA0SjdKVVdER0JnRkJoSTNvV3BmdllVM2lZck95T1M2Q1E2bHdNbUpzU1lBV01LSVd3cjZ0MlV1U25od3M?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal 500",
+   "country": "US",
+   "type": "news",
+   "source": "us-eb-work",
+   "published": "2026-12-23T18:47:23+00:00",
+   "fetched": "2026-12-23T21:07:39.713042+00:00",
+   "visas": [
+    "eb-work"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "us-eb3"
+   ],
+   "si": true,
+   "score": 6.0
+  },
+  {
+   "id": "33d3e5d93af274cc",
+   "src_group": "khac",
+   "src_country": "EU",
+   "title": "The Central Bank of the Russian Federation set the official euro exchange rate at 88.0125 rubles on December 24 - AKM.RU",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaEkyYWdVbVlKUFIwcEdUWlg3SlBOTXBYTWdxbE1KVkVZOHIxVW5hdi00LVg3UmYtUjg2MVZzUy1QbW1La05JbHZLel9aSmJoVGVIaFRZWTltQk1PQko2Nno3UkEtVkFYWFRfRTBNMHVpc0NZeHB5TG5OREE4R1J4Y1hEYlNGbUx6MlRPQkhCMklVaUQ3bVFmVWVFVkwyWkNLV1pHWGxyWDJaYVIxSFZVVWJnMUhrQWFHdnJGa1VHMTFSM3pCMHBucQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "AKM.RU",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-khac-1",
+   "published": "2026-12-23T18:46:03+00:00",
+   "fetched": "2026-12-23T21:07:39.713042+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "38f40242ec3ac117",
@@ -1414,6 +1615,38 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "26a71ce6f790ea8f",
+   "src_group": null,
+   "src_country": "US",
+   "title": "January 2027 Visa Bulletin brings good news for green card applicants. Here’s who qualifies - Clarin.com",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdGdMZmRMazBJZVlPN1ZRdHFjb01IN3M3UzNYTzJRVHJ0TE1INElkbF83V0J6SXcxNHI0TnRabm44eGZUY3l0c3FBNFE3a1FuZlNhVHI1ODJhNTNRaUVPbnpPd0IyaEVmUTItYW0zZmxRamRyUkNnWHRnUnZOYU5rX3NFQ2R2OS1lbVNNZ29GWGtGbWhCdGFfTVJQYmpZYlMyR0pJcnljVV9hQkdKdHJpVEJ4U2k3VWpWSUowbFQtX0pabTdnWlVHWEJaTHdEcG11ZzNYatIB2gFBVV95cUxPeU5kSlBmdXQxNEd3NF9jcUUzLUg4NmVWa1Q2UE9QR09fOGtzRThsOUxOSmhxNGhJalN6SVhHYmJESVU3UnhKNzFfN1M1azcwcnpxQklqVWVXSHRGdl9RRmdsazQtM2dFb1VhY2VJN3NCUzN0TloxT0dQdWFlVDU0Qm5fbXgxeGZweXljekxqNC1hNjh1bkVSZHFsQk03SVZWS1dZSWtDZ3FaeWtXcno1d3Z0WHB1ODBmeXAzaUR4MDJ2MEUyTFJMX3JSaTA1VTZ5alpwd1IwMGd0Zw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Clarin.com",
+   "country": "US",
+   "type": "news",
+   "source": "us-visa-bulletin",
+   "published": "2026-12-23T17:07:19+00:00",
+   "fetched": "2026-12-23T21:07:39.713042+00:00",
+   "visas": [
+    "visa-bulletin",
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "us-visa-bulletin"
+   ],
+   "si": true,
+   "score": 6.0
   },
   {
    "id": "e2e6d261c6a578db",
@@ -2360,6 +2593,35 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "b69330350e92c7f8",
+   "src_group": "chung",
+   "src_country": "EU",
+   "title": "EU warns Greece, France, and Italy to speed up Entry/Exit System rollout ahead of Christmas travel rush - Bankingnews",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQMkEzSnAzS2VpN2E4NFFiVWpPZENVYkhjU2NoYW1nY19YcjJNWXplX3FNQzc3eXdoNjU4d19ERTZyUElJX1ZTaHE0Tmk4c2hrQWFWTVE1NTlkVklwYVY4UUJIZWxKTjc4cDhGaTVDWW1jNlZtczRLaGxUR2kyLWlIcE9fMGdFTnRGTFZxY1BtTmlLQ2NCXzVQbXg2SmRaR1gtYi1RbkN6WVB6cTRMTGtUeE8zXzdCZlZBR2ktaDJULXR5WTNpRlRiaXU1MzVnRjVZdmd3UkhmOVphbkxtdE9lcjh6ODVwd3pVOHJsNFNMYlRzUlU1Z3R3bVpmUWtob0pNZkFYLXJxU1g?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Bankingnews",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-chung-1",
+   "published": "2026-12-23T11:17:58+00:00",
+   "fetched": "2026-12-23T21:07:39.713042+00:00",
+   "visas": [
+    "schengen"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "b4c033383ad0a236",
