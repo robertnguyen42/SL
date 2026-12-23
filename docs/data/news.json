@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T15:49:18.340656+00:00",
+ "updated": "2026-12-23T16:21:11.212305+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 34
+   "count": 33
   },
   {
    "id": "au-travel-vn",
@@ -472,7 +472,7 @@
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "au-skilled",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 40
+   "count": 36
   },
   {
    "id": "au-partner",
@@ -532,13 +532,13 @@
    "id": "au-sheet-chung-3",
    "name": "Sheet – Úc – Chung các loại (3)",
    "ok": true,
-   "count": 2
+   "count": 1
   },
   {
    "id": "au-sheet-tay-nghe-1",
    "name": "Sheet – Úc – Tay nghề (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-sheet-tay-nghe-2",
@@ -562,7 +562,7 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 32
+   "count": 35
   },
   {
    "id": "au-sheet-khac-1",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "id": "us-visa-bulletin",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 25
+   "count": 24
   },
   {
    "id": "us-sheet-khac-1",
@@ -681,8 +681,8 @@
   {
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
-   "ok": true,
-   "count": 17
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-student",
@@ -730,7 +730,7 @@
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 20
+   "count": 19
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "id": "eu-golden-visa",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "cb-grenada",
@@ -958,7 +958,7 @@
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
    "ok": true,
-   "count": 39
+   "count": 38
   },
   {
    "id": "cb-antigua",
@@ -975,8 +975,8 @@
   {
    "id": "cb-dominica",
    "name": "Google News – Caribe – Dominica · CBI",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "cb-regional",
@@ -6374,6 +6374,33 @@
    "score": 2.5
   },
   {
+   "id": "148bf6f91ecac64f",
+   "src_group": "tay-nghe",
+   "src_country": "CA",
+   "title": "Canada-India Migration Pact: Student Visa & Business Pilot - ImmigCanada Immigration Consulting Services",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdmhrM2N3T2xoN3ZLdzVKdV9IX2R1TS1VLWs4a2NJd1ZiWG5kbWpMd1VYYU1vMVc5SnJXazRMZkRkODMwc2F5Y1REUXVxQ2ZhXzUzZEtBWFRtMWhmVUVFWVhhamJjVmhiYmd4TmJ3bVdLbHFKNUh2dVR3VExwQUtOUFhzZEVUYXIweGlKWXN1UmZNakEzTTQ5LVdXbi15VF9y?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "ImmigCanada Immigration Consulting Services",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-tay-nghe-1",
+   "published": "2026-12-21T13:42:02+00:00",
+   "fetched": "2026-12-23T16:21:11.212305+00:00",
+   "visas": [],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "3e839a5608f9a8ed",
    "src_group": null,
    "src_country": "NZ",
@@ -7122,6 +7149,33 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "da31cec7bce7b493",
+   "src_group": "chung",
+   "src_country": "CA",
+   "title": "Canada to launch 14-day visa pilot for Indians in 2027: Rules explained - Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONTBERTI0Y0RITG81cnVTTDBoelhzY0cwNFZYdjAtM2JjcDFxYjJGWTZBWTZQcjJfS19WMjVrWmxqVFdreTYyMXVwcDB2RVRSLVRiQ0ltNHBjSl9zWTRBU29raW0wZUJUVkdJYkd6dk9rcHBhQ2ozMkdWVEVpVkNGQ19ZRUhEeV8yMzctZURLS3RubUYyN21tZTBsNUtBVHE0ZWNBc3RqSHpNN0F2VG9sN1FNb2Zad25odm1tVFYyOXB2VWVsR1ZxRmdROF9qSVBXa3fSAdcBQVVfeXFMT3N0djM1dE5JbEJzZ1dfbF9sMzVWbmZSX1NOaENXazFqN0hpS0ktb1JiZF83YTJWSWh3TzBWYnNJY1p4SjFqME5kLXdRa244VEt6czdZQjEtTDlKbmlxZS12TGFoR2xmSU9OLU9Vem1WUlNBdkpSZmhXbThrbllacDhlNnFBcUlQcFlqRXpqTzhOOWhKSVBYMVFJMXlBZGlWdl91UkNiblkxbXJjSE9uM1Nic0NxMExYWFA3ZUd6Snk0YkdnNS1aYjNmRVBNMjdxcGRUdm1SWEk?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Business Standard",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-chung-1",
+   "published": "2026-12-21T08:15:30+00:00",
+   "fetched": "2026-12-23T16:21:11.212305+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "18bbcde76d02cfca",
