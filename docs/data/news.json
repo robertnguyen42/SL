@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T22:25:03.111855+00:00",
+ "updated": "2026-12-23T22:56:52.112725+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 23
+   "count": 24
   },
   {
    "id": "us-sheet-khac-1",
@@ -730,7 +730,7 @@
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 19
+   "count": 20
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "eu-golden-visa",
@@ -784,7 +784,7 @@
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 31
+   "count": 40
   },
   {
    "id": "eu-family",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 33
+   "count": 32
   },
   {
    "id": "nz-family",
@@ -904,7 +904,7 @@
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -986,6 +986,185 @@
   }
  ],
  "items": [
+  {
+   "id": "5205eff27f99c518",
+   "src_group": null,
+   "src_country": "US",
+   "title": "January 2027 Visa Bulletin: EB-2 and EB-3 Dates Advance as USCIS Accepts Dates for Filing - Ogletree",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTXRMeWZ3Skx0MkNuUkNQaEpXNXJiYWI4Z2M2ZjEwMUxiMndOa0V4NmtwalBfak1rd0l6ZWdHdE1BVXhWNjhxblRKaWM1b3VzOS05ZGVNTmx1SVdNbmp3dDEtNUM0Yk02WGk3OXpsR3I1ZGxsZUtKaEU0WEpOazgyWXpyQmdYX09QcXdrQnV0ZHJEbWNwb2VUaUJqbFRsNENaRlZ3eUVLRGF6bEhTaDI5cmFtNHNhMkdTQ2pCd04wdjE0UVMtMTVMRWFrYWJQZzNwSVVYN2tydw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Ogletree",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-23T22:54:54+00:00",
+   "fetched": "2026-12-23T22:56:52.112725+00:00",
+   "visas": [
+    "eb-work",
+    "visa-bulletin"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "us-eb3",
+    "us-visa-bulletin"
+   ],
+   "si": true,
+   "score": 6.0
+  },
+  {
+   "id": "9e0266564b1a7923",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada offers final opportunity for 1 category of foreigners to get work permit - Yen News",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZXRCZy1XYmNVbmNiWFJTUTZFMHh3N3R6S3B1aVlkb3F1NXJmTjBZc19DWllaU3B2UE5JcUpvX3JlQ25GakRIbTBralpEZlZIb0dlNEh1X2g5NXpDampiMUUxbTBhbW50a1A5NTRWOEJ4VnNvVHdVZmdGVFMxRG9PUlNLaTY2SU0?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yen News",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-work",
+   "published": "2026-12-23T22:47:53+00:00",
+   "fetched": "2026-12-23T22:56:52.112725+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "9f68cb7873355468",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Under IRCC rules, permanent residents who spend less than two years in Canada over five years can lose their status - El Cronista",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTVZpbFFFWGl2UDZ4cHdDSzhFX1VVY3NQa0oxVjJSd1hVMGJwOHF4a2E1ajFLYmcyVUNKOWIwMFdoQTRLMXRaS1lVajJJdEQ1VWVZclpZay15YjdwUFNPZXJWQUg5Mm9tdFRFcmZkRUpxY3Zoc3U3RFR6Tl9sVXZWN0wwR05DX1VHVWxOLWstT3JOR3A2LVRRUWRGZEdtQklGdm83dnhEbld6dXVFeDNUQ3d5bHFTRjB0VWhmeDh2TERCSlRaYUg0VnVnVTBsNXp6VWt0eFh6bWMxWXFqUnVxSEZ6WHE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "El Cronista",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-pr-citizenship",
+   "published": "2026-12-23T22:36:00+00:00",
+   "fetched": "2026-12-23T22:56:52.112725+00:00",
+   "visas": [
+    "pr-citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "2e1f7c0feee5c4a9",
+   "src_group": "tay-nghe",
+   "src_country": "NZ",
+   "title": "New Zealand Skilled Migrant Visa – Categories of Foreign Workers Receiving Priority for Permanent Residency - Nigeria Startup News",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTENmRjFkY2pVd1hMVEhjZERMbW1ITGtHYWkxTHRUYy1md1B4QTdMcjc4amkzMzVnUmRXWFc0dUlBa0ZNUHp0NGFBLVY2M1hVTnJBSXUzMUoxMkNsQ21jNjVxUndSUlBvSnlpLTk1NUVFSWxaOTJLMzZLdTVfeXZ6eXFoTmMyMG9qNVlabkYzUlI1WVliT05IWkJfSnB1NXpwbE8tem4xUGN4a2xVcE1LcFAxNGlYQmdhREw1RjY2NWF0LTBRdmMxaDJSTERqT3BKclBzTHNn?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Nigeria Startup News",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-sheet-tay-nghe-1",
+   "published": "2026-12-23T22:35:05+00:00",
+   "fetched": "2026-12-23T22:56:52.112725+00:00",
+   "visas": [
+    "smc"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "55252056662fc39a",
+   "src_group": "khac",
+   "src_country": "CA",
+   "title": "Eta Space Successfully Kicks Off the LOXSAT Mission with Support from NASA and Rocket Lab - Tallahassee Democrat",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTUxzTm5kT0h1SlU0SXdlOTRwcV95eTVxeXVpZVE3VDd0TU1PRlZIXzZOYkYxaTE2QkRvbFNlRGpMci1zSmJzdUJxb0s0Uy1HbEpGVTJKUVBZYUpaSHFpVUd3MU1sNnlCTE5VSEc2WkhxQ1Vic19vNTNIRll4bVNSVGJTY2dZMXU0T3FUTmYwTWpqRFViRGlVd0Z1YUZQNzJjSGRZMlZzbFpjTzBuMFltRDdHVXAtZ21wbVNKWTFoRFhkc2FYcW0taWc5WDFJVmpoZXpTQUp0NS1VQjdEMFE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Tallahassee Democrat",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-khac-1",
+   "published": "2026-12-23T22:34:02+00:00",
+   "fetched": "2026-12-23T22:56:52.112725+00:00",
+   "visas": [
+    "visitor"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "cc29892ff3f60d14",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Full List: Canada Shuts Out 4 Categories Of Foreigners From Work Permit Renewal - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZDZLUWxzckNaY2JRTUFrX1liMGV2bWU1Tm5NSlFTY3ZadElQZWw0TnBXRnZ3MENVTjJlc3g3VExnd2tKanJFTmFHbW5vY1ZNR2k1NGd5VUVINFNqNS03N0Zmci1TMDZMd1ZkSXNRTVVwT0VtbXEycVF6WXVmMUMyc242cG41TDdqRWVxMW1uaXBmMkszcWJsWW1jYTQ2N18wZ0ZTRA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-work",
+   "published": "2026-12-23T22:29:42+00:00",
+   "fetched": "2026-12-23T22:56:52.112725+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
   {
    "id": "542e0838ec929b1c",
    "src_group": null,
@@ -1371,6 +1550,37 @@
    ],
    "si": true,
    "score": 6.0
+  },
+  {
+   "id": "fc6058eb703eb779",
+   "src_group": null,
+   "src_country": "US",
+   "title": "DHS Announces Increases to EB-5 Minimum Investment Amounts Under the RIA - EB-5 Insights",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYS1RY01WOWgxcUJOZ3pTdlBNTnlLRThIUkFOdFgyME5kWFJGdERDR3R0cjFNS1prTVdRY3ZSRXNydGIwcXdzbkRhdDlBb2NycFpiYS16bGRrUFhNVE8wSTJvUTVLVVdDdUYzM09sR2FEbEg0czk0bzF2U3hKMUlhbXMzbzlkbTlsS1VrOEFRMG5HM01lSFBOWkJ4Y09vV2VGS2UwZU9qS0c2OUhZSDczNm1B?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "EB-5 Insights",
+   "country": "US",
+   "type": "news",
+   "source": "us-eb5",
+   "published": "2026-12-23T18:32:30+00:00",
+   "fetched": "2026-12-23T22:56:52.112725+00:00",
+   "visas": [
+    "eb5"
+   ],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [
+    "us-eb5"
+   ],
+   "si": true,
+   "score": 4.5
   },
   {
    "id": "fc1906602a5278e6",
@@ -4075,6 +4285,36 @@
    ],
    "si": true,
    "score": 6.0
+  },
+  {
+   "id": "7e8f172cb80fd75a",
+   "src_group": "chung",
+   "src_country": "US",
+   "title": "Somali Refugees Face Possible ICE Green-Card Crackdown - news8000.com",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPLWRSWjc1SVFyUFhEbVgwRjZyS29iVVl5UElITjZmUkkyOW5zd3BJMVhIdU14OXpQOGpncnNOaGxBSWxrRXdDU2h1NGxUNHhMQXhENUdwamxESVBCTFo5enpheU9XWnY3MnJwLXptVUNDQ1c5N2VfbVNzaE94MXRGQVU4NzZGZjdCVGRLeDBBWkhEWXNXdWd2bWxoZmhfRVVOVEpTMHl5RnktVzZpZDhqcEh3bUpJanJ3M3I4X181R2VZUEZHOGthWWsxQUF4UQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "news8000.com",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-chung-1",
+   "published": "2026-12-22T20:22:41+00:00",
+   "fetched": "2026-12-23T22:56:52.112725+00:00",
+   "visas": [
+    "asylum"
+   ],
+   "groups": [
+    "chung",
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "525b8eecca9dca31",
