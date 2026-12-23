@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T16:53:02.510367+00:00",
+ "updated": "2026-12-23T17:24:52.009177+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "id": "au-travel-vn",
@@ -412,13 +412,13 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 35
+   "count": 36
   },
   {
    "id": "nz-travel-vn",
    "name": "Google News – Du lịch NZ cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 2
+   "count": 3
   },
   {
    "id": "ae-travel-vn",
@@ -538,7 +538,7 @@
    "id": "au-sheet-tay-nghe-1",
    "name": "Sheet – Úc – Tay nghề (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "au-sheet-tay-nghe-2",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 26
+   "count": 25
   },
   {
    "id": "us-sheet-khac-1",
@@ -730,7 +730,7 @@
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 19
+   "count": 20
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -766,7 +766,7 @@
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "id": "eu-work",
@@ -783,8 +783,8 @@
   {
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-family",
@@ -813,8 +813,8 @@
   {
    "id": "eu-sheet-chung-2",
    "name": "Sheet – Châu Âu – Chung các loại (2)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-sheet-dau-tu-1",
@@ -855,8 +855,8 @@
   {
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
-   "ok": true,
-   "count": 13
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-investor",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 32
+   "count": 33
   },
   {
    "id": "nz-family",
@@ -987,6 +987,37 @@
  ],
  "items": [
   {
+   "id": "b5e69a483b250e18",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia: General Skilled Migration Points Test Reforms - Fragomen",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVldFUEI2OE16UkQwNVQyR3dqcEtTTkdxNG1pZEVDczdNMk9EV0Y2RmtfRFc4MnU1TEtFZ25qdEZKcndNRmVaM1J2ZUZRMkprcFNwYUtwcFpYR01rUzJsaGE4UXZ5Y0tyT3lja2hrejlkdWQ2Q2w3SVdXWktic2VtM1QydDMwWllxdU5WU0ljc0hLRnpFWW9wb09n?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Fragomen",
+   "country": "AU",
+   "type": "news",
+   "source": "au-skilled",
+   "published": "2026-12-23T16:57:26+00:00",
+   "fetched": "2026-12-23T17:24:52.009177+00:00",
+   "visas": [
+    "skilled"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [
+    "au-migration-program"
+   ],
+   "si": true,
+   "score": 2.0
+  },
+  {
    "id": "11244c381bd60ab3",
    "src_group": null,
    "src_country": "US",
@@ -1014,6 +1045,35 @@
    "programs": [],
    "si": false,
    "score": -1.5
+  },
+  {
+   "id": "3ea352755fabf191",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Can sponsored workers become permanent residents in Canada within three years? - Dubawa",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbzNFc0hxZ2laa3VWVk5XQjdVbDA4NGNCd0xvMzJuZ2lUaDd0QUl3LWFPa2JGRlUxVnVHZmpDc1RaWi1LeWVQTGc0Nk1xS1MyZHZNaUVIZ1NieHdDbmE1Z2NXalVDdWZfdThiMWpEUE5Cc3J3X3FHVDlLbTFLNGY5Ym1kelh6X0p6Q0FPNWZjTl9vaGRSWFpOeENhd2RCZ9IBpgFBVV95cUxNaXJSY1JzMERkOV9DdzBsaEVOa0psMHJoaThSMm11clpuNTZobVpGTUNjQTd2U01kcGlhQmc4UXZWcnhmRlRKS2lla0V2SmtodmRNb3BtM3ItOV9COWkzS3NJOTRQME8zX3RLMXdIY3lTdXpBV1R0WVBtN0RVa1lUNTdTai1JclFuUmhrQjdNT2t1c1lJdGRuWFNSOXRQdWVjQ0VQbzZB?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Dubawa",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-pr-citizenship",
+   "published": "2026-12-23T16:50:30+00:00",
+   "fetched": "2026-12-23T17:24:52.009177+00:00",
+   "visas": [
+    "pr-citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "90497ef6aecd6cf2",
@@ -1070,6 +1130,31 @@
    ],
    "si": true,
    "score": 6.0
+  },
+  {
+   "id": "485bdc96d3a575b4",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "Hairdresser faces ‘emotional’ first Christmas without son after residency path vanishes - NZ Herald",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQXRpVXdCWU4zUTduVld0engtaEkxYzZlV3cxQk9rWFRjZURHZnFaQnlMb0RpYjZTMEpfeFF4VVBWV3h0czlUcHVfVHppYkhKU2I0YXpMYWt5NnJTRnpsby1lU28wdDQ4cTJNRmZWZ1dYYXpybWd5X1c4VVFmNkRIbEFUZ0JQdk9QcHNCT1VaNk5FZTFNVnBOS0ZOQUxGVUpZZVV3QUpsRG1UM3hPcU5kLV9leDdseHBZMTEyYXM3cV9iRk5rZlhyRWVPbEVDOXdKdnpBNnZn?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "NZ Herald",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-23T16:02:55+00:00",
+   "fetched": "2026-12-23T17:24:52.009177+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "029c362c89654a2d",
@@ -3403,6 +3488,33 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "71b5638e7a0d89ce",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "Study Abroad in 2027 Gets New Opportunities as 7 Countries Update Student Visa Rules. Apply Now! - Y-Axis Overseas Careers",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZm9wOHVLblpPR2x5RDhBMlJwS3F3VDVBTjlfLUV4bU1DTWRDb0hwMHlUYkhuRlJ3M2NaM2dwaTVOOW9GellYRDNZX0FldWMwdkhGa0RXZ0JPUFgzNzc2Mm9ZbklhS01ORmtWck1VZldIMmI0OUoyZEw1c2lwcWxzOXROS3FvNW5tQ0Y5Tw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Y-Axis Overseas Careers",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-post-study",
+   "published": "2026-12-22T17:37:30+00:00",
+   "fetched": "2026-12-23T17:24:52.009177+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 1.0
   },
   {
    "id": "3e450e5aacdbd9d2",
