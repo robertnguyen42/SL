@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T13:11:20.784672+00:00",
+ "updated": "2026-12-23T15:49:18.340656+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -345,14 +345,14 @@
   {
    "id": "au-gov-minister",
    "name": "Bộ trưởng Nội vụ / Di trú Úc",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 13
   },
   {
    "id": "us-gov-uscis",
    "name": "USCIS – Newsroom",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 17
   },
   {
    "id": "us-gov-state",
@@ -382,7 +382,7 @@
    "id": "cb-gov",
    "name": "Đơn vị CBI chính phủ Caribe (Grenada, St Kitts, Antigua, St Lucia, Dominica)",
    "ok": true,
-   "count": 6
+   "count": 7
   },
   {
    "id": "cb-en",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "id": "au-travel-vn",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 27
+   "count": 28
   },
   {
    "id": "au-du-lich-vi",
@@ -471,8 +471,8 @@
   {
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 8
   },
   {
    "id": "au-skilled",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 38
+   "count": 40
   },
   {
    "id": "au-partner",
@@ -508,7 +508,7 @@
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
    "ok": true,
-   "count": 14
+   "count": 13
   },
   {
    "id": "au-citizenship",
@@ -532,13 +532,13 @@
    "id": "au-sheet-chung-3",
    "name": "Sheet – Úc – Chung các loại (3)",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   {
    "id": "au-sheet-tay-nghe-1",
    "name": "Sheet – Úc – Tay nghề (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "au-sheet-tay-nghe-2",
@@ -556,7 +556,7 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 6
+   "count": 7
   },
   {
    "id": "au-sheet-dau-tu-1",
@@ -568,7 +568,7 @@
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 23
+   "count": 22
   },
   {
    "id": "us-eb5",
@@ -621,8 +621,8 @@
   {
    "id": "us-citizenship",
    "name": "Google News – Mỹ – Nhập tịch – Quốc tịch",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-visitor",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 24
+   "count": 25
   },
   {
    "id": "us-sheet-khac-1",
@@ -675,8 +675,8 @@
   {
    "id": "ca-pnp",
    "name": "Google News – Canada – PNP · Đề cử tỉnh bang",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-startup",
@@ -730,7 +730,7 @@
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 19
+   "count": 20
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 29
+   "count": 28
   },
   {
    "id": "eu-golden-visa",
@@ -766,13 +766,13 @@
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
    "ok": true,
-   "count": 15
+   "count": 14
   },
   {
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 30
   },
   {
    "id": "eu-student",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "id": "nz-smc",
@@ -916,13 +916,13 @@
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 20
+   "count": 19
   },
   {
    "id": "ae-sheet-chung-2",
    "name": "Sheet – Dubai (UAE) – Chung các loại (2)",
    "ok": true,
-   "count": 2
+   "count": 3
   },
   {
    "id": "ae-sheet-dau-tu-1",
@@ -958,7 +958,7 @@
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
    "ok": true,
-   "count": 38
+   "count": 39
   },
   {
    "id": "cb-antigua",
@@ -970,13 +970,13 @@
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
    "ok": true,
-   "count": 31
+   "count": 30
   },
   {
    "id": "cb-dominica",
    "name": "Google News – Caribe – Dominica · CBI",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "cb-regional",
@@ -986,6 +986,469 @@
   }
  ],
  "items": [
+  {
+   "id": "029c362c89654a2d",
+   "src_group": "tay-nghe",
+   "src_country": "CA",
+   "title": "IRCC Bars Restoration Cases From Concurrent LMIA Permits - ImmigCanada Immigration Consulting Services",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMERnd00wdVFTY3gyUUJaME1aaWN5X2VaaUszV3FSMXNPSDhFZVdTa2hHd2x3LVFLM0l4RVQtOFoxdzFiNGo0eEpqdXIxWGJQU25KTTBDNkF6R3RDckFtRkRsZDhDQmVWeEticVpCV0pkcEtMYkw2ZmdpaS1hWHRGMG45LS03T0dmbWhLcU5paWlhRi1jeVR2ZHpDeXF6Z1U?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "ImmigCanada Immigration Consulting Services",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-tay-nghe-2",
+   "published": "2026-12-23T15:22:59+00:00",
+   "fetched": "2026-12-23T15:49:18.340656+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "96b1ca0d0e10acb3",
+   "src_group": null,
+   "src_country": "US",
+   "title": "DHS Increases EB-5 Minimum Investment Amounts for 2027 - Erickson Immigration Group",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBSLUZhYkctTy10ZFVfRlk1bjdXeEN2ZkNNVHJ6dEJhSnBHTTZHQW1BQzBING1jdlVlNXcyUndsU0RvTWlEZjlWc190eld1LXk4MVhLcHhMc1lldDNWQUhZWk5lMnZaS2Z3RW1YX21FM0d6TVBJcTJLbDk4VkFFU1U?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Erickson Immigration Group",
+   "country": "US",
+   "type": "news",
+   "source": "us-eb5",
+   "published": "2026-12-23T15:21:17+00:00",
+   "fetched": "2026-12-23T15:49:18.340656+00:00",
+   "visas": [
+    "eb5"
+   ],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [
+    "us-eb5"
+   ],
+   "si": true,
+   "score": 2.0
+  },
+  {
+   "id": "93396cfef92217fa",
+   "src_group": "dau-tu",
+   "src_country": "US",
+   "title": "Trump's $1M Gold Card Visa Saw 88 Applicants and Just Three Approvals by August, Court Data Shows - International Business Times UK",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdmQ3SlZySWdFXzViVVBqZjRHZzNvSktVRW5PQXJ2QUU3ekwyR05LMVI0VG1HQTRoblhTSVc4UzBWR0NjYmdtYVFJdUFwLTdfWTVJbm51OFVLekJGNXhOQm9UZE1FT2NtSEgycF9qNkNjTUN5OHp5VlZMRzNyMFFtTzF3Z3d6Rjl0VE5ObDc2MGdPTG5Yd21IQzlTd2VXTHduZnVWM0p6cTVwQm93MTdSMHRxcE1lODRuWWNHa0N3?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "International Business Times UK",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-dau-tu-2",
+   "published": "2026-12-23T15:20:54+00:00",
+   "fetched": "2026-12-23T15:49:18.340656+00:00",
+   "visas": [],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "a7885c39613aa1ad",
+   "src_group": null,
+   "src_country": "US",
+   "title": "DHS Raises EB-5 Minimum Investment to US$937,500 From January 1 - IMI Daily",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE00OVdCeE1KMnFVTDl5MjRySTBXWVhzUlkycGNrZUhGSjgtM3dya2FJNE9pRFd2SU5Ec2xtUVNMMVRqV016NEZNT0hIdmpVUk5GdFVkTmpNeFhNTkU1ZXVvd2VvSzJhQzZBanFxRmx0M3FuQjdSZGZrbmtn?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "IMI Daily",
+   "country": "US",
+   "type": "news",
+   "source": "us-eb5",
+   "published": "2026-12-23T14:56:04+00:00",
+   "fetched": "2026-12-23T15:49:18.340656+00:00",
+   "visas": [
+    "eb5"
+   ],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [
+    "us-eb5"
+   ],
+   "si": true,
+   "score": 2.0
+  },
+  {
+   "id": "536fd1ab13406d5e",
+   "src_group": null,
+   "src_country": "US",
+   "title": "United States: January 2027 Visa Bulletin Update – USCIS to Honor Dates for Filing for Employment-Based Categories - Fragomen",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPams1NmdCaThkbmlBdW8tOVN5QVo4emJET0JvOGQyUzE3dVdaaVZaaHBHX0FjX0JqQ2dwd3RBanRaMGxndjJNM3ZjSEFQbWJDQ3ZNQzBLOU94TEpCc3J3bVBLNTZpSGdYREtla1ZBRVZSbHR2LTMzRzZGay1zcnloVTUwNUtWSlZnX1lwcVFWSk9kMTRHMi1Ja21idE1YTlFWZF96WE1JUjNvS3ZEUTVDVTNkVjlRQnI0amhZV2piT0dVVVRXazJDejdTeHdoZzQ5cUc5VlZyc3pxV1R3UmxXR3lLclQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Fragomen",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-23T14:32:06+00:00",
+   "fetched": "2026-12-23T15:49:18.340656+00:00",
+   "visas": [
+    "eb-work",
+    "visa-bulletin"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [
+    "us-visa-bulletin"
+   ],
+   "si": true,
+   "score": 4.5
+  },
+  {
+   "id": "e7ef5ef83c6d5058",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Venezuela: Opportunities, Risks, and Execution Strategies for Offshore Development - Offshore Magazine",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdDlhM2tuRTZGVVE0aUR2d21KWWxFN0QtcmlESVJSS1UwR0hTWHBDOThXN0pwZHFzazQ2NE9rUFBkUHdsZGZ3alJNaUtOVThNMTVHRXNCblpFOFk4REpBbkN4Y0Q5UTFEZmJSaVZ3U25nS3VGQ1cyTl9vVWppNWlxMi1zalFfaV82MjhZcXI5QmMzM2NBNTRlRHJ4QmRJMmJZZEZaOWtqWXJCbnVkdGQxR3c5T0tYRFJzVzYzR1FOVGtNN2U5RXVnZWl3?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Offshore Magazine",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-1",
+   "published": "2026-12-23T14:32:02+00:00",
+   "fetched": "2026-12-23T15:49:18.340656+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "d3251021d0053841",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Minimum Investments Hiked by $200,000 for EB-5 Green Card Option - Bloomberg Law News",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQczNGYTNfSldNSG1hblBpTElyMjF6dk9RQkt4X09mVWlLdEZSOW9ZUW1kN2ROQkFqcXVyWTROcXotYl9Ud2VVZGJZcjdNS3NpZzQ3YW5udmtSQTluQlJzeXB2aUdLWnV1MHljX2lrRmN2OUFhRHBfY250dWhndHRNUXlhaXU2XzF4OVNLUjgzUkJHX1NWdXZGOGU3eTFaMVVMR1BTRENSOFpRYzdvZnVtN3F3?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Bloomberg Law News",
+   "country": "US",
+   "type": "news",
+   "source": "us-eb5",
+   "published": "2026-12-23T14:28:00+00:00",
+   "fetched": "2026-12-23T15:49:18.340656+00:00",
+   "visas": [
+    "eb5",
+    "green-card"
+   ],
+   "groups": [
+    "chung",
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "us-eb5"
+   ],
+   "si": true,
+   "score": 6.0
+  },
+  {
+   "id": "50b9a5ced44e1dcb",
+   "src_group": "khac",
+   "src_country": "AU",
+   "title": "Study In Australia From Pakistan: 2027 Visa & Fee Guide - Academia Mag",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcWIwZjc4a0xPNVhBcUJ4ZG0wMThjeVZSVHZGWVlubzhXajdhbGtwQjlHb3VjUTBycVdQcWlNNzNKdmdhVnZhcU9zUGJ0SmVlWmJDOGxvTnpxQkRVSjVDUFhGNS1DUUdTeVV1M3VkQ25FcVFBMmpuMHRHRF8xQUR5bXhB?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Academia Mag",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-khac-1",
+   "published": "2026-12-23T14:26:41+00:00",
+   "fetched": "2026-12-23T15:49:18.340656+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "f084115825ee434e",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "EU Plans ETIAS Travel Authorization Launch for April-June 2027 - GTP Headlines",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdnhNRThLc1Bhc3FfN3FLald3aEwyc1prYXBOSUFOaUduRXNqSjJEdW1HYTlVcG5lV2EwYUUwcF9mWHduREF4Z1QxZDd1X2Z6SFVZS3ViQ3ZobldQaE5iNVdZZUR2akp0NTFPbjFhaGc0UkxpaWUzaTF6MmJMODJlZGNrc2FYTFVlMVVOcVQyQ3ZMYWRpSFlDUVl3?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "GTP Headlines",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-schengen",
+   "published": "2026-12-23T14:18:52+00:00",
+   "fetched": "2026-12-23T15:49:18.340656+00:00",
+   "visas": [
+    "schengen"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "54e399a13054bbff",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Federal Court: Stamped COPR Not PR After Border Exit (2026) - ImmigCanada Immigration Consulting Services",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWnhtOEhfWWVSMjRLc0VWdXBjRkZpbkdjdXpHcDFnMXFUUTYxQTk3QnE5TndSaWRZOFpVY1ZEZDBiYXlhRGRGV0FuSXlSbnA1UU9PVVRjbVROSk5OcXlSWDB6ZW14N0MxRVZLS0ZNWi1OLVpVUzlkTU8tM3hnXy1aOUdfZ2I4aV9TeDY3OE4wRWt4N1lmRHpjNDJYWXhEbUNvMjFCSzJhS0ROUQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "ImmigCanada Immigration Consulting Services",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-startup",
+   "published": "2026-12-23T14:12:46+00:00",
+   "fetched": "2026-12-23T15:49:18.340656+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": -1.5
+  },
+  {
+   "id": "0bc800c0996731b5",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "New Zealand Changes Skilled Migrant Residence Visa Processing, Names 3 Groups Affected - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTms0MkVOVkxaY01iOWZrQ1BkNTN4OGhyWkJycDBXZzJoMzhUcE9Ma18zZGdGM2JtSjhEWEpNcGFRSDZjcWsyQjVQN0lzM0x4VUt2cjd4ZUhVa2xPY3FCcE5jUXh6Z2F4NlVhNzhHaGlyX21QMnc1aHpuc3dPU3lSbWNndVIyWjlOOFlkTEtzQXZsdmVicU0xbEk5WVgyMlVjSDUtZjdYT1FGWnNlRHB4UGZwNEdqQQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-23T14:07:59+00:00",
+   "fetched": "2026-12-23T15:49:18.340656+00:00",
+   "visas": [
+    "smc",
+    "residence"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "c71d032a803c4e4f",
+   "src_group": null,
+   "src_country": "CB",
+   "title": "European Commission Outlines 2029 Transition Timeline for Five Caribbean Citizenship by Investment Programs - Get Golden Visa",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRFhnbU1NODhmZGxkSGFiMDVSTmZ1SW1fcHg2YnBaaUxENzl5bHFCUjltOHZOd1dIaWxpMW80TXhzTm9uSUdlR0dPdFprV3FpTHc4cjM4S3JxcXN1NDVXTjJVejNkZEpUQUR3MHE2TjFsTEt3VWVRd2xpb3ZsYnpENzNwMDU?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Get Golden Visa",
+   "country": "CB",
+   "type": "news",
+   "source": "cb-en",
+   "published": "2026-12-23T13:55:40+00:00",
+   "fetched": "2026-12-23T15:49:18.340656+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [
+    "cb-cbi"
+   ],
+   "si": true,
+   "score": 3.0
+  },
+  {
+   "id": "093dc55bfd80109c",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Germany Confirms €53,100 EU Blue Card Salary Threshold for 2027 - SchengenVisaInfo",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMEExdm9fcUxMZWNjdWZReDJmc0l5OTZrdDBtT0hWRm1nZldBY0N5WU1va2xiOFJYTUJCS3RWbkVhNlM2SFpFd2xNNDhjZkhRem1qS053N3Zrd3E2U0VZNlpWNFNrczZmN3NqYU5CUG1mYkpZc3hxRTV5bEhtSU04WDFpcDZUTENFZlBtTnZDYkh5NHdzNUNUUEtucmlxUQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "SchengenVisaInfo",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-blue-card",
+   "published": "2026-12-23T13:54:05+00:00",
+   "fetched": "2026-12-23T15:49:18.340656+00:00",
+   "visas": [
+    "blue-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "f302ff0ea663adfd",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Immigration politics in Europe are entering a new era - The Conversation",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdjVVdXcxd09RZVlIU2V2VU1VZzF5aUd4MlVrdmhINFVoLW5IN2FfWkplOWdONXJyajNEYXM2cm5TalA0SHdOUkVnUUhhTWxfSjhIOENpTVVQMjROeVRteW4wNzRmd0U3X2gxbnVvVGluOUZ1SW1HN0dNaXB6dGFFVnZrUEl2eXo5bXBvSm81cEpzQQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Conversation",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-family",
+   "published": "2026-12-23T13:50:45+00:00",
+   "fetched": "2026-12-23T15:49:18.340656+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "5ba708cd05002a32",
+   "src_group": "khac",
+   "src_country": "EU",
+   "title": "Estonia Digital Nomad Visa 2027: The 132 Euro a Day Income Test, Fees and How to Apply - stupidDOPE",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTE9XdHJ5ZkxBQ01pdjR1YXI4bjZYR1htdWlZeEFBMlZTcTk3S01QMzV2OWl4WW1MUGxna1NHRjVSeGNOLTc5OUlBU3M3VVZQWXRNV2ZQVVR6c2NFMDIxNXFJUHBSa041MWVIQ3pyZFpJS1MyTkRHeU42aHpDNjM4Y1hlejlHbTVZem1NaEZoTmxPVWdLWjc2U2Q3Sm9CUksyQVdCamZR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "stupidDOPE",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-khac-3",
+   "published": "2026-12-23T13:18:47+00:00",
+   "fetched": "2026-12-23T15:49:18.340656+00:00",
+   "visas": [
+    "digital-nomad"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "296631b2a6f505be",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Official USCIS rule | Green Card applications can be denied, and the fee kept, if the signature is invalid - El Cronista",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOY1g5SF9LbG1KbUdVVHlocS1ZTFp6MmMtVnRYQi02YTdlemhKQndxY2RUVW5pQmpwcGNjc2xicTUtd2U0UkhIM0YyNTNMNWtxYk9jQ0s1RTVpTTBCUkl3ckN5am1GMmVZNTdWTlNGRGFJaUtndVlUOU4tbERMWTJTMExSM3ZXS215ZUJnMVNTT2tWYm4zUEFrdHlBRHV5ZkFkb2JhbUlKS1hoQk1FZzdPT3ZLVlNNc0lTZDcxNzdxdTZNTGRobzEyczlVNmNxeXFnaU81OUhUaTJMbjA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "El Cronista",
+   "country": "US",
+   "type": "news",
+   "source": "us-green-card",
+   "published": "2026-12-23T13:18:01+00:00",
+   "fetched": "2026-12-23T15:49:18.340656+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
   {
    "id": "73a98053000e4f64",
    "src_group": null,
@@ -1211,6 +1674,37 @@
    "programs": [],
    "si": false,
    "score": 1.0
+  },
+  {
+   "id": "a668a69c2a910da4",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada’s Immigration Levels Plan: What the 2027–2029 Targets Mean for Applicants and Employers - LawFuel.com",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYUVNT19wUkpSQ3JqdWw2U3MzQkhBRmxoMVdqUGlKeGk1UDF3SElaMzJTWnhWcTBDOHVqUlRoS25MNHhaMmloVEFrc1Y3MDA3ZVBpV09pNURoenBoSVVkR2ZEZEY5V0RSa1BTMFFBZjBPbVFvMkE2V04tTVRhdmp4WHFkenY3d190alJMMEhkMVhLSy12UXo1NDEyQ0xjSVRZVnBCaEZXeW5YU3BMbjRqQ0Q3cXZ1b3VX?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "LawFuel.com",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-pr-citizenship",
+   "published": "2026-12-23T09:50:58+00:00",
+   "fetched": "2026-12-23T15:49:18.340656+00:00",
+   "visas": [
+    "pr-citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [
+    "ca-levels-plan"
+   ],
+   "si": true,
+   "score": 4.5
   },
   {
    "id": "4d17b220859915e8",
@@ -4825,6 +5319,31 @@
    "groups": [
     "chung"
    ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "b292d3d4a8ebd9b4",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Immigration expert and mayor question US immigration process after FL pledge controversy: 'Spiraled out of control' - Fox News",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lREFtSldqQTNmNXkwdi1kWFhpYVRDUGtmamUzZGI0ZW1QTkxTTWlZd28yMlcxM2o5bEtyT1BJZGx0TjF0NHZMUkh1N0lXdTMxUnc2VmVR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Fox News",
+   "country": "US",
+   "type": "news",
+   "source": "us-citizenship",
+   "published": "2026-12-21T22:48:25+00:00",
+   "fetched": "2026-12-23T15:49:18.340656+00:00",
+   "visas": [],
+   "groups": [],
    "lang": "en",
    "policy": false,
    "direction": null,
@@ -8812,6 +9331,31 @@
    "groups": [
     "khac"
    ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "4911ac5fb22cb574",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia’s Home Affairs Department Responds To Cyberattack On Online Services - BusinessToday Malaysia",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWU5FNjVmTFpJRWhMUjh5UDh6V2Vzbm1GN1BNS1ZhYzlSNVZETmw4d2tSUWpMem9EM0hqMmQ2RHhtTGVNWWlvaGE5MFJST3JuUlVXNk5Ta0VJa0w2VW0ySm92M2oxeXhtenpldmJBTFJaZnVCZFVCcUNaOURlbGxNdy1sYkt4NjF3czFZRm5YOW5adUpXaV95eC1lWEV0YWo1TkJOVVJmTFJTQ1gyYWt4aXE5LXl0Rnc2bW5idHlkWQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "BusinessToday Malaysia",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-20T04:16:06+00:00",
+   "fetched": "2026-12-23T15:49:18.340656+00:00",
+   "visas": [],
+   "groups": [],
    "lang": "en",
    "policy": false,
    "direction": null,
