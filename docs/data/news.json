@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:39:32.658928+00:00",
+ "updated": "2026-12-23T13:11:20.784672+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -345,14 +345,14 @@
   {
    "id": "au-gov-minister",
    "name": "Bộ trưởng Nội vụ / Di trú Úc",
-   "ok": true,
-   "count": 13
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-gov-uscis",
    "name": "USCIS – Newsroom",
-   "ok": true,
-   "count": 17
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-gov-state",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 31
+   "count": 33
   },
   {
    "id": "au-travel-vn",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 36
+   "count": 35
   },
   {
    "id": "nz-travel-vn",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 28
+   "count": 27
   },
   {
    "id": "au-du-lich-vi",
@@ -471,8 +471,8 @@
   {
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
-   "ok": true,
-   "count": 9
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-skilled",
@@ -490,13 +490,13 @@
    "id": "au-graduate",
    "name": "Google News – Úc – 485 · Tốt nghiệp ở lại làm việc",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 40
+   "count": 38
   },
   {
    "id": "au-partner",
@@ -508,7 +508,7 @@
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
    "ok": true,
-   "count": 13
+   "count": 14
   },
   {
    "id": "au-citizenship",
@@ -538,7 +538,7 @@
    "id": "au-sheet-tay-nghe-1",
    "name": "Sheet – Úc – Tay nghề (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-sheet-tay-nghe-2",
@@ -556,13 +556,13 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 7
+   "count": 6
   },
   {
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 34
+   "count": 32
   },
   {
    "id": "au-sheet-khac-1",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 31
+   "count": 30
   },
   {
    "id": "us-visa-bulletin",
@@ -621,8 +621,8 @@
   {
    "id": "us-citizenship",
    "name": "Google News – Mỹ – Nhập tịch – Quốc tịch",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-visitor",
@@ -675,8 +675,8 @@
   {
    "id": "ca-pnp",
    "name": "Google News – Canada – PNP · Đề cử tỉnh bang",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-startup",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "id": "eu-golden-visa",
@@ -771,8 +771,8 @@
   {
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
-   "ok": true,
-   "count": 31
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-student",
@@ -987,6 +987,64 @@
  ],
  "items": [
   {
+   "id": "73a98053000e4f64",
+   "src_group": null,
+   "src_country": "US",
+   "title": "US Visa Issuance to Ethiopians Plunges as Business and Tourist Visas Fall by 86 Percent, Immigrant Visas by 99 Percent - Birr Metrics",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxON3JlZm1qYkVPU0dPcVlNTm9TVGFVd0toNGdHNDEwVHgyOTdULXJDMVVOT3p2OFdIdlVrZHhZR0wyemc0eFJ4SDNfclUzVXJ1SjZ3N1hFTUdBZnhERm1VbGpKUjAtdV9BenU3cmdNZEo0cFB5Q3J6emJGRjBKejZXWi1tWk1EeE53TFQ5eTNxVHIyR3lWOFFhWV9wWWhOX3ZneFRYVHdmcFllb1BuaW9fNG1yZHFDZkxRd2c0bXl5d1g5UFVJSDFvN2NubEY0X3VLcmE0WGVQTjVqUQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Birr Metrics",
+   "country": "US",
+   "type": "news",
+   "source": "us-visitor",
+   "published": "2026-12-23T12:33:45+00:00",
+   "fetched": "2026-12-23T13:11:20.784672+00:00",
+   "visas": [
+    "visitor"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "e83c0c9cd59a527f",
+   "src_group": "chung",
+   "src_country": "AE",
+   "title": "GenZone highlights three-tier Dubai residency service with next-day Emirates ID processing option - Gulf News",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQ3JONHRUYlhqa1RDdjV5WG1XR1JINTY2cE1MaFBTRWRiVEY4ZnlMaGtvZ1pDNDN2NWUtOE5XU3BnODhCWlk3d3V1REI4Ri0wUFBjTDM1Unk0Sm8wYjV5R0xLMU1vUllNbHVfX2JOaWp6eWpLZW8xeWZKZ0l1WFlaTnFiYmIyaFIzdEtXeC10WkU3QzlrOWVOM1dXQ2k4M0N4ZWVJY3VMRGFfb3A0RUFRYVpoRXNhWkc1N05zNDJ6UC1DWU1ucndCTUpTaFk4Vk5SdG9lY1NEcmlJZ3ZrRllwSVF1Wkp3SjDSAfoBQVVfeXFMTS1QZ2l4NWxVY004NXlmMWRROXRUWFd6NGx3NVpmZkhxek54cE5tc0FwbWd4SkFjZTZ3Vy13V0lMVm45ZTNnUm1xQ2h3eFd5bGRZeWg4XzA5SHB2UmhIdXJFdUlDYWJZdFJqMWlBTmtiQ3ZqeWEyX2FqelBadFVSVmFlaUMtZVhFNEozanF2c3RIOUROUlRzR1VVU1l1N0dPS3BBQTQwZWhOQXZ2YUk3ektlZklrU09TMjVVZWpFd2NDc2JrMzVTWmRnVmp5Q2tpVGVyNXduTXoyX09XeEtNSWppNmdwaU1xbXZQakJpWnZtUGhkTUFVZHlwZw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Gulf News",
+   "country": "AE",
+   "type": "news",
+   "source": "ae-sheet-chung-1",
+   "published": "2026-12-23T12:22:38+00:00",
+   "fetched": "2026-12-23T13:11:20.784672+00:00",
+   "visas": [
+    "residence"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "55d7b7ffc128bf2e",
    "src_group": "chung",
    "src_country": "AU",
@@ -1126,6 +1184,33 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "f6ccf92b510c9104",
+   "src_group": "khac",
+   "src_country": "CA",
+   "title": "Indonesia suspends visa processing until December 28, 2026 - VisasNews",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORmNORVFBLWxLQU9IRld3Z21Oa1liRVZ2WU9lT1IzQ25yelhVOGVTaFA2OGkxRG04aUpZRHhEbDNwN29xZ1YxQjRJak1nQ2JsWWZxc2E3bkZkaU9PVFFwS2RIX19UVlVxNE0wYW9takNfeENMWjg1TVNQbGczeWpZR3NEV29IVDl0OEV3?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "VisasNews",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-khac-1",
+   "published": "2026-12-23T10:29:59+00:00",
+   "fetched": "2026-12-23T13:11:20.784672+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 1.0
   },
   {
    "id": "4d17b220859915e8",
