@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:10:43.854165+00:00",
+ "updated": "2026-12-23T02:13:04.841473+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -376,7 +376,7 @@
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
    "ok": true,
-   "count": 25
+   "count": 24
   },
   {
    "id": "cb-gov",
@@ -424,7 +424,7 @@
    "id": "ae-travel-vn",
    "name": "Google News – Du lịch AE cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 7
+   "count": 4
   },
   {
    "id": "us-du-lich-vi",
@@ -472,7 +472,7 @@
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "au-skilled",
@@ -538,7 +538,7 @@
    "id": "au-sheet-tay-nghe-1",
    "name": "Sheet – Úc – Tay nghề (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-sheet-tay-nghe-2",
@@ -568,7 +568,7 @@
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 24
+   "count": 23
   },
   {
    "id": "us-eb5",
@@ -705,8 +705,8 @@
   {
    "id": "ca-pr-citizenship",
    "name": "Google News – Canada – Thường trú (PR) – Quốc tịch",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-sheet-chung-1",
@@ -729,8 +729,8 @@
   {
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
-   "ok": true,
-   "count": 22
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -766,7 +766,7 @@
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
    "ok": true,
-   "count": 15
+   "count": 19
   },
   {
    "id": "eu-work",
@@ -999,7 +999,7 @@
    "type": "news",
    "source": "us-family",
    "published": "2026-12-23T01:17:26+00:00",
-   "fetched": "2026-12-23T01:38:52.981911+00:00",
+   "fetched": "2026-12-23T02:13:04.841473+00:00",
    "visas": [
     "family",
     "green-card"
@@ -1030,7 +1030,7 @@
    "type": "news",
    "source": "us-en",
    "published": "2026-12-23T01:17:13+00:00",
-   "fetched": "2026-12-23T01:38:52.981911+00:00",
+   "fetched": "2026-12-23T02:13:04.841473+00:00",
    "visas": [
     "visa-bulletin"
    ],
@@ -1047,38 +1047,6 @@
    ],
    "si": true,
    "score": 4.5
-  },
-  {
-   "id": "2bbe4e048e3d85d5",
-   "src_group": null,
-   "src_country": "US",
-   "title": "January Visa Bulletin Advances Green Card Cutoff Dates for Spouses and Children of Permanent Residents - NepYork",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaFdXbnVfOGthaWItb2NBMlNpU1JQaHdLMkpYZGg2VXdtN3dSeF9CZ0ZFSGZGY2s2dlJzVUdabjh5ZlBjV0gxTDFxM1lKdklMV3BKRlNjM0VTSFJ1UWd3NVNjUF9vSUpEdVp0TFZmV29JX1VmZ1d4YXpjNkwwMVFNSWExYVdPVHhSa0xacG5Gc2c0UlJSaXFDckhDa3VKc013c2d5OWVzalFwRjJmVVpzaVNkcmtfTldZUTVNVlNFX19iYkMteXhGb2ZvSnBOdG8?oc=5",
-   "summary": "",
-   "src_summary": false,
-   "publisher": "NepYork",
-   "country": "US",
-   "type": "news",
-   "source": "us-visa-bulletin",
-   "published": "2026-12-23T00:18:41+00:00",
-   "fetched": "2026-12-23T01:38:52.981911+00:00",
-   "visas": [
-    "visa-bulletin",
-    "green-card"
-   ],
-   "groups": [
-    "chung"
-   ],
-   "lang": "en",
-   "policy": true,
-   "direction": null,
-   "prio": true,
-   "tier": "press",
-   "programs": [
-    "us-visa-bulletin"
-   ],
-   "si": true,
-   "score": 6.0
   },
   {
    "id": "c4a3cc0fa36e02dc",
@@ -2576,7 +2544,7 @@
    "type": "news",
    "source": "eu-family",
    "published": "2026-12-22T11:37:15+00:00",
-   "fetched": "2026-12-23T01:38:52.981911+00:00",
+   "fetched": "2026-12-23T02:13:04.841473+00:00",
    "visas": [
     "asylum-policy"
    ],
@@ -17077,6 +17045,35 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "37acb5ffe1af6b27",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Italy Student Visa for Indians 2027: Fees (in INR), Documents & Process - Shiksha.com",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQWRiX2tOR2dXdnBtTEZnNi1obFpqRFZaV1oyTE1jU2ZibWZIaXdnRmJtQkhNU2ZMUFdtWmdfcXdiZklXR1YxcGUxUDFsOTFFVm1yTFdESUhuWDlsVE0wdWNuWEpIS2VzN2FlNlhYS2R1bF9XY09KR0d1bkR2cENHUndPUjM2Sk9BSXBhbGZ3Y3UzWGlHd1dleDFDc21LdkV4My1hTHhlYS1IYjIzd3NxYmRxV0Q?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Shiksha.com",
+   "country": "EU",
+   "type": "news",
+   "source": "au-sheet-chung-2",
+   "published": "2026-12-17T08:00:00+00:00",
+   "fetched": "2026-12-23T02:13:04.841473+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "7590165ac6438981",
