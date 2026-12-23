@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T17:24:52.009177+00:00",
+ "updated": "2026-12-23T17:56:41.397588+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -472,7 +472,7 @@
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "au-skilled",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 40
+   "count": 39
   },
   {
    "id": "au-partner",
@@ -508,7 +508,7 @@
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
    "ok": true,
-   "count": 13
+   "count": 14
   },
   {
    "id": "au-citizenship",
@@ -538,7 +538,7 @@
    "id": "au-sheet-tay-nghe-1",
    "name": "Sheet – Úc – Tay nghề (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-sheet-tay-nghe-2",
@@ -556,7 +556,7 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 6
+   "count": 7
   },
   {
    "id": "au-sheet-dau-tu-1",
@@ -646,7 +646,7 @@
    "id": "us-sheet-dau-tu-1",
    "name": "Sheet – Mỹ – Đầu tư (1)",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "id": "us-sheet-dau-tu-2",
@@ -766,7 +766,7 @@
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
    "ok": true,
-   "count": 15
+   "count": 14
   },
   {
    "id": "eu-work",
@@ -783,8 +783,8 @@
   {
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-family",
@@ -813,8 +813,8 @@
   {
    "id": "eu-sheet-chung-2",
    "name": "Sheet – Châu Âu – Chung các loại (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-sheet-dau-tu-1",
@@ -855,8 +855,8 @@
   {
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 13
   },
   {
    "id": "nz-investor",
@@ -885,8 +885,8 @@
   {
    "id": "nz-family",
    "name": "Google News – New Zealand – Bảo lãnh gia đình · Parent Boost",
-   "ok": true,
-   "count": 7
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-residence",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "cb-grenada",
@@ -958,7 +958,7 @@
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
    "ok": true,
-   "count": 38
+   "count": 37
   },
   {
    "id": "cb-antigua",
@@ -986,6 +986,97 @@
   }
  ],
  "items": [
+  {
+   "id": "4b105059a23eae75",
+   "src_group": "tay-nghe",
+   "src_country": "US",
+   "title": "The Immigration Brief Podcast | New Prevailing Wage Rule - WR Immigration",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaFI4LWFfMzZJdW9XNDZScldXQ3FibzZGNERHVW9kTEYtRngyTkV4MUY2UnROZWk1RmFKVm9sTnZvRWFQZ1RzQVVuWTNDVmU3SXhjMnVSXzN3emZOZ2xYRDFCbmRJalVDV0tfSWRKeW93cHZOM0szUUFBX2d2Ty1COFh0WQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "WR Immigration",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-tay-nghe-1",
+   "published": "2026-12-23T17:55:38+00:00",
+   "fetched": "2026-12-23T17:56:41.397588+00:00",
+   "visas": [],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [
+    "us-eb3"
+   ],
+   "si": true,
+   "score": 4.5
+  },
+  {
+   "id": "3146e833ac425641",
+   "src_group": null,
+   "src_country": "US",
+   "title": "United States: EB-5 Minimum Investment Amounts to Increase January 1, 2027 - Fragomen",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNLTJQU1V6TVNnT21kMVJBWTAwVVZWQUZsb3VHWEFNLUpJZ0hLaW82YzI0M2kxNzJMQ0hLNE95NHhkWjBXM0J3Zy1VTDJTMjRpZm54LTFvOER2dGlMdzlNTzFZbUxfMjE5M182WTFPU3hURVdjdENqb3RHTV9ScWM3UU9vNm1haGtvXzI5U0lmUXUtVmdwbmx2Y1pBUVNub3pLcll4aWdnQ2lUc0tTTFdEaQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Fragomen",
+   "country": "US",
+   "type": "news",
+   "source": "us-eb5",
+   "published": "2026-12-23T17:34:05+00:00",
+   "fetched": "2026-12-23T17:56:41.397588+00:00",
+   "visas": [
+    "eb5"
+   ],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [
+    "us-eb5"
+   ],
+   "si": true,
+   "score": 2.0
+  },
+  {
+   "id": "120fb15aee239e93",
+   "src_group": null,
+   "src_country": "US",
+   "title": "DHS Confirms EB-5 Investment Increase Effective January 1, 2027 - WR Immigration",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTU54UTMxaV9KdlpxY2dSeFpsVEx5WkVsRE1oME82N2x0aW55M3d5VjFHeGRWWUhxYVg5dlh2Y09pb2Z6RzlJRjhQNkZGN3NFdFJyNmxYWWhQMlYtLXN6M0UtTG1XcUtoSlJlU3QweldQbVdDczFpak5td2hiT0c1MnFZei03bUlWckY0TnBR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "WR Immigration",
+   "country": "US",
+   "type": "news",
+   "source": "us-eb5",
+   "published": "2026-12-23T17:25:45+00:00",
+   "fetched": "2026-12-23T17:56:41.397588+00:00",
+   "visas": [
+    "eb5"
+   ],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [
+    "us-eb5"
+   ],
+   "si": true,
+   "score": 2.0
+  },
   {
    "id": "b5e69a483b250e18",
    "src_group": null,
@@ -1479,6 +1570,33 @@
    "programs": [],
    "si": false,
    "score": 1.5
+  },
+  {
+   "id": "2deeeead9cc2f28a",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Australia attributes cyberattacks to offshore criminal syndicates - FreshPlaza",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRGp5WGVEWXFfbGtUdHRNYkxaMmhwWGtGNXlEcnA1WlVOMVlkWVNackFucmRoWldwR2xORXhyeUhKT0MtWDBnd1dSZE9yMVo5WXJmSWZtRWM1VTRWRUFsclM4S2dHcWV3NENMT3VVZDNqZEhlX3hCSHlUZl9KNzZtWEZFbi1kbXdqcGhDSExSVWRJQXJNeHlaVFdIMndQVENuT2ZTVmlpWWtFTVpNZlpYdUFCSHlINnhqdGhMX3hXOEQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "FreshPlaza",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-1",
+   "published": "2026-12-23T13:58:32+00:00",
+   "fetched": "2026-12-23T17:56:41.397588+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "c71d032a803c4e4f",
@@ -32888,6 +33006,35 @@
    "visas": [],
    "groups": [
     "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "9cbffe8beb3fabec",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Changes for UK skilled worker visa wey go start from January 2027 - BBC",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBZNG04ZGZWTlFiRHctT0xackU4YUw0aHc4ZHhWU01LS2k5TEg1OE05d3p6VFlMU0ZkclZ2SzM1UEZhLXJiNHF2UnFLZldYajFVSTdPRGpfeTk0aVpxaUE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "BBC",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-uk",
+   "published": "2026-12-12T08:00:00+00:00",
+   "fetched": "2026-12-23T17:56:41.397588+00:00",
+   "visas": [
+    "uk"
+   ],
+   "groups": [
+    "khac"
    ],
    "lang": "en",
    "policy": false,
