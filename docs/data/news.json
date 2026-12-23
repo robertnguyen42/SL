@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:32:08.013847+00:00",
+ "updated": "2026-12-23T20:03:57.428400+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -376,7 +376,7 @@
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
    "ok": true,
-   "count": 23
+   "count": 24
   },
   {
    "id": "cb-gov",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 34
+   "count": 33
   },
   {
    "id": "au-travel-vn",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 37
+   "count": 35
   },
   {
    "id": "nz-travel-vn",
@@ -472,7 +472,7 @@
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 8
+   "count": 10
   },
   {
    "id": "au-skilled",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 39
+   "count": 40
   },
   {
    "id": "au-partner",
@@ -556,7 +556,7 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 7
+   "count": 6
   },
   {
    "id": "au-sheet-dau-tu-1",
@@ -568,7 +568,7 @@
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 22
+   "count": 21
   },
   {
    "id": "us-eb5",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 23
+   "count": 22
   },
   {
    "id": "us-sheet-khac-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "eu-golden-visa",
@@ -777,8 +777,8 @@
   {
    "id": "eu-student",
    "name": "Google News – Châu Âu – Du học châu Âu",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-digital-nomad",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 35
+   "count": 36
   },
   {
    "id": "nz-smc",
@@ -986,6 +986,64 @@
   }
  ],
  "items": [
+  {
+   "id": "9370cf2cf96f18c5",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada Gives 1 Category Of Foreigners Last Chance To Get Work Permit - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMzV6Wm1qSnd4MkptR1pHSHlPeFVnRHVHeHRRbWZXSlROdUp6dHdxX0hVZVdSUHo5eUtXdWxRaVRvLWpVWWY3d3J4bTMyWTZvZmV6dnRFQldFNTRFN0luRWg3bThSbTBDMWkwNEN5QjVUMTgtOEs3YkFaT2hRUHVaRWlNX2JZWXNMa3lF?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-work",
+   "published": "2026-12-23T19:45:49+00:00",
+   "fetched": "2026-12-23T20:03:57.428400+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "e94e7b6bfe447b8f",
+   "src_group": "chung",
+   "src_country": "CA",
+   "title": "Ordering Quebec vital records for Canadian citizenship by descent? BAnQ now issues authenticated copies, not certified ones - CIC News",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdHZFRnR4ckRqZTJBZHBfS1JVanUwVDJfLTdXMk5Sa2FuWWJCeU9lTFBZalJTOVotTUpoLWJoeTNBajd3YjFzWEE5X01adWVUdk16TmdnNHpiZGtONlQyaE5uQkU1NGhROUFQcnpteUdjQVRxOFF2NVBqU1F3Y1hXOTNqcmo4U2RpVmlWUHp5djI1YWtMQjhNQ2hDdmRScGxXdkVwVUNnN200RzRDWjFKbU04NllHUU9YZDI3YmtIMmJuMjNOZTViTGZnVGlTU3V4TmRhRk1NZ0lBbE9ldFhGY0ZSdXFjQ3RNMld3bUhZTHZmYTlOQTVrQzhn0gH_AUFVX3lxTFAzMkVfdnpEaE5ObGNRcE9MaEpMcHRyQlZUYkprOFA3OGhFVXRzS3pzdkRBaUVoR2Q1ZXRWT21abm54MDJfR1pYQm5idmZSVzhUUjd1VjZ3Y08tM1dnVW1seldnQ0JzaDBheUwyWGUzMjlkcXJ1eldaVGU0VHNPQUgtTE5QTTI5SU9EVWw1aFJudWVyNkVHUm9UMloxYW5xMjlnYXM5NnIzRkp3N1hHVlc4TkcxcmNNTnV1V1hwOHhKYUdoWDl6Y1lheHVSUVNqc1h5SC1XVXJvd1BoNjk2UDRLUGdYQnZ0elE3cnhFM213NEI2N3RKSUtlb19CSnlUQQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "CIC News",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-chung-1",
+   "published": "2026-12-23T19:34:23+00:00",
+   "fetched": "2026-12-23T20:03:57.428400+00:00",
+   "visas": [
+    "pr-citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": -1.5
+  },
   {
    "id": "c0d34b51b3fb8254",
    "src_group": null,
@@ -1557,6 +1615,37 @@
    "score": 0.0
   },
   {
+   "id": "58a3b38572e8f34e",
+   "src_group": null,
+   "src_country": "US",
+   "title": "USCIS says green card applicants must use the Dates for Filing chart - qz.com",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPMGpQbHNTM2gxby0xZjJPcmtfb3poWTVudmtadHMxenJxQS02ZGxFdW1aZUc4RXAwQVZVYXo5RDliRFVVTnRDa1hlalNSMDJ1NU5HTDlKTzZKRjhLNUlINWJ3eVZiWDVVS00wRg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "qz.com",
+   "country": "US",
+   "type": "news",
+   "source": "us-green-card",
+   "published": "2026-12-23T15:54:34+00:00",
+   "fetched": "2026-12-23T20:03:57.428400+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "us-visa-bulletin"
+   ],
+   "si": true,
+   "score": 3.5
+  },
+  {
    "id": "e228b611ae316b7b",
    "src_group": "tay-nghe",
    "src_country": "US",
@@ -1584,6 +1673,31 @@
    ],
    "si": true,
    "score": 6.0
+  },
+  {
+   "id": "29109e0dd2056cee",
+   "src_group": "khac",
+   "src_country": "EU",
+   "title": "US Dollar and Euro Exchange Rate Forecast for Ukraine in 2027: Will the Dollar Reach UAH 50? - Inventure.com.ua.",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRzV2end6SnJNS3RiWEtRbDZZUGNtSzU3MDZZWUlfdHFIR3cyZnZhdVl6enVaMGs0NHJ2YzBHTHY4d2haZUh2Sy1JSEpXV0dsbFZWS0N2aUluRzc3Nk8xYi02cVNtMGZtS2t4ekFxM2dTMGdOc1p0NWY2a1FhZjZ5TDRicWtoWXFCS3dqcHk2ei1yRTdCSmtJVDBkWkoxb2ZTNFlpV0Y3SGUtNVVjejVNY3RSdVlpeUt2MzdYamxuQTkyNW9WaEhOWTdrODNVcU5VcmVrdw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Inventure.com.ua.",
+   "country": "US",
+   "type": "news",
+   "source": "eu-sheet-khac-1",
+   "published": "2026-12-23T15:37:00+00:00",
+   "fetched": "2026-12-23T20:03:57.428400+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "029c362c89654a2d",
@@ -5439,6 +5553,33 @@
    "visas": [
     "schengen"
    ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "4a3243514f8f4029",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "BW Offshore: Increases ownership in BW Opal to 75% - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORFZWQng1SllPX0VmNU85OVVpenNWcXAxTVRaZDdCTWlqZ0RoaDRUUWYzcHl0STBTcnA0VjVjMEpOTzZFekVBdlUtWHoybnhSaFgxcGJrNExXLUZYWXExQVBaYkZqNllSWUZ4TG94ei1FTzVlWjNfZlJ0bTJYT1lOazkwZ01TT3M4cUJIaUFtcDJWcEI0U1E?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yahoo Finance",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-1",
+   "published": "2026-12-22T06:30:00+00:00",
+   "fetched": "2026-12-23T20:03:57.428400+00:00",
+   "visas": [],
    "groups": [
     "chung"
    ],
@@ -22976,6 +23117,31 @@
    ],
    "si": true,
    "score": 4.5
+  },
+  {
+   "id": "5ac38d18436139ba",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada’s population growth slows to 0.1% as temporary resident count falls - The Hub | More Signal. Less Noise.",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNR0ZqWW5USEpmRTFCTjkxYkFqellsaU1JWXpBZ2Y5Ul9NMV84TUpwMkJ3MEFuaVVRUHJPNEVxdXNiREE1SWtHOWdueENYWjA4QmktVTJUTGdUOUhaS3ZZQ283b0xVVUdmenNiS0E5V21MaHY3YkNYZXZ6OVFnUGtvVHhiQWF4QWt6dFMwYXpwUnQ1WC1XRWVTV1VRSGR2MXAyU1U1RQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Hub | More Signal. Less Noise.",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-pr-citizenship",
+   "published": "2026-12-16T14:10:35+00:00",
+   "fetched": "2026-12-23T20:03:57.428400+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "d557400170d11475",
