@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:00:19.745969+00:00",
+ "updated": "2026-12-23T19:32:08.013847+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -370,7 +370,7 @@
    "id": "ca-gov-canada",
    "name": "Canada.ca – Di trú",
    "ok": true,
-   "count": 4
+   "count": 5
   },
   {
    "id": "ae-wam",
@@ -382,7 +382,7 @@
    "id": "cb-gov",
    "name": "Đơn vị CBI chính phủ Caribe (Grenada, St Kitts, Antigua, St Lucia, Dominica)",
    "ok": true,
-   "count": 7
+   "count": 6
   },
   {
    "id": "cb-en",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 35
+   "count": 37
   },
   {
    "id": "nz-travel-vn",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 40
+   "count": 39
   },
   {
    "id": "au-partner",
@@ -508,7 +508,7 @@
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
    "ok": true,
-   "count": 14
+   "count": 13
   },
   {
    "id": "au-citizenship",
@@ -568,7 +568,7 @@
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 21
+   "count": 22
   },
   {
    "id": "us-eb5",
@@ -621,8 +621,8 @@
   {
    "id": "us-citizenship",
    "name": "Google News – Mỹ – Nhập tịch – Quốc tịch",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-visitor",
@@ -633,14 +633,14 @@
   {
    "id": "us-sheet-chung-1",
    "name": "Sheet – Mỹ – Chung các loại (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-sheet-tay-nghe-1",
    "name": "Sheet – Mỹ – Tay nghề (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-sheet-dau-tu-1",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 22
+   "count": 23
   },
   {
    "id": "us-sheet-khac-1",
@@ -693,20 +693,20 @@
   {
    "id": "ca-work",
    "name": "Google News – Canada – Work Permit · Lao động",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-family",
    "name": "Google News – Canada – Bảo lãnh gia đình",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-pr-citizenship",
    "name": "Google News – Canada – Thường trú (PR) – Quốc tịch",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-sheet-chung-1",
@@ -723,14 +723,14 @@
   {
    "id": "ca-sheet-tay-nghe-1",
    "name": "Sheet – Canada – Tay nghề (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 19
+   "count": 20
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -747,8 +747,8 @@
   {
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 29
   },
   {
    "id": "eu-golden-visa",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "eu-student",
@@ -813,8 +813,8 @@
   {
    "id": "eu-sheet-chung-2",
    "name": "Sheet – Châu Âu – Chung các loại (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-sheet-dau-tu-1",
@@ -891,14 +891,14 @@
   {
    "id": "nz-residence",
    "name": "Google News – New Zealand – Thường trú – Quốc tịch",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "nz-sheet-chung-1",
    "name": "Sheet – New Zealand – Chung các loại (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "nz-sheet-tay-nghe-1",
@@ -916,19 +916,19 @@
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 18
+   "count": 19
   },
   {
    "id": "ae-sheet-chung-2",
    "name": "Sheet – Dubai (UAE) – Chung các loại (2)",
    "ok": true,
-   "count": 2
+   "count": 3
   },
   {
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 12
+   "count": 11
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -951,14 +951,14 @@
   {
    "id": "cb-grenada",
    "name": "Google News – Caribe – Grenada · CBI",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
    "ok": true,
-   "count": 38
+   "count": 37
   },
   {
    "id": "cb-antigua",
@@ -986,6 +986,36 @@
   }
  ],
  "items": [
+  {
+   "id": "c0d34b51b3fb8254",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "IRCC opens work permit pools for 2027 International Experience Canada season - CIC News",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcGRqSG90Q1lnWTAydU9NQU1VNHdxLURRMkxpbFItTVhzR0RZWHExSmE0d1BpdENFaE9CZE5ibF9wdi1IRk4ySVhrZXFkSWJjd1ZwU0l4N3Y0aUxUdDZYUUxKN0tXLUZxWV9Kc1RpeGNLQlV0SHJFeFRybVI0aGhYcUhIZE5YVW10RHV0S0lkWTRteWR5NUxZVDc4MlFnZEVjWHl0dVVBbFo3bFpSMlNjWWRuc3I1R0s5cTl4b2lR0gHDAUFVX3lxTFBIaXFFNEE2WWs2ZVV3TXBITlZFYWNTcTJleFpKMnhVRGJzZ3ZTYW9CS1ZjT0N2TTR0d2FvYXVDLVJjMGd4b29vMUMyNkdMVDRmdUU1RzlMT0g5TS1GYkxkc3VXa2RLSk1FUEhUNTU1WlBWUVFVNkdqVGFlWHdLRDhLNEZjTGIyTk50bFVydUg2dHJ0SFhQUmt3cmhhNzA3VDNpY0xJQm53TmIyZl9XRVQ3OE1NX0U3YXBnRXJ4Vlpna2JXQQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "CIC News",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-work",
+   "published": "2026-12-23T18:59:58+00:00",
+   "fetched": "2026-12-23T19:32:08.013847+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "2095fb14bcd8ecd0",
    "src_group": null,
@@ -1016,6 +1046,41 @@
    ],
    "si": true,
    "score": 3.5
+  },
+  {
+   "id": "38f40242ec3ac117",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada Immigration Levels Plan 2027: The 380,000 Target, Provincial Nominees Up and Express Entry Down - stupidDOPE",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTE1ib203Y2w0Vk1iLThQN1NuVGpaMzdUNXBhWkx5YXk2N3lLMndmeDAxOWhWWUVnNzZjRWpOUkQtRGRqd25aeWJ5WE1fTlgweVlJSElYWGw0NEpFUjRleGJfN0VfUnhzNTZWbUNkX01oQWdCOXhzaGdOM3ZiNGJ6Z0Nxd3czUGotNHdud1dNUzY3YXd1N1NKdUJ2UTYyRTB6TGJyaw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "stupidDOPE",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-pr-citizenship",
+   "published": "2026-12-23T18:42:21+00:00",
+   "fetched": "2026-12-23T19:32:08.013847+00:00",
+   "visas": [
+    "express-entry",
+    "pnp",
+    "pr-citizenship"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "ca-levels-plan",
+    "ca-express-entry"
+   ],
+   "si": true,
+   "score": 6.0
   },
   {
    "id": "fc1906602a5278e6",
@@ -1262,6 +1327,35 @@
    ],
    "si": true,
    "score": 2.0
+  },
+  {
+   "id": "09309ba845c83228",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "A Guide to EES, ETIAS and ETA: What to Know About Europe’s Travel Authorizations - TravelAge West",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQ0ZhWVo4emNCZy1mX2o5MW1QNzFnMGFpTDhXczNDMDF2TEh2cmc3TlJxdkt6UkxLb0FESlJmTkZickZ6cWh2cnZKTEpkMlFsS0NkSUh1anNyaTRKb1hucE5JclY2MF95RlM2VExTX3AwOHpKaWNWOXVRT25kNDl6UmZwVlNQMzdMZ1VlY2JHWEQ3cTJpSEJ1WFNUNDliV0x1M0R3RjduVzNCYjIt?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "TravelAge West",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-schengen",
+   "published": "2026-12-23T17:20:07+00:00",
+   "fetched": "2026-12-23T19:32:08.013847+00:00",
+   "visas": [
+    "schengen"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "e2e6d261c6a578db",
@@ -8953,6 +9047,35 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "95855954ec3dd917",
+   "src_group": null,
+   "src_country": "CB",
+   "title": "Saint Kitts CBI Due Diligence Rules: US$7,500 Recheck for Older Approvals - IMI Daily",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSTZQSzdidHMtODZNQ19OTHBud0UyeS1Fd1R2NjlsaWo4T3pkZWptU081TTlnaXpsWXpSeTRSRFRmRWNfV1NuMTE3NHFjUmtiTXB6ZjVlYTJNQXdpN0VaS0RERGtJeGwzbjZOLVBaYjJiTXFmOGJsTGZlNHdTaEtsSEZPNGNlU3RoX0JTMjNpYW1Sbklf?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "IMI Daily",
+   "country": "CB",
+   "type": "news",
+   "source": "cb-st-kitts",
+   "published": "2026-12-20T17:41:16+00:00",
+   "fetched": "2026-12-23T19:32:08.013847+00:00",
+   "visas": [
+    "st-kitts"
+   ],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [
+    "cb-cbi"
+   ],
+   "si": true,
+   "score": 4.5
   },
   {
    "id": "b8424833d3a29fb1",
