@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T01:38:52.981911+00:00",
+ "updated": "2026-12-23T02:10:43.854165+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -333,8 +333,8 @@
   {
    "id": "nz-en",
    "name": "Google News – NZ Immigration",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "au-gov-immi",
@@ -412,13 +412,13 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "id": "nz-travel-vn",
    "name": "Google News – Du lịch NZ cho công dân Việt Nam / ĐNA",
-   "ok": true,
-   "count": 3
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-travel-vn",
@@ -562,7 +562,7 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 35
+   "count": 36
   },
   {
    "id": "au-sheet-khac-1",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "id": "us-visa-bulletin",
@@ -682,7 +682,7 @@
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
    "ok": true,
-   "count": 18
+   "count": 17
   },
   {
    "id": "ca-student",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "id": "eu-golden-visa",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 34
+   "count": 33
   },
   {
    "id": "nz-smc",
@@ -904,7 +904,7 @@
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -958,7 +958,7 @@
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
    "ok": true,
-   "count": 38
+   "count": 39
   },
   {
    "id": "cb-antigua",
@@ -1477,6 +1477,39 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "bb80d8c3abe6fe8a",
+   "src_group": "tay-nghe",
+   "src_country": "US",
+   "title": "DOL Finalizes Prevailing Wage Level Increases for H-1B, H-1B1, E-3, and PERM Programs - The National Law Review",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNlN4bmQtMnBKcml2ZU5ncGxRYzdVTXNLVmRhaUE5VUM0M24xVFFCeXlNd0pRNzZtc2tMWGNBUFJKWnF1UnFNcXlfbjRLb0FjNkxlTUU2Um40MjJCZWNRX0diVEEzXzZidlhrTXJoZU9ua09QdEg4clRVaWZPYi1adlpJbFlkak1BTEljbVhQWWItaWVQQmtRT2swenY2dXlVR0w3cTVKVDNyaFNDMHZ1a9IBtgFBVV95cUxQWnJBOXF4X1luYmh2bU1oU2FVS1hXMDl4YWRveS1FSm4tSEhHU0dNc1gzNjNwSUFjUzI0RG5GTEpIR1JuZlR2X09zU0F1d0MycmxhN2stVi1hYVV0bG1wcGg0eFhZUkRzQkFuT3kxS25zUEt5V2hTZUhLMXp5TXRCWUMtMlBGalVOa29pLVhMdTFWa0hTV3c3a2lpMzVFUG9oQnE4S2k0bnNxcDF6akJ4ZjN1TzNpQQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The National Law Review",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-tay-nghe-1",
+   "published": "2026-12-22T20:30:19+00:00",
+   "fetched": "2026-12-23T02:10:43.854165+00:00",
+   "visas": [
+    "eb-work",
+    "h1b"
+   ],
+   "groups": [
+    "tay-nghe",
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "us-eb3"
+   ],
+   "si": true,
+   "score": 6.0
   },
   {
    "id": "525b8eecca9dca31",
