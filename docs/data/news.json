@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T17:56:41.397588+00:00",
+ "updated": "2026-12-23T18:28:30.030546+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -382,7 +382,7 @@
    "id": "cb-gov",
    "name": "Đơn vị CBI chính phủ Caribe (Grenada, St Kitts, Antigua, St Lucia, Dominica)",
    "ok": true,
-   "count": 7
+   "count": 6
   },
   {
    "id": "cb-en",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 36
+   "count": 35
   },
   {
    "id": "nz-travel-vn",
@@ -472,7 +472,7 @@
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 8
+   "count": 10
   },
   {
    "id": "au-skilled",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 39
+   "count": 40
   },
   {
    "id": "au-partner",
@@ -538,7 +538,7 @@
    "id": "au-sheet-tay-nghe-1",
    "name": "Sheet – Úc – Tay nghề (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "au-sheet-tay-nghe-2",
@@ -562,7 +562,7 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 34
+   "count": 33
   },
   {
    "id": "au-sheet-khac-1",
@@ -730,7 +730,7 @@
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 20
+   "count": 19
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "eu-student",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 34
+   "count": 35
   },
   {
    "id": "nz-smc",
@@ -880,13 +880,13 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 33
+   "count": 32
   },
   {
    "id": "nz-family",
    "name": "Google News – New Zealand – Bảo lãnh gia đình · Parent Boost",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 7
   },
   {
    "id": "nz-residence",
@@ -915,8 +915,8 @@
   {
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
-   "ok": true,
-   "count": 19
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-sheet-chung-2",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "cb-grenada",
@@ -987,6 +987,66 @@
  ],
  "items": [
   {
+   "id": "1af1f5e89c20bd13",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "Australians in New Zealand: The Resident Visa Granted on Arrival, Explained - stupidDOPE",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRGVkTkZWems3a2pkYzR3U1g2SVBCZHVCTjdjQzNlOXpVcy1WSEZVYmY0RHdQWUg1UVpKU0pxS0szTXd5WWU5dzBFM0Z3RjBwVHk2NVN1MVJqZ1dHR1VPTEFxNXFQYlFUcFhpWmRueldmUnpyS2hzMGUxQjF2blhuN1E1U0ZtaTNNdWpRaFBsempORl9yb0ItMVhRcy1yUTBkYkV5aWZERQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "stupidDOPE",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-23T18:22:30+00:00",
+   "fetched": "2026-12-23T18:28:30.030546+00:00",
+   "visas": [
+    "residence"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "a814fec669c5916b",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Mitch Wexler Recognized Among EB5 Investors Magazine’s 2026 Top 25 Immigration Attorneys - Fragomen",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNT3plZXhXcGpBLURveXBiZnFmZ0hFazZzYVRpb0tYTzlPcDJHaEVRbzdCRGlBT01NQXd3b1dCR1dzb3JGdUJiZTdTb3VyYjl1MkdhSEE1b2UyMGNOb2xObG1TbEY0Q3VDRU9IY1haVG9NMFhjRk9VVmpSUnlnX3pRVmVtcjk0eTF1V2E5eUZwdU92VHctdlltWXE2OFBtWDJpNXZxM0ZOOVVYelUtTTVnekxIM3J4WTVCbzhBV3ZteDNPa2FL?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Fragomen",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-23T18:22:29+00:00",
+   "fetched": "2026-12-23T18:28:30.030546+00:00",
+   "visas": [
+    "eb5"
+   ],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [
+    "us-eb5"
+   ],
+   "si": true,
+   "score": 2.0
+  },
+  {
    "id": "4b105059a23eae75",
    "src_group": "tay-nghe",
    "src_country": "US",
@@ -1014,6 +1074,31 @@
    ],
    "si": true,
    "score": 4.5
+  },
+  {
+   "id": "79bcc13c0c43a516",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Visiting the US for 30+ days? New USCIS rule from 8 Jan 2027 mandates 10-day address updates or $5,000 fine - Livemint",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOX2ZSWXhSaGFJeDY0WFJoV3NtWHF1WUZhMmRBY183UkphNmxnXzZaUlpPand6N1p0SUs5d2k3VTVON3g4OFZXUUpMWkdBV3FxNDNjcUdXU0RXOFdBZWh3eW94R3QtVmlLTm9ncGJXVDZocThuT3Q3RHpXNldlTGZSQXdmTW9CMlVGUE04Yi1ZVHRxZTZFbWc5YThlY2FhSkptZjhTVkZJMDNuYlFjeWRDYzQ0bEljUVk4Zmw1WDZWaC1JbERVcU5XYXhIdUgwaWk3cVlrWW0wRmhzODJ1enFzM0RhVE5QNTNFM0pLNGJSNVdrU3Zh0gH6AUFVX3lxTE5PT0dSeDl1Mk1rM2dHU2pBOE91dFA2S2ozMEFyNFFTVjhuWmxnRVE4UWo4WFFGeDBlaGUyamJzUjVQYzV5bjhURHhTSllVTDh2RTZZU1ZGSmdsWHZhMWFWdzNSWmV6RmgyaGxJdmVpZHRla3YxYWRoT2NFNlhfYnh5bGxDV2ZSc1loOE5LLVY0VnhJR0V3dlZnR0ZBWnNHa2ZRZUlnV3QwOWRhemoxLVZuTlRvS3FrTXBXdUl1ZXJUdERGNElUN2swU05CZFAwOHhlcWF2VmpfRXhrNWliWDhvZ2JFQ3c4dHJ3QXJVbnpDbFhfUTRTTWlXMGc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Livemint",
+   "country": "US",
+   "type": "news",
+   "source": "us-visitor",
+   "published": "2026-12-23T17:54:47+00:00",
+   "fetched": "2026-12-23T18:28:30.030546+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "3146e833ac425641",
@@ -1076,6 +1161,35 @@
    ],
    "si": true,
    "score": 2.0
+  },
+  {
+   "id": "e2e6d261c6a578db",
+   "src_group": "khac",
+   "src_country": "EU",
+   "title": "Digital Nomad Visa Japan: A Remote Worker's Budget, Timeline and Tax Plan - Global Advisory Experts",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZnhkdUpYaVhtSVU0UzhnVDZLVnFFLW9ieV81elhTdlF2VzBGODJUWVFGNEQ4blE2cGJ6RDUwYnAtM0FEbklnRmdvWjBGUmJ5SWJzcWZnSVFCWlpSY200a2tuamlncjNERkFrUXMxbVZ2VDNsRE1oWkFGVDhQWTh6bUdWZHozZHdLZzY5VnZISlExNkwwRVVV?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Global Advisory Experts",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-khac-3",
+   "published": "2026-12-23T17:06:00+00:00",
+   "fetched": "2026-12-23T18:28:30.030546+00:00",
+   "visas": [
+    "digital-nomad"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "b5e69a483b250e18",
@@ -1246,6 +1360,35 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "e228b611ae316b7b",
+   "src_group": "tay-nghe",
+   "src_country": "US",
+   "title": "US DOL Final Rule Raises Prevailing Wage Levels - EY",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMjBWV1dCWHEzQXU1QWJfZ1pNWjVYUmZObGs4aUptWmxLLWlyUEh5SmE3V3ZzNTRDQ00yVXp2UnpvUXZqbVhtcVI4bUZYNlNOVkZBV2l5WVl5ODFfMU5yUnRfWnlPbWFlNmpicWZhNzNmYkp5ZTg1elNlVjhkMnllSlRkcWtxa0dGaFAtOWlRaXR1X0N4R0N6UmVqUnBEdFJiVEZJOXY1LUhTZw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "EY",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-tay-nghe-1",
+   "published": "2026-12-23T15:41:11+00:00",
+   "fetched": "2026-12-23T18:28:30.030546+00:00",
+   "visas": [],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "us-eb3"
+   ],
+   "si": true,
+   "score": 6.0
   },
   {
    "id": "029c362c89654a2d",
