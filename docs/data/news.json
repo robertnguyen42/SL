@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T03:16:40.225440+00:00",
+ "updated": "2026-12-23T03:48:27.470024+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 34
+   "count": 35
   },
   {
    "id": "nz-travel-vn",
@@ -447,8 +447,8 @@
   {
    "id": "eu-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch EU",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 7
   },
   {
    "id": "nz-du-lich-vi",
@@ -568,7 +568,7 @@
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 23
+   "count": 24
   },
   {
    "id": "us-eb5",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 26
+   "count": 27
   },
   {
    "id": "us-sheet-khac-1",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 32
+   "count": 33
   },
   {
    "id": "eu-student",
@@ -856,7 +856,7 @@
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
    "ok": true,
-   "count": 13
+   "count": 14
   },
   {
    "id": "nz-investor",
@@ -986,6 +986,35 @@
   }
  ],
  "items": [
+  {
+   "id": "929c0fbe9948a2d4",
+   "src_group": "chung",
+   "src_country": "US",
+   "title": "Outgoing Kansas governor pardons ex-mayor, a green card holder who voted illegally - Los Angeles Times",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPd1NzWEJZTHFXbEZUNEdLLUoweHdGd3ZPbjRuZ2luY2VENGVoOURWcktWWTQ5cFZWVG9lQXRIaEswNnNsOWFfN2s4T1Y3S0lBdDhBSGJzNnZ0MldtSTc0T1ByZkd5SWV6ZWVpZndIaUNTR0pXX3d2a1ZPT1Z1Qy1leUZGX0NmcFQ2OUZLMTVQazYxSWxBR2F2Y0RjanNtbzlzQ0lNN2dEVHZUWDEwM1FoQkFvaVdyUDRnSm5LV1pR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Los Angeles Times",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-chung-1",
+   "published": "2026-12-23T03:22:00+00:00",
+   "fetched": "2026-12-23T03:48:27.470024+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
   {
    "id": "d45a3b22c1751058",
    "src_group": "khac",
