@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:44:53.485217+00:00",
+ "updated": "2026-12-23T03:16:40.225440+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -346,7 +346,7 @@
    "id": "au-gov-minister",
    "name": "Bộ trưởng Nội vụ / Di trú Úc",
    "ok": true,
-   "count": 12
+   "count": 13
   },
   {
    "id": "us-gov-uscis",
@@ -369,14 +369,14 @@
   {
    "id": "ca-gov-canada",
    "name": "Canada.ca – Di trú",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 4
   },
   {
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
    "ok": true,
-   "count": 24
+   "count": 25
   },
   {
    "id": "cb-gov",
@@ -387,14 +387,14 @@
   {
    "id": "cb-en",
    "name": "Google News – Quốc tịch đầu tư Caribe",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 30
+   "count": 29
   },
   {
    "id": "au-travel-vn",
@@ -418,7 +418,7 @@
    "id": "nz-travel-vn",
    "name": "Google News – Du lịch NZ cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 2
+   "count": 3
   },
   {
    "id": "ae-travel-vn",
@@ -447,8 +447,8 @@
   {
    "id": "eu-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch EU",
-   "ok": true,
-   "count": 7
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-du-lich-vi",
@@ -562,13 +562,13 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 35
+   "count": 36
   },
   {
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 24
+   "count": 23
   },
   {
    "id": "us-eb5",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 25
+   "count": 26
   },
   {
    "id": "us-sheet-khac-1",
@@ -682,7 +682,7 @@
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
    "ok": true,
-   "count": 17
+   "count": 18
   },
   {
    "id": "ca-student",
@@ -729,8 +729,8 @@
   {
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 22
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -765,14 +765,14 @@
   {
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 15
   },
   {
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 33
+   "count": 32
   },
   {
    "id": "eu-student",
@@ -795,8 +795,8 @@
   {
    "id": "eu-schengen",
    "name": "Google News – Châu Âu – Schengen · Du lịch, ETIAS/EES",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-uk",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "cb-grenada",
@@ -958,7 +958,7 @@
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
    "ok": true,
-   "count": 37
+   "count": 38
   },
   {
    "id": "cb-antigua",
@@ -2474,6 +2474,36 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "02b948fea18c48af",
+   "src_group": null,
+   "src_country": "US",
+   "title": "US citizenship rules 2027: What green card holders must disclose under new N-400 form - The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPX29pWXBkTEFVeHVJTk5JY2lrMlFDN3NZUXZNR25HOWJJTDl2YzlkQTVkM29GellUMHJnYTdLN1hNTEpzYTRhbDFCdGg1aEo5YTRvNGRBSUVqalJLVnlDQ3dtcUg0SzJ5bE15UmE1bjZ3QktxMFZCUjdTNnA2NWlxNFRPOHIxZ2ZwcmhuT3E3MVd4b2sxTzFLUUNvZGVxRTJrdnRXcF9vTVQxcTY3N1ZMam9UbXV5cWJ0SHdfUk1tc0FHMzFOa1pOU29RMkNaRnJkbVdSdWhKVUxPZ9IB4AFBVV95cUxNT3VTZDNSV0ZwM0J2MzAtU0I3QUMzUFMxc2FzeXRIdXdQaWl0UnVUckFuZlZMYllPb0dLdnEzR2RybGI1dGxlRE9CeVhCS2JCdlRpWEV3U3gza3h1REs4b2VSc1J2N3ZOaVJhY2txTHZ0WFJnWkVsOGtkREZYYjBBNHhyZDFoN1MtWmFYWUtRVldqY2praDFiRHFqLVpwbnpYN1ZuQzBvekt4OWZpcnBpczctSTMwYVNtUEQyLUhBem9qbEFfOXRaVmRLdGY4Uk1iTmlmdEdTWW05SEtGY3M0Zw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Indian Express",
+   "country": "US",
+   "type": "news",
+   "source": "us-green-card",
+   "published": "2026-12-22T13:36:59+00:00",
+   "fetched": "2026-12-23T03:16:40.225440+00:00",
+   "visas": [
+    "green-card",
+    "citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
   },
   {
    "id": "394f582066af2180",
@@ -10894,6 +10924,31 @@
    "programs": [],
    "si": false,
    "score": -1.5
+  },
+  {
+   "id": "3ea94d7b645ee5a6",
+   "src_group": null,
+   "src_country": "US",
+   "title": "U.S. to Require Social Media Disclosure From Citizenship Applicants - INDIA New England News",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNd0hDMjk3SUo0cHJyTnFQT1NRLWt6V21yYzJ5cmk4YjlaU0Z3Tk01S0pEd1pHc0hUSUlmNGdHY25jbGxwMmpBeWQ0ZWhXX3dRdGJIbXpBZFl3NkMwcEpEOWlhOExVX1lkSk1qZTluR0dtRTItanRlQ1NJWlRXYzJuXzhIU3JHamY4QU9sU1B0dXJfOS1rbW9wUFp2OA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "INDIA New England News",
+   "country": "US",
+   "type": "news",
+   "source": "us-citizenship",
+   "published": "2026-12-18T15:04:36+00:00",
+   "fetched": "2026-12-23T03:16:40.225440+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "4dca0e1577926fed",
