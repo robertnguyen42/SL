@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:35:56.205292+00:00",
+ "updated": "2026-12-23T12:07:43.782726+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -375,14 +375,14 @@
   {
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
-   "ok": true,
-   "count": 24
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "cb-gov",
    "name": "Đơn vị CBI chính phủ Caribe (Grenada, St Kitts, Antigua, St Lucia, Dominica)",
-   "ok": true,
-   "count": 7
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "cb-en",
@@ -405,14 +405,14 @@
   {
    "id": "ca-travel-vn",
    "name": "Google News – Du lịch CA cho công dân Việt Nam / ĐNA",
-   "ok": true,
-   "count": 3
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 35
+   "count": 36
   },
   {
    "id": "nz-travel-vn",
@@ -483,8 +483,8 @@
   {
    "id": "au-student",
    "name": "Google News – Úc – 500 · Du học",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "au-graduate",
@@ -502,7 +502,7 @@
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
    "ok": true,
-   "count": 19
+   "count": 18
   },
   {
    "id": "au-parent",
@@ -556,7 +556,7 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 7
+   "count": 6
   },
   {
    "id": "au-sheet-dau-tu-1",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 21
+   "count": 22
   },
   {
    "id": "us-sheet-khac-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 28
+   "count": 30
   },
   {
    "id": "eu-golden-visa",
@@ -766,7 +766,7 @@
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
    "ok": true,
-   "count": 15
+   "count": 14
   },
   {
    "id": "eu-work",
@@ -837,8 +837,8 @@
   {
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 11
   },
   {
    "id": "eu-sheet-khac-3",
@@ -867,8 +867,8 @@
   {
    "id": "nz-business",
    "name": "Google News – New Zealand – Doanh nhân · Business Investor",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 3
   },
   {
    "id": "nz-student",
@@ -916,7 +916,7 @@
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 20
+   "count": 19
   },
   {
    "id": "ae-sheet-chung-2",
@@ -963,8 +963,8 @@
   {
    "id": "cb-antigua",
    "name": "Google News – Caribe – Antigua & Barbuda · CBI",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "cb-st-lucia",
@@ -986,6 +986,91 @@
   }
  ],
  "items": [
+  {
+   "id": "df1fc0b3b2886148",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "This Laurier program lets international students experience a genuine Canadian Christmas - CBC",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95aERfQm5WNHgyZkd0djh1alZLNEJLWGswU3FCbktNcU13WUN2WnN5SG5PaHZFZXZDdUxKc05HN3NZT3UzWEZDTVFSX2c5UEJncHZYR3VtRU52UQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "CBC",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-student",
+   "published": "2026-12-23T12:05:01+00:00",
+   "fetched": "2026-12-23T12:07:43.782726+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "60010fbb9093bfd8",
+   "src_group": "khac",
+   "src_country": "CA",
+   "title": "Foreign Arrivals Keep Being Deported From The UK For Not Having Their ETA - Is The System Flawed? - LoyaltyLobby",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNOG5MYmM3bHRvLWk3bmQzR3ZhZDNHNi0tX05aeE1aRWx5VFZhQjR3cklGM1JYci1GazI5aVhrOFFPZ2tMOTFRNGtsQWpwT1UtRkhjUk13MDNTaW9KaTluVTFuZEVTQ0hlUVVIa1FIaTgybVJvNG83ZEJzV0ZiejBIWE1HWWpZc2p6bXRZUEJrWXhYTlNxSFRtYWdZSXd4VHRwYVk1VDNwQUJ4aFBDM3NMUU80OGdhMmw2b2ZpRFJhZUJSMUY3M1Q1akhRck1VSjhfX1loOTl2ZXZJVGM?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "LoyaltyLobby",
+   "country": "EU",
+   "type": "news",
+   "source": "ca-sheet-khac-1",
+   "published": "2026-12-23T11:39:39+00:00",
+   "fetched": "2026-12-23T12:07:43.782726+00:00",
+   "visas": [
+    "asylum-policy"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "b4c033383ad0a236",
+   "src_group": "dau-tu",
+   "src_country": "US",
+   "title": "USCIS Tells Court It Expects 4 Trump Gold Card Approvals a Year - IMI Daily",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMm1tTmQ5VkNZcHJFSjZWcWZPWWh4TkpfaEtMQnBWTnZMbWdIb1o0dnJGTWVtRi03T0c5TG5iVHNuOUZNZE1HUHhURk9JYTF1dF8wMU1GVkhVLVF4ZnNhVnNxSHJTUHNfa0RCRk13NUFNQTlmR0pPUkNaMWdxRkRvOWZQQQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "IMI Daily",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-dau-tu-2",
+   "published": "2026-12-23T11:17:35+00:00",
+   "fetched": "2026-12-23T12:07:43.782726+00:00",
+   "visas": [],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "4d17b220859915e8",
    "src_group": null,
@@ -40639,6 +40724,31 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "6a055784f34ec4a2",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "HURRY UP AND WAIT: Europe eyes new pre-arrival border plan - Travel Industry Today",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTnhxbWgwcW5kVVJEMWU0VXhheUp6V05zVENiWXRVWDhKS1ZuTWVUWTRnMDhoQzlubWRxT08zS3NqbHpkbzFQbWI4RTZzR1hIUkZTcUpXc2YxeUxFOEN6N0F1dTlsc0Njc3RIRkYzT3VjYkZVSlVjQ0stU2dMSVl1a2w5T0thcXdnZ1NkRG1OSkduTm9l?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Travel Industry Today",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-schengen",
+   "published": "2026-12-09T21:43:39+00:00",
+   "fetched": "2026-12-23T12:07:43.782726+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "5807ae354dc9e3af",
