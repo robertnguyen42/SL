@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T05:23:44.159907+00:00",
+ "updated": "2026-12-23T05:55:29.828917+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -411,14 +411,14 @@
   {
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 35
   },
   {
    "id": "nz-travel-vn",
    "name": "Google News – Du lịch NZ cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   {
    "id": "ae-travel-vn",
@@ -472,7 +472,7 @@
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-skilled",
@@ -495,8 +495,8 @@
   {
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-partner",
@@ -591,8 +591,8 @@
   {
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
-   "ok": true,
-   "count": 9
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-student",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 26
+   "count": 27
   },
   {
    "id": "us-sheet-khac-1",
@@ -766,7 +766,7 @@
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
    "ok": true,
-   "count": 19
+   "count": 15
   },
   {
    "id": "eu-work",
@@ -784,7 +784,7 @@
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 39
+   "count": 40
   },
   {
    "id": "eu-family",
@@ -838,7 +838,7 @@
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
    "ok": true,
-   "count": 12
+   "count": 13
   },
   {
    "id": "eu-sheet-khac-3",
@@ -856,7 +856,7 @@
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
    "ok": true,
-   "count": 14
+   "count": 13
   },
   {
    "id": "nz-investor",
@@ -915,8 +915,8 @@
   {
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
-   "ok": true,
-   "count": 21
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-sheet-chung-2",
@@ -939,8 +939,8 @@
   {
    "id": "ae-sheet-khac-1",
    "name": "Sheet – Dubai (UAE) – Khác (1)",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-sheet-khac-2",
@@ -958,7 +958,7 @@
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
    "ok": true,
-   "count": 38
+   "count": 37
   },
   {
    "id": "cb-antigua",
@@ -986,6 +986,38 @@
   }
  ],
  "items": [
+  {
+   "id": "ae04e50a45e7c84d",
+   "src_group": null,
+   "src_country": "US",
+   "title": "US January Visa Bulletin: Most dates stay put, but some Indian green card applicants move ahead - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPQVZ0bThyZjR2aUdvN0JMZXIwMWtJeDB4LW4xY3U2TVQ1T3Zsa3RESDhIcXYwNDhiQVkySnRna280TElkbnZDWWMxeHJvY3ZycFg1TWFqcXdmem8wNUJpemo5LVVUNFQxSVpXdXlNYlRqeGFwV0VuclVpX1FWcUdrQUdJQTlCbUNGSnpJWEtOM0VwSVhtOXMxX21xbHpHbzhKaVhXeFQ4YjZPU2tVWG9KYk5SY096VlZSNFA0QWpnajNtUF9mdWYtQy1NX2Q5SDRrSDFRd05MOUhZN21hNGxQV21Kbng4eTZhTE9zNXRoWEXSAfYBQVVfeXFMTmY1RkY2S3hNR2lnZzNZYjlTTF9hMmJ4TDFNd0o0TmJyNXk3aUxyLVEwUmpmdGZOTEVSUTl0NUJkcUY2MzZLbmcyQ2NfNXFROFJXWmlaclZfSGwtQVFJZk1SLUxDX1JmY19Lekx6STBlYkNDNGpFZ2JUR0xVZVZHdUExa0kzd1RyVjJiMnV3b1JOa0JhNmtiQTJnTlRneDZwVE50UERBX2V4M3gzYWtnNzZfR19CZVNzb21rLVF1V2ZNOU9hUVRnVEJ3Q25GbUxrYTFHZTd6ZnZGMDBjN0ZGenF6NUlLMWNFNVk1UTl1UHBYR0Jybk9B?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Economic Times",
+   "country": "US",
+   "type": "news",
+   "source": "us-visa-bulletin",
+   "published": "2026-12-23T05:35:53+00:00",
+   "fetched": "2026-12-23T05:55:29.828917+00:00",
+   "visas": [
+    "visa-bulletin",
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "us-visa-bulletin"
+   ],
+   "si": true,
+   "score": 6.0
+  },
   {
    "id": "6545b3c0fdc25a36",
    "src_group": null,
@@ -1090,6 +1122,33 @@
    "visas": [
     "digital-nomad"
    ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "feb681de231d5e3e",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "Official | USCIS will reject permanent residency applications from anyone who fails the public charge test, unless they fall into one of these groups - El Cronista",
+   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxONWNoQmJza0FKZjNseFZzdWhma0ZYOFUtekx6RU43SGxsQ1hHTm96R193VENlT3ltLXFndzJlUnRib2R5MnhKVGJ3c3hEdm9fU2ZrVThhV0dfbjZxNGIxb1VJSDBmUjNtRmZNaGEzZFYyaGk1M2RsR0Y5OEpQSEtmQ1RzdHlDU2NwM1JnZ0haR0JZc0V4eVRSeEF1WnJPd3VTelE0cHlvSndQSUdDbW9qTERLUF9Ia280N2pET2RWcUZwUTJWbXBRUnUxRkRqU2FsNVVyLW5ybk5QMlF0MDJ6Qms2bGxPMUpycmlKYm9GQVV6eVhLSFBvcnRqRHVjRzJoMFZ0Rk1Ldk1HcVJFdzNXbnVyWS1JQQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "El Cronista",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-23T01:25:40+00:00",
+   "fetched": "2026-12-23T05:55:29.828917+00:00",
+   "visas": [],
    "groups": [
     "khac"
    ],
@@ -1567,6 +1626,37 @@
    ],
    "si": true,
    "score": 2.0
+  },
+  {
+   "id": "076e29411dc72754",
+   "src_group": null,
+   "src_country": "US",
+   "title": "December Visa Bulletin Update: USCIS To Honor Dates For Filing Again Next Month - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdVBha0lVYVpHRnJlR2RKOGIwWUNFX1BKbjNoUUx6X0kxZURCVXhpZXR5c2JZN3RrSGVMNWVsaWlkdmdRYWZobERiTjMyeG81SE9pSVRZWnJMZlFSVEdUend6YVhWc25iN0xmMU9ZckJnZ0dudkVaWFM3bzJaWFdrRnd6SWhrMTRqUmZ6cnJUekhlQUo5Z3hpbFdEYVk1amhxSTJ6QmswQjY0azl5eERPb2xBOTdIUG5pdlFva29YSEhLZXFsWlNUeGVKVVJYUkNoZW1SX1hTM3ZtZw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal 500",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-22T21:11:22+00:00",
+   "fetched": "2026-12-23T05:55:29.828917+00:00",
+   "visas": [
+    "visa-bulletin"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "us-visa-bulletin"
+   ],
+   "si": true,
+   "score": 6.0
   },
   {
    "id": "22a8160d7af10494",
@@ -19873,6 +19963,31 @@
    "source": "us-sheet-khac-2",
    "published": "2026-12-16T16:08:39+00:00",
    "fetched": "2026-12-16T21:36:55.462956+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "4d916c406404b363",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada’s Population Growth Slows Despite Rise in Permanent Immigration, BC Overtakes Alberta in Interprov... - To Do Canada",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQM19UdC1pYklKMmJMd0x6cThRVndXYktnaGRrazN5UUhsX3NBczQ3U0RadGc0STdyOXFmRmY5SXIwV2NSczZoM1doZnBrNFVhS2QzeHVsal9LS0ZLU0pfTDNtVS15anlTVlFwN3haZzhFcTg2NFpOR18zYU4wMTh2RV9fMC03NUpzRUxPT21Pc2ZsRzQxdjJZSDFBbThKWGJMN3UwZ1k5QmNjeUNjSDJiazBnME5NeGhWbnJVNEtFZlpRNzZvZ1JFdllYUHVHOU80MmxqaU5BaUpVSzZjSmhn0gHkAUFVX3lxTE5Ndy13LWVad0hLdHJqcHpRTXhaQXl1cGZmdDdQWEl0NG9HR3d1aEZVVDg0M1k1cklOZ3Q5Qk1ya1pvQ2dtZUhmbnpPMXNUZ1dYcHV5cWx2dUhfZUNmM3FTdHkyS1lxOVJrbjV4MVpOenZrZmNZc3hRTlQ3SjAybUE5dHlrMURkbnIxTElKQTBNMUtlZGQ5SVRyYXhfYnJWV3BUSDFfSnZSc0hObVhzdmpXOXJQVWRCUW1HUzlWLVF3cmRxUGVRNHBXdHJWRExRRnl6ZktUQ05MY0xXUkRzUnVpMXVUQg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "To Do Canada",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-pr-citizenship",
+   "published": "2026-12-16T15:57:47+00:00",
+   "fetched": "2026-12-23T05:55:29.828917+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -38671,6 +38786,37 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "3f82252be1ee025f",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia plans new skilled migration points test for April 2027: What skilled professionals can expect - Y-Axis Overseas Careers",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaDBRalZTMFdUZVgwOGlRR1BLdnlJZzJSRjlxQmQ2eXMyMFl1WTZTakg1emR1MHpuV29nM2J0TGZZeC00Q2tsWURsTjNDanVReGxkZ0dXcGNuWk40cXp6Z2FobUlUY2wzTXEyTndpbzB6SHE5ZzVYY0poMWRLTGtUTFN5ckViZlJrNGZRMUc3RHdIWTY5RDBiMFFnSDBqSk0yYW9DTWM0TWpNWXJsV2l0bmxIRXhDclVoZTRuYm1fTENpaWQ5NzZVcE5rZw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Y-Axis Overseas Careers",
+   "country": "AU",
+   "type": "news",
+   "source": "au-skilled",
+   "published": "2026-12-10T08:00:00+00:00",
+   "fetched": "2026-12-23T05:55:29.828917+00:00",
+   "visas": [
+    "skilled"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [
+    "au-migration-program"
+   ],
+   "si": true,
+   "score": 2.0
   },
   {
    "id": "e94051dbccd41245",
