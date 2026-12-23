@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:58:59.069602+00:00",
+ "updated": "2026-12-23T07:30:46.199296+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -291,8 +291,8 @@
   {
    "id": "au-en",
    "name": "Google News – Australia Immigration",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-gov",
@@ -363,8 +363,8 @@
   {
    "id": "us-gov-dol",
    "name": "Bộ Lao động Mỹ – H-1B / PERM",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-gov-canada",
@@ -375,14 +375,14 @@
   {
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
-   "ok": true,
-   "count": 25
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "cb-gov",
    "name": "Đơn vị CBI chính phủ Caribe (Grenada, St Kitts, Antigua, St Lucia, Dominica)",
-   "ok": true,
-   "count": 6
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "cb-en",
@@ -405,8 +405,8 @@
   {
    "id": "ca-travel-vn",
    "name": "Google News – Du lịch CA cho công dân Việt Nam / ĐNA",
-   "ok": true,
-   "count": 3
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-travel-vn",
@@ -424,13 +424,13 @@
    "id": "ae-travel-vn",
    "name": "Google News – Du lịch AE cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
-   "ok": true,
-   "count": 28
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-du-lich-vi",
@@ -441,8 +441,8 @@
   {
    "id": "ca-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch CA",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-du-lich-vi",
@@ -459,8 +459,8 @@
   {
    "id": "ae-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch AE",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-skills-in-demand",
@@ -471,8 +471,8 @@
   {
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
-   "ok": true,
-   "count": 9
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-skilled",
@@ -495,8 +495,8 @@
   {
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
-   "ok": true,
-   "count": 38
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-partner",
@@ -508,7 +508,7 @@
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
    "ok": true,
-   "count": 13
+   "count": 14
   },
   {
    "id": "au-citizenship",
@@ -525,8 +525,8 @@
   {
    "id": "au-sheet-chung-2",
    "name": "Sheet – Úc – Chung các loại (2)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-chung-3",
@@ -592,7 +592,7 @@
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "us-student",
@@ -615,8 +615,8 @@
   {
    "id": "us-green-card",
    "name": "Google News – Mỹ – Thẻ xanh – Điều chỉnh tình trạng",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-citizenship",
@@ -651,20 +651,20 @@
   {
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
-   "ok": true,
-   "count": 25
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
-   "ok": true,
-   "count": 9
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-sheet-khac-2",
    "name": "Sheet – Mỹ – Khác (2)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-express-entry",
@@ -675,14 +675,14 @@
   {
    "id": "ca-pnp",
    "name": "Google News – Canada – PNP · Đề cử tỉnh bang",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
    "ok": true,
-   "count": 18
+   "count": 17
   },
   {
    "id": "ca-student",
@@ -717,8 +717,8 @@
   {
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -729,8 +729,8 @@
   {
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
-   "ok": true,
-   "count": 22
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -748,13 +748,13 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 32
+   "count": 33
   },
   {
    "id": "eu-golden-visa",
    "name": "Google News – Châu Âu – Golden Visa · Đầu tư cư trú",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-citizenship-investment",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 32
+   "count": 31
   },
   {
    "id": "eu-student",
@@ -783,8 +783,8 @@
   {
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-family",
@@ -825,8 +825,8 @@
   {
    "id": "eu-sheet-dau-tu-2",
    "name": "Sheet – Châu Âu – Đầu tư (2)",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-sheet-khac-1",
@@ -885,8 +885,8 @@
   {
    "id": "nz-family",
    "name": "Google News – New Zealand – Bảo lãnh gia đình · Parent Boost",
-   "ok": true,
-   "count": 7
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-residence",
@@ -958,7 +958,7 @@
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
    "ok": true,
-   "count": 37
+   "count": 38
   },
   {
    "id": "cb-antigua",
@@ -986,6 +986,72 @@
   }
  ],
  "items": [
+  {
+   "id": "2a7644c2ef7dfd29",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "New Australia points system reshapes skilled migration - Nepalnews.com",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRzUtUEg4SWk0MVZmbWhaamlFLVp0SlpSN0FLOXZyTm1GVlNucnJoRmZNLXg3Sy1TRmlqNmExalZkeEdrMXp6VUg3VUhRLUNINVEwU3MzemVTY1VYY3htcFQ5MnhLZ29VRnRsdUtxRHhOb045Wm52dWtKRjJqOHh0bUJoSThZU200NFZndkhmOXY1cDNPQWRNZTVHbFNjcVVMUlNv?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Nepalnews.com",
+   "country": "AU",
+   "type": "news",
+   "source": "au-skilled",
+   "published": "2026-12-23T07:27:11+00:00",
+   "fetched": "2026-12-23T07:30:46.199296+00:00",
+   "visas": [
+    "skilled"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "au-migration-program"
+   ],
+   "si": true,
+   "score": 3.5
+  },
+  {
+   "id": "7d8d6f8d6a7b81cc",
+   "src_group": null,
+   "src_country": "US",
+   "title": "What changed in the January 2027 Visa Bulletin? EB-2 jumps nine months, F2A moves to December 22 - Nacionale",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZERWcDhpWHpDbGhpRzRwUlVjQWtvSk42Vk1yemF3aUNmSGhRQndTdWZsejdFaGxuRXlBQUg0SFdScmtSR2lIY2JKOG9GMUl6eHlaTzQ4ZE9ybExfM0daZXdvS2Y5dUNUN1l2a09lMlNfUlRlazIzLURNYkdZcjg1Q3NDT29ZanZlNEdLakRtRzJGcVRUcnFENV9XLWxhR29UdTlsOWFtdGtnYnlSbldFN0cyalg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Nacionale",
+   "country": "US",
+   "type": "news",
+   "source": "us-visa-bulletin",
+   "published": "2026-12-23T06:25:25+00:00",
+   "fetched": "2026-12-23T07:30:46.199296+00:00",
+   "visas": [
+    "eb-work",
+    "family",
+    "visa-bulletin"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe",
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "us-visa-bulletin"
+   ],
+   "si": true,
+   "score": 6.0
+  },
   {
    "id": "ae04e50a45e7c84d",
    "src_group": null,
@@ -1017,6 +1083,31 @@
    ],
    "si": true,
    "score": 6.0
+  },
+  {
+   "id": "d88cee8181d1a8ca",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "Study Abroad 2027: Check New Visa Rules in Five Countries - College Mentor",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYmsxUTZKLUliSVoyLW00WmlqcE1tRGxrVWxpOWNmRDd5eXFRcG85Nllsbkp2Qzl2ZXd3R29Vb0J5TkpkUG9RWWN6SkJVNk45X1NfcWQ3dmhpdlFzREtIS1ROYkRZZUc2YmVNWnZOY2tZV2lvVlZFenluMUJxX3FBcjhzSGlrYV9sakJ4THdkVGwwLUFER0JmT0laWDZkeTgzQmtUS0dVQ1BRZ0hVR1E?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "College Mentor",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-23T05:19:04+00:00",
+   "fetched": "2026-12-23T07:30:46.199296+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "6545b3c0fdc25a36",
@@ -105646,6 +105737,31 @@
    "source": "eu-student",
    "published": "2026-11-23T08:00:00+00:00",
    "fetched": "2026-12-21T13:36:50.253431+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "a9333f333b650c3a",
+   "src_group": null,
+   "src_country": "US",
+   "title": "EOIR Memo PM 27-02 Sets 10-Day Immigration Court Filing Deadlines - immigration-analytics.com",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWDlfWVZBdExvSXB2MGx4b1lXcEFvNG0yR183akh6OWRsVlBWallyQVp0SUlpMURRdzdibzdrMEx3cG1GY29IVU00VlZ6bHlPU0k5Wk1RNVN3WnFKV1E0Yjl1RUtKTWYyYVVjUFpoSDR5TVA1bXQ4U19FLWJrRmp2MlRn?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "immigration-analytics.com",
+   "country": "US",
+   "type": "news",
+   "source": "us-family",
+   "published": "2026-11-23T08:00:00+00:00",
+   "fetched": "2026-12-23T07:30:46.199296+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
