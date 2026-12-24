@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T22:24:37.101376+00:00",
+ "updated": "2026-12-24T22:56:30.472567+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -424,7 +424,7 @@
    "id": "ae-travel-vn",
    "name": "Google News – Du lịch AE cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 5
+   "count": 6
   },
   {
    "id": "us-du-lich-vi",
@@ -490,13 +490,13 @@
    "id": "au-graduate",
    "name": "Google News – Úc – 485 · Tốt nghiệp ở lại làm việc",
    "ok": true,
-   "count": 15
+   "count": 14
   },
   {
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 37
+   "count": 36
   },
   {
    "id": "au-partner",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 38
+   "count": 37
   },
   {
    "id": "nz-smc",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "nz-family",
@@ -916,7 +916,7 @@
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 22
+   "count": 23
   },
   {
    "id": "ae-sheet-chung-2",
@@ -958,7 +958,7 @@
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
    "ok": true,
-   "count": 38
+   "count": 37
   },
   {
    "id": "cb-antigua",
@@ -2541,6 +2541,39 @@
    "tier": "press",
    "programs": [
     "ca-pnp"
+   ],
+   "si": true,
+   "score": 3.5
+  },
+  {
+   "id": "bee940f8ffc0cd9f",
+   "src_group": null,
+   "src_country": "US",
+   "title": "US to raise minimum EB-5 green card investment to $1.25 million from January 2027 | Hindustan Times - Hindustan Times",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTExMdnFKZzdSS0N5cWlQcnNrdGVVdjVCZ1BsNkp0eW12SDVXX2hndm92Sm91MGhWUGVDMHBObHFpQ0lNN0tqUVJJc2Y2eXNQaWVWUVAzSjV4WDdJVXlTaWRsc3pxUFpVTU5KSFl5cnUxX0pnTzE1YjFwMm9ZRi1mUWlaRXJrZHFfNmI0X0p6c3lsQ0phOFRsZkFRWDFjeWlJc045UWhEVWlFWDV6SzRqT294MjQwcWt1bjNDcGtjMF90QlhnV0dPZFhockIzbTJfYWFrREJ6ZExyZlBzWjk2V1NneDJtZ9IB6wFBVV95cUxOU1hKZ25pbTk1c01vaUdNdFdpc2JCQ1ZjSkpob2psQ0R6R2ZyUTdrc0hQNEV6b2VRVHNCbVlVOGgtanRNTUdMM0NRVjEzcnFaMG1wNTI5TkNqcGpwc0tCNURhZ1R3WG8yYWs3aXlSSHJZTFZvSnNnMmpwUlp5MnhjdnZaMDEzWXJvZGY1ZHZEV2RFbG1IV203Rm5FUTk2NWhKTGZhTjdEeGx4cG1aNzBSMlFXQUdSMHVMTnZYZHBRcnQ0c2x3b242RnBUUVVkd3Z3UFpDODBNYUNnejVCeWwwbWtxMmp4MW1tVFAw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Hindustan Times",
+   "country": "US",
+   "type": "news",
+   "source": "us-eb5",
+   "published": "2026-12-24T00:34:12+00:00",
+   "fetched": "2026-12-24T22:56:30.472567+00:00",
+   "visas": [
+    "eb5",
+    "green-card"
+   ],
+   "groups": [
+    "chung",
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "us-eb5"
    ],
    "si": true,
    "score": 3.5
@@ -9364,6 +9397,35 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "5eb36cbf05a3aa0b",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Europe's ETIAS Travel Entry Appears Poised for Implementation in the Second Quarter of 2027 - Upgraded Points",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA1QzRQUEdhUFpEaVBHd3RHRWpxOGM3QmVNRkd6RWRUblN1bmRhenNqZmJLa1pXeDhMLUFOdDRZVWRTOGtCM1p1SHF4SW83VDJFcjJZU1J2SDFEQ0c1b1RpTW9PdEgyTWlsX196YjhENUVMaXM?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Upgraded Points",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-schengen",
+   "published": "2026-12-21T20:34:52+00:00",
+   "fetched": "2026-12-24T22:56:30.472567+00:00",
+   "visas": [
+    "schengen"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "5f0944969e008079",
