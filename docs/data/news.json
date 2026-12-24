@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T07:27:43.646259+00:00",
+ "updated": "2026-12-24T07:59:32.653954+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 34
+   "count": 33
   },
   {
    "id": "au-travel-vn",
@@ -412,13 +412,13 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 35
+   "count": 36
   },
   {
    "id": "nz-travel-vn",
    "name": "Google News – Du lịch NZ cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   {
    "id": "ae-travel-vn",
@@ -459,14 +459,14 @@
   {
    "id": "ae-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch AE",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "au-skills-in-demand",
    "name": "Google News – Úc – 482 · Tay nghề tạm trú (Skills in Demand)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 9
   },
   {
    "id": "au-employer",
@@ -507,8 +507,8 @@
   {
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 13
   },
   {
    "id": "au-citizenship",
@@ -556,19 +556,19 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 6
+   "count": 4
   },
   {
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 33
+   "count": 32
   },
   {
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 21
+   "count": 20
   },
   {
    "id": "us-eb5",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 33
+   "count": 32
   },
   {
    "id": "us-visa-bulletin",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 30
+   "count": 29
   },
   {
    "id": "eu-student",
@@ -838,13 +838,13 @@
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 37
+   "count": 35
   },
   {
    "id": "nz-smc",
@@ -880,13 +880,13 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 30
+   "count": 28
   },
   {
    "id": "nz-family",
    "name": "Google News – New Zealand – Bảo lãnh gia đình · Parent Boost",
    "ok": true,
-   "count": 7
+   "count": 5
   },
   {
    "id": "nz-residence",
@@ -916,7 +916,7 @@
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 20
+   "count": 19
   },
   {
    "id": "ae-sheet-chung-2",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -986,6 +986,95 @@
   }
  ],
  "items": [
+  {
+   "id": "9932322148b1d35e",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada IRCC Announces Work Permit Route With Faster Processing and No LMIA Required - Yen News",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZEJRSUVxaHJxZ2Y5SzdaZUx0VGRmZkp1N3FHUG9mZUVrbjV5eExqWVM1SE9SbGt5S29STFp4TzhhbU84aFBQQkZYcjJhaWpaS0FJQjg2ekhYMGI4cWVPZm5GNXp2c0tESGh0YThkVEd6a2V1WXkzNFVsS2V2c3pkcWwxQWI0UE1ZMzl0QkkyTXZWUGprSXpMUFZaYnJvbzhHa0ZtdnNfSQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yen News",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-work",
+   "published": "2026-12-24T07:47:22+00:00",
+   "fetched": "2026-12-24T07:59:32.653954+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
+  {
+   "id": "07d108c8e6428d4f",
+   "src_group": "chung",
+   "src_country": "CA",
+   "title": "Canada IRCC Grants Special Work Permits to 1 Category of Foreigners - Yen News",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONklueTVDNEZITUVBQ05IandPOFotQ0ljWGVfYUtqeG5ubEhSTFBvb2dfbVRGQVdGX3M0aS1sdXkteXBDeU1SODNNRUQ5bU04eXdZX0tTdjJkeUNhX0JnTTQ5UEg1ZlNXaWFTQXNtSnRQd2h2cUVsUzl6UXluVWV3XzRDUkROSGxrUDlsNFExUzVaSTdrZGZyLUN3?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yen News",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-chung-1",
+   "published": "2026-12-24T07:31:02+00:00",
+   "fetched": "2026-12-24T07:59:32.653954+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "35e8813f1e081413",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada work permit relief: Quebec PR applicants get big one-year extension - PTC News",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVE5rS1NUUE5WS05oeXJrMzRrSmY5ZlBtMnowQ0FnazdHalBBdmRpc0FwQkRwdGthczJleldadi1wVEF2MmdIYjM4VGc1MjJONGxkZ0Q3WjAtYjhlU09iQkJoQVd4QzlWRlZRaTZrcjAtdUxDbkozSjhwOUJTZkI1em9zS01WamJMdVHSAY8BQVVfeXFMTVU2dURsbFgydkx0TEczckNsQmlXUzNUQTBSYVBycGc4eGhOakRBaEZJa3FPODlmUFF5emlMZ09lSDUtT3ZmTndOZzlLNkVEbUhqcjJFa1cyZ1VxRTdQVmw4NEktd3gwV3pyczJVcTlENFI4RERKX1l5Ulk5RFFaQVNaYzZxU1QxSGFuOUVDSGs?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "PTC News",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-work",
+   "published": "2026-12-24T07:19:16+00:00",
+   "fetched": "2026-12-24T07:59:32.653954+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
   {
    "id": "c7e1646b91e5d7fe",
    "src_group": null,
@@ -2672,6 +2761,33 @@
    "score": 1.5
   },
   {
+   "id": "40ee774568663873",
+   "src_group": "chung",
+   "src_country": "EU",
+   "title": "More Than a Visa Requirement: Insurte’s Changing the Game for Schengen Insurance - FF News",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVmZDWEl5SUZCUUo1S0M5dFBYWmE1dG1pRjl1WmR3dUFLVUhsWkt6VUx6NV9BZ3M2NUNzU2ludjFRRV9iSktNdUhuV2VtOFlQU0RQNDFxeXZWdkNNTTk2VTk2Z0Z3Tm55US1FMjBCRktWOWFCSC1UWXpOMFF5X2dCNlQwTWNnVHVDbEZlam1oUDN1RUo2V29rTzBYSDdqQnBMelhnOFJ0YWhLX3JDZlcya1ZnX29pUHc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "FF News",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-chung-1",
+   "published": "2026-12-23T15:18:38+00:00",
+   "fetched": "2026-12-24T07:59:32.653954+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "a7885c39613aa1ad",
    "src_group": null,
    "src_country": "US",
@@ -4282,6 +4398,33 @@
    "programs": [],
    "si": false,
    "score": 1.5
+  },
+  {
+   "id": "63541f1655c40276",
+   "src_group": "khac",
+   "src_country": "AU",
+   "title": "Taiwan Working Holiday Visa for Australians: 2027 Guide - pvtistes.net",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5jWnlHY0xPT2hEV0sxZjRMa2VFNzZ0R1dJUG1VQ1pjNVpPUFo5TE5xWWwwRjBhUHoxcER6ZHNGcFc3MG9ENTZwVXFCQVpQeEppTlFLWFlSa1c0SEp4b3NBLVpDNENuMXNtb0VoMFVBeklCZw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "pvtistes.net",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-khac-1",
+   "published": "2026-12-22T23:55:18+00:00",
+   "fetched": "2026-12-24T07:59:32.653954+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "fd3c89aa11c56eff",
@@ -6948,6 +7091,36 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "8e225ff1d4b2b0be",
+   "src_group": "chung",
+   "src_country": "CA",
+   "title": "Canada Immigration Update: December 31 Work Permit Deadline - jeevanutsahnews.in",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZzFHOFo2MFU3WDdIcHoyQzQ3NkI1dUloUDZlNFVSelJYSWlCYl9sdnVEZlVxVzhCdU56dm5MOGhoV3pLU1ZzSVBRaG9FcmhmbWxhX044a2tlUVkzNGVIYXV4aXpLZDA4dmx4LUtJNEJ0QkoxSU1KQ1kwVVNMRlRVY0Q2Mms0NkhDck1QZHZveTJIQTFPYlB4M2w3czFCNTZEYXNQYWRPWEd0TWc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "jeevanutsahnews.in",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-chung-2",
+   "published": "2026-12-22T04:51:51+00:00",
+   "fetched": "2026-12-24T07:59:32.653954+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
   },
   {
    "id": "5b9c33444d995deb",
