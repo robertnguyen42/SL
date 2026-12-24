@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T02:41:28.087811+00:00",
+ "updated": "2026-12-24T03:13:18.427014+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 34
+   "count": 33
   },
   {
    "id": "au-travel-vn",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 35
+   "count": 36
   },
   {
    "id": "nz-travel-vn",
@@ -519,8 +519,8 @@
   {
    "id": "au-sheet-chung-1",
    "name": "Sheet – Úc – Chung các loại (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "au-sheet-chung-2",
@@ -556,13 +556,13 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 6
+   "count": 7
   },
   {
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 32
+   "count": 33
   },
   {
    "id": "au-sheet-khac-1",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 33
+   "count": 32
   },
   {
    "id": "us-visa-bulletin",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 25
+   "count": 24
   },
   {
    "id": "us-sheet-khac-1",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "eu-student",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 35
+   "count": 20
   },
   {
    "id": "nz-smc",
@@ -885,8 +885,8 @@
   {
    "id": "nz-family",
    "name": "Google News – New Zealand – Bảo lãnh gia đình · Parent Boost",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 7
   },
   {
    "id": "nz-residence",
@@ -939,14 +939,14 @@
   {
    "id": "ae-sheet-khac-1",
    "name": "Sheet – Dubai (UAE) – Khác (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 1
   },
   {
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "cb-grenada",
@@ -958,7 +958,7 @@
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
    "ok": true,
-   "count": 39
+   "count": 37
   },
   {
    "id": "cb-antigua",
@@ -3230,6 +3230,33 @@
    "visas": [],
    "groups": [
     "dau-tu"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "5e03c84bfaddfa7c",
+   "src_group": "tay-nghe",
+   "src_country": "CA",
+   "title": "Diab Gives No Timeline on Quebec $690M Asylum Claim at CIMM - ImmigCanada Immigration Consulting Services",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZUJUeGMyZ3A2X0V0d05RcUtySDN0U250UW9VVVRBcUxWSkY1akRSeHlrLVZzejFKdDU0MllMSXhMbHl0WlRUN1h5LVVMdExoT0NBczNKVmNWTWlCQWRfVHoxRmttYldtTThWNjI4MktBRUFVV3ZtMGlNZVlYSEtqYk9VSzN5YW45QWo0Q1RPRlVac3MtSlBKbXV6YnU1VXhZV0E?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "ImmigCanada Immigration Consulting Services",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-tay-nghe-2",
+   "published": "2026-12-23T10:37:14+00:00",
+   "fetched": "2026-12-24T03:13:18.427014+00:00",
+   "visas": [],
+   "groups": [
+    "tay-nghe"
    ],
    "lang": "en",
    "policy": false,
@@ -8054,6 +8081,31 @@
    ],
    "si": true,
    "score": 4.5
+  },
+  {
+   "id": "0f23140edb92494c",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia: Home Affairs department hacked - incyber news",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1XZVRTRUlWZzQwYmplU2VTa2JybmtFTENEeEFJZzdkSmlEOHZIb2xRT2xLQURPdGd4U2VCUXlOVHdLU2pxTU8xdVl5LTBNRmVqYzNBcUR6U05tVFZiM1NJWWs2bDBCX0hFb3h0Q18yemk2WmtkSmZDa1hoMEU?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "incyber news",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-21T14:48:06+00:00",
+   "fetched": "2026-12-24T03:13:18.427014+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "87afa7ddfad875fc",
