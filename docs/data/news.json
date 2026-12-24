@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T20:15:21.431513+00:00",
+ "updated": "2026-12-24T20:47:10.121480+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -424,13 +424,13 @@
    "id": "ae-travel-vn",
    "name": "Google News – Du lịch AE cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 6
+   "count": 5
   },
   {
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 25
+   "count": 24
   },
   {
    "id": "au-du-lich-vi",
@@ -568,7 +568,7 @@
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 22
+   "count": 23
   },
   {
    "id": "us-eb5",
@@ -597,14 +597,14 @@
   {
    "id": "us-student",
    "name": "Google News – Mỹ – F-1 / J-1 · Du học – Trao đổi",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 32
+   "count": 33
   },
   {
    "id": "us-visa-bulletin",
@@ -615,8 +615,8 @@
   {
    "id": "us-green-card",
    "name": "Google News – Mỹ – Thẻ xanh – Điều chỉnh tình trạng",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-citizenship",
@@ -645,8 +645,8 @@
   {
    "id": "us-sheet-dau-tu-1",
    "name": "Sheet – Mỹ – Đầu tư (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 1
   },
   {
    "id": "us-sheet-dau-tu-2",
@@ -658,7 +658,7 @@
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "us-sheet-khac-2",
@@ -693,8 +693,8 @@
   {
    "id": "ca-work",
    "name": "Google News – Canada – Work Permit · Lao động",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-family",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "id": "eu-golden-visa",
@@ -849,14 +849,14 @@
   {
    "id": "nz-smc",
    "name": "Google News – New Zealand – Skilled Migrant · Định cư tay nghề",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 13
   },
   {
    "id": "nz-investor",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 29
+   "count": 26
   },
   {
    "id": "nz-family",
@@ -904,7 +904,7 @@
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -975,8 +975,8 @@
   {
    "id": "cb-dominica",
    "name": "Google News – Caribe – Dominica · CBI",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "cb-regional",
@@ -3729,6 +3729,43 @@
    ],
    "si": true,
    "score": 2.0
+  },
+  {
+   "id": "0730ce73800e7312",
+   "src_group": "chung",
+   "src_country": "US",
+   "title": "United States | January 2027 Visa Bulletin: Some movement in EB-2, EB-3, EB-5 and other workers categories - BAL Immigration Law",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNFFvaHUtMWM4VTMzNVBod1gtTDhTcFJ5X3pkb3pmRVJEUDJrUzdkLVQ2VFV4dzFKcHMzSUxXSXNUcGdyV0NacnNER3p1ZF9iMWRrNXdxX1o3RzhuSTFYc0tBenZJN1g3S2hERlRQQzg2NUw2Zkg1aEoyRW1WQW1GVXhMbGJQbHlQU2psVXVINnN3UVdfODBjdzJDOHJ1WlZ1WkNtTGRXdHA4Y0l6cVNrMUdDUzdfQjNoRUQ2T20wTGE3NV9fdzZpY3J4VzhkWGpFMDU2bC13?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "BAL Immigration Law",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-chung-1",
+   "published": "2026-12-23T16:53:58+00:00",
+   "fetched": "2026-12-24T20:47:10.121480+00:00",
+   "visas": [
+    "eb5",
+    "eb-work",
+    "visa-bulletin"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe",
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [
+    "us-eb5",
+    "us-eb3",
+    "us-visa-bulletin"
+   ],
+   "si": true,
+   "score": 4.5
   },
   {
    "id": "11244c381bd60ab3",
@@ -23919,6 +23956,35 @@
    ],
    "si": true,
    "score": 3.5
+  },
+  {
+   "id": "c146da34d36a97ab",
+   "src_group": null,
+   "src_country": "US",
+   "title": "US senators introduce new bill to protect OPT permanently and grant dual intent to F-1 students, offering - The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxOVDZEVnVBRFJiTktxYXc1c2plckZrbm9XMTRPUXVwNHBzMDdMb2xROTFLWE42R0EtSm5MYVdrd1RJZUdEenBINU1qdE5RLUg2akFxQ0pJRk9KUHZuRGMwZnYtaFpJcjJpWEhzQ0VGeWRWNXAyV3F4bVZ3MGhtQ3NzZm9vdVVWNEtYUS1LT3BOMnJUQkxvMkRSSHNwWENCalhaUWdqZ19IQ1VEbDhQcDVDOEhzXzJiVXFkcmdkcjgxQ2N3WTBYOHA4b3BPN0JtSGloNm1qYVg5dWhsbTVxVW45STFobEg5aWV3TkFaMDd2cnl4ekRTRXZvSEM3bFh4dFFXbTdXWUk2cmtpbndPSm9zVmxmdC1SQTM2ZkVfODNvLXJqMlRuS3RfWDE5c29IMktlYkJuUHhkMUFOeFVRS2NhWFJTQWpFU0hsdXRpUUtTU3pvMHFhazd1c2wzQzF3dFNJWGFBdVRFM3XSAe4CQVVfeXFMT0FxYW9xc1gzSXY2OTdlSGtldTFKRVVaNjNTOF9vb1ZtVjlFbHMtc3g2Q01oTnB0OXh4RGpGaFJ2RkFUY2xRdl9MY2VEcVVvWER3M3VvZzk0VVB6U3BDTmNIaHc0NVBwRVB1TUFQOTB6MUhhNTlhSkNZQmFnNjJ3SFZXb3J6ZWRNeTdPQVVkREk1ZDlJNTktSWJoSHpmUGlfWmJQMTFPckhTYVV4Nzl0MVlVUXlSQVhmZjR0QmcwUklvaDVJYWVrNU9KNUlLbU51RGcySEZtNUotTllkb1Z6cmZmN1pOa3R3SEN2U2N2VFJDaXhpVnE4MW5hTEljSVZkNVlXbm53ai1lVy1NeE9nMjVPeDdCekM5WHJ2UnpVVHRreURla0g5a25DcUNGRHpkVkJnVFoyWWFWOXgxeHVfTk1lQ25FUFdfbUxjS190N1NTOW0yazRvX3kzV1Q5M1FEdWFrd3FXS01TLVZmWUpR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Times of India",
+   "country": "US",
+   "type": "news",
+   "source": "us-student",
+   "published": "2026-12-17T04:03:00+00:00",
+   "fetched": "2026-12-24T20:47:10.121480+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "4d2d3de471745e5b",
