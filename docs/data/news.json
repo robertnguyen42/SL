@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T01:04:05.218858+00:00",
+ "updated": "2026-12-24T01:35:52.940977+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -327,8 +327,8 @@
   {
    "id": "nz-gov",
    "name": "Immigration New Zealand",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-en",
@@ -346,7 +346,7 @@
    "id": "au-gov-minister",
    "name": "Bộ trưởng Nội vụ / Di trú Úc",
    "ok": true,
-   "count": 13
+   "count": 12
   },
   {
    "id": "us-gov-uscis",
@@ -376,7 +376,7 @@
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
    "ok": true,
-   "count": 23
+   "count": 22
   },
   {
    "id": "cb-gov",
@@ -399,8 +399,8 @@
   {
    "id": "au-travel-vn",
    "name": "Google News – Du lịch AU cho công dân Việt Nam / ĐNA",
-   "ok": true,
-   "count": 6
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-travel-vn",
@@ -429,8 +429,8 @@
   {
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
-   "ok": true,
-   "count": 27
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-du-lich-vi",
@@ -730,7 +730,7 @@
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 32
+   "count": 38
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "eu-student",
@@ -986,6 +986,35 @@
   }
  ],
  "items": [
+  {
+   "id": "b9d9a1287b4c35d6",
+   "src_group": "tay-nghe",
+   "src_country": "AU",
+   "title": "Indian national Sumit Kumar Singh, who overstayed his student visa, jailed after running scam targeting elderly victims from prison - The Australia Today",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQZjlqY0poT1haLWdyUDZsVlNjWkxSeEFscnU1TWVnWUZXYVZ2WVlMWGdmTVBFYTF4bnNUblk5aWhXMHVlbXZPdWkyTHhlMkVENENGQUcyclFtQlp6NVVaeDR6R3JJVWhreGZodWZzNHIwWTJtRFF0NkpCWDdROTdMUTRyaTJpTDlJSnpDV1JIUFJfZkxzeDAtQ2EtVTdTcnZOZU1fU2dHNDVCRW8wTWtUUVlURE5SVXJ2TDl0cVNVZGM1dWtUa2FPWGxYdTZlQUp2dElSRjhxLVI1ZUVXOHZMM2dJTTBWWVRReGFyd1o0bnM3XzZPaU1xcHBKVQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Australia Today",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-tay-nghe-2",
+   "published": "2026-12-24T01:26:00+00:00",
+   "fetched": "2026-12-24T01:35:52.940977+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
   {
    "id": "bd479f88fad9877d",
    "src_group": null,
@@ -1390,6 +1419,37 @@
    "source": "us-eb5",
    "published": "2026-12-23T20:52:04+00:00",
    "fetched": "2026-12-23T21:07:39.713042+00:00",
+   "visas": [
+    "eb5"
+   ],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "us-eb5"
+   ],
+   "si": true,
+   "score": 3.5
+  },
+  {
+   "id": "f7f0cb52f602fc61",
+   "src_group": null,
+   "src_country": "US",
+   "title": "EB-5’s $800,000 Minimum Rises to $937,500 on January 1 - Courier-Post",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSXB1bW9ieE0zSzljY0tUaXdtUURESWhUM2hnY1pMMFRlblA1UFBFVllDdTJjYjdHTko1U2c5NWRiYTcyeEdKZmJaQ0lRbFAxRXJjby1XZGlOR2pfNkdWcG9sem1jdHN4eF9xR19GZUFZR0RvaDZQcGVFMUNTUUtJNXZmNXNkbzFXWnJqSmZGSHJUc2dkemg3bDFKUE9za3QyV193OV9wajNZajhuLVJqNQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Courier-Post",
+   "country": "US",
+   "type": "news",
+   "source": "us-eb5",
+   "published": "2026-12-23T20:48:04+00:00",
+   "fetched": "2026-12-24T01:35:52.940977+00:00",
    "visas": [
     "eb5"
    ],
@@ -2950,6 +3010,34 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "abc021ad20c9579c",
+   "src_group": "tay-nghe",
+   "src_country": "CA",
+   "title": "IRCC Finalizes 3.31M Files as TR-to-PR Beats 2026 Target - ImmigCanada Immigration Consulting Services",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX0JxWmNac2xnMnRHdnplSUhKYk9PVWszMjNPUUxuM0ZvNXJVcWdyYUxxQUxWM3pCRUdlQ3gwLTlQWklBaHBQcXp0YTRXT29QbG9wcXFNZGVEbnZkYUVubmo2S096aS1lVEhwalhKeTNWME93UGc0QkczM2pqcEtDZUxrYXpaaFg4QVh2eFVqaEt6Z0dpZ3hNaGVPcw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "ImmigCanada Immigration Consulting Services",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-tay-nghe-2",
+   "published": "2026-12-23T12:07:26+00:00",
+   "fetched": "2026-12-24T01:35:52.940977+00:00",
+   "visas": [],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "df1fc0b3b2886148",
@@ -9846,6 +9934,33 @@
    "direction": null,
    "prio": false,
    "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "749a90670c6ee9f8",
+   "src_group": "tay-nghe",
+   "src_country": "CA",
+   "title": "Federal Court Special Order Amid 37,500+ Immigration Cases - ImmigCanada Immigration Consulting Services",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcUs0QXo2bnlUNVdLT0hfSmxQTTllSTVZWldKVkJiQk5mTFBrbHRubklCRnBaYk9hMGRoejBpUDhEZDYzQk1Uai1BZjIxYmRGU3ZDZzR2T251REJtTGtrTzhPNTRNODFHQmlmZkpNSWVLemhkSkNiM3lYTmxvWUNkU09IV2N0NG5iWld0c29icUF0b29Ua1BaNGdR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "ImmigCanada Immigration Consulting Services",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-tay-nghe-2",
+   "published": "2026-12-20T20:09:16+00:00",
+   "fetched": "2026-12-24T01:35:52.940977+00:00",
+   "visas": [],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
    "programs": [],
    "si": false,
    "score": 0.0
@@ -21940,6 +22055,35 @@
    "score": 2.5
   },
   {
+   "id": "10eecc02efdb0c41",
+   "src_group": null,
+   "src_country": "US",
+   "title": "DHS Finalizes Changes To H-1B Selection Process - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSGFCYlZsYXlMcGo3dktxTTNlUmFyaXZqd0tCQnh0UkpDNF9MSGVyWDYtUXFHcmw0bndmbnN3Yl90T2ZjNmg0Xy0wTHdpTFpIcXl2dzNTdl91bko4SGhNLWVqakRPNy0tVE04S00wRm5EbTFzX0VFM2l3bkw3V2hBcUdlalltaXJHUHAzVFA0alc1LV9xR0tfdXB0Rm1TNXh4eFZjR25Fek5RQ3k4aHNyVQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal 500",
+   "country": "US",
+   "type": "news",
+   "source": "us-h1b",
+   "published": "2026-12-17T01:06:09+00:00",
+   "fetched": "2026-12-24T01:35:52.940977+00:00",
+   "visas": [
+    "h1b"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "879599c71910a0b5",
    "src_group": "khac",
    "src_country": "EU",
@@ -33110,6 +33254,36 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "762e4c3d378354ba",
+   "src_group": "tay-nghe",
+   "src_country": "CA",
+   "title": "Canada Lists 186 Jobs Nigerians Can Apply for to Earn Up to 100 Extra Points Towards Permanent Residence - Nigeria Startup News",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaDVFWk5DelhmNjZrN1RwaHFNVWlyaVdycUlEcU51STgzcTJPN2JhZVNrNm9fR2RheXRyUE9JWEFDc3ZnLW40RnRlZHRjYm1SWmc5UWJrYkF5eWhPVElrOFFMVGJDUFNxMW80alYxVVllQ2lQWTYxTWlKSFRrUHFqSVJhdmZ1c19TMVMxc0lLSWZWNlBMVjNvNDh3RVBHcTVhbGRjUVlXb01DS3k4YnRNVG5oT2VXYW9rTlBEMTNFYkRFWXBuclM2Mkx2Mkxaa19jTVRTZw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Nigeria Startup News",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-tay-nghe-2",
+   "published": "2026-12-13T10:00:27+00:00",
+   "fetched": "2026-12-24T01:35:52.940977+00:00",
+   "visas": [
+    "pr-citizenship"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
   },
   {
    "id": "88dfd82f35e35921",
