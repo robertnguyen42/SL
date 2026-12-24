@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T04:48:45.694567+00:00",
+ "updated": "2026-12-24T05:20:34.039905+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -429,8 +429,8 @@
   {
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
-   "ok": true,
-   "count": 26
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-du-lich-vi",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 38
+   "count": 39
   },
   {
    "id": "au-partner",
@@ -519,14 +519,14 @@
   {
    "id": "au-sheet-chung-1",
    "name": "Sheet – Úc – Chung các loại (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "au-sheet-chung-2",
    "name": "Sheet – Úc – Chung các loại (2)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-chung-3",
@@ -543,8 +543,8 @@
   {
    "id": "au-sheet-tay-nghe-2",
    "name": "Sheet – Úc – Tay nghề (2)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-tay-nghe-3",
@@ -555,20 +555,20 @@
   {
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
-   "ok": true,
-   "count": 6
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 34
+   "count": 33
   },
   {
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
-   "ok": true,
-   "count": 22
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-eb5",
@@ -682,7 +682,7 @@
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
    "ok": true,
-   "count": 17
+   "count": 18
   },
   {
    "id": "ca-student",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 29
+   "count": 33
   },
   {
    "id": "eu-golden-visa",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 31
+   "count": 32
   },
   {
    "id": "nz-family",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -958,7 +958,7 @@
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
    "ok": true,
-   "count": 37
+   "count": 38
   },
   {
    "id": "cb-antigua",
@@ -3642,6 +3642,35 @@
    "score": 0.0
   },
   {
+   "id": "b087f68b8da434a2",
+   "src_group": "khac",
+   "src_country": "CA",
+   "title": "MISSION SUCCESS: Rocket Lab Delivers LOXSAT Launch and Spacecraft Mission for Eta Space & NASA - Toronto Star",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxORTFqRC1ZU1dRYVpmUnBMZ3FLX2ZVOEsyLVhSQ1h5UW9tTlgzaVBZWEV3RHRzR1VFOWRyb05wTkVDNTlrTzZ5dlBMLXVKM0U0amdUZTQ1NkpiNDFXdEFyZ1VKTnNTX3B1c1Q0Y3IzSkhzSW41bS1Lcy1LWEluUDJ4OUtaWi12Z2I4Qzd0T1RqQlcwVDVjNUJONFJ1QVFva1NvSjRtdHNBWU9KbW5sR0xOTzFpTnNOOE5rUUY4YmYyRVREQWpkbURGWUhLTldwRE11b0ExbC1sUkxZT1pwbUlMVGNKVldrSDIzNlRoTU1MakkxVmx2VGY2UV9UdEIzLUF1YWNmVkJRUkVqMUU?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Toronto Star",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-khac-1",
+   "published": "2026-12-23T06:35:30+00:00",
+   "fetched": "2026-12-24T05:20:34.039905+00:00",
+   "visas": [
+    "visitor"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
    "id": "7d8d6f8d6a7b81cc",
    "src_group": null,
    "src_country": "US",
@@ -6088,6 +6117,36 @@
    "score": 0.0
   },
   {
+   "id": "cf294631c5e74a9a",
+   "src_group": "tay-nghe",
+   "src_country": "CA",
+   "title": "FCA Upholds Citizenship Revocation: Wilful Blindness - ImmigCanada Immigration Consulting Services",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOXBCa3g4a0RoTlB1aEVuTlBYWnNwOW5pZ0J4M2ZCUjV2eWZ4NDJLRHZRd0ZqeVN3VGg1RDhsOTdzM0ZuMGZkUUc0THI4OThlOHlZbU9hNjhzNUV4N0VUa0FtNXkwaTNtVUVDRUtOcHBGX3ZoLUZSUkRuSEJacnBkQm9aSFA1ZVlWNlI1MEVESTRUS0dDeE85RzRhMVNwR3JFWEE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "ImmigCanada Immigration Consulting Services",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-tay-nghe-2",
+   "published": "2026-12-22T10:18:21+00:00",
+   "fetched": "2026-12-24T05:20:34.039905+00:00",
+   "visas": [
+    "pr-citizenship"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "874254033da52140",
    "src_group": "dau-tu",
    "src_country": "AE",
@@ -7610,6 +7669,33 @@
    "visas": [
     "visitor"
    ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "aa40e14182f7e3d7",
+   "src_group": "khac",
+   "src_country": "EU",
+   "title": "The Central Bank of the Russian Federation set the official euro exchange rate on December 22 at 89.0695 rubles. - AKM.RU",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSmF4Z0UyUUlPNzkyNW03UmNUQVZCbjg1ajBXQ3VWMEc5b1JYc1czZTYzUmg3MEtrWnllRC1OVWdvMUtOUWE5S0lIRVhCS3ktNzdqMDM1MTZLcDhGZzBEVl9EbUJBUS0zNU5XcGdsbzZKMk1ISTNuXzFGOHc1UU1vVmo1ZjJCY25HZ29iVGZuS3R5dm5Ram1scnN3ckMwMFQyT2Z6TVNDdWYyQjVya0tBSDVhX0twRTNWLUhvc0prNUtIa3RXckFsZA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "AKM.RU",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-khac-1",
+   "published": "2026-12-21T18:49:03+00:00",
+   "fetched": "2026-12-24T05:20:34.039905+00:00",
+   "visas": [],
    "groups": [
     "khac"
    ],
