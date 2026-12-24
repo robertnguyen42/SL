@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T04:16:55.667569+00:00",
+ "updated": "2026-12-24T04:48:45.694567+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -339,8 +339,8 @@
   {
    "id": "au-gov-immi",
    "name": "Home Affairs Úc – Tin di trú",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 5
   },
   {
    "id": "au-gov-minister",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 36
+   "count": 35
   },
   {
    "id": "nz-travel-vn",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 39
+   "count": 38
   },
   {
    "id": "au-partner",
@@ -508,7 +508,7 @@
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
    "ok": true,
-   "count": 14
+   "count": 13
   },
   {
    "id": "au-citizenship",
@@ -519,8 +519,8 @@
   {
    "id": "au-sheet-chung-1",
    "name": "Sheet – Úc – Chung các loại (1)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-chung-2",
@@ -562,7 +562,7 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "id": "au-sheet-khac-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 31
+   "count": 29
   },
   {
    "id": "eu-golden-visa",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "id": "eu-student",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 35
+   "count": 36
   },
   {
    "id": "nz-smc",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 32
+   "count": 31
   },
   {
    "id": "nz-family",
@@ -958,7 +958,7 @@
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
    "ok": true,
-   "count": 38
+   "count": 37
   },
   {
    "id": "cb-antigua",
@@ -6944,6 +6944,33 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "99ea6daeadad219f",
+   "src_group": "dau-tu",
+   "src_country": "US",
+   "title": "Donald Trump News: Breaking Headlines and Video on President Trump - NBC News",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aSmtma1NveGJ6Q2xJUmwxempzNzE2WmxGTUxjMklLVkZheWJrcFNPSGNKX2NRNmRnSnZGNzlWaHVvSmVpTDZCZHFBQjdfTU1RVGVHNWx3RUM?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "NBC News",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-dau-tu-2",
+   "published": "2026-12-22T02:42:46+00:00",
+   "fetched": "2026-12-24T04:48:45.694567+00:00",
+   "visas": [],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
   },
   {
    "id": "a01c9f8d35e70056",
@@ -42683,6 +42710,31 @@
    ],
    "si": true,
    "score": 2.0
+  },
+  {
+   "id": "97f97d5639528f7c",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Overseas recruitment tightened as government restores fairness to migration system - GOV.UK",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVHBnR3hBNlQwS1FvdE1XTVMxYTczM3BuYmdtZHJkLW1HRmFJenB5T2lQelcteTJJN1o5WFlOVUlnX2Q1NUpnTi1FMVd4SFBvanVMUWpyYUl5cDBOdU1sNlo5SW93dG1DS0UtUk94ZlN2MTZrV0x5SjJucTdxbFYzZUl0WlIwMjY3Zks1bkRWZnVEcFJWNFNGNXVMYUFMNkQwaXpRNWh1WnRFTDcwM1RLUlV4RG9FbzNV?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "GOV.UK",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-uk",
+   "published": "2026-12-10T08:00:00+00:00",
+   "fetched": "2026-12-24T04:48:45.694567+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "gov",
+   "programs": [],
+   "si": false,
+   "score": 5.5
   },
   {
    "id": "e94051dbccd41245",
