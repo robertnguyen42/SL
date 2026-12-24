@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T11:01:54.682185+00:00",
+ "updated": "2026-12-24T11:33:43.058566+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -291,8 +291,8 @@
   {
    "id": "au-en",
    "name": "Google News – Australia Immigration",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-gov",
@@ -333,8 +333,8 @@
   {
    "id": "nz-en",
    "name": "Google News – NZ Immigration",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "au-gov-immi",
@@ -375,8 +375,8 @@
   {
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 22
   },
   {
    "id": "cb-gov",
@@ -429,8 +429,8 @@
   {
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
-   "ok": true,
-   "count": 25
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-du-lich-vi",
@@ -447,8 +447,8 @@
   {
    "id": "eu-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch EU",
-   "ok": true,
-   "count": 7
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-du-lich-vi",
@@ -466,13 +466,13 @@
    "id": "au-skills-in-demand",
    "name": "Google News – Úc – 482 · Tay nghề tạm trú (Skills in Demand)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "au-skilled",
@@ -490,7 +490,7 @@
    "id": "au-graduate",
    "name": "Google News – Úc – 485 · Tốt nghiệp ở lại làm việc",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "id": "au-investor",
@@ -508,7 +508,7 @@
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
    "ok": true,
-   "count": 13
+   "count": 12
   },
   {
    "id": "au-citizenship",
@@ -592,7 +592,7 @@
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "us-student",
@@ -658,7 +658,7 @@
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "us-sheet-khac-2",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 25
+   "count": 27
   },
   {
    "id": "eu-golden-visa",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 40
+   "count": 29
   },
   {
    "id": "eu-student",
@@ -784,7 +784,7 @@
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 38
+   "count": 37
   },
   {
    "id": "eu-family",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 37
+   "count": 38
   },
   {
    "id": "nz-smc",
@@ -986,6 +986,61 @@
   }
  ],
  "items": [
+  {
+   "id": "ce0a3883684e8105",
+   "src_group": "tay-nghe",
+   "src_country": "AU",
+   "title": "Yearender 2026 | From tighter visa rules to shorter post-study stays: What changed for study abroad aspirants - Deccan Herald",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOaUREd29ZeDlobUJTRmpiUGtKT1BDdkJ0TlRVSHlwTWpsVnBXVVp2cFNGRjExWWFFMEZsU1NwWURHcDkydU5TbldZd3NJNFVqNk5YQkhmUTl6ZTJjb2lkOTcycl9oeUxtTlUtdkdPQXEzQ1B2RkpuckJXMTlFa3huZ1dMakt2MEFMZ3ZoWFB2TUNTc1BvY2JieDFraDFhamthZjk4ZDkwRzQ4UmE3NlljTFJGUEVpN3FOREc3WldsYkttaXNYbTVVVU50OFk2XzlnOWtUYUFrSm8zYkF1S2pjMzUyTm9uMWZu?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Deccan Herald",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-tay-nghe-2",
+   "published": "2026-12-24T11:29:45+00:00",
+   "fetched": "2026-12-24T11:33:43.058566+00:00",
+   "visas": [
+    "graduate"
+   ],
+   "groups": [
+    "tay-nghe",
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
+  {
+   "id": "3a8a951a8a3ef4c9",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Antigua and Barbuda Seeks Congressional Support in Push to Overturn U.S. Visa Restrictions - Antigua News",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPalVXVHFOUHdFZVNaUTlTMTZiNC1tTGRuVTZ1SDQ5clJKRW03VURqTkV2dW1mRmNkTlV3RnFqc2dnaGxuUVRiNjRITGVGUlIyY3pBLTZ4cGczU1FRN0dxYkU3M3UzS3lfdnpadWhnRGFjVF96MU1wTFphZnBlSUpUck1mV01kdkFHaFVlYS04Njcyd3MxNXlHNnowSjhUQXEzNGlYUDNwbHdxN3RBOHp2Mm45M3AxR1NObTUzalZB?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Antigua News",
+   "country": "US",
+   "type": "news",
+   "source": "us-visitor",
+   "published": "2026-12-24T11:17:09+00:00",
+   "fetched": "2026-12-24T11:33:43.058566+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
   {
    "id": "7ea47a5ff7885be1",
    "src_group": "chung",
@@ -43656,6 +43711,35 @@
    "programs": [],
    "si": false,
    "score": 5.5
+  },
+  {
+   "id": "24c9c04f148a78ef",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "UK blocks visitor visas for Eritreans over refusal to ‘take back’ deportees - Al Jazeera",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQlpFc2Z0bEpnUUt5dTNVTE53eFN3aTlHOUR1Nm42MGwxTG5JYlRpR3BOR09xR1BkR3NEU1VBak52N0s1N0FrbDVDUTVDVlZ6TFlzbnJwTzY4OV81Y1RsRHNlay0tOU9qVGJMRzdoYklNbHBBLXcxWUExVWdOYVNZRzhra0pkdmFvUGl0M0w3UXVFUE5nbGJOUzg2M3d4S3RjYklnSnduN050QUVWV2Vmb0lZcGNTQdIBuwFBVV95cUxQa25mZEk2WVNfc2lzLWQ1Z0xzaDZQZTRjWEgzU1FId0t1Vl9OcVRjckpIa1JPamVGVHgtUWRUTl9fUlRmcXdDREtKbFRINkNqZ0cwZW0tNG5QSWRwRGRfTDhMS1huZTRQRk1CYzRUa1VhT0NiT1Q2cmZRYXg5bEZIVkJSZHZlT0ZBT2NabVdQQlhsUkJ4bkp0M2FBdGxiSE5xd0ZXcFJzMURTWWlEQ1NSMmFYVTcwNDRpeFI4?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Al Jazeera",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-uk",
+   "published": "2026-12-10T08:00:00+00:00",
+   "fetched": "2026-12-24T11:33:43.058566+00:00",
+   "visas": [
+    "asylum-policy"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "e94051dbccd41245",
