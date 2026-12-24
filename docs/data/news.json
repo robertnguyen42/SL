@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T09:26:34.339729+00:00",
+ "updated": "2026-12-24T09:58:21.564751+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 25
+   "count": 26
   },
   {
    "id": "au-du-lich-vi",
@@ -466,13 +466,13 @@
    "id": "au-skills-in-demand",
    "name": "Google News – Úc – 482 · Tay nghề tạm trú (Skills in Demand)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "au-skilled",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 37
+   "count": 38
   },
   {
    "id": "au-partner",
@@ -555,8 +555,8 @@
   {
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 4
   },
   {
    "id": "au-sheet-dau-tu-1",
@@ -592,7 +592,7 @@
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "us-student",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 25
+   "count": 26
   },
   {
    "id": "us-sheet-khac-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 25
+   "count": 24
   },
   {
    "id": "eu-golden-visa",
@@ -784,7 +784,7 @@
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 38
+   "count": 37
   },
   {
    "id": "eu-family",
@@ -831,8 +831,8 @@
   {
    "id": "eu-sheet-khac-1",
    "name": "Sheet – Châu Âu – Khác (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-sheet-khac-2",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 36
+   "count": 37
   },
   {
    "id": "nz-smc",
@@ -879,8 +879,8 @@
   {
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 29
   },
   {
    "id": "nz-family",
@@ -987,6 +987,60 @@
  ],
  "items": [
   {
+   "id": "15ce04017a9ec386",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "Canada Opens Application Pool for 9,196 Work And Travel Visas for Citizens of 1 Country - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRXBseVYwZm1oMm9HVmpSXzBQNEFENHRYUGtaS0x4dEVHY3UtcTJqUG9YaGk1bmdZTWI1dlZFdHlJMUFhOC1PTGNrVXh0cUdYaTc2cHg5NWZtVC0tckJDU20xal80dlJpaHNOVDVhdmFuLTZfNExFUWJjZ3RBY1hRckJ5RV9kN0VEUHlwN2c1NEpHUW9Na01uMi01cExMVExhdFZHMTdqNGlQSEE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "CA",
+   "type": "news",
+   "source": "nz-residence",
+   "published": "2026-12-24T09:44:54+00:00",
+   "fetched": "2026-12-24T09:58:21.564751+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "12e7cc6f2950004f",
+   "src_group": "khac",
+   "src_country": "EU",
+   "title": "Japan Digital Nomad Visa: 10 Million Yen of Income Buys Exactly 6 Months - stupidDOPE",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOejNHSy1wUkwzZXFsa0xZZENTeDFVVm5CR08wRTVLdUJ4V2h4d0N1ZGl2XzN6eXltQXJvQkpoazRzb3JfM1Q5WlVhVjlWeDJRNlo1ZmZPN1AxYnFzeWRWamx4V1doVmtHVnE4aG5uRWRaMHgyTV83QmNTcUxSMXRsYmM2aEdxeDlieHNyag?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "stupidDOPE",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-khac-3",
+   "published": "2026-12-24T09:43:21+00:00",
+   "fetched": "2026-12-24T09:58:21.564751+00:00",
+   "visas": [
+    "digital-nomad"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "23e6ac332f0a7e37",
    "src_group": null,
    "src_country": "NZ",
@@ -1016,6 +1070,31 @@
    "programs": [],
    "si": false,
    "score": 1.5
+  },
+  {
+   "id": "6ebb676c8dc80f3d",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "New Zealand names minimum hourly wage for workers to sponsor 4 family visas - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbWFRakJGandMdlFES3prY055bUpsUnRnSmp3N3NFdHowR0dwVGh4dEUyR29FLXVjaEZISWZfVldYSkFHQTJTQnBfdzg4c1VCaFd0Z3JQcDlRVW9QbWNWVmtCZnBET1k5c0poMnc5dFp5TkZMT1pMcGRFNGdhejl2cGJBazlWcmU2elkxZWxiNUhFWkxxTnVPQ0pwM2s3dw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-24T08:33:59+00:00",
+   "fetched": "2026-12-24T09:58:21.564751+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "8b235724b899b73a",
@@ -1218,6 +1297,35 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "b57102819263f414",
+   "src_group": null,
+   "src_country": "US",
+   "title": "USCIS Advance Parole Rule Change: 10-Year Bar Risk Explained - Hoodline",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPc1BNamFjeUZ5UVdJaGJTMG9QWktXTGNHRTJPOGtjSHdWTk84ZVBGWVQxZkpuUXRYSzM4RE02VG1xOVNYN0NUczlpV216T2dKS182eWNvazBab1NNLV84ZlB4Ym40Y3dHdm1jZDNFckVEU0JqYldNbWphdmtqSi1rQzV3TElKQ3FpaUd1V0NDUU5XZDJwUTZRNzlWTnN6N2M?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Hoodline",
+   "country": "US",
+   "type": "news",
+   "source": "us-green-card",
+   "published": "2026-12-24T04:18:45+00:00",
+   "fetched": "2026-12-24T09:58:21.564751+00:00",
+   "visas": [
+    "asylum"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "ada3f20a7164c112",
@@ -1954,6 +2062,31 @@
    "programs": [],
    "si": false,
    "score": -1.5
+  },
+  {
+   "id": "9232ba681c948a7c",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "ESTA Feb 2027 67.500 call (ESTA270219C00067500) interactive stock chart - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55VnpaZUJDS3dLdWJ0MjJWN3NIUThOVGhOTVphTE5nOEVzS0gxVzA3a0k5c2tLclZzd3hHZWFYQXpNdGxxbVR6WjlhOHNSbG9RNEhMblphWmhwRWF0enFfc0tGY29OY0FNTVNEdFFn?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yahoo Finance UK",
+   "country": "EU",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-23T19:13:11+00:00",
+   "fetched": "2026-12-24T09:58:21.564751+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "d1938f03ec0cbae2",
