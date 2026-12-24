@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T20:47:10.121480+00:00",
+ "updated": "2026-12-24T21:18:57.505902+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 36
+   "count": 35
   },
   {
    "id": "au-travel-vn",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 35
+   "count": 34
   },
   {
    "id": "nz-travel-vn",
@@ -424,7 +424,7 @@
    "id": "ae-travel-vn",
    "name": "Google News – Du lịch AE cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 5
+   "count": 6
   },
   {
    "id": "us-du-lich-vi",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 36
+   "count": 37
   },
   {
    "id": "au-partner",
@@ -568,7 +568,7 @@
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 23
+   "count": 24
   },
   {
    "id": "us-eb5",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "id": "us-sheet-khac-1",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 39
+   "count": 38
   },
   {
    "id": "nz-smc",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 26
+   "count": 29
   },
   {
    "id": "nz-family",
@@ -1018,6 +1018,99 @@
    ],
    "si": true,
    "score": 9.0
+  },
+  {
+   "id": "5616e784255070e0",
+   "src_group": "chung",
+   "src_country": "CA",
+   "title": "Immigrants shrug off Canadian citizenship as rates tumble - Toronto Sun",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNang1TWJZdXg0UkRlM0pmWDVLWkhUbGVqVHgxeHlWdkU3RUxOVDJxSXZBVzdjV3BNM2FGazlyQlJYZll1M05qdXFRbkc5QnFmalBzdUUxc3ItT0lIR3cyVnduRlNQN1VZZVNmZUFqMVpjMmM4QTdsVXlsUUx3WGoyQTBfUU5ZQlhWUmZCSmxJRjZycWp4eFl4ZA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Toronto Sun",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-chung-2",
+   "published": "2026-12-24T21:10:10+00:00",
+   "fetched": "2026-12-24T21:18:57.505902+00:00",
+   "visas": [
+    "pr-citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "550c0905599dec16",
+   "src_group": null,
+   "src_country": "US",
+   "title": "January 2027 Visa Bulletin: EB-2 Jumps 9 Months - CASRAI",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBkOUhzQ2l6eFhWcTZnLVh2WDNNaVNsbWE0aGxxUmNVQUVKUTB0cWpFV0pRN0h5SkdvNkVtSXl2bHpRSE5yajZSN3JtRkhkbC1Uay0xVkRsWkgzVmwyREdVbERMRC15OV9NLUV4OWRqWGw1a29tSkVBLTc3Ulk5dw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "CASRAI",
+   "country": "US",
+   "type": "news",
+   "source": "us-eb-work",
+   "published": "2026-12-24T21:02:04+00:00",
+   "fetched": "2026-12-24T21:18:57.505902+00:00",
+   "visas": [
+    "eb-work",
+    "visa-bulletin"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "us-visa-bulletin"
+   ],
+   "si": true,
+   "score": 6.0
+  },
+  {
+   "id": "c2a594de2ffe20c1",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Chatting with Charlie | December 2026 EB-5 Investor Outlook - WR Immigration",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZ0lobXozdlMzbktyREtyTk9HekowRUpnYllzSUhib0FKQzhrbkxScnJoR09MVWEtWFhnV051dm5UN3VzVjI0eTBUbm5WMFRaTVFOajUzS194S180ZFNxZmRiRy1hOG1Hd3UzZE1RNl96TU53SWlTa3J0ellUZE5zWHhZaHhoZTg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "WR Immigration",
+   "country": "US",
+   "type": "news",
+   "source": "us-eb5",
+   "published": "2026-12-24T21:01:14+00:00",
+   "fetched": "2026-12-24T21:18:57.505902+00:00",
+   "visas": [
+    "eb5"
+   ],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [
+    "us-eb5"
+   ],
+   "si": true,
+   "score": 2.0
   },
   {
    "id": "9c166ef9f609cd34",
