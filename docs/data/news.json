@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T21:50:45.648641+00:00",
+ "updated": "2026-12-24T21:52:43.776856+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -393,8 +393,8 @@
   {
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
-   "ok": true,
-   "count": 36
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-travel-vn",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 24
+   "count": 25
   },
   {
    "id": "au-du-lich-vi",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "nz-family",
@@ -1032,7 +1032,7 @@
    "type": "news",
    "source": "au-citizenship",
    "published": "2026-12-24T21:35:04+00:00",
-   "fetched": "2026-12-24T21:50:45.648641+00:00",
+   "fetched": "2026-12-24T21:52:43.776856+00:00",
    "visas": [
     "citizenship"
    ],
@@ -17556,6 +17556,35 @@
    "direction": null,
    "prio": false,
    "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "b2ea5ef2c392d9af",
+   "src_group": "tay-nghe",
+   "src_country": "CA",
+   "title": "Newfoundland and Labrador immigration selects 51 workers in back-to-back draws - CIC News",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQWppWnp4UHBNQXlnWTFjS3hUUHpZUUFvMFV0QXNrUm9OeWhRTTZRZmNLOFdRdThjaGc4TTVkb0Y2akZBWVByTzg4eXNGVjZGaDNtWnJGekQ2NmE2MVhRYmZyNHRjUTIzSzlUaW5ZYS1RdHAtS1hpaGpsMkNzWl90NmxVTnZ6bHNXb1NOdTRHQVNZel82dTlvaVZjcXdCSEpmRkNnVG41Q2pTUno4cngxeTlydDQ4OGdad2tsbEE5bFTSAcYBQVVfeXFMUGZVQlp4NWFCU1M1aFc1dDU3aE0yUm53LTlKdFVRQm5LaW96czhac1MwamJ5MlFLU1ZTcmhkRWxnSERWTGdoZVNmcHVNakZDWldzU3FmMnZ0VkwwUTlxRnROUmQ4bFNHNm5vNGoxb2dSejgtZWtTbkZlck5leThVdWg1ZVZwVVV2ekE1aXpwRmlCcVVWUXBTbWNOVDhUWWR5RWNud1ItMGVWQ1RJNGVCTmhtWVE1REdYblRRNGJfcU13bTRhZzVB?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "CIC News",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-tay-nghe-2",
+   "published": "2026-12-18T11:11:04+00:00",
+   "fetched": "2026-12-24T21:52:43.776856+00:00",
+   "visas": [
+    "express-entry"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
    "programs": [],
    "si": false,
    "score": 0.0
