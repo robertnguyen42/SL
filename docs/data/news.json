@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T17:36:23.815722+00:00",
+ "updated": "2026-12-24T18:08:10.932273+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 34
+   "count": 35
   },
   {
    "id": "au-travel-vn",
@@ -466,7 +466,7 @@
    "id": "au-skills-in-demand",
    "name": "Google News – Úc – 482 · Tay nghề tạm trú (Skills in Demand)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-employer",
@@ -490,7 +490,7 @@
    "id": "au-graduate",
    "name": "Google News – Úc – 485 · Tốt nghiệp ở lại làm việc",
    "ok": true,
-   "count": 15
+   "count": 14
   },
   {
    "id": "au-investor",
@@ -561,14 +561,14 @@
   {
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 31
   },
   {
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 21
   },
   {
    "id": "us-eb5",
@@ -591,8 +591,8 @@
   {
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 9
   },
   {
    "id": "us-student",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 31
+   "count": 32
   },
   {
    "id": "us-visa-bulletin",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 29
+   "count": 28
   },
   {
    "id": "us-sheet-khac-1",
@@ -705,8 +705,8 @@
   {
    "id": "ca-pr-citizenship",
    "name": "Google News – Canada – Thường trú (PR) – Quốc tịch",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-sheet-chung-1",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 30
+   "count": 29
   },
   {
    "id": "eu-student",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 38
+   "count": 37
   },
   {
    "id": "nz-smc",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 26
+   "count": 29
   },
   {
    "id": "nz-family",
@@ -969,8 +969,8 @@
   {
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 34
   },
   {
    "id": "cb-dominica",
@@ -1018,6 +1018,98 @@
    ],
    "si": true,
    "score": 9.0
+  },
+  {
+   "id": "3733121351621bcf",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Canada PR: What foreign workers must do to secure permanent residency - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNEZDSlFwcktDVFNHVnhOS1NqWHpheDloQWx3WXNaRDF4Mm91NjNjM2xtVEhpdWZ1RzdnUE81SzBFemctSHlQMnF2bmVOOFRnNkFSVVN2WU5ybmZPQW53S0Rkc0N1NEVRa0tIQWN1UmQ3RmV3bndudU9kZTJaVkt4LVpwWEYwaGE5T2pQUzFnS1liWWhVWmFmTmtyeEhkWWxSMU9oeEVlWEc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "CA",
+   "type": "news",
+   "source": "eu-work",
+   "published": "2026-12-24T17:42:43+00:00",
+   "fetched": "2026-12-24T18:08:10.932273+00:00",
+   "visas": [
+    "pr-citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "13e8bd6297b4c66e",
+   "src_group": "chung",
+   "src_country": "US",
+   "title": "Callum Oakes Deported: What Happens to His Green Card Case Now - immigration-analytics.com",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaDh1QlNhQlZGWC1fQTJTRDVsa2ZZNlZJWExQRTNuVUtVb09iVXhPaVpsWFp1dy15MEpWcmstMTFhOEZOQ01kZGVqUlJZb1BZLVJSOHZ4dGNkZEh0bm9oa2huUlpjdnJrQ2JvVGY0RmtTbjRYVGgtV2daLVVTMlg2VGczT1REaF9oSmg0?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "immigration-analytics.com",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-chung-1",
+   "published": "2026-12-24T17:40:16+00:00",
+   "fetched": "2026-12-24T18:08:10.932273+00:00",
+   "visas": [
+    "green-card",
+    "asylum"
+   ],
+   "groups": [
+    "chung",
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
+  {
+   "id": "f928c2bf40bdc908",
+   "src_group": null,
+   "src_country": "US",
+   "title": "January 2027 Visa Bulletin Advances India Green Card Dates - IndiaWest",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMU0xZjZlOUlzWmdwdmFsb0hDTDFqTFJwSUJmNDNiMjRTVFV3VUl2R2V5NmFvWkhNQk9QTFBBaE15VG0wcjdZZDFHcnlwODEyekJLTHlkeGJJMjlVb3ozZnlGajB1SzZwdGhRYjQ3eF8tbmFaLWlBdW9FeUlwc3FQeFBxWVV6X1c0QkhYTjd1X2N4SDl2LWR3TXFVeHk?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "IndiaWest",
+   "country": "US",
+   "type": "news",
+   "source": "us-eb-work",
+   "published": "2026-12-24T17:38:48+00:00",
+   "fetched": "2026-12-24T18:08:10.932273+00:00",
+   "visas": [
+    "visa-bulletin",
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "us-visa-bulletin"
+   ],
+   "si": true,
+   "score": 6.0
   },
   {
    "id": "10e13bfc2828a2dd",
