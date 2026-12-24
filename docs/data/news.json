@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T13:09:08.892592+00:00",
+ "updated": "2026-12-24T13:40:56.663005+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -376,7 +376,7 @@
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
    "ok": true,
-   "count": 22
+   "count": 21
   },
   {
    "id": "cb-gov",
@@ -400,7 +400,7 @@
    "id": "au-travel-vn",
    "name": "Google News – Du lịch AU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 5
+   "count": 6
   },
   {
    "id": "ca-travel-vn",
@@ -412,13 +412,13 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 34
+   "count": 33
   },
   {
    "id": "nz-travel-vn",
    "name": "Google News – Du lịch NZ cho công dân Việt Nam / ĐNA",
-   "ok": true,
-   "count": 3
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-travel-vn",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 26
+   "count": 24
   },
   {
    "id": "au-du-lich-vi",
@@ -447,8 +447,8 @@
   {
    "id": "eu-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch EU",
-   "ok": true,
-   "count": 7
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-du-lich-vi",
@@ -652,13 +652,13 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 29
+   "count": 27
   },
   {
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "us-sheet-khac-2",
@@ -682,7 +682,7 @@
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
    "ok": true,
-   "count": 17
+   "count": 16
   },
   {
    "id": "ca-student",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 27
+   "count": 28
   },
   {
    "id": "eu-golden-visa",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 39
+   "count": 37
   },
   {
    "id": "nz-smc",
@@ -986,6 +986,35 @@
   }
  ],
  "items": [
+  {
+   "id": "55e1b3fb930b0725",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "Green card seekers face $200,000 increase as US revises investment rules - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOFpzSVVoOGFQOEhDZkk4SlpXRXcxX2dEdVU4SmQwTGlleFk0MHhhSU9TdXJjYmJQa0E3YjNwN3praF83MGtzN1dNaUhMdFZ4S3NnQVBwd2RiM2J2YUY5OFIzRHFmR0FISlZRZzlSVXpFdVQ5a3lIcFZjTjJxamdPWHBfNzB1S1FhMFdQVTVydWJ5eXZHcTZ1VHFhNXRxUUltVGJZbkM3ZG0?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "US",
+   "type": "news",
+   "source": "nz-residence",
+   "published": "2026-12-24T13:37:24+00:00",
+   "fetched": "2026-12-24T13:40:56.663005+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
   {
    "id": "126d600e11c08ef5",
    "src_group": "chung",
@@ -1556,6 +1585,39 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "052e7f3ec1c79747",
+   "src_group": "tay-nghe",
+   "src_country": "CA",
+   "title": "Pay before permanent residence, not years worked in Canada, best predicts how much Express Entry immigrants earn, StatCan finds - thinkpol.ca",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOV0t4RERTaGFoY2toWXk2WlZZYUdPYnVkNlBzUTk3d3lodmFPdjYxaW1oZ3ZILS1Ud0dzdDB5eEIyWEVFOVRPUmNMdTZHejdTQ2hjekJzalJhaENZX0NFV1pmbUdzU3gwQ3VndUFuNkdta2RyUVdYb0FVUi00TmdvenF4WGM4X1VFdnFxMFJtNUpzdnpJS04yRHdJTjBMMm1xamdOM0ZUVjdaSU50b0F4S2hGTW9qRzNnT2FQOFFLd1ZkbEhSbmNWR2NfMFhqRERkcEYxd0ZoNWE0YlNSaVZfdm9LeFl3RXUwMWd0cg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "thinkpol.ca",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-tay-nghe-1",
+   "published": "2026-12-24T02:23:33+00:00",
+   "fetched": "2026-12-24T13:40:56.663005+00:00",
+   "visas": [
+    "express-entry",
+    "pr-citizenship"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "ca-express-entry"
+   ],
+   "si": true,
+   "score": 3.5
   },
   {
    "id": "ada3f20a7164c112",
@@ -3654,6 +3716,31 @@
    "source": "eu-family",
    "published": "2026-12-23T13:50:45+00:00",
    "fetched": "2026-12-23T15:49:18.340656+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "86ad64b7b4e633b4",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Non-EU students unlawfully made to pay €13k visa deposits, IND says - IamExpat",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbzBOejdIR0ZlY3czQmdGX1VSa2JfdURNamF3SDJKR2dPckFsWC1udnVTQ1l2X2owN3kwRUxJQWVRdERWTTZ4LXh3cWpoZDM4MXZfUVo3SGEwMTRIQVZZNnRtZUJVMUp0cDZfY2tFd3BZMklLUzg3V1ZLNkdETEZLNlVNaElkd2FLdGV3RFJ2clFMWEFvYktYcTZ0N0RsRjU3NFBlcDdmV1pSaUFtYndHcw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "IamExpat",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-student",
+   "published": "2026-12-23T13:46:00+00:00",
+   "fetched": "2026-12-24T13:40:56.663005+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -36087,6 +36174,37 @@
    "score": 0.0
   },
   {
+   "id": "3ab9575f89504c26",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Kroger PERM Probe Is Criminal, Labor Inspector General Says; Kroger Responds - immigration-analytics.com",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVmREa3Z3X3ByNjBGWVJ2bHJ2NS1fSDF5c0xoZlM5ZmtOSWZtak45NDBEQTVmMkFuOEczR0NGM2RsRkQxUVY3a0RMQU9JM0M4TUFnRTRiZ0tFZWhCdnE0bGpJSHZELXpQbjY5dEhjMnhGZXlRcWdwc25OYTFiUGtEWUMwZmF2NE0?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "immigration-analytics.com",
+   "country": "US",
+   "type": "news",
+   "source": "us-eb-work",
+   "published": "2026-12-12T08:00:00+00:00",
+   "fetched": "2026-12-24T13:40:56.663005+00:00",
+   "visas": [
+    "eb-work"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "us-eb3"
+   ],
+   "si": true,
+   "score": 3.5
+  },
+  {
    "id": "39e4ae83d861995b",
    "src_group": null,
    "src_country": "EU",
@@ -64320,6 +64438,39 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "c11bfe509b5ebf25",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Why has US launched audit of H-1B visa, PERM programmes? What Indian job seekers, green-card aspirants should know - Livemint",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQX21CcklKRlM3amZuVEJOeWxnOUtlZXJNSUxUZ205NUtzdkpWNi10YjBSM3hORUhDaXpYNW51eXNNOFY2M2tSNXlwdmVFYnoxWWh1bTBpeW53UEhJTV9XM0FQMnhEMEt3VlhFQUF4UVg5MFdBZnIyQWdiZWU3VlpWbUdkYTBWUmJ1aktLS2dGcHgyRXJ6U001WlRxalQ1blRmS3R1WV9LNlNLQ2hEU3lFTnB6V1Y3U0ZpZmdpSTU3cFVOb1FqRjZ5dlNJR1FlTWtTWlBFVlRvbnhXSm9mcEk1YWVka0U1UEM3VUh5TjhmdnlfTHdSc1RZX3JaQdIBgAJBVV95cUxNRDkwX3Z6VEVDdHdEQjVoWjhlcHk4c205anBMeEQ2SDFmXzdENGZWTU1wU0lrQzBxTE5oWFNCUGJ1Uzd4c3Z1dThrZXF6LUo1TjFYdXZHVzJXNnB1dWVTX3poX0FRaF96OEg5UkRUZ3VJRW5TMTlFN0VGUnlWR2lOem9wX25obExDX3BvQ0FaN2NhUWEyb2tuVGZPV00td3dsc0hfQi1PZVJQUlkwdEJnbXFpSF9pTjVaRUVmN0RhUXdVSmV4cHpxVGRTYWtHN0hYNkdoZ2tIUVMzbU8wcThOLU1xV0thZEZ2dExzVXktOWUyRWh0eTl1RXhVWEllYmRG?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Livemint",
+   "country": "US",
+   "type": "news",
+   "source": "us-eb-work",
+   "published": "2026-12-04T08:00:00+00:00",
+   "fetched": "2026-12-24T13:40:56.663005+00:00",
+   "visas": [
+    "eb-work",
+    "h1b"
+   ],
+   "groups": [
+    "tay-nghe",
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "us-eb3"
+   ],
+   "si": true,
+   "score": 6.0
   },
   {
    "id": "f7ca8963b1d6eecf",
