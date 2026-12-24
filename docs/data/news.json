@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:55:56.463561+00:00",
+ "updated": "2026-12-24T07:27:43.646259+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -375,8 +375,8 @@
   {
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 22
   },
   {
    "id": "cb-gov",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "id": "au-travel-vn",
@@ -417,8 +417,8 @@
   {
    "id": "nz-travel-vn",
    "name": "Google News – Du lịch NZ cho công dân Việt Nam / ĐNA",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 3
   },
   {
    "id": "ae-travel-vn",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 26
+   "count": 25
   },
   {
    "id": "au-du-lich-vi",
@@ -459,14 +459,14 @@
   {
    "id": "ae-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch AE",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-skills-in-demand",
    "name": "Google News – Úc – 482 · Tay nghề tạm trú (Skills in Demand)",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-employer",
@@ -507,8 +507,8 @@
   {
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
-   "ok": true,
-   "count": 13
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-citizenship",
@@ -568,7 +568,7 @@
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 22
+   "count": 21
   },
   {
    "id": "us-eb5",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "eu-student",
@@ -784,7 +784,7 @@
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 39
+   "count": 38
   },
   {
    "id": "eu-family",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 35
+   "count": 37
   },
   {
    "id": "nz-smc",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 31
+   "count": 30
   },
   {
    "id": "nz-family",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 10
+   "count": 11
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "cb-grenada",
@@ -970,7 +970,7 @@
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
    "ok": true,
-   "count": 32
+   "count": 33
   },
   {
    "id": "cb-dominica",
@@ -986,6 +986,33 @@
   }
  ],
  "items": [
+  {
+   "id": "c7e1646b91e5d7fe",
+   "src_group": null,
+   "src_country": "CB",
+   "title": "Caribbean citizenship applications fell 62% in a year, EU figures show - Antigua News",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYmhrR1l6N2N5d1EyRmhRUGRWbjVWcnJMVFZDWUE4VGkwVGpyZ2lQZWJSR2FEbFZSbFpOdDVpb2w3cl91MW1TWlRUOGEtTmNKQkpORGZZeW9lVWxoa1V0a2M3M2Fyd1RXTkd3dXB5T0UwTlJ4eE5vZlNLM3VSMGFuTGxWTjBxVWZBd05vdVlMRDlJd1NTSjY1dXkyTXNxRkNOSkE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Antigua News",
+   "country": "CB",
+   "type": "news",
+   "source": "cb-st-lucia",
+   "published": "2026-12-24T06:56:33+00:00",
+   "fetched": "2026-12-24T07:27:43.646259+00:00",
+   "visas": [
+    "antigua"
+   ],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
   {
    "id": "ada3f20a7164c112",
    "src_group": null,
@@ -3241,6 +3268,31 @@
    "programs": [],
    "si": false,
    "score": 1.5
+  },
+  {
+   "id": "3d68f32cded88153",
+   "src_group": null,
+   "src_country": "US",
+   "title": "On Donald Trump’s orders, USCIS will suspend all biometrics appointments Thursday, Dec. 24, and automatically reschedule them - El Cronista",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZ1FJTDBfVnlkSS1wYlZ3LU5oNm9WaGtjV3R3NjJRUWpOV3Jrb3JRSTR2c05EZVg4RktKTGFaVjVqQUk5VFhYR0o4LWdqajRKbm1DRWxVdVFyN19vWnBXTWdQcklKNzRzTm1nY3BKTzdzSDlnRG5RTWJuUmRjU2c0OUxZdlpWbm02UnhZOUkxV2kwQnZaZ19KSmdGTk03ZHZlbGFvSC1FMEdJc0hhaWJnMEZFZnA4QV9HX1d3X3d3TC1BZGdMRUJvc0pJSTF5QXdVR2tsX0hXLTBLZXctYzR6TWUwczVyMHg4VF9F?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "El Cronista",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-23T11:56:17+00:00",
+   "fetched": "2026-12-24T07:27:43.646259+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "60010fbb9093bfd8",
