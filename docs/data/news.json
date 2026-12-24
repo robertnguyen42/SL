@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T02:39:28.230373+00:00",
+ "updated": "2026-12-24T02:41:28.087811+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 39
+   "count": 38
   },
   {
    "id": "au-partner",
@@ -591,8 +591,8 @@
   {
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 8
   },
   {
    "id": "us-student",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 24
+   "count": 25
   },
   {
    "id": "us-sheet-khac-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "eu-golden-visa",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 36
+   "count": 35
   },
   {
    "id": "nz-smc",
@@ -958,7 +958,7 @@
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
    "ok": true,
-   "count": 36
+   "count": 39
   },
   {
    "id": "cb-antigua",
@@ -999,7 +999,7 @@
    "type": "news",
    "source": "cb-en",
    "published": "2026-12-24T01:43:14+00:00",
-   "fetched": "2026-12-24T02:07:41.165029+00:00",
+   "fetched": "2026-12-24T02:41:28.087811+00:00",
    "visas": [
     "st-lucia"
    ],
@@ -3777,7 +3777,7 @@
    "type": "news",
    "source": "au-en",
    "published": "2026-12-23T05:05:57+00:00",
-   "fetched": "2026-12-24T02:39:28.230373+00:00",
+   "fetched": "2026-12-24T02:41:28.087811+00:00",
    "visas": [
     "student"
    ],
@@ -4429,6 +4429,35 @@
    ],
    "si": true,
    "score": 6.0
+  },
+  {
+   "id": "915d18da4189c516",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "5 Ways Parents and Grandparents Talk Past Each Other and How to Clear the Air - Parents",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQzBPY29hb2U5N3JDLVVVbnY4WVhkMTlrSmpaVXNWME9CdWhVN0hocEo5ckN4OTRqY0ZzVUN2TjZ4S3NSZ2RpRnBXR2c2OWRyNDNUZ2VXVC1md1NYdnJFU3JEU0JwTVJuM25YQkVlcG5hMkI4aENGc2lEUEh6VzdlYU9pZnIxck5UTm5WSnhLdER4Q2tK?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Parents",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-family",
+   "published": "2026-12-22T21:23:00+00:00",
+   "fetched": "2026-12-24T02:41:28.087811+00:00",
+   "visas": [
+    "family"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "54261cee5d88d81b",
@@ -8820,7 +8849,7 @@
    "type": "news",
    "source": "nz-smc",
    "published": "2026-12-21T09:50:25+00:00",
-   "fetched": "2026-12-24T02:07:41.165029+00:00",
+   "fetched": "2026-12-24T02:41:28.087811+00:00",
    "visas": [
     "smc"
    ],
@@ -24638,6 +24667,31 @@
    "groups": [
     "chung"
    ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "24c92d337d21351d",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Rebuilding Public Trust in Legal Immigration - Third Way",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EenVabGF0NjB6anNUem1IYUZtX3g0VEo1ZHE1eHhaNUpScnJKaEFFSUdGazJVeERTWExNTDhlclRnenVibEFpWDJFYWozakZVOHhJdFU4U3pwZVQ3STdhbkMzSmNjSHBOQjZRSEUtYUJaTzE5Znlsa3Y2X290MXc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Third Way",
+   "country": "US",
+   "type": "news",
+   "source": "us-family",
+   "published": "2026-12-16T13:00:00+00:00",
+   "fetched": "2026-12-24T02:41:28.087811+00:00",
+   "visas": [],
+   "groups": [],
    "lang": "en",
    "policy": false,
    "direction": null,
@@ -50151,6 +50205,35 @@
    "programs": [],
    "si": false,
    "score": -1.5
+  },
+  {
+   "id": "5ae2426b9ef30437",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Holiday gift ideas for your parents and grandparents - KEYE",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeTJrN0hRZlZoNjZsUXE2eFBwckNrWXlPR0hmbWxBaDN3M3FpcjI2aUk2dDFJdHN0NWpRTndBSno5SkhLTFg3ejNaWUdidF9FWWtab2JTRTg2Y0NzUFhZQ0hVRmV0LXgxQzZjUmVIZG9IY3NtWnV6VTZuRERzRWxpbEV0aENoTUVFSFhydnRENjdNdkhpcnVZMnJWSVBIMEJGYXFxcnJsazZHa2JBRUMzVVhUQ2U3V1NpeTFLU0tLWlNpVzg0cU5JbU5peEV3S2Z5Rld1SDhR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "KEYE",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-family",
+   "published": "2026-12-08T08:00:00+00:00",
+   "fetched": "2026-12-24T02:41:28.087811+00:00",
+   "visas": [
+    "family"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "e4a5b132de8c9b72",
