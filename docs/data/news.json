@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T16:32:46.641507+00:00",
+ "updated": "2026-12-24T17:04:33.574923+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 24
+   "count": 22
   },
   {
    "id": "au-du-lich-vi",
@@ -490,13 +490,13 @@
    "id": "au-graduate",
    "name": "Google News – Úc – 485 · Tốt nghiệp ở lại làm việc",
    "ok": true,
-   "count": 15
+   "count": 14
   },
   {
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 38
+   "count": 37
   },
   {
    "id": "au-partner",
@@ -592,7 +592,7 @@
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "us-student",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 30
+   "count": 28
   },
   {
    "id": "us-sheet-khac-1",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "eu-student",
@@ -856,7 +856,7 @@
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
    "ok": true,
-   "count": 12
+   "count": 13
   },
   {
    "id": "nz-investor",
@@ -939,8 +939,8 @@
   {
    "id": "ae-sheet-khac-1",
    "name": "Sheet – Dubai (UAE) – Khác (1)",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-sheet-khac-2",
@@ -958,7 +958,7 @@
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
    "ok": true,
-   "count": 38
+   "count": 37
   },
   {
    "id": "cb-antigua",
@@ -1018,6 +1018,60 @@
    ],
    "si": true,
    "score": 9.0
+  },
+  {
+   "id": "133dbb13b265d774",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "UK doubles skilled migrant settlement period to 10 years from 2027 - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcWpDVkI0T3NZOFBldmh3WkVuTEppT2FiRWJSalJrUjFKdlhwWElfOXdnMXNwMGl6ZE5LcE5MTWNQNWRFM2daLTdBRGdzeWJPdjVRSlFLTWV1cGFUdHpjb1h4cFdINHVydTBvV0RSYnNDdVR4ZTJyZnhlZFBQS21ZNVQza25HejlVREdiTEpRN1p4VnJ3RTZYeURWa1ZUNFFzRnFsbw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "EU",
+   "type": "news",
+   "source": "nz-smc",
+   "published": "2026-12-24T16:41:15+00:00",
+   "fetched": "2026-12-24T17:04:33.574923+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "a0bf03d21ebb7a53",
+   "src_group": null,
+   "src_country": "US",
+   "title": "U.S. Advances Green Card Approval Dates for Indian Professionals and Investors - INDIA New England News",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLXFweVRUTmEtUUtYUXUteXNicTBnUmczOEhvV2ZsVE1STENmM2RMelJfaFBENkwzUGdNRGtWcmYxZkdFZjFRTHZzNml3WXA1OFBGdzVpVjlTa3M3TUZCNjRuZUd0SzBUeGJHcDh4TVJIUURzbDUtekVUOVJyLTNrcjhwWlhfVEYwcGxlYS0yLUhmR1NxdkFwQjRsUkVlUWVlaUZXVXNaQlBEZw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "INDIA New England News",
+   "country": "US",
+   "type": "news",
+   "source": "us-eb-work",
+   "published": "2026-12-24T16:23:46+00:00",
+   "fetched": "2026-12-24T17:04:33.574923+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
   },
   {
    "id": "3c096b075166938c",
@@ -35997,6 +36051,36 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "0cc3f478ea2de743",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Commission seeks 30,000-strong Frontex to steer EU deportations - ETIAS.com",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTS1mNjJXLXF5SUxCczlaeXJLOFpkOVFuSVdxUTBaelAwZDlEMmduTTlZTGFnVWFqWlo0YmNGcHc4WFFPbGwyMXgtdmZvcG9aeDdUVUtDdHJHZUd6UWE3c1diRElIcUVRdmFDYUpYdi1PT3VZYTdVZ0FDd1loVVZaSG14eEF6R1VXTDRNMU5BVGpZSm9m?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "ETIAS.com",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-schengen",
+   "published": "2026-12-12T12:03:24+00:00",
+   "fetched": "2026-12-24T17:04:33.574923+00:00",
+   "visas": [
+    "schengen",
+    "asylum-policy"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 1.0
   },
   {
    "id": "7f7621f7e5608cc3",
