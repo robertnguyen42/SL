@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T19:11:45.762213+00:00",
+ "updated": "2026-12-24T19:43:33.352287+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "id": "nz-travel-vn",
@@ -568,7 +568,7 @@
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 22
+   "count": 21
   },
   {
    "id": "us-eb5",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "id": "us-sheet-khac-1",
@@ -837,14 +837,14 @@
   {
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 10
   },
   {
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 39
+   "count": 38
   },
   {
    "id": "nz-smc",
@@ -856,7 +856,7 @@
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
    "ok": true,
-   "count": 13
+   "count": 12
   },
   {
    "id": "nz-investor",
@@ -897,14 +897,14 @@
   {
    "id": "nz-sheet-chung-1",
    "name": "Sheet – New Zealand – Chung các loại (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
-   "ok": true,
-   "count": 9
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -927,8 +927,8 @@
   {
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -1018,6 +1018,35 @@
    ],
    "si": true,
    "score": 9.0
+  },
+  {
+   "id": "9c166ef9f609cd34",
+   "src_group": null,
+   "src_country": "US",
+   "title": "OPT Backlog: 36,891 Initial Post-Completion Applications Await USCIS - immigration-analytics.com",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVlVNUERoTGtLSi1TNEtyMjBqeFh5MWs0S3hMZGhCWWdqSHltWS13VUpkejZPSUE1UmJyMG1NVTh6VTd4QS04XzFwUEM5bVp3N29kRDl3MzhDSURpeU0tckdXUG4yX1pVdkxLbWZlanRkSmpSRHBaRnFMRUNNZ1Y3Mk9B?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "immigration-analytics.com",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-24T18:41:24+00:00",
+   "fetched": "2026-12-24T19:43:33.352287+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "20b546e08ecb8b89",
@@ -2073,6 +2102,31 @@
    "programs": [],
    "si": false,
    "score": 4.0
+  },
+  {
+   "id": "294d0a54a0f94ae5",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "CXB FONDTES LP-ESTA (18770195.MC) company profile and facts - Yahoo Finance Australia",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1IblIzSEZwTzhoMDdCTHc2b1dDYVRNMnIwVlg3aGw5VXd4R3EyVjVibEdkbU52VU92LXM1VGJCQklSMklHYWNMUFBoUDhMVU5rRm1Vam5TWnl2NzZJWXNNUG5tRGdKZw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yahoo Finance Australia",
+   "country": "AU",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-24T07:40:18+00:00",
+   "fetched": "2026-12-24T19:43:33.352287+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "07d108c8e6428d4f",
