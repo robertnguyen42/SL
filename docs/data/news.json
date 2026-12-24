@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T17:04:33.574923+00:00",
+ "updated": "2026-12-24T17:36:23.815722+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "id": "nz-travel-vn",
@@ -424,13 +424,13 @@
    "id": "ae-travel-vn",
    "name": "Google News – Du lịch AE cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 6
+   "count": 5
   },
   {
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 22
+   "count": 24
   },
   {
    "id": "au-du-lich-vi",
@@ -466,7 +466,7 @@
    "id": "au-skills-in-demand",
    "name": "Google News – Úc – 482 · Tay nghề tạm trú (Skills in Demand)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "au-employer",
@@ -490,13 +490,13 @@
    "id": "au-graduate",
    "name": "Google News – Úc – 485 · Tốt nghiệp ở lại làm việc",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 37
+   "count": 38
   },
   {
    "id": "au-partner",
@@ -561,14 +561,14 @@
   {
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
-   "ok": true,
-   "count": 31
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
-   "ok": true,
-   "count": 22
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-eb5",
@@ -591,8 +591,8 @@
   {
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
-   "ok": true,
-   "count": 9
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-student",
@@ -652,13 +652,13 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "us-sheet-khac-2",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 39
+   "count": 38
   },
   {
    "id": "nz-smc",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 29
+   "count": 26
   },
   {
    "id": "nz-family",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -939,8 +939,8 @@
   {
    "id": "ae-sheet-khac-1",
    "name": "Sheet – Dubai (UAE) – Khác (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 1
   },
   {
    "id": "ae-sheet-khac-2",
@@ -969,8 +969,8 @@
   {
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
-   "ok": true,
-   "count": 34
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "cb-dominica",
@@ -1018,6 +1018,94 @@
    ],
    "si": true,
    "score": 9.0
+  },
+  {
+   "id": "10e13bfc2828a2dd",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada extends temporary work permit measure for provincial nominees through 2027 - CIC News",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWi1yc1lDNWR6R2tLaDNpalFUN0hhODJYM3BYcVdwdTkyaXJvZW9USkRIRnNMcDZmSUdIaGk2WGh3NjEtT0hhNzZscGRLRlB2VzVLdWxfb0VCY0VCV1picHNCOUdONE5yVjB3ZVRMRDR6cldMR2xuaDRra1N4OU9oS0pvakl4UVdLcmlQTi1saW0tUVhPSGFZSzNZQ1NmU3dneUJSekxSUFEwQ1dXN1lURlFadVpERDFDZHVkVGRfTkR0c2FH0gHKAUFVX3lxTFBRQUZCMS11dkFBcDhkd2lvX3FuRC1BaElmVTZvenctM2xLXzRJaUxpbDYxd1Z0aGhDLXRfalpBdEZWVlpOUHlxVE9yV0hTZW1QNjNCSE5SczZBdzV3V2Eyd0xzRWZueTJjNmFCUlJrUy1ieWZqQmJmY09pZ19PeDFsQWc2YVk2SEJPaGZNUE1SNnk4VzRhYjQ3VzN4dE1NWXZEUldYY09KTTM0TV8xYVJKdk1HSV9JMHNoNkc3V3VxbWZUVWRLSE04Mnc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "CIC News",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-pnp",
+   "published": "2026-12-24T17:01:49+00:00",
+   "fetched": "2026-12-24T17:36:23.815722+00:00",
+   "visas": [
+    "pnp",
+    "work"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "277b3a1d758f8732",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "France Cuts EU Blue Card Experience Requirement to Three Years for Six IT and Telecoms Jobs - SchengenVisaInfo",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNlFLb3RTOHRhS1Qtc2ExMmdhbEt5Wld0N2JjaXU3NUhweEx5dGxIdi02Uko5X1ZYMmRMVjQyUndRVVpYTFVuMEVZeVVfWTZEdDdoOGdWeURLWjg2MVY2ZUxMTDZadGI2aVdjVEhNenRRT1NRUmJOVXFIRVF1c0E5cXJ4ZDhzWVhWM0pvSDZaQlNNZVVzMnZZRVRlYjItczhkVkpxWVZ4eXNqRHBrRXZkR1ZfQjhfVlZkZHMxekxSWXRkNERO?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "SchengenVisaInfo",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-blue-card",
+   "published": "2026-12-24T16:45:27+00:00",
+   "fetched": "2026-12-24T17:36:23.815722+00:00",
+   "visas": [
+    "blue-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": true,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "2b76fed7d744e50e",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada extends Quebec work permit relief - New India Abroad",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYUZGdkZQR1lsd1RQaVpnSGJtYWdkakdKa1JhMUpnWl9BMFZzQXJqTmlScnloZXlIXy1JUEctaWNidEwtU29IR3pSREhkUFFvNGczX1NYRG90eUVlcjBwZmpxSGc2d1JxZ3RHMlB5SGVaTm1zT0ZObXFxUlVfS1I0MURsbWdWSnZpVTRFTVhKOVZGeGdDaEE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "New India Abroad",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-work",
+   "published": "2026-12-24T16:42:24+00:00",
+   "fetched": "2026-12-24T17:36:23.815722+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
   },
   {
    "id": "133dbb13b265d774",
