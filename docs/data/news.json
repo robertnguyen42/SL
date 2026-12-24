@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T03:13:18.427014+00:00",
+ "updated": "2026-12-24T03:45:07.161228+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -351,8 +351,8 @@
   {
    "id": "us-gov-uscis",
    "name": "USCIS – Newsroom",
-   "ok": true,
-   "count": 17
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-gov-state",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 36
+   "count": 35
   },
   {
    "id": "nz-travel-vn",
@@ -502,13 +502,13 @@
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
    "ok": true,
-   "count": 19
+   "count": 20
   },
   {
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
    "ok": true,
-   "count": 14
+   "count": 13
   },
   {
    "id": "au-citizenship",
@@ -556,7 +556,7 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 7
+   "count": 6
   },
   {
    "id": "au-sheet-dau-tu-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 30
+   "count": 29
   },
   {
    "id": "eu-golden-visa",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 30
+   "count": 29
   },
   {
    "id": "eu-student",
@@ -807,8 +807,8 @@
   {
    "id": "eu-sheet-chung-1",
    "name": "Sheet – Châu Âu – Chung các loại (1)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-sheet-chung-2",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 20
+   "count": 36
   },
   {
    "id": "nz-smc",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 32
+   "count": 31
   },
   {
    "id": "nz-family",
@@ -904,7 +904,7 @@
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -927,8 +927,8 @@
   {
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
-   "ok": true,
-   "count": 11
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -958,7 +958,7 @@
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
    "ok": true,
-   "count": 37
+   "count": 39
   },
   {
    "id": "cb-antigua",
@@ -975,8 +975,8 @@
   {
    "id": "cb-dominica",
    "name": "Google News – Caribe – Dominica · CBI",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "cb-regional",
@@ -1192,6 +1192,35 @@
    "programs": [],
    "si": false,
    "score": 4.0
+  },
+  {
+   "id": "66120f8aaf307280",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Bangladesh to seek exemption from US visa bond, says Touhid - New Age BD",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPQ0pmQ0VLTlkyaTlvU2xROTVxQlpselVVU1RlSWt0cURLQ0NkcGg3QmF2dVBiT2V6WWhKdDhWQ25RV2pYc1NwZjZEWVdhSG11a0JFRms1RzhFV0hVM1BwdnAwbk9rZDhoM3ZKckNtMW1PaW1RM0Q2emtRUXlrWUU?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "New Age BD",
+   "country": "US",
+   "type": "news",
+   "source": "us-visitor",
+   "published": "2026-12-23T23:28:22+00:00",
+   "fetched": "2026-12-24T03:45:07.161228+00:00",
+   "visas": [
+    "visitor"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "5205eff27f99c518",
@@ -16194,6 +16223,37 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "466a7ab1b9d36ba8",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "US senators introduce bill to permanently protect OPT programme, allow F-1 international students to pursue green cards without losing visa status - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQckgwTmpOTVpaM0FiUl9LaC1faVpibFVxRTFQSVQ3cFJYZXhMT2RoN01BdFNERnBTdjU1Z3FSdmF5eVFqMU5mWUxva2ZEQk9ZRmRJamo2alIyTWxsNFFURllZSU9qZHl1YnZzXy1oMXlzUFRnT205TTQ4dzduVGQyZ19pNUJZS1pnSWNIM3NZSTlid1RCckJQbGpPR2lWMmE5RlBLQVNGdElfSmh2TU5ERVpaWVNkS2swSlJENERidy1uQk9xZ2RiMVFFRTVLbEc4RzlhWDN4aXpmUUNjbXpKeEM4di1Ta3lXa0hXOU5zLUZkS2w3R1c5RlJDbGNfTm9TZDJLeE1mMHBBQjRael8zck1yY1B5YnVKcDJwWE1SdnpCbkxlUkh1cTZsSkQ2X0pGc1dF?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Economic Times",
+   "country": "US",
+   "type": "news",
+   "source": "eu-student",
+   "published": "2026-12-18T07:11:39+00:00",
+   "fetched": "2026-12-24T03:45:07.161228+00:00",
+   "visas": [
+    "student",
+    "green-card"
+   ],
+   "groups": [
+    "chung",
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
   },
   {
    "id": "0ed46e5d45d410df",
