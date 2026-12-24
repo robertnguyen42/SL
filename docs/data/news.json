@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T14:12:45.960466+00:00",
+ "updated": "2026-12-24T16:32:46.641507+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -298,7 +298,7 @@
    "id": "us-gov",
    "name": "Federal Register – USCIS",
    "ok": true,
-   "count": 15
+   "count": 16
   },
   {
    "id": "us-en",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 35
+   "count": 34
   },
   {
    "id": "au-travel-vn",
@@ -466,7 +466,7 @@
    "id": "au-skills-in-demand",
    "name": "Google News – Úc – 482 · Tay nghề tạm trú (Skills in Demand)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-employer",
@@ -490,13 +490,13 @@
    "id": "au-graduate",
    "name": "Google News – Úc – 485 · Tốt nghiệp ở lại làm việc",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 37
+   "count": 38
   },
   {
    "id": "au-partner",
@@ -532,7 +532,7 @@
    "id": "au-sheet-chung-3",
    "name": "Sheet – Úc – Chung các loại (3)",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "id": "au-sheet-tay-nghe-1",
@@ -550,13 +550,13 @@
    "id": "au-sheet-tay-nghe-3",
    "name": "Sheet – Úc – Tay nghề (3)",
    "ok": true,
-   "count": 2
+   "count": 1
   },
   {
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 5
+   "count": 4
   },
   {
    "id": "au-sheet-dau-tu-1",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 26
+   "count": 30
   },
   {
    "id": "us-sheet-khac-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 28
+   "count": 27
   },
   {
    "id": "eu-golden-visa",
@@ -856,7 +856,7 @@
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
    "ok": true,
-   "count": 13
+   "count": 12
   },
   {
    "id": "nz-investor",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 30
+   "count": 29
   },
   {
    "id": "nz-family",
@@ -904,7 +904,7 @@
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -916,7 +916,7 @@
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 19
+   "count": 22
   },
   {
    "id": "ae-sheet-chung-2",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -987,6 +987,290 @@
  ],
  "items": [
   {
+   "id": "e8f6a90bb215840f",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Adjustment of the EB-5 Minimum Investment Amounts",
+   "link": "https://www.federalregister.gov/documents/2026/12/28/2026-26241/adjustment-of-the-eb-5-minimum-investment-amounts",
+   "summary": "The Department of Homeland Security (DHS or the Department), U.S. Citizenship and Immigration Services (USCIS) is hereby providing notice that it is adjusting the employment-based fifth preference (EB- 5) visa category's minimum investment …",
+   "src_summary": true,
+   "publisher": "Federal Register – USCIS",
+   "country": "US",
+   "type": "official",
+   "source": "us-gov",
+   "published": "2026-12-28T05:00:00+00:00",
+   "fetched": "2026-12-24T16:32:46.641507+00:00",
+   "visas": [
+    "eb5",
+    "eb-work"
+   ],
+   "groups": [
+    "tay-nghe",
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "gov",
+   "programs": [
+    "us-eb5"
+   ],
+   "si": true,
+   "score": 9.0
+  },
+  {
+   "id": "3c096b075166938c",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "Antigua seeks removal of US visa restrictions - Barbados Today",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbFdPUFdCcHlnRm50a2IteEQtUE1jcEtyaVVGZkRsUEFsaG8zQ3FFRkJfYU14OXNud2JTaHhEUVgtaHBXdUJ5Tm9mWmJzcnRpYVV0NGI2V0hQV0QzSm9jM1VFYlUtbHhySGtqaVJJVS1LYklZSlpTSkdyS1FFeUc2QUxqVTBlTkZ5T1E?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Barbados Today",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-khac-1",
+   "published": "2026-12-24T16:05:14+00:00",
+   "fetched": "2026-12-24T16:32:46.641507+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "9ade5118dce71113",
+   "src_group": "chung",
+   "src_country": "CA",
+   "title": "Canadian visa: IRCC reveals four red flags applicants must not ignore - The Sun Nigeria",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWERXa2lnTjIzRUplclByVXdWR2J2Skg2c2lpS1RjTlNxZk5nX2h1QTU4MDBKUHNSN3A4dnlsTERjZ0JqeFdJNlhMREpPUFpBc0ZnZEdqRDJMeFpETFdycGRvQVdzZWc1eXlTc2FNVE5FY3RDY1E3YjhlSG9JclVoT3lvS1BLWVpWN3ducUJ1Ylo?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Sun Nigeria",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-chung-1",
+   "published": "2026-12-24T15:27:06+00:00",
+   "fetched": "2026-12-24T16:32:46.641507+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "09da5a5636bae7c7",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "ETIAS update: EU travel authorisation scheme set to launch spring 2027 - The Connexion",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdUE4Q3dEc280eTh6RnNId2poMXlESkZOSGJzUThWMjlIRl9YVlN3US00NmQ2YXNZdXlueVpjb3VDUG5lZTRYU0xlT2hnbXFaajdoTk14M3pUZWFfUU5RTUNYTG4wMmRGV0oxUkMyUzJIY3lBWWs5UW8zMFhycU5GTURHbWRtNHhIMFBRbFZsekM1TFNZX3NUSW1CY1hjUmVtRVlTUXBJR2VqQTdmUDNJUkhnbjNJbG0wbmc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Connexion",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-schengen",
+   "published": "2026-12-24T15:17:00+00:00",
+   "fetched": "2026-12-24T16:32:46.641507+00:00",
+   "visas": [
+    "schengen"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "a72aae45a06f3a3d",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "New Zealand Explains When Foreign Workers Must Meet Higher Work Visa Wage Rates - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcDluam1DaGtnMXU3cTNRd29uYWdtQzYyTHN6ejlXRUdFcVFWMzNydW1HaHA1X01KYkRQdWxaSWV0U29IUkY2UGdnS3ZPY0oxNk5FZUhDcW9uMjFGUktUYTBrb3pMTjlMcVVGSjVIanRYZmJRLWRmaVh6WE9RNWt1aDhQU2xoY0M2Q0VzQ2JTVTVjOEpxSlZoazR4eDBFMGc1Ym9nUzgzTmJEUQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-24T15:00:09+00:00",
+   "fetched": "2026-12-24T16:32:46.641507+00:00",
+   "visas": [
+    "aewv"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "63c529924b9b3df7",
+   "src_group": "chung",
+   "src_country": "EU",
+   "title": "EU Blue Card holders get faster path to French permit under new decree - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeDR0bi1KaUN5NUFaTWx3S0VaMDNTbFN2bzRyWEdEQW1xdGNCYjNNSXM5YWdxU3MyMzQ0Y0tmQmE1bTNQcGR3MERncUFkcVJkaTd6R2ROeFZkZ3ExdGhOazlXdVdyaU1UU3dBeFhUU3MxMDNZdzFnLTRZaDZ5U0JfMFFGUDFXYUlQQy1BZi1ZQWw4czZ4YlFwUExzN2hLVjZJWGdENjYySG4?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-chung-1",
+   "published": "2026-12-24T14:46:08+00:00",
+   "fetched": "2026-12-24T16:32:46.641507+00:00",
+   "visas": [
+    "blue-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
+  {
+   "id": "0f56431a2fb2e4b6",
+   "src_group": "chung",
+   "src_country": "CA",
+   "title": "Canada lists 4 red flags to watch out for when applying for visa - Vanguard News",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVTlKWDlJNUEyNnVrYk5MR2JMeEVXcHhkODdyUW5mck9UYnVtdVQtSzF4VHRBS2RreEZUb1E5eUs5OFg3WVVKRDVuS2hTZE51SndRMWZBRzlaSmlGandxYVltQlR1enp3bkZGZDlRcGppM201R1o5WTJlbmRMYnl5MmZUVWk1NTFhNEtPa29CMlB5dGdNVEZKNURXeFp6Uk41ZnVv0gGoAUFVX3lxTE4zUXdLajZXeFBaUEFJa2hqS2tleGplcXV3Ykhvc2o5ZmxuSlNDNm1OMlo2ZXBaVzJxVHUtMlhoMW9qMERMWVIwWE9vTlV2b3VRaFVGSG0zc29uSEZSeV9RWnQ4U3E0LUhSbVdGOTlXN0F5d1JJNTRfbERLRW1mZm16SjljQ0V1MzFncmtQSUZDREczZXR4NUsyUkRkekZ1Y3pkU05lU19fdQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Vanguard News",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-chung-1",
+   "published": "2026-12-24T14:34:26+00:00",
+   "fetched": "2026-12-24T16:32:46.641507+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "3f388199cb94e510",
+   "src_group": "chung",
+   "src_country": "AE",
+   "title": "Abu Dhabi Names the Easiest Way Foreigners Can Obtain a UAE Residence Visa - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcEQtMC0tV0ZXdzJGTDFwWVVZZ01zWWhDUF9vR241Vy1xalVnSGdkeUFlNV9rcVg5ckJ0c1E4VzBtanZBN1NKanRUbXNsc0Y5YnItT3ZWT0lnZzY0WkVHX01MNHdBUDJzUGxTbHp2UGs2YzllSnFadXV1ZGJYbHJOZEd1ZHVJTkVaVjdiQk9mOUtOeW1Pbks0TWlNM2xJVEU?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "AE",
+   "type": "news",
+   "source": "ae-sheet-chung-1",
+   "published": "2026-12-24T14:32:54+00:00",
+   "fetched": "2026-12-24T16:32:46.641507+00:00",
+   "visas": [
+    "residence"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "d6c76a2b6846e98e",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Attention | Canada extends a work permit option for immigrants and their spouses - El Cronista",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPemdNY0U1d2ljbXVVcmFnUGdUNWpmUkJWYkRiSnlVX1NaeEFBWThKVFJHN0k1NzZNWHJ3SzVwQXZwOTYtU3BaRHllbDZJZlJHTXVEaEZYZS1uTXZWQ2t4ZVRtbGV5bXZVSG5vbWdJUmJRcndjUDdwM19oOUMxU1doanREZnF3ZjlRUjhKay1zSi12YmdzeEJpVVJocTZFbHhxSmdNaWlQSTVITWtpMEx1S1pnYzQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "El Cronista",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-work",
+   "published": "2026-12-24T14:29:50+00:00",
+   "fetched": "2026-12-24T16:32:46.641507+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "cfa35f01c6963964",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "AFFAERS CON&RE-ESTA (273184.ST) components - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9IbkdzWnJyVlJ2T0ZYd2R1RFFnYWVuQ3lOMW42LUNobWtGbVE3Nm9qWVpIc2tnYVpha1pDb2ZPSWhrQlpWWnh3dlhzN1N4NnJDZFpPcWhBdVhuRUlxalY2d2F2Nlh3ZkE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yahoo Finance UK",
+   "country": "EU",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-24T14:17:40+00:00",
+   "fetched": "2026-12-24T16:32:46.641507+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "55e1b3fb930b0725",
    "src_group": null,
    "src_country": "NZ",
@@ -1014,6 +1298,35 @@
    "programs": [],
    "si": false,
    "score": 4.0
+  },
+  {
+   "id": "8c71c301a228113b",
+   "src_group": "chung",
+   "src_country": "EU",
+   "title": "France EU Blue Card 2027: Six Tech Jobs Without a Degree - Y-Axis Overseas Careers",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPN1RYcXp5TGN4cjg5dkg0QWlnR3llVHhKX2hVV2Npclp1OTZhWUtFOEVPQTVhOFpLOUNZZUU5dzhRRDR4UFV4X1otNk5wYjZGSjlsWnM3VVFWdDZhdm9VenZNQktNbmdCUFVnRWE4cC1WaGJreDdCeXRNR244YWkzeHdickgwTUNERzA4anlYSHRISHdBaWpKOWxtX1hWUFg1ZEk4WWRiV3pxTmxCTlFCTnFaZnBiNmJNSWJBUmRsRldWTkx3NlY0YkpKUklmaGZ5Nzl4RV90VGozaXlyUHlqMTNB?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Y-Axis Overseas Careers",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-chung-1",
+   "published": "2026-12-24T13:13:07+00:00",
+   "fetched": "2026-12-24T16:32:46.641507+00:00",
+   "visas": [
+    "blue-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "126d600e11c08ef5",
@@ -1317,6 +1630,35 @@
    "fetched": "2026-12-24T11:01:54.682185+00:00",
    "visas": [
     "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "0ead1378988bbf54",
+   "src_group": "khac",
+   "src_country": "CA",
+   "title": "Where is Santa right now? Watch tracker, see ETA for Georgia here - Yahoo",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTFNqejlGdXdtbEE1YlRXdDN3MUExTEVwYjVCTXdvWlJ0LXZfTUxzNkJMTC1henlQZHN2cUNmcExBOTIwTU84UEs0NzFSdENWNk1kb3A2SkpVRGNpSkxpRXVoVDZzd29iSXNqdm5uMW1CVV83UTF3MU1zQmhDRFdMcHotX2ppRHZCX1ByclFnWnB1cVJ3TDVjeGhwMHpQN1E?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yahoo",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-khac-1",
+   "published": "2026-12-24T09:02:41+00:00",
+   "fetched": "2026-12-24T16:32:46.641507+00:00",
+   "visas": [
+    "visitor"
    ],
    "groups": [
     "khac"
@@ -3672,6 +4014,33 @@
    ],
    "si": true,
    "score": 3.0
+  },
+  {
+   "id": "0dfb2e46e641da95",
+   "src_group": "khac",
+   "src_country": "EU",
+   "title": "ECB Interest Rate Forecast 2027: Is 3% Coming in March? Economists Split 38 to 34 - Admirals",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQS2xBbkRnRGRobkxBeVVDS1ZkSWNyU3gzWU9DNGRrZGlTUGRSTEpqZktMNTk2d0RpSDdPSl82cUtMSmZvRW5lWjBBOVE1ajdqTG5tYjlvaVRfRHBsNjFGSnlFTkZYZWdLdk9RcERVN3BvODJ6SlFfQVR4Q1dEQU5FVE14aEljR2Ru?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Admirals",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-khac-1",
+   "published": "2026-12-23T13:54:50+00:00",
+   "fetched": "2026-12-24T16:32:46.641507+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "093dc55bfd80109c",
