@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T05:20:34.039905+00:00",
+ "updated": "2026-12-24T05:52:22.365755+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -429,8 +429,8 @@
   {
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 25
   },
   {
    "id": "au-du-lich-vi",
@@ -496,13 +496,13 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 39
+   "count": 34
   },
   {
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
    "ok": true,
-   "count": 19
+   "count": 20
   },
   {
    "id": "au-parent",
@@ -525,8 +525,8 @@
   {
    "id": "au-sheet-chung-2",
    "name": "Sheet – Úc – Chung các loại (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "au-sheet-chung-3",
@@ -543,8 +543,8 @@
   {
    "id": "au-sheet-tay-nghe-2",
    "name": "Sheet – Úc – Tay nghề (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "au-sheet-tay-nghe-3",
@@ -555,8 +555,8 @@
   {
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 6
   },
   {
    "id": "au-sheet-dau-tu-1",
@@ -567,8 +567,8 @@
   {
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 21
   },
   {
    "id": "us-eb5",
@@ -639,8 +639,8 @@
   {
    "id": "us-sheet-tay-nghe-1",
    "name": "Sheet – Mỹ – Tay nghề (1)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-sheet-dau-tu-1",
@@ -682,7 +682,7 @@
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
    "ok": true,
-   "count": 18
+   "count": 17
   },
   {
    "id": "ca-student",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 33
+   "count": 29
   },
   {
    "id": "eu-golden-visa",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 32
+   "count": 31
   },
   {
    "id": "nz-family",
@@ -958,7 +958,7 @@
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
    "ok": true,
-   "count": 38
+   "count": 39
   },
   {
    "id": "cb-antigua",
@@ -1180,6 +1180,35 @@
    "fetched": "2026-12-24T01:04:05.218858+00:00",
    "visas": [
     "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
+  {
+   "id": "0815f67d0b89fcc1",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Germany EU Blue Card Salary 2027: The Standard and Reduced Thresholds From 1 January - stupidDOPE",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNc08yajQ3OTdvdXVvaTFiRnBzaENETXNhSkpSdjFiVGpFbllqYXBkcEFHck5RQ3hCSlpDTEQzeTd1TGdTSGZaY3pkejk5S1BORC11UWV4QUFRZzNqZFNEYU9lUFFncW1mY0JLYkV0RmduTzhHR29BUTM4aTdNb2dMT0s3Vk5jUnByaDFWVHFwTXlpVTREZFFSbEozUVo5VklOWmdacjFJbk0zX0xTQWdzc19yMC1SZXo3RDY3Q3lB?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "stupidDOPE",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-blue-card",
+   "published": "2026-12-23T23:32:34+00:00",
+   "fetched": "2026-12-24T05:52:22.365755+00:00",
+   "visas": [
+    "blue-card"
    ],
    "groups": [
     "chung"
@@ -5832,6 +5861,36 @@
    "programs": [],
    "si": false,
    "score": 1.5
+  },
+  {
+   "id": "891d0fdc28f1a803",
+   "src_group": "tay-nghe",
+   "src_country": "CA",
+   "title": "International Student Asylum Claims Drop 63% in 2026 • - ImmigCanada Immigration Consulting Services",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNzA4bjNxcldPaEVPQ0tGRHQxa21RSTN1eU53dXhoYTBoZVdsNUNKR2NxbHdXNGM1dXhtcjBnNGJPRGI0ZmxhaDNhOUJ3T01WeVluVmZnUDdRNzlTcno1Y2RzTHVRODc2YnZmam9BSUJ1ZTZJM0xqOFVYM3ZZbEE2bU9JU1ZkSVJjeUIzRlRYSFNQb21FMVNFaEdBNWo4aFlfb0E?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "ImmigCanada Immigration Consulting Services",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-tay-nghe-2",
+   "published": "2026-12-22T13:53:45+00:00",
+   "fetched": "2026-12-24T05:52:22.365755+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "tay-nghe",
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "e522ae11a30adfdb",
@@ -10512,6 +10571,35 @@
    "lang": "en",
    "policy": true,
    "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "7d66722ee3939d1c",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "NCAA To Have Cap On International Students After Protect College Sports Act Passes U.S. Senate - The Hockey News",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOODhBQlJwZWdOVDBKX3RSSFBWYmZrM2RqcWY3MDFOVW96QlR0WUR4amJFN0FhTVRfckcwQi11V2xvT1Y1U0xqbVc1QzdfTFY0bS1UTDhaX19wOGZLVXlFM3VNR3AtR0J6a0tmU1R4UkxBSFZOOFpTd2FuY1BuYURMQVV2Q01uV2lqR3JnSnlUbHc5MF8xTEZfZmhLNFdCakhHODhLbGtVZURfY2dxVEJ4QkJoNzlyVXBMYUtqZnN4QkI2d3dfdk9zYXdXVGkxTzFTc0E?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Hockey News",
+   "country": "US",
+   "type": "news",
+   "source": "ca-student",
+   "published": "2026-12-20T16:52:06+00:00",
+   "fetched": "2026-12-24T05:52:22.365755+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
    "prio": false,
    "tier": "press",
    "programs": [],
@@ -19270,6 +19358,31 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "1e015ce58702d91c",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "[LUM#24] “We’re a long way from being overwhelmed by migrants” - Université de Montpellier",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRDZFaTkzTnJXNTZKTmdxc0RScGdhWlF4Vkp1Q1loU05zbTRBOGpxcUNFbTB3TDE5UHhka1ZyQmpXTDBaTnNYTXFwVGZlS205NkJ5a29SNFdKYzhPSTVoZl80TFM2cmRyRmt6TnN4cVc3dWpCU0VNOXYwSHpCNWJzbThPWHQ5RFVhS2E5OFNZVQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Université de Montpellier",
+   "country": "AU",
+   "type": "news",
+   "source": "au-citizenship",
+   "published": "2026-12-17T14:22:00+00:00",
+   "fetched": "2026-12-24T05:52:22.365755+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "09a307dcadc85e87",
