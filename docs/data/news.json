@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T12:46:49.211314+00:00",
+ "updated": "2026-12-25T13:18:36.868344+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -346,7 +346,7 @@
    "id": "au-gov-minister",
    "name": "Bộ trưởng Nội vụ / Di trú Úc",
    "ok": true,
-   "count": 13
+   "count": 12
   },
   {
    "id": "us-gov-uscis",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 37
+   "count": 39
   },
   {
    "id": "au-travel-vn",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "id": "nz-travel-vn",
@@ -441,8 +441,8 @@
   {
    "id": "ca-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch CA",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-du-lich-vi",
@@ -562,7 +562,7 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 28
+   "count": 27
   },
   {
    "id": "au-sheet-khac-1",
@@ -591,8 +591,8 @@
   {
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 10
   },
   {
    "id": "us-student",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 28
+   "count": 27
   },
   {
    "id": "us-sheet-khac-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 25
+   "count": 26
   },
   {
    "id": "eu-golden-visa",
@@ -784,7 +784,7 @@
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 38
+   "count": 39
   },
   {
    "id": "eu-family",
@@ -813,8 +813,8 @@
   {
    "id": "eu-sheet-chung-2",
    "name": "Sheet – Châu Âu – Chung các loại (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-sheet-dau-tu-1",
@@ -916,7 +916,7 @@
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 27
+   "count": 25
   },
   {
    "id": "ae-sheet-chung-2",
@@ -940,7 +940,7 @@
    "id": "ae-sheet-khac-1",
    "name": "Sheet – Dubai (UAE) – Khác (1)",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "id": "ae-sheet-khac-2",
@@ -975,8 +975,8 @@
   {
    "id": "cb-dominica",
    "name": "Google News – Caribe – Dominica · CBI",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "cb-regional",
@@ -1018,6 +1018,33 @@
    ],
    "si": true,
    "score": 9.0
+  },
+  {
+   "id": "9a5688e0936bb5aa",
+   "src_group": "chung",
+   "src_country": "AE",
+   "title": "GDRFA Dubai announces special New Year celebrations for workers - Dubai Eye 103.8",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLUF3RmF4Yk5xN2NhYlpOc1VXT3pmb1VEYlZxQnJ2S2ROeUwxdDB1U1d1eHE0R1djUHNIMW8yR19LMEIwYzFpQ2J0QjkxWWZ2XzRUSVlGLXE1QUZGcUZDTEFRa01WWExCVENzcGQ5cHBHVlpmdHpoZm04cEU1WjNpUE1DcjVXLVI4dnRWWFhxaUFKSlNRR2xOMmI0cmNfbkQ4RXNFVy1Dbw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Dubai Eye 103.8",
+   "country": "AE",
+   "type": "news",
+   "source": "ae-sheet-chung-1",
+   "published": "2026-12-25T12:58:36+00:00",
+   "fetched": "2026-12-25T13:18:36.868344+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "28ee08859c10ba13",
@@ -1551,6 +1578,35 @@
    "score": 2.0
   },
   {
+   "id": "9955bc6bd916980b",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Traveling Outside the U.S.? New USCIS Guidance on Advance Parole and Unlawful Presence - Arias Villa Law",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLXM3YWhKQ2E0V3ZENEpSSGg0M3lDakMtZFpuWlhNSERaS2xkV01nX21DcV9NcXYzMUNyY3piSmJQNW5wZW1KeW1wblN0REpHR0NoX29ja0F1YzY1WUl3d3dyQzJ3SkhxUXRFR0RkYlBGMnhOWVpxZDdQQTFZQmhfNEFhNDBvaVRQQk9ObDc3ZlRuaTFZZm9iWWZYZFNhMkJPY21wTjJScGI3dHFL?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Arias Villa Law",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-24T20:58:13+00:00",
+   "fetched": "2026-12-25T13:18:36.868344+00:00",
+   "visas": [
+    "asylum"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
    "id": "71f1eec8853e2994",
    "src_group": null,
    "src_country": "US",
@@ -1636,6 +1692,31 @@
    "programs": [],
    "si": false,
    "score": 1.5
+  },
+  {
+   "id": "2fc28ef8b1dc1cb8",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "CXB FONDTES LP-ESTA (18770195.MC) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zUHhxVjNPWXo3NlV3N3BadEowMEtXMm9DQmYwUDlyaVpxODhlal9MeDB6UldJYzBfZjBaX0lFTllnd1BmOFM4LWIxRkhpbEZMWHpsaVhNU3RvZTVpLUJKYkRhX0JyM2F5dkxZ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yahoo! Finance Canada",
+   "country": "CA",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-24T19:10:22+00:00",
+   "fetched": "2026-12-25T13:18:36.868344+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "9c166ef9f609cd34",
@@ -5748,6 +5829,31 @@
    "lang": "en",
    "policy": true,
    "direction": "siet",
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 1.0
+  },
+  {
+   "id": "9e93a9e9b4b23a11",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Finland Raises Online Fee for a First Residence Permit to €1,000 From 1 January 2027 - SchengenVisaInfo",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQXVIRW1xc01ZTkYxR2FhM1NDTzcwZkxnUjJEX0VyV3E5cFZBbk5XeElZa3NTSW0xUW9EenNiREFMQUV1ZXdUQlZjVFdnRmYwdkpZU1ZXUmlKYWdKaTM4RnlLcVFQZW1hOTU5a0RqWnhQUW5MQU1vRkk3SjlRWGxVODVBRy1PNVRuVWJuUXNSMlc1dnRkejFZWE1HTkg0UWpCVldTZHpMcmNEQnMzY2dEYmE1RU51Y3pCTlE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "SchengenVisaInfo",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-family",
+   "published": "2026-12-23T09:59:12+00:00",
+   "fetched": "2026-12-25T13:18:36.868344+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
    "prio": false,
    "tier": "agency",
    "programs": [],
