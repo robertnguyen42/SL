@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T20:19:47.386510+00:00",
+ "updated": "2026-12-25T20:51:30.934422+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 38
+   "count": 37
   },
   {
    "id": "au-travel-vn",
@@ -502,7 +502,7 @@
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
    "ok": true,
-   "count": 20
+   "count": 19
   },
   {
    "id": "au-parent",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 24
+   "count": 21
   },
   {
    "id": "eu-golden-visa",
@@ -831,14 +831,14 @@
   {
    "id": "eu-sheet-khac-1",
    "name": "Sheet – Châu Âu – Khác (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 11
   },
   {
    "id": "eu-sheet-khac-3",
@@ -855,8 +855,8 @@
   {
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 12
   },
   {
    "id": "nz-investor",
@@ -915,8 +915,8 @@
   {
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 30
   },
   {
    "id": "ae-sheet-chung-2",
@@ -1941,6 +1941,33 @@
    "fetched": "2026-12-25T13:18:36.868344+00:00",
    "visas": [],
    "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "4be8e93570df0004",
+   "src_group": "khac",
+   "src_country": "EU",
+   "title": "The Central Bank of the Russian Federation set the official euro exchange rate on December 25 at 87.6085 rubles. - AKM.RU",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRHlTM3duTGx0WlN3WGhFN1BuUXlHUnJEUFY4S1B0SlE3LUctdjUwR3lqUFVGTzdCcHdGV3lSVkpwRHQ4MlA2QUFuMjVRcVV2cFdhZmJGSkloWElyMncteXZRNVlXS3oydFpNcl84YUk4U3puWERYY0RERTRSX2M0MFFuZ0lBVV9MUW5faW52NVdTVVpuWENQTUhnUmhYazE0a3g5U2wwV09VUTJiUlNNbnBqQXBhSU9WLXotbklEbW1Senh3R2ZjMw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "AKM.RU",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-khac-1",
+   "published": "2026-12-24T18:43:06+00:00",
+   "fetched": "2026-12-25T20:51:30.934422+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
    "lang": "en",
    "policy": false,
    "direction": null,
