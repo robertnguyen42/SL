@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T18:44:38.035343+00:00",
+ "updated": "2026-12-25T19:16:22.507213+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 34
+   "count": 33
   },
   {
    "id": "nz-travel-vn",
@@ -424,13 +424,13 @@
    "id": "ae-travel-vn",
    "name": "Google News – Du lịch AE cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 3
+   "count": 5
   },
   {
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 25
   },
   {
    "id": "au-du-lich-vi",
@@ -489,8 +489,8 @@
   {
    "id": "au-graduate",
    "name": "Google News – Úc – 485 · Tốt nghiệp ở lại làm việc",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 14
   },
   {
    "id": "au-investor",
@@ -838,7 +838,7 @@
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
    "ok": true,
-   "count": 10
+   "count": 11
   },
   {
    "id": "eu-sheet-khac-3",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 29
+   "count": 28
   },
   {
    "id": "nz-family",
@@ -916,7 +916,7 @@
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "ae-sheet-chung-2",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -969,8 +969,8 @@
   {
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 33
   },
   {
    "id": "cb-dominica",
@@ -1018,6 +1018,37 @@
    ],
    "si": true,
    "score": 9.0
+  },
+  {
+   "id": "0d5450802493f107",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Hungary votes to scrap Golden Visa program from 2027; existing investors face end of renewal option - The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOejE2azVwS0pWaW93ZjhUZDh3eGRGUUhOMzg5QTM0eXlPd3U2UjAtcUtRakdVM19Cb0NqMWthd09kWFE4ZDBlemlrRk5ySC1kZWhUWFBqQWg4Uk55S3JaeEhuV1d5RW15VlJqbDNOVmxXYjZJcXNhc015V25fX2YzcV9aUUREQXBDOTByZVdtWmVqU21CcVJVYXpod1c0TTRjVWFYeU54M0F4Rzg0NWczR3d6YmFHNF9GbmNFdGFYTmMwaFk5VHJmc3NfcU55Zjlzdzk5YmN4VkNJZlZuR3poYUtSNVhzZ2ZTQ0VGTkdFZDkzOVdOdWdlNDNER0gtV0xjN2U40gGIAkFVX3lxTFB1ZHhRckM3QkhOYS1pRV96d2FvQlgzY0o5ZHBpT2NCNGdTMUI5Z2x3N1FrdnNVdUtIUXZmVXY5Mm1HVG5sZGJ2bWY3dEZIN1M5MEs0MUoyRk9TS01oajI0RHpVNmd6d05WQjkwZEd1SnEtU2FTU3VFblFPdzJRelVjdWFwaVZvWVJ0ZklfYTR3WEQyZWhrYXJhWEdvbVlIbFRxLTlIVGlZUEZTczJjV0JNbGl1OG9sNERURTR2UUM0aC1oZWYwQVl1TTJESVplUVdfOU9pWTFYQkd0bGJyU1BDSzFfUEdqUXpUY1EtejMtSXhHNTRHZTExNl8tUHFQMjFCd1ZrVy1wQg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Times of India",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-golden-visa",
+   "published": "2026-12-25T18:44:00+00:00",
+   "fetched": "2026-12-25T19:16:22.507213+00:00",
+   "visas": [
+    "golden-visa"
+   ],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "eu-golden-visa"
+   ],
+   "si": true,
+   "score": 6.0
   },
   {
    "id": "c9bd771918b222ca",
