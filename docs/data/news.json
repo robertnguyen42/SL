@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T22:59:52.783064+00:00",
+ "updated": "2026-12-25T23:31:37.047140+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -303,8 +303,8 @@
   {
    "id": "us-en",
    "name": "Google News – US Immigration",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-gov",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 32
+   "count": 33
   },
   {
    "id": "nz-travel-vn",
@@ -723,8 +723,8 @@
   {
    "id": "ca-sheet-tay-nghe-1",
    "name": "Sheet – Canada – Tay nghề (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-sheet-tay-nghe-2",
@@ -747,8 +747,8 @@
   {
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 24
   },
   {
    "id": "eu-golden-visa",
@@ -771,20 +771,20 @@
   {
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 29
   },
   {
    "id": "eu-student",
    "name": "Google News – Châu Âu – Du học châu Âu",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 37
+   "count": 36
   },
   {
    "id": "eu-family",
@@ -801,14 +801,14 @@
   {
    "id": "eu-uk",
    "name": "Google News – Châu Âu – Anh (UK) · Skilled Worker, Du học, ILR",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-sheet-chung-1",
    "name": "Sheet – Châu Âu – Chung các loại (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-sheet-chung-2",
@@ -819,14 +819,14 @@
   {
    "id": "eu-sheet-dau-tu-1",
    "name": "Sheet – Châu Âu – Đầu tư (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-sheet-dau-tu-2",
    "name": "Sheet – Châu Âu – Đầu tư (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "eu-sheet-khac-1",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 38
+   "count": 39
   },
   {
    "id": "nz-smc",
@@ -867,8 +867,8 @@
   {
    "id": "nz-business",
    "name": "Google News – New Zealand – Doanh nhân · Business Investor",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 3
   },
   {
    "id": "nz-student",
@@ -915,8 +915,8 @@
   {
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 30
   },
   {
    "id": "ae-sheet-chung-2",
@@ -927,8 +927,8 @@
   {
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 10
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -940,7 +940,7 @@
    "id": "ae-sheet-khac-1",
    "name": "Sheet – Dubai (UAE) – Khác (1)",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "id": "ae-sheet-khac-2",
@@ -19887,6 +19887,38 @@
    "programs": [],
    "si": false,
    "score": 4.0
+  },
+  {
+   "id": "8dde2670f18d0a09",
+   "src_group": "tay-nghe",
+   "src_country": "US",
+   "title": "From H-1B wage hikes to Form ETA-9141 tweaks: US adds a new hurdle to green card filings - Business Today",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMUxfZGd0SHpMUVhFVjdTV0RwRFdDWlYxOHYzUDZxWVJ3dWlmUzM3QkNLeXNEdXR5eExZaEtpb1d4SjFhRl9zNHdKNkQ3T0cyZTdjR2o0QVEtWGFGLVdYNzhfUUUxTzZQS2FmeXBNZmdwRV9qUmxQSy1mSFgtUzkwcm9LUlJJMUNNZ0kzb1RWcElEREZnSVBjOHZqTjJyTmhKeGMwcF9sVENMcjI2bGt1ajNaUHNaTjZySTIxQ19oUkl4N1IzNHl4QU5WUWE3Q1lZQkdvbWtNYnFKdmRX0gHiAUFVX3lxTE1DTVF6WEJ6dGhnLXl6Q0dkSlkzSkZnYU1jcEZ6NnI5TTB5bTdLbVpmUTcyQjVVeElqSXFBLW9FQWc1QWdXdVlDNHI0ZklzRjZIRlFUYXA4QUlkTHVJYm1UQVZGOHE0NHg2QkR1cWEwVHgySWg0ckdXZzRqQTNKb1dablNUZ3BjMVItamxrRldVSzBPbHFhMXc4bVdlNjhUeEdDajhYNndyVi1ETEdjdjJfeHNaVWdCRW9IWmd5X2FJTGFSLXk3OFhabWVYWUsyak1jLU5OVFRIZFRrdnh3UXFVOFE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Business Today",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-tay-nghe-1",
+   "published": "2026-12-18T07:05:43+00:00",
+   "fetched": "2026-12-25T23:31:37.047140+00:00",
+   "visas": [
+    "h1b",
+    "green-card"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe",
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
   },
   {
    "id": "0ed46e5d45d410df",
