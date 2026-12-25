@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T09:36:04.903806+00:00",
+ "updated": "2026-12-25T10:07:51.706491+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -333,8 +333,8 @@
   {
    "id": "nz-en",
    "name": "Google News – NZ Immigration",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "au-gov-immi",
@@ -357,8 +357,8 @@
   {
    "id": "us-gov-state",
    "name": "Bộ Ngoại giao Mỹ – Visa Bulletin & thị thực",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 1
   },
   {
    "id": "us-gov-dol",
@@ -382,7 +382,7 @@
    "id": "cb-gov",
    "name": "Đơn vị CBI chính phủ Caribe (Grenada, St Kitts, Antigua, St Lucia, Dominica)",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "id": "cb-en",
@@ -556,7 +556,7 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 5
+   "count": 6
   },
   {
    "id": "au-sheet-dau-tu-1",
@@ -658,7 +658,7 @@
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "us-sheet-khac-2",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 26
+   "count": 25
   },
   {
    "id": "eu-golden-visa",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 30
+   "count": 29
   },
   {
    "id": "eu-student",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "id": "nz-family",
@@ -1018,6 +1018,35 @@
    ],
    "si": true,
    "score": 9.0
+  },
+  {
+   "id": "77e870d55808e1b6",
+   "src_group": "tay-nghe",
+   "src_country": "AU",
+   "title": "Skilled Visa Points Test 2027: Tougher New Rules Revealed - NewsCop",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9iX2lNckxOMEJ2WE5YRXYzV015bzExMThJOGVVTmlUcVJFVkRXYmVwS2JWMFFPY2dRcHZLcWhhcWkxZXNEVlhNVE02aHE0a09mNG1aZlp4bGNSZkNwVXY5QTB0SThPa0lxZkZta0txa2djUQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "NewsCop",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-tay-nghe-2",
+   "published": "2026-12-25T10:00:21+00:00",
+   "fetched": "2026-12-25T10:07:51.706491+00:00",
+   "visas": [],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "au-migration-program"
+   ],
+   "si": true,
+   "score": 6.0
   },
   {
    "id": "c256480eefaec5d5",
@@ -1454,6 +1483,33 @@
    "groups": [
     "chung",
     "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "3f25bc55056ab205",
+   "src_group": "tay-nghe",
+   "src_country": "AU",
+   "title": "Huron County paramedics reach three-year labour agreement - CTV News",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQckd5N3hhWWVkU3JkSzFXZlIzRjY5eHFnMlMySThFRkpIRnpXQ1RMV3huaVJ4QjkydDBaMWdQbmVXVDJFT3NwOWcxa2V1OHB0bDlFUmt2TjIycHh0LXFtZ2cxNV9UYmxuY0JXSDJLdmJ4Q0YxRWEzOFRkU3FHbTRtd1J2b1YwdFNtTlVfN1gwamhIZWdQRVZ3ZjBoQTA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "CTV News",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-tay-nghe-4",
+   "published": "2026-12-24T20:29:15+00:00",
+   "fetched": "2026-12-25T10:07:51.706491+00:00",
+   "visas": [],
+   "groups": [
+    "tay-nghe"
    ],
    "lang": "en",
    "policy": false,
@@ -8432,6 +8488,33 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "bb2ed8b56470ccf0",
+   "src_group": "tay-nghe",
+   "src_country": "CA",
+   "title": "Ottawa Announces Further Changes Aimed At Reducing Number Of Temporary Residents In Canada - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxORmpCU0ZBcEFYdTZoLS1lVVE2bVFxb3NQQWxYU2JfanlEcG5VeG9xOVgxTl9lX2ZvbVg0ZlgxWFhQV0lQVzZNM2Y0eTdWaDhwNU8yTDlfNnlrblNTTFlWZGphQUNkWVMtSUhCdl85WENtZTllRFE4SWF6VUVwUURzYlZZeUduYnFJMERYTndIdy0tbUhRUjR5cXlNbjVCRzRsdzBmdE5sNVBEcl9SZFZ6bV9fMldvOHJYWFRUaTJnX2xXTGhWQ1BKbVVRV2E1V0F0Mk1KS3lnWl8tM2JCMnFzdg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal 500",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-tay-nghe-2",
+   "published": "2026-12-22T10:51:00+00:00",
+   "fetched": "2026-12-25T10:07:51.706491+00:00",
+   "visas": [],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
   },
   {
    "id": "da2887f913c01864",
