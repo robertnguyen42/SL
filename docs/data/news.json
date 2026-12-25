@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T14:22:12.412654+00:00",
+ "updated": "2026-12-25T16:37:45.609440+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -345,8 +345,8 @@
   {
    "id": "au-gov-minister",
    "name": "Bộ trưởng Nội vụ / Di trú Úc",
-   "ok": true,
-   "count": 12
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-gov-uscis",
@@ -382,7 +382,7 @@
    "id": "cb-gov",
    "name": "Đơn vị CBI chính phủ Caribe (Grenada, St Kitts, Antigua, St Lucia, Dominica)",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "id": "cb-en",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 38
+   "count": 37
   },
   {
    "id": "au-travel-vn",
@@ -435,8 +435,8 @@
   {
    "id": "au-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch AU",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-du-lich-vi",
@@ -502,7 +502,7 @@
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
    "ok": true,
-   "count": 17
+   "count": 18
   },
   {
    "id": "au-parent",
@@ -562,7 +562,7 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 27
+   "count": 26
   },
   {
    "id": "au-sheet-khac-1",
@@ -592,7 +592,7 @@
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
    "ok": true,
-   "count": 10
+   "count": 11
   },
   {
    "id": "us-student",
@@ -658,7 +658,7 @@
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "id": "us-sheet-khac-2",
@@ -700,7 +700,7 @@
    "id": "ca-family",
    "name": "Google News – Canada – Bảo lãnh gia đình",
    "ok": true,
-   "count": 40
+   "count": 39
   },
   {
    "id": "ca-pr-citizenship",
@@ -718,7 +718,7 @@
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
    "ok": true,
-   "count": 39
+   "count": 38
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -766,7 +766,7 @@
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "id": "eu-work",
@@ -784,7 +784,7 @@
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 38
+   "count": 37
   },
   {
    "id": "eu-family",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 35
+   "count": 36
   },
   {
    "id": "nz-smc",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "id": "nz-family",
@@ -916,7 +916,7 @@
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 27
+   "count": 28
   },
   {
    "id": "ae-sheet-chung-2",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -958,7 +958,7 @@
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
    "ok": true,
-   "count": 38
+   "count": 37
   },
   {
    "id": "cb-antigua",
@@ -1018,6 +1018,60 @@
    ],
    "si": true,
    "score": 9.0
+  },
+  {
+   "id": "67b93a72dfda0cda",
+   "src_group": "chung",
+   "src_country": "AE",
+   "title": "Abu Dhabi Names 1 Test Foreigners Over 18 Must Take to Obtain UAE Residence Visas - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTmtxOHQ1Q0FhLXc3bkF5bklIZGplbDVGc2ZXeWw2T0tQamZLY09uSkNhSHhoMFdOUHJVTWY5SE1FdU1GS3Q0ZWZNaWlSV0d0dW1PWWtYTThtSHZGZ2E1WmdhUjZfblBzbW04X3hqTkVvbk5nZlBDelhmajd5c25DX0ZYRTk5T0xHQ2ZEUFB4ekdDQlVYNXZTRzR0Q0lvSDlZSjQ1dGt2N0NFUUk?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "AE",
+   "type": "news",
+   "source": "ae-sheet-chung-1",
+   "published": "2026-12-25T15:28:30+00:00",
+   "fetched": "2026-12-25T16:37:45.609440+00:00",
+   "visas": [
+    "residence"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "ad63cd8a29cf0935",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "Foreign crew members: New Zealand changes how visa applications are submitted - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRjJGclNyU1RwOWtBTVhnZHZLZm9DNWxwQnpkSHRCdVpMYnRXUU04WVUxbGhTUl94VFgtZ1NnVTVTMUhhZy0wTDVGTVZEVzl5Sm1seW1ocmkwUjVJazVCNlVzSGhUdjhwWUpLRjlIYmJURHo1RGlRZFUyekJHNUxVSS0xYnd4UEtkWHVsc1pZTmk0YmJ2aUR3MFg3ZEYwUDBQT25nX05XUEI3bHV1?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-25T14:36:08+00:00",
+   "fetched": "2026-12-25T16:37:45.609440+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "6ecaaae903001ea2",
@@ -2483,6 +2537,33 @@
    ],
    "si": true,
    "score": 3.5
+  },
+  {
+   "id": "9b982ca210b7ce39",
+   "src_group": null,
+   "src_country": "US",
+   "title": "USCIS publishes new visa ‘Dates for Filing’ chart for both family and job categories, check full rules he - The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQcm9adDNYSHhKeWxibHVZTnRoV2tZTHdEU1AtX2RHaVpNZjlaNk5fM0FJZU5FaVA5c2dJcUtEVFRKYUM5bnNSUXNBMFZ0SG1TMXV3b1RoTm5KMUU0Zm91MmVzV3l1bTJMNUpKOVlwV1dPSW5rdnpVSThWcXpuQ190WW1FeFRXQWxLS1o1MEdKZkZvTV92UXpjZjE2ZDFsOVNBWjZuOEY0WFFXZm9yWG5CdUw3SndQUHpPVkljeF9wbFF4R0x1QWRMZXZsQzBSMFZmQS1UcjFxQ3BWMWdfS0ZwUEk5RUtESDZSRTd2dUIwRm5BclNZWjdyVm5ZMVNGWVVzbTFzS0t6MVN6eTdpM3JFM2E4b0JUZFIwQUZCb1Q4VEh0d0Y4ZVE2bnNpSTlOUkswcVhxSEZXZmxhVmVIZlRUTNIBxgJBVV95cUxNdWlKZkxtMmxmX1F0N0JleTFxNExPNG13bzN4azVkSmc4ZEJnbmtUVFljU1I3Sm9adDVMZXMzbmZhMUxJRV9iNlN2V2Faejd1WGw1cmNTTWtuYlNMQzRQOU93S2FObjNHUXJ6a2cyTzcxMTBZZk9IVVdRQ1VPWGpCbkV6cTdESS1NX0Y5RjRGUE91cTNDT2Q1X3dTVGs4a1h2M2NjUWlXSXB0MzhGQllnWVZOcDRKTUhEa182RkJYSzBKQTl3N2I4NVAyWnZlcklLSHNhZWgtUF9xdUhaZTBrRkx0ZlpCdkhRQlppeUNUSWJTRXhuTWwwMXZWU21QUTZ1dXlPTThNSENobW1aN1dacXVycVptTURDQWV6S081dko3cU9xeF9GV1dIWG5sZmhlSFBLeXc0b3EwUHdGYjdXVDIxaWZQdw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Times of India",
+   "country": "US",
+   "type": "news",
+   "source": "us-visa-bulletin",
+   "published": "2026-12-24T11:50:00+00:00",
+   "fetched": "2026-12-25T16:37:45.609440+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [
+    "us-visa-bulletin"
+   ],
+   "si": true,
+   "score": 4.5
   },
   {
    "id": "1321237d3924188e",
