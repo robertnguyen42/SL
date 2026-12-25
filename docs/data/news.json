@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T04:49:11.414329+00:00",
+ "updated": "2026-12-25T05:20:57.970380+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -303,8 +303,8 @@
   {
    "id": "us-en",
    "name": "Google News – US Immigration",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-gov",
@@ -382,7 +382,7 @@
    "id": "cb-gov",
    "name": "Đơn vị CBI chính phủ Caribe (Grenada, St Kitts, Antigua, St Lucia, Dominica)",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "id": "cb-en",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 34
+   "count": 32
   },
   {
    "id": "nz-travel-vn",
@@ -562,13 +562,13 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 25
+   "count": 24
   },
   {
    "id": "us-eb5",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 30
+   "count": 29
   },
   {
    "id": "us-sheet-khac-1",
@@ -838,13 +838,13 @@
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
    "ok": true,
-   "count": 10
+   "count": 11
   },
   {
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 40
+   "count": 39
   },
   {
    "id": "nz-smc",
