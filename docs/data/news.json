@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T11:43:13.501888+00:00",
+ "updated": "2026-12-25T12:14:59.602961+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -346,13 +346,13 @@
    "id": "au-gov-minister",
    "name": "Bộ trưởng Nội vụ / Di trú Úc",
    "ok": true,
-   "count": 13
+   "count": 12
   },
   {
    "id": "us-gov-uscis",
    "name": "USCIS – Newsroom",
-   "ok": true,
-   "count": 16
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-gov-state",
@@ -382,7 +382,7 @@
    "id": "cb-gov",
    "name": "Đơn vị CBI chính phủ Caribe (Grenada, St Kitts, Antigua, St Lucia, Dominica)",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "id": "cb-en",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 38
+   "count": 37
   },
   {
    "id": "au-travel-vn",
@@ -459,8 +459,8 @@
   {
    "id": "ae-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch AE",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-skills-in-demand",
@@ -592,7 +592,7 @@
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "us-student",
@@ -652,13 +652,13 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 27
+   "count": 28
   },
   {
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "us-sheet-khac-2",
@@ -766,13 +766,13 @@
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
    "ok": true,
-   "count": 15
+   "count": 14
   },
   {
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
-   "ok": true,
-   "count": 29
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-student",
@@ -789,8 +789,8 @@
   {
    "id": "eu-family",
    "name": "Google News – Châu Âu – Đoàn tụ gia đình",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-schengen",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 35
+   "count": 33
   },
   {
    "id": "nz-smc",
@@ -855,8 +855,8 @@
   {
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
-   "ok": true,
-   "count": 12
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-investor",
@@ -885,8 +885,8 @@
   {
    "id": "nz-family",
    "name": "Google News – New Zealand – Bảo lãnh gia đình · Parent Boost",
-   "ok": true,
-   "count": 5
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-residence",
@@ -897,14 +897,14 @@
   {
    "id": "nz-sheet-chung-1",
    "name": "Sheet – New Zealand – Chung các loại (1)",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -916,7 +916,7 @@
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 26
+   "count": 27
   },
   {
    "id": "ae-sheet-chung-2",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "cb-grenada",
@@ -958,7 +958,7 @@
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
    "ok": true,
-   "count": 37
+   "count": 38
   },
   {
    "id": "cb-antigua",
@@ -1018,6 +1018,94 @@
    ],
    "si": true,
    "score": 9.0
+  },
+  {
+   "id": "28ee08859c10ba13",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "ETIAS: Travelers to Europe do not need the €20 permit yet - Daily Voice Of Asia",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQX2FiVTR0UnVQdmZfMl9kTjltUHJRWTRMZDYyWGpzZThlalNvdDMtQjRob3p6WlVZdVVQeGx1Y3BiQkNZMkVtYjEwREtjMTRRdDA5SDNXX3ZEdnlHbko2UWdBS29FcExvUTVaOHplcUhpaXpjWF9HalBYbGxMaWl5WlkyYmlqaWRFc25PaXhYaEVRXzA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Daily Voice Of Asia",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-schengen",
+   "published": "2026-12-25T12:06:10+00:00",
+   "fetched": "2026-12-25T12:14:59.602961+00:00",
+   "visas": [
+    "schengen"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "3bb8d2b3c599f4e5",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "New Zealand Sets 24-Month Travel Period for Citizens of 1 Country With Resident Visas - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN3JXMFFJaDNlQ2RNdnFpM3RabXdTZDVjRmFmRGN1dzBvTkdRajRJUllnU3F4WjhsQk9ObXlTQ214U3RNeUpQamt0dEtESDcxdG9OMHBZNk1yYTZPOWJSdDBEMWxwRlhNc2d5Sm5fSHRHanoxcHhjNk82ZVJHOW9aTEs4UTg3SWZ0UXZjMWNUY2U2TUZMUW5IZU9RcGVNSjdzakdSTVJmNlk5Yml6VFVR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-smc",
+   "published": "2026-12-25T11:49:57+00:00",
+   "fetched": "2026-12-25T12:14:59.602961+00:00",
+   "visas": [
+    "residence"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "37b9c41046d0ed68",
+   "src_group": "tay-nghe",
+   "src_country": "CA",
+   "title": "How Nigerian doctors can get Canada permanent residence through five immigration pathways - The Sun Nigeria",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaXZJM09zR2JGLTdIR3RnemRtbHpvQ1p0c1UtQ1pxOUNNTXYtNkNidnpUaDRVb1dwYWg0SXZJZ2JHWll2NjhaWlVhRFlFa0tjWWRsV1QtSUVLdUpNaU5vaHZFcEtVS3JLTkNLNEctanpNVkFhSGV5OUlMTGFLQzRRa0Q2b2VacnROZUJ1N05SNG1HMDNBM3BUZUxfZ1RQeWs2T1JzeVNyZ1Vxbm1L?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Sun Nigeria",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-tay-nghe-1",
+   "published": "2026-12-25T10:41:43+00:00",
+   "fetched": "2026-12-25T12:14:59.602961+00:00",
+   "visas": [
+    "pr-citizenship"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
   },
   {
    "id": "77e870d55808e1b6",
@@ -38350,6 +38438,33 @@
    "programs": [],
    "si": false,
    "score": -1.5
+  },
+  {
+   "id": "c08139f7d0774d82",
+   "src_group": "chung",
+   "src_country": "AE",
+   "title": "M'luru: Family of 4 denied Muscat flight over disputed visa rule; Airport told to pay Rs 2.52 lac - Daijiworld",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80enV1R1lCV0pYWDlzYmh4aE0tVElKeVZjajhJY1pZa0tzWUcxcEQwVmFqY19ZcjdOSTU3bl9jSVBKMXFkb0lDQm1EYzdWY3E3LXo2dGE3SWFKOElwajh1cnZwWEN4dDRacHc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Daijiworld",
+   "country": "AE",
+   "type": "news",
+   "source": "ae-sheet-chung-1",
+   "published": "2026-12-12T08:00:00+00:00",
+   "fetched": "2026-12-25T12:14:59.602961+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "39e4ae83d861995b",
@@ -98222,6 +98337,35 @@
    "score": 0.5,
    "title_vi": "Citizenship by Investment Jordan 2026: Chi phí và điều kiện",
    "ai": true
+  },
+  {
+   "id": "5611548aa54cc592",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Trump administration to require green card applicants to leave US - WJLA",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNEpQLTFEcVFFSlJVWnBDeFEtZjVMQm5FNk5mVS1KYU9pbU5fd3BGQnRpUWEySng0ZHB3TDdDYXVQblk1eGhod0V2cnlhamtvYTZVc1Q5MGliSl9aaGtMSlRyZk14Z19CY0V4UnNuc2dmaFk5N2owYVBuMjVRdkhneE1sVkNFXy10VFM1aEM5bE41UTFlMjMzU0FycWswOVIxUTFyRGhwTTFNajJnejJuQ2pFSmVtYm8?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "WJLA",
+   "country": "US",
+   "type": "news",
+   "source": "us-citizenship",
+   "published": "2026-11-26T13:10:53+00:00",
+   "fetched": "2026-12-25T12:14:59.602961+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
   },
   {
    "id": "0f901c66a5a4e16b",
