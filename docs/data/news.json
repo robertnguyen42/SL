@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:37:45.609440+00:00",
+ "updated": "2026-12-25T17:09:29.874452+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -345,8 +345,8 @@
   {
    "id": "au-gov-minister",
    "name": "Bộ trưởng Nội vụ / Di trú Úc",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 14
   },
   {
    "id": "us-gov-uscis",
@@ -435,8 +435,8 @@
   {
    "id": "au-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch AU",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "ca-du-lich-vi",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -981,8 +981,8 @@
   {
    "id": "cb-regional",
    "name": "Google News – Caribe – Quy định chung CBI Caribe (ECCB, OECS, EU/Mỹ)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   }
  ],
  "items": [
@@ -1018,6 +1018,33 @@
    ],
    "si": true,
    "score": 9.0
+  },
+  {
+   "id": "c9bd771918b222ca",
+   "src_group": "chung",
+   "src_country": "AE",
+   "title": "Dubai makes visa status and validity checks easier through digital services - Pakistan Connect",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9YX01BYjRVaXRuVEFwNVRSU3lkNmtxYU9rYjN5dENBUjVZYmxOeFEySTJicWxjb2dURVJuSmRFejVIMHppVVVKeXZ2MVlTQkFHOVZ1aFdGb3JEVjd2czRvS0JRdw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Pakistan Connect",
+   "country": "AE",
+   "type": "news",
+   "source": "ae-sheet-chung-1",
+   "published": "2026-12-25T17:05:21+00:00",
+   "fetched": "2026-12-25T17:09:29.874452+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "67b93a72dfda0cda",
