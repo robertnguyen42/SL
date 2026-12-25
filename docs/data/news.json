@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T02:39:50.853699+00:00",
+ "updated": "2026-12-25T03:11:43.149289+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -346,7 +346,7 @@
    "id": "au-gov-minister",
    "name": "Bộ trưởng Nội vụ / Di trú Úc",
    "ok": true,
-   "count": 12
+   "count": 13
   },
   {
    "id": "us-gov-uscis",
@@ -357,8 +357,8 @@
   {
    "id": "us-gov-state",
    "name": "Bộ Ngoại giao Mỹ – Visa Bulletin & thị thực",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 1
   },
   {
    "id": "us-gov-dol",
@@ -382,7 +382,7 @@
    "id": "cb-gov",
    "name": "Đơn vị CBI chính phủ Caribe (Grenada, St Kitts, Antigua, St Lucia, Dominica)",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "id": "cb-en",
@@ -394,37 +394,37 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 37
+   "count": 38
   },
   {
    "id": "au-travel-vn",
    "name": "Google News – Du lịch AU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 6
+   "count": 7
   },
   {
    "id": "ca-travel-vn",
    "name": "Google News – Du lịch CA cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   {
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "id": "nz-travel-vn",
    "name": "Google News – Du lịch NZ cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   {
    "id": "ae-travel-vn",
    "name": "Google News – Du lịch AE cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 6
+   "count": 5
   },
   {
    "id": "us-du-lich-vi",
@@ -490,7 +490,7 @@
    "id": "au-graduate",
    "name": "Google News – Úc – 485 · Tốt nghiệp ở lại làm việc",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "id": "au-investor",
@@ -568,7 +568,7 @@
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 25
+   "count": 24
   },
   {
    "id": "us-eb5",
@@ -592,7 +592,7 @@
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "us-student",
@@ -658,7 +658,7 @@
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "id": "us-sheet-khac-2",
@@ -717,8 +717,8 @@
   {
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 25
+   "count": 26
   },
   {
    "id": "eu-golden-visa",
@@ -784,7 +784,7 @@
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 40
+   "count": 39
   },
   {
    "id": "eu-family",
@@ -807,8 +807,8 @@
   {
    "id": "eu-sheet-chung-1",
    "name": "Sheet – Châu Âu – Chung các loại (1)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-sheet-chung-2",
@@ -838,7 +838,7 @@
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
    "ok": true,
-   "count": 10
+   "count": 11
   },
   {
    "id": "eu-sheet-khac-3",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "nz-family",
@@ -916,7 +916,7 @@
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 23
+   "count": 24
   },
   {
    "id": "ae-sheet-chung-2",
@@ -1018,6 +1018,64 @@
    ],
    "si": true,
    "score": 9.0
+  },
+  {
+   "id": "e0c18af38c3ac2e0",
+   "src_group": "khac",
+   "src_country": "EU",
+   "title": "Malta Nomad Residence Permit 2027: Income Requirement, Renewals and How to Apply - stupidDOPE",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNGRqQmdVeEc3UGdPVDM4NG9tNmcxb01YTFM0NFRwcHV4MWxEemRwMUJuQk50VW5lOUFKTUdxVXIzdkRkQmNnbEhlN1JFc3E1X1RoTlJ1eURGemhjeElyYy1BR1psdllRMjN6TGs2UVcwa1BXcGFaakE1X0ZDT2FPWHYtNFZoRXJoUTFWd2dEMFFvRFltVHBEQWMxRzdtS2lVeDJHTVVQbmM4Nkt4V2w1SVNRU0I2X1E?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "stupidDOPE",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-khac-3",
+   "published": "2026-12-25T03:08:47+00:00",
+   "fetched": "2026-12-25T03:11:43.149289+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "91bd897db8d56ee2",
+   "src_group": "dau-tu",
+   "src_country": "AE",
+   "title": "UAE Golden Visa Cost in 2027: Official Fees, the Property Threshold and Family Pricing - stupidDOPE",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTGFsWk9EZmNOUDl4Zm9ISkNlNE9sQlNwaDlGSjJTcnFpYzNjdnVoT0ZPOFFRNnpHcHJvYnZJV2xJbEZPNlpEbTczdy1iZU9SVWZwX0VVbkV0RWhMcjIxdVNCMlNMLWVLRm80TlBEZk9raHRwMFJZRFg1dUJuMGtlbWRUa29wZVIzZ29ONzVJMm1xUHpwS20wSS1zZkZHODh5R09VMk85ZnJKM3dwRWZaQmg0bzJYVHVxVVhUcQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "stupidDOPE",
+   "country": "AE",
+   "type": "news",
+   "source": "ae-sheet-dau-tu-1",
+   "published": "2026-12-25T03:08:46+00:00",
+   "fetched": "2026-12-25T03:11:43.149289+00:00",
+   "visas": [
+    "golden-visa"
+   ],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "ae-golden-visa"
+   ],
+   "si": true,
+   "score": 6.0
   },
   {
    "id": "88e4f8577e328796",
@@ -1976,6 +2034,33 @@
    ],
    "si": true,
    "score": 2.0
+  },
+  {
+   "id": "7c403387e2fb493f",
+   "src_group": "chung",
+   "src_country": "CA",
+   "title": "Canada Will See More Deportations Under Carney’s New Plan - The Walrus",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QbUtrSmNOUjd4a0FfNTZqYzFiZWFfX3pxc1E4ek9sVm9CQl9jbm9xVUdQeUR0THI3T25HU2dHWGV3ZmNqTUNpWnRVM2pTRkZzY0xNSEpYeDVVTWxo?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Walrus",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-chung-1",
+   "published": "2026-12-24T11:30:11+00:00",
+   "fetched": "2026-12-25T03:11:43.149289+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "ce0a3883684e8105",
@@ -15153,6 +15238,33 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "98321def3b689486",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Venezuela expands online visa processing for 13 categories, easing issuance and family sponsorship - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZjUzaXlJX216MDQ2Wll0ZEVpa25ucllJckU4b1cyRGZfdmxTSWZqUFIyLWNvbkV1d2MwYzJJRUtyVVg0ZzFKc0FSdWc1S3pxUm9UQmQ0SFhVWTBla2VHTTdzX3cyOVRpbXJmdTBoZ2NHbE9JSDFsR2t1T1NpcjBVRmxCWWgxcExrSFM2SHlkZW1mSE1YSGhKOER5QTllb2ItWVBFRnhGMHBUTmw2ZnV3QWZ0cFJ6MTNzSXZjUzd1OGFFS2docmNXTTlCUXBYYjcwSmY3RDlOQjkwRmFZX3N6RUJLekpwYTQ4ZlkydnNEUFhoQmJfaTJZUzI4czNJUlHSAYQCQVVfeXFMUHJHRkxkR0NhRzZwcENjVGhvanpiYXZYUXlfd1VuM3FaVkRubjVmVi0tUTd1Vl9uLUJTZW9pNTRzaURDV0lWYTZCZ1hQTDRhLWdheTM2ckI3czFIN1lqN0FaY3JDZ1c0ejNTT2pPelFRSGN2TFRqSWZfZ0x4WGdqT0NzWlY1ZDRXVWFrSG1OTmlXZ1RhSVlHU2M4X0FSYzZVUXdJMC1GWS1ZR1RrcUFLXzdTZHk4SWFLUlBZWFpTYXJCb1JXVFhHLVdScUhQSmo5TDVaNWY5c2pTZUtPeDhGOFlBZ2V1bmFMNnZnYWwzbVdaMmJoRmdpZkl4Q3R1UTBRS09UR2M?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Economic Times",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-2",
+   "published": "2026-12-19T05:04:00+00:00",
+   "fetched": "2026-12-25T03:11:43.149289+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "f02f30f06d1eaaa5",
