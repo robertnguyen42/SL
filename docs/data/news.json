@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T17:09:29.874452+00:00",
+ "updated": "2026-12-25T17:41:12.030557+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -562,7 +562,7 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 26
+   "count": 27
   },
   {
    "id": "au-sheet-khac-1",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 36
+   "count": 37
   },
   {
    "id": "nz-smc",
@@ -916,7 +916,7 @@
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "id": "ae-sheet-chung-2",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -981,8 +981,8 @@
   {
    "id": "cb-regional",
    "name": "Google News – Caribe – Quy định chung CBI Caribe (ECCB, OECS, EU/Mỹ)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   }
  ],
  "items": [
@@ -1045,6 +1045,37 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "9d27bb8a806f6bdb",
+   "src_group": "chung",
+   "src_country": "US",
+   "title": "Sacramento mom wrongfully deported now has a green card. Here's what to know - Sacramento Bee",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV1AtWGFucHBDcGc1R0dVT2t6NHZSOGdZYk9uRENlVTZhLVA3VzlkOXEwOHEyMzdEUWJQRHgzeE91d2kwblphcERBNWVYMHA1R3B4UENpRGRPeTd5T3V6ZDE0MjlEWWl4VHhYd2NnZ0h4UklkWG8yWlptRGc4ZTJxR19ablNqelBKQldv?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Sacramento Bee",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-chung-1",
+   "published": "2026-12-25T17:00:00+00:00",
+   "fetched": "2026-12-25T17:41:12.030557+00:00",
+   "visas": [
+    "green-card",
+    "asylum"
+   ],
+   "groups": [
+    "chung",
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
   },
   {
    "id": "67b93a72dfda0cda",
