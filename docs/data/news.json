@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:23:16.774488+00:00",
+ "updated": "2026-12-25T21:54:59.211893+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 34
+   "count": 38
   },
   {
    "id": "au-travel-vn",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 25
+   "count": 26
   },
   {
    "id": "au-du-lich-vi",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 33
+   "count": 32
   },
   {
    "id": "au-partner",
@@ -747,8 +747,8 @@
   {
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
-   "ok": true,
-   "count": 21
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-golden-visa",
@@ -783,8 +783,8 @@
   {
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
-   "ok": true,
-   "count": 37
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-family",
@@ -9602,6 +9602,35 @@
    "programs": [],
    "si": false,
    "score": -1.5
+  },
+  {
+   "id": "d0dac15f315b6249",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Sixth Circuit: Unmarried K-1 Entrant Cannot Adjust Status Under 245(i) - immigration-analytics.com",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUHRZRHlSelVJR2xkRXhMX3NnSksxd3lldXJfbWtFeTZ3X0tNOFBhbWZDbkx2UDRzMkd1cXZETmFzM1JhQ1RVOEVOOWdBNk04ODNhbVZSNDdPQXk4MHB5S0pEMTBKczdLOTRqX0lZVHhVSnlGWjNrdXlWMXd3TU83cU1RempCVEE0QkJDdUJmYXhnYlRoSDJ4STc1czVqeTQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "immigration-analytics.com",
+   "country": "US",
+   "type": "news",
+   "source": "us-family",
+   "published": "2026-12-22T08:00:00+00:00",
+   "fetched": "2026-12-25T21:54:59.211893+00:00",
+   "visas": [
+    "family"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "9e722b7ee273bffa",
