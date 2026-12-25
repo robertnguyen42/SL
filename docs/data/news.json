@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:48:05.567763+00:00",
+ "updated": "2026-12-25T20:19:47.386510+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 37
+   "count": 38
   },
   {
    "id": "au-travel-vn",
@@ -502,7 +502,7 @@
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
    "ok": true,
-   "count": 19
+   "count": 20
   },
   {
    "id": "au-parent",
@@ -736,7 +736,7 @@
    "id": "ca-sheet-dau-tu-1",
    "name": "Sheet – Canada – Đầu tư (1)",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "id": "ca-sheet-dau-tu-2",
@@ -766,7 +766,7 @@
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "id": "eu-work",
@@ -831,14 +831,14 @@
   {
    "id": "eu-sheet-khac-1",
    "name": "Sheet – Châu Âu – Khác (1)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
-   "ok": true,
-   "count": 11
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-sheet-khac-3",
@@ -855,8 +855,8 @@
   {
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
-   "ok": true,
-   "count": 12
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-investor",
@@ -886,7 +886,7 @@
    "id": "nz-family",
    "name": "Google News – New Zealand – Bảo lãnh gia đình · Parent Boost",
    "ok": true,
-   "count": 5
+   "count": 6
   },
   {
    "id": "nz-residence",
@@ -904,7 +904,7 @@
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -915,8 +915,8 @@
   {
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
-   "ok": true,
-   "count": 30
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-sheet-chung-2",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -958,7 +958,7 @@
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
    "ok": true,
-   "count": 37
+   "count": 36
   },
   {
    "id": "cb-antigua",
@@ -1018,6 +1018,35 @@
    ],
    "si": true,
    "score": 9.0
+  },
+  {
+   "id": "19d80c47bc7e6d90",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Partner Visa Australia: 4 Costs, Hard Facts, New Charge - NRI Affairs",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlZ0NwUWd4YTA3cmEtc2IzVzZza2VTX3dJQkZWZi1fQTlsYzlTbTBDdS0xT0FXazNIT3h5S1NPYmQ1dnlpNkxSUjdxVmIxWkZuNEMxczBsOGF3UUhsdEZ2UHVsZHFaLThCY1c3UGEyV1FZZXpEY0NvcjM5bnR5eG8?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "NRI Affairs",
+   "country": "AU",
+   "type": "news",
+   "source": "au-partner",
+   "published": "2026-12-25T20:00:00+00:00",
+   "fetched": "2026-12-25T20:19:47.386510+00:00",
+   "visas": [
+    "partner"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
   },
   {
    "id": "cebb91fb90920412",
@@ -6007,6 +6036,31 @@
    "direction": null,
    "prio": true,
    "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "194bf4ce37075c5e",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Even a Bad Immigration System Is Still Good - Richard Hanania's Newsletter",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hZzVidHFSUWlhalRscW55a3dkaG4yUFNVczljNEZDaFZva2ZWakFHS3lLMndNdXNuR2hpaC1zdDZvbUlBWDA3LURjS0x1eURKMFlMX1ozMzh1eUxBM2l2eFpkTmdQOEdjU2dlbFVpWTNWbzA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Richard Hanania's Newsletter",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-family",
+   "published": "2026-12-23T11:11:31+00:00",
+   "fetched": "2026-12-25T20:19:47.386510+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
    "programs": [],
    "si": false,
    "score": 0.0
@@ -81424,6 +81478,31 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "c373efa4cfc21fde",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "New Immigrants Increasingly Choose Smaller Canadian Cities - ImmigCanada Immigration Consulting Services",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeERjQ3RPUEZfUGRLM0lwX2V3ajUyQmdpOURqRzd2dkxxWEFUZ0ZRbVdYMVlDdmVJd2pMclpVMTR2UnFoU2d6T2VOMF9BaFU5a0Y0Z2FzaFpJRW9INkJocXNmclFUb3JNcmxlMDJPUGtxSkhrMzlSdGJGcnZIUks4Qk9RNVVCUDdBQmJzOEd0ZG1faWZpV3IyWmdFN1BaODFubVVkSA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "ImmigCanada Immigration Consulting Services",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-pnp",
+   "published": "2026-12-01T08:00:00+00:00",
+   "fetched": "2026-12-25T20:19:47.386510+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": -1.5
   },
   {
    "id": "31659c946adfef6e",
