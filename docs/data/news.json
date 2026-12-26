@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T03:15:39.003515+00:00",
+ "updated": "2026-12-26T03:46:58.225266+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 26
+   "count": 25
   },
   {
    "id": "au-du-lich-vi",
@@ -459,8 +459,8 @@
   {
    "id": "ae-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch AE",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "au-skills-in-demand",
@@ -507,14 +507,14 @@
   {
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 12
   },
   {
    "id": "au-citizenship",
    "name": "Google News – Úc – Quốc tịch – Thường trú (PR)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "au-sheet-chung-1",
@@ -555,8 +555,8 @@
   {
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 7
   },
   {
    "id": "au-sheet-dau-tu-1",
@@ -573,8 +573,8 @@
   {
    "id": "us-eb5",
    "name": "Google News – Mỹ – EB-5 · Đầu tư định cư",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-eb-work",
@@ -592,7 +592,7 @@
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
    "ok": true,
-   "count": 11
+   "count": 12
   },
   {
    "id": "us-student",
@@ -603,8 +603,8 @@
   {
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 34
   },
   {
    "id": "us-visa-bulletin",
@@ -658,7 +658,7 @@
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "id": "us-sheet-khac-2",
@@ -730,7 +730,7 @@
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 39
+   "count": 38
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 39
+   "count": 38
   },
   {
    "id": "nz-smc",
@@ -897,8 +897,8 @@
   {
    "id": "nz-sheet-chung-1",
    "name": "Sheet – New Zealand – Chung các loại (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "nz-sheet-tay-nghe-1",
@@ -909,8 +909,8 @@
   {
    "id": "nz-sheet-dau-tu-1",
    "name": "Sheet – New Zealand – Đầu tư (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 8
   },
   {
    "id": "ae-sheet-chung-1",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "cb-grenada",
@@ -1018,6 +1018,35 @@
    ],
    "si": true,
    "score": 9.0
+  },
+  {
+   "id": "87e976ac01edb6ee",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Saudi Arabia extends tourist visa stay to 90 days, eases rules for GCC residents - Gulf News",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYjNTOVVsbUJzZjNoZElJN3IyYjZOei1vRmhUczhOeXNnTnJhd2s2RVYwcjRUQklUZThsX1hzMmhXU1lqSXJ1MDQ0UXJ1UXNlWjdCVlFuY3RDX0g1Zi0zdk0wSTBvTGxvcjA2NHlPY3JBZnUwSDJ3UDRnQ3B0d05Ub1lzektZcFRzTm5IbHBHaTJCWW1VTEYxUzRQdmhGb0xWclNUaEpMQ1UtYkNVb0ltTE1OUTJIMjlpVHBpMjVBQ25WZDJxdUdpWNIB3gFBVV95cUxQNzZORWh5d25hRXJ4TUtnbFZHRzBGYy1qZkMtejN4cFl5aTM5N2J5aXlJRTFXUlBMWGttQ1MwanJ0SkpoZF9DSmljamdLTTBPak9mRWN6TGZ2NllveFAwdmhfZVVKNjU5X19PVjBxZTA3VEFURHRwY1RrN0JzT3hJdnZGeTh2MzRIY2VMeVJUY0NaRGp5dVhMWlBETVo0eHRvTGdMa1BXckZ2Vk5EQWRnUjFJVTFYaVhjb284VGxPbXFOOThiWVRqbXdYc3VKTGVyZE54azl6M3pLa09wNWc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Gulf News",
+   "country": "US",
+   "type": "news",
+   "source": "us-visitor",
+   "published": "2026-12-26T03:22:41+00:00",
+   "fetched": "2026-12-26T03:46:58.225266+00:00",
+   "visas": [
+    "visitor"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "16042395758ffce2",
