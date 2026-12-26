@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:37:59.929476+00:00",
+ "updated": "2026-12-26T20:40:02.877741+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -550,7 +550,7 @@
    "id": "au-sheet-tay-nghe-3",
    "name": "Sheet – Úc – Tay nghề (3)",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "id": "au-sheet-tay-nghe-4",
@@ -735,8 +735,8 @@
   {
    "id": "ca-sheet-dau-tu-1",
    "name": "Sheet – Canada – Đầu tư (1)",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-sheet-dau-tu-2",
@@ -765,8 +765,8 @@
   {
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-work",
@@ -855,8 +855,8 @@
   {
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
-   "ok": true,
-   "count": 11
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-investor",
@@ -1032,7 +1032,7 @@
    "type": "news",
    "source": "nz-en",
    "published": "2026-12-26T20:24:20+00:00",
-   "fetched": "2026-12-26T20:37:59.929476+00:00",
+   "fetched": "2026-12-26T20:40:02.877741+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -1057,7 +1057,7 @@
    "type": "news",
    "source": "au-graduate",
    "published": "2026-12-26T20:00:00+00:00",
-   "fetched": "2026-12-26T20:06:05.393783+00:00",
+   "fetched": "2026-12-26T20:40:02.877741+00:00",
    "visas": [
     "graduate"
    ],
@@ -1086,7 +1086,7 @@
    "type": "news",
    "source": "au-en",
    "published": "2026-12-26T19:47:19+00:00",
-   "fetched": "2026-12-26T20:06:05.393783+00:00",
+   "fetched": "2026-12-26T20:40:02.877741+00:00",
    "visas": [
     "citizenship"
    ],
