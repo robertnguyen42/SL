@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T19:02:24.851067+00:00",
+ "updated": "2026-12-26T19:34:15.537990+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -291,8 +291,8 @@
   {
    "id": "au-en",
    "name": "Google News – Australia Immigration",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-gov",
@@ -568,7 +568,7 @@
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 22
+   "count": 21
   },
   {
    "id": "us-eb5",
@@ -652,13 +652,13 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 21
+   "count": 20
   },
   {
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "id": "us-sheet-khac-2",
@@ -1018,6 +1018,31 @@
    ],
    "si": true,
    "score": 9.0
+  },
+  {
+   "id": "081a4836711b5c3e",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "ESTA Dec 2027 75.000 call (ESTA271217C00075000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5zcDM2MkNGMkM0OHhxd3lweHdBMC1wREJOQ1dJX015aGlaREVxOTdCM3dkdFpoMHlncXBURHhrLVZpUXF6eVlRMktjbnJmejRzX3JrU3hBN1FjVVJGaUNZOVhHQ3IzZw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yahoo! Finance Canada",
+   "country": "CA",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-26T16:17:27+00:00",
+   "fetched": "2026-12-26T19:34:15.537990+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "1638827409810e00",
