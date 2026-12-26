@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T04:18:43.708227+00:00",
+ "updated": "2026-12-26T04:50:29.656944+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -405,14 +405,14 @@
   {
    "id": "ca-travel-vn",
    "name": "Google News – Du lịch CA cho công dân Việt Nam / ĐNA",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 34
+   "count": 35
   },
   {
    "id": "nz-travel-vn",
@@ -483,8 +483,8 @@
   {
    "id": "au-student",
    "name": "Google News – Úc – 500 · Du học",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-graduate",
@@ -525,8 +525,8 @@
   {
    "id": "au-sheet-chung-2",
    "name": "Sheet – Úc – Chung các loại (2)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-chung-3",
@@ -537,8 +537,8 @@
   {
    "id": "au-sheet-tay-nghe-1",
    "name": "Sheet – Úc – Tay nghề (1)",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-tay-nghe-2",
@@ -730,7 +730,7 @@
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 38
+   "count": 37
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -766,7 +766,7 @@
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "id": "eu-work",
@@ -838,7 +838,7 @@
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "id": "eu-sheet-khac-3",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 29
+   "count": 27
   },
   {
    "id": "nz-family",
@@ -958,7 +958,7 @@
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
    "ok": true,
-   "count": 35
+   "count": 31
   },
   {
    "id": "cb-antigua",
@@ -7289,6 +7289,35 @@
    "score": 4.5
   },
   {
+   "id": "5cde1dc1ebc2b0cb",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "Confirmed | The United States will allow foreign travelers to enter and leave without a U.S. visa if they present an electronic passport with ESTA authorization and are eligible for CBP screening - El Cronista",
+   "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxOdzJmeURXM1B2cTZ2M0Y0d0M5X2c4SW9kZGtLV1BPcFJyLXdsX0NQbUYwSGpxcDdTS01VUXlSS3RndkFxM2pyVTBqV04telI5NFpBdWliSGJ2UTFuVlVuSDVDMFVwWHUycnZ4b0thckQta0JpWjhoV1BkMU5obHBxZDN5VmRZUTVOSFpYVzlNRWdESnJ3ZWZZdDl3TXZycU02MXYzWkpwc0dxb3NIck43dnFwZFdfTTVqaWVWY0M4Unk2UlhZcExVR2JMSlhsUUZIOTl5X0tRS3hPSjU1YUVXdHhQVWI3LXp2LXQyaW1mWWJ3aGRfemRfWGRCUFFsenBfWlZpUi1nbGtTZ3h5NFRqekdIdlNXWjVuUUF4bGpJWkYyYXA0VFNObHJBdmlTa09jeFoxZW1Ob2swS3NtUXBZZzQtX094eUtvUXc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "El Cronista",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-23T00:35:15+00:00",
+   "fetched": "2026-12-26T04:50:29.656944+00:00",
+   "visas": [
+    "visitor"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "2bbe4e048e3d85d5",
    "src_group": null,
    "src_country": "US",
@@ -10856,6 +10885,35 @@
    "programs": [],
    "si": false,
    "score": 4.0
+  },
+  {
+   "id": "ff26b75cfcdfcee3",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "United States of America - Study Abroad 2027: 7 countries changing Student Visa And Work rules - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNmVxamRHZTZ6djJQbEZpR01xdjNMc21LOUhlYTgzSEJSczI0MTNkYm5tX1RiYk9XZy1HSEhJcFF4bXNvTUtBb21ZdjZmcnlOTUktLVVTMXpOMkxaQlZQbG9YcFZBNHFDTW5HektPck5wT3dfNW5wb19vTXU3QmdjZ1ZCY0dHdE1JVlU0bGZRUktJanVhNGNTajdJR3M1aW1kVDdlamZGd1dCUFdTUXAwS1ZLcTBJMVRpWjNDN2J5d2pJVzk2cV9FYWdZMFA5X2VJVS13a3NXazF1Nk04bDlDdmVqdWpJQU9n?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Economic Times",
+   "country": "US",
+   "type": "news",
+   "source": "eu-student",
+   "published": "2026-12-21T21:50:29+00:00",
+   "fetched": "2026-12-26T04:50:29.656944+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "7193b894be6209b9",
