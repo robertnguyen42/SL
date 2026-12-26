@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:30:33.490107+00:00",
+ "updated": "2026-12-26T19:02:24.851067+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -291,8 +291,8 @@
   {
    "id": "au-en",
    "name": "Google News – Australia Immigration",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-gov",
@@ -376,7 +376,7 @@
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
    "ok": true,
-   "count": 19
+   "count": 20
   },
   {
    "id": "cb-gov",
@@ -568,7 +568,7 @@
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 21
+   "count": 22
   },
   {
    "id": "us-eb5",
@@ -591,8 +591,8 @@
   {
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 13
   },
   {
    "id": "us-student",
@@ -657,14 +657,14 @@
   {
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 8
   },
   {
    "id": "us-sheet-khac-2",
    "name": "Sheet – Mỹ – Khác (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-express-entry",
@@ -682,7 +682,7 @@
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "id": "ca-student",
@@ -699,8 +699,8 @@
   {
    "id": "ca-family",
    "name": "Google News – Canada – Bảo lãnh gia đình",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 33
   },
   {
    "id": "ca-pr-citizenship",
@@ -711,8 +711,8 @@
   {
    "id": "ca-sheet-chung-1",
    "name": "Sheet – Canada – Chung các loại (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-sheet-chung-2",
@@ -753,8 +753,8 @@
   {
    "id": "eu-golden-visa",
    "name": "Google News – Châu Âu – Golden Visa · Đầu tư cư trú",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-citizenship-investment",
@@ -813,8 +813,8 @@
   {
    "id": "eu-sheet-chung-2",
    "name": "Sheet – Châu Âu – Chung các loại (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-sheet-dau-tu-1",
@@ -867,8 +867,8 @@
   {
    "id": "nz-business",
    "name": "Google News – New Zealand – Doanh nhân · Business Investor",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 3
   },
   {
    "id": "nz-student",
@@ -915,8 +915,8 @@
   {
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 34
   },
   {
    "id": "ae-sheet-chung-2",
@@ -945,8 +945,8 @@
   {
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 9
   },
   {
    "id": "cb-grenada",
@@ -1747,6 +1747,35 @@
    "fetched": "2026-12-26T10:49:45.833642+00:00",
    "visas": [
     "visitor"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "3b51f83278962dab",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Home Office bureaucracy throws UK-based Nigerian dad into immigration uncertainty - Peoples Gazette Nigeria",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdlprdExXNTRlbDB3UlczSG5fNnhjRm9lRGwtRGlGeEotT1V0bjV6LVl6cU12YTVZQWdmOGd5NGVDQ0dMeHdJanNaLVVXXzBQaUxjQ3pfWlZZQjV5bk5sZEYxQWE1MjZrNDl4MHl6UUlzQ2huR213X3o0Q05zZlJGZGYxTUpLYlpsQUYyT3dZRXJoV1F0LWI3NFlGNm9QZEZGR2xpQ2ViUzA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Peoples Gazette Nigeria",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-uk",
+   "published": "2026-12-26T07:23:53+00:00",
+   "fetched": "2026-12-26T19:02:24.851067+00:00",
+   "visas": [
+    "uk"
    ],
    "groups": [
     "khac"
@@ -4201,6 +4230,31 @@
    "groups": [
     "chung"
    ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "6d7acf3a07e71d3c",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "18770195.MC Purchase Info | Investment Information for CXB FONDTES LP-ESTA Stock - Yahoo Finance - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ubmttb1lqZWV5enRsWlNyVjNJOFhMVVFJVzVQYW1uTkxpc2VrMG40Y1FadTRITGpOTUlzSWplRms4b2VicEVsREdVSVB0M3RxeVVLUEdLeE1ubWRfYW8wRC0xLWQ5cDBNNjdJcmxR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yahoo! Finance Canada",
+   "country": "CA",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-24T09:53:05+00:00",
+   "fetched": "2026-12-26T19:02:24.851067+00:00",
+   "visas": [],
+   "groups": [],
    "lang": "en",
    "policy": false,
    "direction": null,
@@ -9404,6 +9458,31 @@
    "score": 9.0
   },
   {
+   "id": "acbccc5fac51a571",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "UK launches market engagement for £134M immigration biometrics support contract - Biometric Update",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZ2l5MEl4Zl93R2YxNXppWmM1bmZRUjNUOTkzZ2pNLXRadTZGZVhqbFRoRElxdkE2ajhub2d1bGtIUFc1R2xRcmQ3WV83VGViTDBNM2dPeWNnYVVXOXhMSjF1Q3RTQkhFLS1LWm9SS0RzdXhXV0xRQUVGOXpvSXNYQ01td0NjQlhGZXB4QlBDTmlrV2xWUkxibVRuZXZ3M0tiTW9ucW14YUFZNEJ4dktZTlp1TzhaOHFn?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Biometric Update",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-uk",
+   "published": "2026-12-22T19:50:00+00:00",
+   "fetched": "2026-12-26T19:02:24.851067+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
    "id": "a85e40ec7b37ec7e",
    "src_group": "dau-tu",
    "src_country": "US",
@@ -12854,6 +12933,31 @@
    "groups": [
     "chung"
    ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "ba46344dc15682a0",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "Belgium working holiday visa: who qualifies and how to apply - Expatica",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdkFoUWlaZDV4R2xBaV82U09ERzN1cmFGdEN3cEJTQjB0WXd5MHN6LWFlWDQxTGV0clVPM1Q3amZaRGNQeWJmWWVsdW1GblNONlgwdlJZc2VkMXM0bm5zYS1WUGs0elJMZ210b2ltWHZIdG80TERMTjI2LXZGOEFTbmZCQVI?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Expatica",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-21T16:54:59+00:00",
+   "fetched": "2026-12-26T19:02:24.851067+00:00",
+   "visas": [],
+   "groups": [],
    "lang": "en",
    "policy": false,
    "direction": null,
@@ -33541,6 +33645,31 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "a58e071cf7f21812",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Free Movement Weekly Immigration Newsletter #149 - Free Movement",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaWctNS1BVmtqNVdTX01BVzNlYXhNTDE1MEV4ZGJtU3p1eEp5ZGMzcU5meG5VNV8ySEl2bFpqSnhINEg3T1pIMDNnNG16bDB1TnBxNHd0RWtKR3VPRzlvdEFMWk5xekE2R2xMaFVjQzJXNzFBVzhhd1ZsalM1aG9uRFZB?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Free Movement",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-uk",
+   "published": "2026-12-15T16:01:37+00:00",
+   "fetched": "2026-12-26T19:02:24.851067+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "9c643a590e57ba91",
