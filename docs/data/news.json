@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:06:05.393783+00:00",
+ "updated": "2026-12-26T20:37:59.929476+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -387,8 +387,8 @@
   {
    "id": "cb-en",
    "name": "Google News – Quốc tịch đầu tư Caribe",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-travel-vn",
@@ -772,19 +772,19 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 40
+   "count": 36
   },
   {
    "id": "eu-student",
    "name": "Google News – Châu Âu – Du học châu Âu",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-family",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -1018,6 +1018,31 @@
    ],
    "si": true,
    "score": 9.0
+  },
+  {
+   "id": "983572bd1d353b75",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "Visa executive sues hotel over jewellery lost during World Cup - 1News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVmJyVXJlY1VBa3hKSW01bUVQQ0xWM0tUQ3ItLXA4VHVpVHQxYUFwdC1vM3dMZTNCTFBJLXV0NFdYcTRfaWdrYWtaclJiV1ZUMHhpZnNoZU9EOFZ5QlJoeVc0Y3dlU2VDNUFGYnFSbWFnSjljTmpOVGhZZUNJYkNzMzBPekFkejVzOU1HQVZfcHdySXAzdWxaem5Rb1VLZ0k?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "1News",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-26T20:24:20+00:00",
+   "fetched": "2026-12-26T20:37:59.929476+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "dbac76dc2ec684f6",
