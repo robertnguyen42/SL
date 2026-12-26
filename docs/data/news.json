@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T22:16:06.311016+00:00",
+ "updated": "2026-12-26T22:47:56.969557+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -405,8 +405,8 @@
   {
    "id": "ca-travel-vn",
    "name": "Google News – Du lịch CA cho công dân Việt Nam / ĐNA",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 3
   },
   {
    "id": "eu-travel-vn",
@@ -483,8 +483,8 @@
   {
    "id": "au-student",
    "name": "Google News – Úc – 500 · Du học",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "au-graduate",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 28
+   "count": 27
   },
   {
    "id": "au-partner",
@@ -519,8 +519,8 @@
   {
    "id": "au-sheet-chung-1",
    "name": "Sheet – Úc – Chung các loại (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "au-sheet-chung-2",
@@ -538,7 +538,7 @@
    "id": "au-sheet-tay-nghe-1",
    "name": "Sheet – Úc – Tay nghề (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-sheet-tay-nghe-2",
@@ -556,13 +556,13 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 21
+   "count": 22
   },
   {
    "id": "au-sheet-khac-1",
@@ -652,13 +652,13 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 21
+   "count": 22
   },
   {
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "id": "us-sheet-khac-2",
@@ -784,7 +784,7 @@
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 40
+   "count": 39
   },
   {
    "id": "eu-family",
@@ -916,7 +916,7 @@
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 35
+   "count": 34
   },
   {
    "id": "ae-sheet-chung-2",
@@ -1020,6 +1020,66 @@
    "score": 9.0
   },
   {
+   "id": "0f16ee6eac2552b2",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "(PNP) Technical Data (PNP:CA) - Stock Traders Daily",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZ2ctUmhscVZGNnJWdy1wUzF1aFduN3FwRUIyUlBjSDdsVVZfNGVwbGlwdmxEZmxITWhWSGhhMDlLeHR3VkdWem04WHZmLXFJMkxfM3ByMTdUQ3lhNnNfcjlnM1lHQ1gwT2NrbEs3Z2t1aGxYa1l1cTBlZmdCcGtzc0JR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Stock Traders Daily",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-pnp",
+   "published": "2026-12-26T22:22:50+00:00",
+   "fetched": "2026-12-26T22:47:56.969557+00:00",
+   "visas": [
+    "pnp"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "ca-pnp"
+   ],
+   "si": true,
+   "score": 3.5
+  },
+  {
+   "id": "c2175aedfe1f86e9",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia Invites Foreigners In 3 Trade Occupations for Permanent Residency - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbndaU2ZBUmIxQloxM1B6b0wxRnpacjMzQlpxTWc2aEhSRU5MNUpRanVSanl4d2N2eXk2cHhLdVF3Z2FhdzhhNUphcnhXNklGc3lENlYzTXNxTVlsaUtpc3F2N2wwXzF2Y3FOVUhvdG5USy1CcFVuWTFNelRtRGl2eUMwdGo0aTR1WWp4cm9kbjlSVUh5empja2xZelJrdw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "AU",
+   "type": "news",
+   "source": "au-citizenship",
+   "published": "2026-12-26T22:16:47+00:00",
+   "fetched": "2026-12-26T22:47:56.969557+00:00",
+   "visas": [
+    "citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "a422ae360ef02fd2",
    "src_group": null,
    "src_country": "AU",
@@ -1121,6 +1181,35 @@
    ],
    "groups": [
     "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "067ba14e41bff088",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "The United States will allow foreign visitors to enter and leave without a visa if they have an ESTA authorization and meet admissibility requirements - El Cronista",
+   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQX2xTMHJJbXk0T2lPUm03SUNaSmxwTnFGa2ZndXVhc3VKS1lodzBlSUI0Z3JzcEpVbjBPdjk5angwQWJkNjYwYVdRSE9TcXBFYndzRnptdzNyVHhEOFd4ZlRYVmVNSERYRlNIVUs0LWxyQTRpTGNKVUtiSElqWFlLN0dLbXhLdDd2WTZ5Q3dKSnFPa0hCMEJOcEpLZEVDWlI2UTdNZGVHRmZ3QXNPeTV2bFNKcWR2Y2pKUXllZUZSZFpnc09DWENSQ2ZNUjdHVmlwbFlLQjgtMnJ6ZGJiS1AxbVRqNm1CTmxZeDNMT3V6YnNQOVdmWU5JckFpRVJfajY1NjJJSkt4ZEVzelVCUGUwZkRWSnNwWGdvZFFN?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "El Cronista",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-26T18:52:56+00:00",
+   "fetched": "2026-12-26T22:47:56.969557+00:00",
+   "visas": [
+    "visitor"
+   ],
+   "groups": [
+    "khac"
    ],
    "lang": "en",
    "policy": false,
@@ -31885,6 +31974,36 @@
    ],
    "si": true,
    "score": 3.5
+  },
+  {
+   "id": "6beeecf40b7df326",
+   "src_group": "chung",
+   "src_country": "CA",
+   "title": "Canada Lists Key Document Visitor Visa Applicants Must Submit - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVEx1b2dzMDJMU3JyNUpZWkpqUFJvODBGX3FqNDVQM0h1UUdBbVRDU0VQNGFXdmpYcmd1d3pRX3hydzE3a3RZYV8zN2JpbnZEYUVpMV9PcmJJYk1kRDBQbGdBQ0N4RUpnRlVQM3NpZENnM0s4NG14ek41WmZJdURRd1R6bk84QmtSSGV0cGZKWWNlRzBvRmln?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-chung-1",
+   "published": "2026-12-16T08:00:00+00:00",
+   "fetched": "2026-12-26T22:47:56.969557+00:00",
+   "visas": [
+    "visitor"
+   ],
+   "groups": [
+    "chung",
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "f62f9969a55d25cc",
