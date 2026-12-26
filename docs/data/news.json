@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T01:38:27.343358+00:00",
+ "updated": "2026-12-26T02:10:11.950991+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -525,8 +525,8 @@
   {
    "id": "au-sheet-chung-2",
    "name": "Sheet – Úc – Chung các loại (2)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-chung-3",
@@ -562,7 +562,7 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 26
+   "count": 25
   },
   {
    "id": "au-sheet-khac-1",
@@ -645,8 +645,8 @@
   {
    "id": "us-sheet-dau-tu-1",
    "name": "Sheet – Mỹ – Đầu tư (1)",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-sheet-dau-tu-2",
@@ -657,8 +657,8 @@
   {
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
-   "ok": true,
-   "count": 8
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-sheet-khac-2",
@@ -693,8 +693,8 @@
   {
    "id": "ca-work",
    "name": "Google News – Canada – Work Permit · Lao động",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-family",
@@ -790,7 +790,7 @@
    "id": "eu-family",
    "name": "Google News – Châu Âu – Đoàn tụ gia đình",
    "ok": true,
-   "count": 38
+   "count": 40
   },
   {
    "id": "eu-schengen",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -3878,6 +3878,31 @@
    "programs": [],
    "si": false,
    "score": 4.0
+  },
+  {
+   "id": "d1b5e0ff77cd9e5d",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "EU Commission reviews all 64 visa-free partners, aims to tighten Georgia visa sanctions - INSIGHT EU MONITORING",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNemFfN2d1b0FvRGw1YmV2aHBZV0ZYRXBKWmg5ckJSUzFLWEVibXlNSWhQVnYzNk1vSF9qN2RpOXVuVGpDM09VSTI1b05MMWdtZXo5LWVCT29FNlkxSTFRcjcyeUxJZzhYZ2pYN0ZtUlgwQ0pIRzdHeFFoX1oxaGpkVkVfNzRDZnhHOThXNXlBSHFaWmd2RzZtbWFHbDZXeGhNMVE1N2QxZ29ReGFULXhxVl9BdzVlU21VYjQ2bW9fTi0tbk1pLWFaR2JRbkdudGM1WFBaV0hPSFZEMWx2dFpIbVJCYlhkMkU?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "INSIGHT EU MONITORING",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-citizenship-investment",
+   "published": "2026-12-23T23:32:31+00:00",
+   "fetched": "2026-12-26T02:10:11.950991+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "66120f8aaf307280",
