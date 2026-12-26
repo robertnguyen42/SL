@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T16:23:04.622877+00:00",
+ "updated": "2026-12-26T16:54:57.261959+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 22
+   "count": 21
   },
   {
    "id": "us-sheet-khac-1",
@@ -700,7 +700,7 @@
    "id": "ca-family",
    "name": "Google News – Canada – Bảo lãnh gia đình",
    "ok": true,
-   "count": 31
+   "count": 33
   },
   {
    "id": "ca-pr-citizenship",
@@ -837,14 +837,14 @@
   {
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 39
+   "count": 40
   },
   {
    "id": "nz-smc",
@@ -885,8 +885,8 @@
   {
    "id": "nz-family",
    "name": "Google News – New Zealand – Bảo lãnh gia đình · Parent Boost",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-residence",
@@ -904,13 +904,13 @@
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "nz-sheet-dau-tu-1",
    "name": "Sheet – New Zealand – Đầu tư (1)",
-   "ok": true,
-   "count": 8
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-sheet-chung-1",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -981,8 +981,8 @@
   {
    "id": "cb-regional",
    "name": "Google News – Caribe – Quy định chung CBI Caribe (ECCB, OECS, EU/Mỹ)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   }
  ],
  "items": [
@@ -1018,6 +1018,64 @@
    ],
    "si": true,
    "score": 9.0
+  },
+  {
+   "id": "1638827409810e00",
+   "src_group": null,
+   "src_country": "US",
+   "title": "List of US Companies With Most H-1B Visa Approvals in 2026 - Newsweek",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQLTZPTWZ2SmNYeGprdmxBTnQ4TE1aM0puS1MtclZOejVHbi05VzhscUZyaFlucVl3Q3J3QkpRdzNCcVR2WUJTTElkNGRnOUtDdFdkanQzakFIN1o3aklSLVdybXI0cmwyZGNyd3c5WnhuY3k5MG1WRXNEUDBlUjN6bThB?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Newsweek",
+   "country": "US",
+   "type": "news",
+   "source": "us-h1b",
+   "published": "2026-12-26T15:27:00+00:00",
+   "fetched": "2026-12-26T16:54:57.261959+00:00",
+   "visas": [
+    "h1b"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "8346ac59908f989b",
+   "src_group": "khac",
+   "src_country": "EU",
+   "title": "Costa Rica Digital Nomad Visa: The $3,000 a Month Test, the $100 Fee and the 180-Day Renewal Rule - stupidDOPE",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxON3cxY0E3OFIteDZoTDJ2WWcwV0dRV2VUa2FuekdaRVJyYUhvT1B2cUlUTXFObng0Xy1VRkJSQ1drYnpHMTd3T3dydDZ0ZnJDT3U3X3M1bGJNZmxZWnhZam5GdG1xZEFqaDdtVDd4Zk00OTk3SHU2U0lYemR3cVhYaHQ2T1ZpbEJ1R2RZSGpB?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "stupidDOPE",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-khac-3",
+   "published": "2026-12-26T15:16:40+00:00",
+   "fetched": "2026-12-26T16:54:57.261959+00:00",
+   "visas": [
+    "digital-nomad"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "146ad4248e310e65",
@@ -1462,6 +1520,35 @@
    "fetched": "2026-12-26T15:19:17.316360+00:00",
    "visas": [],
    "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "7579ff86461c3672",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Switzerland Opens 8,500 Work Permit Slots for Foreigners in 2027, Shares Categories - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSGN6bVg1QUFTZmlnM2tQMGYyZjI3dWMtMnYzdFVwaXRzUGFhdlhqblY0NkFwa1g2ekRSTlhhRXJJdWQ0aGMxaWd6TTNzeGVkeHRCbHJBNV85elE1MVRSLUtCRzhucDZ2NDQwSmU1ckZsTkFhTzBIeldtXzBFd2ptYTU5NW5keVNmS2drV0VyYWh4RTZfdF9XOTV0X1VhaWFtcDBqUkN5UjN6TTQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-work",
+   "published": "2026-12-26T10:46:24+00:00",
+   "fetched": "2026-12-26T16:54:57.261959+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "khac"
+   ],
    "lang": "en",
    "policy": false,
    "direction": null,
@@ -6400,6 +6487,35 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "e119b21c98eb1cb4",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "This Laurier international student found 'a place to call home' through university's holiday program - CBC",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSGxia0dnRHMwWFhZTnJiRDR1bEkyUktRTXhiVUZoWExUODdSQXVTMnNNWmRaZGhhQTlxc3BzOGJ2R19NUFYxeDlqeUpzYTVXS0pPQUN4djlpTU1JQ2Vzb1VYcjBpMk9QX2h3RU0wQW5iRTJKalphTkY0UlVSSFI4WTU1el9uSWxHN3NCUFgxWHM0bHFkV1VpSFNjcXRZUUFEWmpOY0dyYmE4OE9LMnc0X3Zn?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "CBC",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-student",
+   "published": "2026-12-23T15:54:53+00:00",
+   "fetched": "2026-12-26T16:54:57.261959+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "58a3b38572e8f34e",
