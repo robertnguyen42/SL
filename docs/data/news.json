@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T03:13:41.379521+00:00",
+ "updated": "2026-12-26T03:15:39.003515+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -459,8 +459,8 @@
   {
    "id": "ae-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch AE",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-skills-in-demand",
@@ -507,14 +507,14 @@
   {
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
-   "ok": true,
-   "count": 12
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-citizenship",
    "name": "Google News – Úc – Quốc tịch – Thường trú (PR)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-chung-1",
@@ -555,8 +555,8 @@
   {
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
-   "ok": true,
-   "count": 7
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-dau-tu-1",
@@ -573,8 +573,8 @@
   {
    "id": "us-eb5",
    "name": "Google News – Mỹ – EB-5 · Đầu tư định cư",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-eb-work",
@@ -603,8 +603,8 @@
   {
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
-   "ok": true,
-   "count": 34
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-visa-bulletin",
@@ -1032,7 +1032,7 @@
    "type": "news",
    "source": "us-travel-vn",
    "published": "2026-12-26T02:34:40+00:00",
-   "fetched": "2026-12-26T02:41:55.719302+00:00",
+   "fetched": "2026-12-26T03:15:39.003515+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -1057,7 +1057,7 @@
    "type": "news",
    "source": "us-sheet-dau-tu-1",
    "published": "2026-12-26T01:47:38+00:00",
-   "fetched": "2026-12-26T02:41:55.719302+00:00",
+   "fetched": "2026-12-26T03:15:39.003515+00:00",
    "visas": [
     "eb5"
    ],
@@ -3948,7 +3948,7 @@
    "type": "news",
    "source": "eu-citizenship-investment",
    "published": "2026-12-23T23:32:31+00:00",
-   "fetched": "2026-12-26T02:10:11.950991+00:00",
+   "fetched": "2026-12-26T03:15:39.003515+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
