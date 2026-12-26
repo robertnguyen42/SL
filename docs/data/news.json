@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T17:58:43.363528+00:00",
+ "updated": "2026-12-26T18:30:33.490107+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -526,7 +526,7 @@
    "id": "au-sheet-chung-2",
    "name": "Sheet – Úc – Chung các loại (2)",
    "ok": true,
-   "count": 36
+   "count": 37
   },
   {
    "id": "au-sheet-chung-3",
@@ -591,8 +591,8 @@
   {
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
-   "ok": true,
-   "count": 13
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-student",
@@ -657,14 +657,14 @@
   {
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
-   "ok": true,
-   "count": 8
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-sheet-khac-2",
    "name": "Sheet – Mỹ – Khác (2)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-express-entry",
@@ -699,8 +699,8 @@
   {
    "id": "ca-family",
    "name": "Google News – Canada – Bảo lãnh gia đình",
-   "ok": true,
-   "count": 34
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-pr-citizenship",
@@ -711,8 +711,8 @@
   {
    "id": "ca-sheet-chung-1",
    "name": "Sheet – Canada – Chung các loại (1)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-sheet-chung-2",
@@ -753,8 +753,8 @@
   {
    "id": "eu-golden-visa",
    "name": "Google News – Châu Âu – Golden Visa · Đầu tư cư trú",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-citizenship-investment",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 36
+   "count": 35
   },
   {
    "id": "eu-student",
@@ -813,8 +813,8 @@
   {
    "id": "eu-sheet-chung-2",
    "name": "Sheet – Châu Âu – Chung các loại (2)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-sheet-dau-tu-1",
@@ -867,8 +867,8 @@
   {
    "id": "nz-business",
    "name": "Google News – New Zealand – Doanh nhân · Business Investor",
-   "ok": true,
-   "count": 3
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-student",
@@ -915,8 +915,8 @@
   {
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
-   "ok": true,
-   "count": 33
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-sheet-chung-2",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -945,8 +945,8 @@
   {
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "cb-grenada",
@@ -1105,6 +1105,33 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "ad38a24529c536d7",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "'If Job Is Important, Stay in US': Indian H-1B Workers Told Not to Travel as Visa Appointment Crisis Drags On - International Business Times Australia",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM0tZZHZHVElxLWFQVTdfWmx1MVU4Q01WTk5ZTTJKTEFPaVVVTVB0UUFKSncxTjhRTHVSY0lEUE0yTG00bjVVcmlfbS1vWmhhTU42Ul9xVFJfckF6Yk9FS3JSZXBab0JSel9TeFp1OVBJNmgxTFRvTmltci1NSnh0UHY0N09SSUs1Z0xteV9zdno1Zw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "International Business Times Australia",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-2",
+   "published": "2026-12-26T13:52:50+00:00",
+   "fetched": "2026-12-26T18:30:33.490107+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "c6aedb40e358cd65",
@@ -26636,6 +26663,38 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "07499f9df3fa1ea6",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "BC PNP Draw Dec 17, 2026: 273+ Health & Trades Invites - ImmigCanada Immigration Consulting Services",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPS1pFcFlmZ0RqUHlWcUUySnpHVHczSmJSMXo0UnJYMi1yeHY3V0xjcU9xeGloUTA5WVY5amRidjEwdWtocE9VVGxtVWJfMDR6WGZJSWl0Y3dteGZmbjZTaTBtSGZWbGg5aWk2WGc1ZFhFR0xIZE8wRmVYZVgtUlVFcHE0aUlTcE94dHFQMVBYbDJndkZvOFNIM3RJZnNhdDdSQ2VoQmVBd2tYa2VucDBpdA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "ImmigCanada Immigration Consulting Services",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-pnp",
+   "published": "2026-12-17T08:00:00+00:00",
+   "fetched": "2026-12-26T18:30:33.490107+00:00",
+   "visas": [
+    "express-entry",
+    "pnp"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [
+    "ca-pnp"
+   ],
+   "si": true,
+   "score": 4.5
   },
   {
    "id": "7590165ac6438981",
