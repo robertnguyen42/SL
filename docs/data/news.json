@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:18:04.721094+00:00",
+ "updated": "2026-12-26T10:49:45.833642+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 26
+   "count": 25
   },
   {
    "id": "au-du-lich-vi",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 30
+   "count": 28
   },
   {
    "id": "au-partner",
@@ -652,13 +652,13 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 22
+   "count": 21
   },
   {
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "id": "us-sheet-khac-2",
@@ -730,7 +730,7 @@
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 33
+   "count": 32
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 25
+   "count": 26
   },
   {
    "id": "eu-student",
@@ -849,14 +849,14 @@
   {
    "id": "nz-smc",
    "name": "Google News – New Zealand – Skilled Migrant · Định cư tay nghề",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
-   "ok": true,
-   "count": 11
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-investor",
@@ -915,8 +915,8 @@
   {
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
-   "ok": true,
-   "count": 29
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-sheet-chung-2",
@@ -970,7 +970,7 @@
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
    "ok": true,
-   "count": 32
+   "count": 33
   },
   {
    "id": "cb-dominica",
@@ -1106,6 +1106,35 @@
    "programs": [],
    "si": false,
    "score": 1.5
+  },
+  {
+   "id": "49b275668b4ae535",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Saudi Arabia extends single-entry tourist visa stay to 90 days - Somoy News",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXYm01ZHZiNXBuUmRXMnNlQUVfMlVRQzdackJUMjhTclZ6UDg4NURMSVNUb3ZsYW9ZSXlrZHRRUWFHYUowVmNoYW9FM3Zrdm1aemF4VWViRFNwdkhURmxQRS1wX29EZ3l4aldLVQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Somoy News",
+   "country": "US",
+   "type": "news",
+   "source": "us-visitor",
+   "published": "2026-12-26T07:44:11+00:00",
+   "fetched": "2026-12-26T10:49:45.833642+00:00",
+   "visas": [
+    "visitor"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "37b2ef65b8b0a0f4",
@@ -29886,6 +29915,35 @@
    "fetched": "2026-12-16T11:15:19.901621+00:00",
    "visas": [],
    "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "aaf0de5c3292d282",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Man refused Australian citizenship due to AVO & domestic violence offences - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTDF0TmlVOGlvRWVSS2V3VWZ0WV9mNU4zaXRjSjZqNlpvYXFQTGNUTDNjcThYeEJTVE5EOGxhbFVrOW8wcFZUWE9zSF9zQ2RvZllOa0RPaVJLRjBtSzBWN2F3d1EzMlhUY20zLVQ0QjRteFA3TXpLQnFoaWNPZnpESWp1b2x1RnAyb0h0MnpJRFZzRlE5R3Aya19NbDRubUxqRUhsNnp4dU1pVWowbEtKRnl1MlZJeHVPZG5iZkE3aEp4X0tkVndnS2JPQl94bjA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal 500",
+   "country": "AU",
+   "type": "news",
+   "source": "au-citizenship",
+   "published": "2026-12-16T10:46:59+00:00",
+   "fetched": "2026-12-26T10:49:45.833642+00:00",
+   "visas": [
+    "citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
    "lang": "en",
    "policy": false,
    "direction": null,
