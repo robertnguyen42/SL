@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:11:53.206896+00:00",
+ "updated": "2026-12-26T21:43:42.875753+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 27
+   "count": 25
   },
   {
    "id": "au-du-lich-vi",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 29
+   "count": 28
   },
   {
    "id": "au-partner",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 20
+   "count": 22
   },
   {
    "id": "us-sheet-khac-1",
@@ -730,7 +730,7 @@
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 28
+   "count": 27
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 36
+   "count": 35
   },
   {
    "id": "eu-student",
@@ -784,7 +784,7 @@
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 40
+   "count": 39
   },
   {
    "id": "eu-family",
@@ -873,8 +873,8 @@
   {
    "id": "nz-student",
    "name": "Google News – New Zealand – Du học NZ",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "id": "nz-post-study",
@@ -904,7 +904,7 @@
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -916,7 +916,7 @@
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 35
+   "count": 34
   },
   {
    "id": "ae-sheet-chung-2",
@@ -970,7 +970,7 @@
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
    "ok": true,
-   "count": 32
+   "count": 33
   },
   {
    "id": "cb-dominica",
@@ -1018,6 +1018,35 @@
    ],
    "si": true,
    "score": 9.0
+  },
+  {
+   "id": "a422ae360ef02fd2",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia Names 4 Occupations Where Foreigners Got Zero Permanent Residency Invitations - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQc2lCNVRLYzJsdDJvVEZ0V3g1QUlzZEVJTUh4Qnlhdy1WVXRoakJ1YVExcEFVWFpudjI4bE9pSFZ4ekZpcDg3dzZZTWlkcndabWwzS0pwSXh0OHhjazBpQlk1ZzhYTFRYUlc5UGxPZVpnSHYtLWxncTdMWDdMR3NlYVVyamFBanJYWk1MaW9TeTFSZ0xYU3B2SU0zUFNTaWZBS2Vtd0Rfb05DbWVW?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "AU",
+   "type": "news",
+   "source": "au-skilled",
+   "published": "2026-12-26T21:35:57+00:00",
+   "fetched": "2026-12-26T21:43:42.875753+00:00",
+   "visas": [
+    "citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "983572bd1d353b75",
@@ -1126,6 +1155,35 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "88aa0132ac9dddfe",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "The 10 most expensive New Zealand homes sold in 2026: A $56m sale, Jason Momoa and golden visas - NZ Herald",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQWFpKczk4OFh2YmlJM3pRYXlSeS1kM3YzaVd4VF93U1FLTzRGLU1taUxwVVBjbW9GOUVfMGEwcXo0NWpjRFQ5MlpYdy1JbFJ4bFZCSXpyYjRsaWdEa0t0NklNU21JN0hjTUtzdVJhdG03bG9MODg2R2FrQVZFTGI3enN3UjVTM29WbHZhaC1FYkl3R0pURlBWc0N0UXFFQjN1MTVtNWtwYVk4VzlfZm5hWV8xWkEwUmdlVWtzTjYtT1NEZ2ZUX3V4VnBhVC1mVXgyeURGN2FrV2M5VWlMbVJ3Z0hSZWJqRFJWbURqdjNpQQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "NZ Herald",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-26T16:00:21+00:00",
+   "fetched": "2026-12-26T21:43:42.875753+00:00",
+   "visas": [
+    "investor"
+   ],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
   },
   {
    "id": "1638827409810e00",
@@ -7941,6 +7999,35 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "6decb8c0cf06f6a5",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "EU plans ETIAS launch for second quarter of 2027 - Travel Daily News International",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5Bd2xMLVhVbkdJbDBZeS1SaUlmc2t5TTRQQW1xOXRUYTQwTXd0cjZsX1h2Q291N0pDRDZPZTVoTkxmUUNJdERpVlE0RWhuUFBSelVnQkh6QkVBaXlMaG11MUVVOHZMamVPYXRBdmh1Z1M4TF9ORFRaakVFNA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Travel Daily News International",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-schengen",
+   "published": "2026-12-23T09:15:44+00:00",
+   "fetched": "2026-12-26T21:43:42.875753+00:00",
+   "visas": [
+    "schengen"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "4d17b220859915e8",
