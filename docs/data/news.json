@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T13:13:31.037142+00:00",
+ "updated": "2026-12-27T13:45:15.054390+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 34
+   "count": 35
   },
   {
    "id": "au-travel-vn",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 34
+   "count": 33
   },
   {
    "id": "au-du-lich-vi",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 27
+   "count": 26
   },
   {
    "id": "au-partner",
@@ -550,7 +550,7 @@
    "id": "au-sheet-tay-nghe-3",
    "name": "Sheet – Úc – Tay nghề (3)",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "id": "au-sheet-tay-nghe-4",
@@ -568,7 +568,7 @@
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 21
+   "count": 22
   },
   {
    "id": "us-eb5",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 19
+   "count": 20
   },
   {
    "id": "us-sheet-khac-1",
@@ -663,8 +663,8 @@
   {
    "id": "us-sheet-khac-2",
    "name": "Sheet – Mỹ – Khác (2)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-express-entry",
@@ -681,8 +681,8 @@
   {
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
-   "ok": true,
-   "count": 14
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-student",
@@ -747,8 +747,8 @@
   {
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
-   "ok": true,
-   "count": 22
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-golden-visa",
@@ -916,7 +916,7 @@
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "id": "ae-sheet-chung-2",
@@ -1076,6 +1076,33 @@
    "programs": [],
    "si": false,
    "score": 1.0
+  },
+  {
+   "id": "55fb645626d3b4bb",
+   "src_group": "tay-nghe",
+   "src_country": "CA",
+   "title": "Francophone Immigration Outside Quebec: 2026 StatCan Data - ImmigCanada Immigration Consulting Services",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSHlqSFNnRk9qTTlLX2E0ZUhfZFAyVTV4NVlNZG04dl9QTmZkM3lHZkN6UXdKb090U2hDUFRHc0VXM2Nka0I2NHR4c3ZwZHFVWDNFemtUdXlQTTRhaHFEMmpSMmVMRmd3QjRUaHhLR3V5eGF5RW9iZjlUT0dYdkM1WUo1d1dYM0tER20xUFRPQ0o3ODZnX3BMYktjb0x2b3h6U3VYblpROXpIT3g0QTRF?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "ImmigCanada Immigration Consulting Services",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-tay-nghe-2",
+   "published": "2026-12-27T10:45:23+00:00",
+   "fetched": "2026-12-27T13:45:15.054390+00:00",
+   "visas": [],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "94dfcb625e3a903a",
@@ -1394,6 +1421,35 @@
    "programs": [],
    "si": false,
    "score": 1.5
+  },
+  {
+   "id": "8bdaffbaf46296c3",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada Study Permit Cap 2027: 403,000 Permits and the 309,670 Application Ceiling - stupidDOPE",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM045V2V4aFBldzhibkZ0amFkRXp5Sm51WEdXOGNqQkRDeW90amc2ZFJrS29HTkI3QndZYU5uOW4tTTN5T2hMSWxXcW1vR1p6N1V1a2E4UnVKX0Zsd0ctYjFTVUFVQ3FaU1hWZzQwM0kwM3BtRjFNSTJOaUQ5VVRrUVB4QmVhWjVCNWQzZkJBWVFwOUVmakFnVHNzbkNvVFFpdmhYOW9leGFNejJLREVlYQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "stupidDOPE",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-student",
+   "published": "2026-12-27T04:21:43+00:00",
+   "fetched": "2026-12-27T13:45:15.054390+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "0d45d9d104a9c6d5",
