@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T15:52:14.521290+00:00",
+ "updated": "2026-12-27T16:23:59.858498+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -346,7 +346,7 @@
    "id": "au-gov-minister",
    "name": "Bộ trưởng Nội vụ / Di trú Úc",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "id": "us-gov-uscis",
@@ -472,7 +472,7 @@
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "au-skilled",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 27
+   "count": 26
   },
   {
    "id": "au-partner",
@@ -532,7 +532,7 @@
    "id": "au-sheet-chung-3",
    "name": "Sheet – Úc – Chung các loại (3)",
    "ok": true,
-   "count": 1
+   "count": 2
   },
   {
    "id": "au-sheet-tay-nghe-1",
@@ -568,7 +568,7 @@
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 24
+   "count": 25
   },
   {
    "id": "us-eb5",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 19
+   "count": 20
   },
   {
    "id": "us-sheet-khac-1",
@@ -717,8 +717,8 @@
   {
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
-   "ok": true,
-   "count": 27
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 25
+   "count": 22
   },
   {
    "id": "eu-golden-visa",
@@ -784,7 +784,7 @@
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 36
+   "count": 37
   },
   {
    "id": "eu-family",
@@ -886,7 +886,7 @@
    "id": "nz-family",
    "name": "Google News – New Zealand – Bảo lãnh gia đình · Parent Boost",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "nz-residence",
@@ -1018,6 +1018,64 @@
    ],
    "si": true,
    "score": 9.0
+  },
+  {
+   "id": "6b4d204541a2a31f",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Germany Mentions Educational Qualifications Foreign Workers Need to Obtain EU Blue Cards - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORXoyWUJmSmQtbUZjTkhPcTJPREczN2xUaE9QWE1YandJdXpReEVpMDFnVGpHVnNwWFIxemZ1UGFNTlFGcnNlQXE1djdyVFJrNVhwYThtMDNIOGM4aWRSZkdEQmRtb3hYU0Q5NjdIV3U2bWRqRjF1X0pyWlgyWEhJTndMazhZU1Z2cEhKbUdLS3NzdUI0T2ZtNzF2cGJ5ZWR6b3AwMkRrRlNJSzk2X2FkN1l1Nk8?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-blue-card",
+   "published": "2026-12-27T15:53:45+00:00",
+   "fetched": "2026-12-27T16:23:59.858498+00:00",
+   "visas": [
+    "blue-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "6a9c641a64b504d7",
+   "src_group": "khac",
+   "src_country": "EU",
+   "title": "Namibia Digital Nomad Visa: Income Test, Fee and How to Apply by Email - stupidDOPE",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9VSTBTdVlNMV9hX2FhTDBOWk0tenQyOEFCT2UxcFVxeHBiMU1BdUZONmlGa1lfTzRmWHBzbjAzMUdmSWlVbUpRMjcxZkZJN0lfcnFDWTV1allZTy1TLXAyZlAyanlSY21tcUE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "stupidDOPE",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-khac-3",
+   "published": "2026-12-27T15:18:23+00:00",
+   "fetched": "2026-12-27T16:23:59.858498+00:00",
+   "visas": [
+    "digital-nomad"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "2fde193c12df91a1",
