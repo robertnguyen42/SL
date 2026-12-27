@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T07:52:57.852208+00:00",
+ "updated": "2026-12-27T08:24:48.051857+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -370,13 +370,13 @@
    "id": "ca-gov-canada",
    "name": "Canada.ca – Di trú",
    "ok": true,
-   "count": 5
+   "count": 4
   },
   {
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
    "ok": true,
-   "count": 19
+   "count": 18
   },
   {
    "id": "cb-gov",
@@ -412,19 +412,19 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 33
+   "count": 32
   },
   {
    "id": "nz-travel-vn",
    "name": "Google News – Du lịch NZ cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   {
    "id": "ae-travel-vn",
    "name": "Google News – Du lịch AE cho công dân Việt Nam / ĐNA",
-   "ok": true,
-   "count": 7
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-du-lich-vi",
@@ -466,7 +466,7 @@
    "id": "au-skills-in-demand",
    "name": "Google News – Úc – 482 · Tay nghề tạm trú (Skills in Demand)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "au-employer",
@@ -496,13 +496,13 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 26
+   "count": 27
   },
   {
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
    "ok": true,
-   "count": 20
+   "count": 19
   },
   {
    "id": "au-parent",
@@ -526,7 +526,7 @@
    "id": "au-sheet-chung-2",
    "name": "Sheet – Úc – Chung các loại (2)",
    "ok": true,
-   "count": 39
+   "count": 37
   },
   {
    "id": "au-sheet-chung-3",
@@ -562,13 +562,13 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 17
+   "count": 16
   },
   {
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 22
+   "count": 20
   },
   {
    "id": "us-eb5",
@@ -592,7 +592,7 @@
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
    "ok": true,
-   "count": 13
+   "count": 12
   },
   {
    "id": "us-student",
@@ -682,7 +682,7 @@
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
    "ok": true,
-   "count": 15
+   "count": 14
   },
   {
    "id": "ca-student",
@@ -700,7 +700,7 @@
    "id": "ca-family",
    "name": "Google News – Canada – Bảo lãnh gia đình",
    "ok": true,
-   "count": 33
+   "count": 32
   },
   {
    "id": "ca-pr-citizenship",
@@ -718,7 +718,7 @@
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
    "ok": true,
-   "count": 31
+   "count": 28
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -730,7 +730,7 @@
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 25
+   "count": 24
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 24
+   "count": 23
   },
   {
    "id": "eu-golden-visa",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 35
+   "count": 34
   },
   {
    "id": "eu-student",
@@ -784,13 +784,13 @@
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 37
+   "count": 36
   },
   {
    "id": "eu-family",
    "name": "Google News – Châu Âu – Đoàn tụ gia đình",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-schengen",
@@ -856,7 +856,7 @@
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "id": "nz-investor",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 27
+   "count": 26
   },
   {
    "id": "nz-family",
@@ -916,7 +916,7 @@
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 35
+   "count": 32
   },
   {
    "id": "ae-sheet-chung-2",
@@ -958,7 +958,7 @@
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
    "ok": true,
-   "count": 37
+   "count": 34
   },
   {
    "id": "cb-antigua",
@@ -970,7 +970,7 @@
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
    "ok": true,
-   "count": 33
+   "count": 32
   },
   {
    "id": "cb-dominica",
@@ -1018,6 +1018,35 @@
    ],
    "si": true,
    "score": 9.0
+  },
+  {
+   "id": "ab1b317032112812",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Austria Red-White-Red Card Salary 2027: Blue Card and Key Worker Thresholds - stupidDOPE",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVFZBUE40YWR3OXhYTG1sR05QSS1BUF9kajRHZ3hSRU55QmJTa0lVa3VOc3FWb0xMWWJmSVJRYmZUeWc5cHFyeGxDRG9pRXhSQXZMY2JQQXdLQnVmZHh0OVVraFlHb0lTRUVCVEs5dzhXUEdlSFhHU25BRnVjNGpOcjhmYlVvNVBBVmdlc3B4ZmpISy1EQ0tvNS1VOHZXcXhBdDdiN0doZGRQdUE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "stupidDOPE",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-blue-card",
+   "published": "2026-12-27T07:58:41+00:00",
+   "fetched": "2026-12-27T08:24:48.051857+00:00",
+   "visas": [
+    "blue-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
   },
   {
    "id": "a3609a0cbfdb54b7",
@@ -1448,6 +1477,36 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "99424caf28756459",
+   "src_group": "tay-nghe",
+   "src_country": "US",
+   "title": "H-1B Weighted Lottery Meets New Wage Levels Before 2027 Registration - immigration-analytics.com",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPamVsWlctbHZ4YjNHQ3RXaUs2SnhTM0toZkNiTE1xUkY0MlAzTk5CdVNDQXFfcW5XTkpYaGxPT1VSV3o5TVJubzBEbjVvOFRSdXI3UEl2Ykw5TGlnR2lfUXFxeC12b2VXYUh2eXA2SEY0NDJBdmE5emRya21BNURncE5Panc1MjUwa2s0?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "immigration-analytics.com",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-tay-nghe-1",
+   "published": "2026-12-26T18:56:08+00:00",
+   "fetched": "2026-12-27T08:24:48.051857+00:00",
+   "visas": [
+    "h1b"
+   ],
+   "groups": [
+    "tay-nghe",
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
   },
   {
    "id": "067ba14e41bff088",
@@ -1987,6 +2046,33 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "b904078642e46baa",
+   "src_group": null,
+   "src_country": "CB",
+   "title": "EU says Caribbean citizenship reforms insufficient to address security concerns - Antigua News Room",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaG1DZDBBdk54c2ZtOU15Q0MxaDJnNXpWaENzcjVRbzNPU2R0dEE0UWpiTHNRRFRxMDBZRGIzNDIxNnJlck15QTBNX2Z2WW80R1hMVmw0clhlTTAzRHYta3pqRmtKdXdOTjR6SEZSM1J3SlMtMlVtOU9pelNhakx6SEgzQ0p0amJYbXhkdG9mZVBjamoxMGtkTnYtYzdxbVBybWx6Tmc4OXhVaUFf?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Antigua News Room",
+   "country": "CB",
+   "type": "news",
+   "source": "cb-antigua",
+   "published": "2026-12-26T11:38:00+00:00",
+   "fetched": "2026-12-27T08:24:48.051857+00:00",
+   "visas": [
+    "antigua"
+   ],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
   },
   {
    "id": "35745036de5e715a",
@@ -3213,6 +3299,37 @@
    "programs": [],
    "si": false,
    "score": 4.0
+  },
+  {
+   "id": "d245252e9ab9da47",
+   "src_group": "dau-tu",
+   "src_country": "EU",
+   "title": "Paraguay Residency by Investment 2027: SUACE Investor Route, Thresholds and Full Cost - stupidDOPE",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbU5KaDQ1YWYzdm1uaFFrM2tTTFJJV1hnS2pZa01WLWE1d1RhM3dEZzM5LXozcXdWZkxDSVBUbXJEQlVIN3JQS09WRnl6dWwxcF9kZHBVUk5NaDg1Q2xZOV9lRDRGTTJBY28yRE5qTVRNalZfSGo0Z2ZtVTdiT0lLSEpGcW5rYld3cDZfNjFmSkpScTNucXRSVGxUcW9EOTFybVcxdm9TdHJMR0kwU01HeTdpcnhoYUlJQ3g4eG1uSzZ6TWNS?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "stupidDOPE",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-dau-tu-1",
+   "published": "2026-12-25T10:28:41+00:00",
+   "fetched": "2026-12-27T08:24:48.051857+00:00",
+   "visas": [
+    "golden-visa"
+   ],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "eu-golden-visa"
+   ],
+   "si": true,
+   "score": 6.0
   },
   {
    "id": "d8ba32e9fa5cbaca",
@@ -11451,6 +11568,33 @@
    "score": 0.0
   },
   {
+   "id": "455c69ca98eecc88",
+   "src_group": "chung",
+   "src_country": "EU",
+   "title": "Christmas Travel Chaos Looms in Europe as Digital Border Checks Trigger Three-Hour Queues - International Business Times, Singapore Edition",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVF81MFUxZjF6cUNoaU1mSFJyYzhTSXA2R0F2ZWNKaGRiX0JKWkIyWGVIYjd4MlB0V0V0SWc3NjhxdW9NVU1teVZ1Vk9UQ2R1SEtFTzhYSmxPSnhjRjNXX2Z4NEtIMW9EcFZadER6NllwVnlQQ0tCSWVZTTJwVHJzWUluQ2ZWQlBMcURkTmNraXYzTV9iSHMtb3o5UDNodVdHZ3V4RWoxRTEzYS1sU1BUenpn?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "International Business Times, Singapore Edition",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-chung-1",
+   "published": "2026-12-22T12:13:01+00:00",
+   "fetched": "2026-12-27T08:24:48.051857+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "8ddc78db35c872fc",
    "src_group": null,
    "src_country": "US",
@@ -11648,6 +11792,33 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "4f0186e4d675c7ad",
+   "src_group": null,
+   "src_country": "CB",
+   "title": "Parker asks how Antigua and Barbuda will replace citizenship revenue - Antigua News",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOElpVXZRS2pjUEZhNjI5bklfR3NwdUpBcTdxcWZzRU1RcjQtM0h1SFg2NnFnTGFlUm1BWjllNm5Pd29ab0xIbnF1dXZ6NGV3dnJoYTNsVkNlY01ndEItbUs4SzI2c0hHT2lELTN2Q1NWVzBCMFJZaFBTMG92R2tjZElfdzM0cFJ2WExaRHB1dEJQUQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Antigua News",
+   "country": "CB",
+   "type": "news",
+   "source": "cb-antigua",
+   "published": "2026-12-22T10:24:25+00:00",
+   "fetched": "2026-12-27T08:24:48.051857+00:00",
+   "visas": [
+    "antigua"
+   ],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
   },
   {
    "id": "cf294631c5e74a9a",
@@ -17231,6 +17402,31 @@
    "source": "au-en",
    "published": "2026-12-20T10:10:13+00:00",
    "fetched": "2026-12-20T13:36:53.744505+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "954ca3d57b15858f",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Cyber attack hits Australia’s home affairs department - Al Arabiya English",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd2tvUzdYNE1MWXotZXUtMFpqR2JDVGFmNHNuU0FWVTBUWERqZlZGcmhsTXh6dmZ1N0RBS2lYSUs5YzlUN1dLS3ZMMTRuRkRtelI4MzVWWmEyMTRaZmVzajZRaXV5aWVmNXpGbUx4OWFyalRYX3pXeHBOcWdUdDVIX1NmS0V5VDAwSktoWVVvNlNSY252a1Jhel9JM0w1MFQyOTBsRS03aXnSAa4BQVVfeXFMUDh6bmV3cGxHaG54WUExV21fejcySUs4a1JybWxwZmF1REhpTXhQMDNMRU9xX1QyanhleFV4WUVxcnJPMTFON3h2dFdKc1I1QUhmc25nOWZGaTdXV2ZEZm5kN2pCd09hM3pLeDA5QkJnbjJib0hfTUJHeXV1R19nNndDTHo4R21VaDlZSGt6eUdGOW9waDlwenBsNno2amY4X3ppbDJ1VnVjcVRMb2J3?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Al Arabiya English",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-20T09:59:00+00:00",
+   "fetched": "2026-12-27T08:24:48.051857+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -85056,6 +85252,33 @@
    "programs": [],
    "si": false,
    "score": -1.5
+  },
+  {
+   "id": "91f969a6a89ac93e",
+   "src_group": null,
+   "src_country": "CB",
+   "title": "Nevis advances $1 billion development that could occupy 12% of island - Caribbean National Weekly",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNc3k5b1pZMEVldHk4anI5SmU0dnJ2Unp3MEtYckZjZFhYNzF1N0dSTjRqV0VlX2J1NEgxOERZX3BDUFlpRFpfNFdWT2diRE1YLS1uenM1R2xyVjFieHdPb1p5Q3NJcWI0LXJ2bTVOajNvb1FGNi1pZWluNDRULUlHSzBjcnMyUjEzQl9aSllMeFc4ckVraGZhRnNZRmo5aTVsOUUyWFA0ZWVKcDdHcWhodjRVOA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Caribbean National Weekly",
+   "country": "CB",
+   "type": "news",
+   "source": "cb-st-kitts",
+   "published": "2026-12-01T08:00:00+00:00",
+   "fetched": "2026-12-27T08:24:48.051857+00:00",
+   "visas": [
+    "st-kitts"
+   ],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
   },
   {
    "id": "31659c946adfef6e",
