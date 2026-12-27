@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T09:28:31.875339+00:00",
+ "updated": "2026-12-27T10:00:23.516010+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 28
+   "count": 27
   },
   {
    "id": "au-partner",
@@ -531,8 +531,8 @@
   {
    "id": "au-sheet-chung-3",
    "name": "Sheet – Úc – Chung các loại (3)",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-tay-nghe-1",
@@ -555,20 +555,20 @@
   {
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
-   "ok": true,
-   "count": 16
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 20
+   "count": 19
   },
   {
    "id": "us-eb5",
@@ -609,8 +609,8 @@
   {
    "id": "us-visa-bulletin",
    "name": "Google News – Mỹ – Visa Bulletin · Lịch chiếu khán",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-green-card",
@@ -621,8 +621,8 @@
   {
    "id": "us-citizenship",
    "name": "Google News – Mỹ – Nhập tịch – Quốc tịch",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-visitor",
@@ -651,14 +651,14 @@
   {
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
-   "ok": true,
-   "count": 20
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "us-sheet-khac-2",
@@ -669,8 +669,8 @@
   {
    "id": "ca-express-entry",
    "name": "Google News – Canada – Express Entry · Tay nghề liên bang",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-pnp",
@@ -687,20 +687,20 @@
   {
    "id": "ca-student",
    "name": "Google News – Canada – Study Permit · Du học",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-work",
    "name": "Google News – Canada – Work Permit · Lao động",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-family",
    "name": "Google News – Canada – Bảo lãnh gia đình",
-   "ok": true,
-   "count": 32
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-pr-citizenship",
@@ -723,8 +723,8 @@
   {
    "id": "ca-sheet-tay-nghe-1",
    "name": "Sheet – Canada – Tay nghề (1)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-sheet-tay-nghe-2",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 23
+   "count": 24
   },
   {
    "id": "eu-golden-visa",
@@ -807,8 +807,8 @@
   {
    "id": "eu-sheet-chung-1",
    "name": "Sheet – Châu Âu – Chung các loại (1)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-sheet-chung-2",
@@ -819,8 +819,8 @@
   {
    "id": "eu-sheet-dau-tu-1",
    "name": "Sheet – Châu Âu – Đầu tư (1)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-sheet-dau-tu-2",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 39
+   "count": 40
   },
   {
    "id": "nz-smc",
@@ -879,14 +879,14 @@
   {
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
-   "ok": true,
-   "count": 26
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-family",
    "name": "Google News – New Zealand – Bảo lãnh gia đình · Parent Boost",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-residence",
@@ -903,14 +903,14 @@
   {
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-sheet-dau-tu-1",
    "name": "Sheet – New Zealand – Đầu tư (1)",
-   "ok": true,
-   "count": 8
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-sheet-chung-1",
@@ -1076,6 +1076,33 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "98d5b917b0fad7f1",
+   "src_group": "khac",
+   "src_country": "EU",
+   "title": "OKX CEO Star Xu Explains When Crypto Tax Data Crosses Borders - Blockonomi",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOVBRVC1jTTFNQUtUQzdQR2xLVlllX2FCXzJwQVhseFRMallFMzhvV3A0LTE0enJsZGVRZjNkOFk0MTZ3UTB1eWxmMEs3T2oyc1ROelpsZndtcGhFVk9tSlJTYi0ySGp4SDNiQVJXYUZRQVFTaFZDRXUyYTdsOE0zUzJqdFBZVEpUaW1yX0RR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Blockonomi",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-khac-3",
+   "published": "2026-12-27T08:21:57+00:00",
+   "fetched": "2026-12-27T10:00:23.516010+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "ab1b317032112812",
@@ -5772,6 +5799,31 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "7671bcc1116b9d63",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "ESTA May 2027 100.000 call (ESTA270521C00100000) interactive stock chart - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9VbkdDNTFsWnY3cVNvUldxM1ppQzdlanRpak5XX2ExcGtsUHpBZjF3end6MFRyVWxxUFhseHhEeWxJUHhCcUF0SnFvYmQ5aWYtSEpDeEVFWlFZNTAybXk0Q3g4dGxHOVoyU3dJb3h3?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yahoo Finance UK",
+   "country": "EU",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-24T03:49:44+00:00",
+   "fetched": "2026-12-27T10:00:23.516010+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "052e7f3ec1c79747",
@@ -15735,6 +15787,31 @@
    "groups": [
     "khac"
    ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "14891d12507dfa1f",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Belgium Working Holiday Visa for Australians: 2027 Guide - pvtistes.net",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBiNXZDR1NfT29zY01CTlByc0ZlTUNkaFhWeEUtNnVyUk82OE9BWXk4T2RTMUVZOUNHbS1BQzdlNnVlQVZiNlZwTHA3a2hKMlZjWXNQY1RJTmxvbEZja25TbXB6QlBtN2NFRWpSMElya3RTaFU?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "pvtistes.net",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-21T07:39:32+00:00",
+   "fetched": "2026-12-27T10:00:23.516010+00:00",
+   "visas": [],
+   "groups": [],
    "lang": "en",
    "policy": false,
    "direction": null,
