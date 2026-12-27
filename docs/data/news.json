@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T23:22:29.236427+00:00",
+ "updated": "2026-12-27T23:54:25.964526+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -346,7 +346,7 @@
    "id": "au-gov-minister",
    "name": "Bộ trưởng Nội vụ / Di trú Úc",
    "ok": true,
-   "count": 16
+   "count": 15
   },
   {
    "id": "us-gov-uscis",
@@ -549,8 +549,8 @@
   {
    "id": "au-sheet-tay-nghe-3",
    "name": "Sheet – Úc – Tay nghề (3)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "au-sheet-tay-nghe-4",
@@ -562,7 +562,7 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 14
+   "count": 13
   },
   {
    "id": "au-sheet-khac-1",
@@ -573,14 +573,14 @@
   {
    "id": "us-eb5",
    "name": "Google News – Mỹ – EB-5 · Đầu tư định cư",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-eb-work",
    "name": "Google News – Mỹ – EB-1 / EB-2 / EB-3 · Định cư diện việc làm",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-h1b",
@@ -597,8 +597,8 @@
   {
    "id": "us-student",
    "name": "Google News – Mỹ – F-1 / J-1 · Du học – Trao đổi",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-family",
@@ -663,8 +663,8 @@
   {
    "id": "us-sheet-khac-2",
    "name": "Sheet – Mỹ – Khác (2)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-express-entry",
@@ -730,7 +730,7 @@
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 19
+   "count": 18
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -784,7 +784,7 @@
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 37
+   "count": 29
   },
   {
    "id": "eu-family",
@@ -958,7 +958,7 @@
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
    "ok": true,
-   "count": 34
+   "count": 35
   },
   {
    "id": "cb-antigua",
@@ -1020,6 +1020,68 @@
    "score": 9.0
   },
   {
+   "id": "a8308c30cd655ebd",
+   "src_group": "dau-tu",
+   "src_country": "EU",
+   "title": "Is French Residency by Investment Worth €300,000? - CEOWORLD magazine",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMlQ2Sk5ManBZc3QzTkF6WUJqNDBrMWpGMlpnVXhfZXNHTTBxZVZRRmQxZnRJMTVpcU8zUGNlb2tVZkhSZlpoaGZDZWpZRmVucEVoZTU1OWVLQzJWYThRckZxQS13a3RuZ3VrZ0dmaDYwTjVKd1FkTmhRTm9vQ1FYd3BHbXMyMGc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "CEOWORLD magazine",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-dau-tu-1",
+   "published": "2026-12-27T23:51:36+00:00",
+   "fetched": "2026-12-27T23:54:25.964526+00:00",
+   "visas": [
+    "golden-visa"
+   ],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "eu-golden-visa"
+   ],
+   "si": true,
+   "score": 3.5
+  },
+  {
+   "id": "6bdc7296eab6f574",
+   "src_group": null,
+   "src_country": "US",
+   "title": "EB-5 minimum investment hits $937,500, with no shield if the program lapses - CEOWORLD magazine",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNX2pJZ2xUUTZUcGExYzZlaU1TS1FicFhqcTBLNXhxVV9ydGRobXBOVTZ3V0lMYmRKUGVoSWMweFFmVGxiNGZ5WTV3R1NsbjVub2MyZWJGV1pkeWx2aVM5QWp2S1JmeTFVd0k4SFR1Y2VRYXg1TnhzYy1Mc2g3UjlLN1BiTmhWRDlBVnZXSkpQdm1nbDVMdjJ3REFsT0R1cHdNenBmY1gxTi0?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "CEOWORLD magazine",
+   "country": "US",
+   "type": "news",
+   "source": "us-eb5",
+   "published": "2026-12-27T23:26:40+00:00",
+   "fetched": "2026-12-27T23:54:25.964526+00:00",
+   "visas": [
+    "eb5"
+   ],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "us-eb5"
+   ],
+   "si": true,
+   "score": 6.0
+  },
+  {
    "id": "5452f04408cc4554",
    "src_group": "chung",
    "src_country": "CA",
@@ -1079,6 +1141,35 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "b2e9e66c116bebe4",
+   "src_group": "chung",
+   "src_country": "EU",
+   "title": "Germany sets 2027 EU Blue Card salary thresholds - 5050 Markets",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tRzFHWWxCb3ZOVWdIOGI1d0ZrNFhNUVBMdUk1d1Z4blBXS09SSGVvWTIyV3VMSlBvdGUxUFVJcW9oVkg5ODdZSTBJZnU2Nl9NSTBYRmtodHBKN2JNR3RMU2IzRWs5TGpVQkdBSFhqZUNjNDZEelE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "5050 Markets",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-chung-1",
+   "published": "2026-12-27T20:57:14+00:00",
+   "fetched": "2026-12-27T23:54:25.964526+00:00",
+   "visas": [
+    "blue-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
   },
   {
    "id": "219213f19fe7b611",
@@ -3008,6 +3099,35 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "ebaebaff62fb21c6",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Netherlands Mentions New Salary Requirements for Highly Skilled Migrants Below 30 from January 2027 - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUkRocnZ6bmxPS1JIMENaUHNsc3VOWktwbjNVakpZc1RKb0hYekZtRE1uajhVZ3Y4LTliTEtwcXdjd1AwR3pUUWlMVGJHMDViRURNRU56dzJDZzBqX1U3ZjhfTl9qSEpXTlphTTI2RlV0RlRuU19JVlJhMlNBWlY0b2taejl6VmFrb2RKZTRmbkt1VDh2NllqY3lDalVYdVRWeFJITENZWnBvd2tlRkEtYk1scw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "EU",
+   "type": "news",
+   "source": "au-citizenship",
+   "published": "2026-12-26T10:41:10+00:00",
+   "fetched": "2026-12-27T23:54:25.964526+00:00",
+   "visas": [
+    "blue-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
   },
   {
    "id": "051ed892f90233c7",
