@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T12:41:45.114350+00:00",
+ "updated": "2026-12-27T13:13:31.037142+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -357,8 +357,8 @@
   {
    "id": "us-gov-state",
    "name": "Bộ Ngoại giao Mỹ – Visa Bulletin & thị thực",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 1
   },
   {
    "id": "us-gov-dol",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 35
+   "count": 34
   },
   {
    "id": "au-travel-vn",
@@ -430,13 +430,13 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "id": "au-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch AU",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "ca-du-lich-vi",
@@ -550,7 +550,7 @@
    "id": "au-sheet-tay-nghe-3",
    "name": "Sheet – Úc – Tay nghề (3)",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "id": "au-sheet-tay-nghe-4",
@@ -568,7 +568,7 @@
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 20
+   "count": 21
   },
   {
    "id": "us-eb5",
@@ -682,7 +682,7 @@
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
    "ok": true,
-   "count": 15
+   "count": 14
   },
   {
    "id": "ca-student",
@@ -718,7 +718,7 @@
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
    "ok": true,
-   "count": 24
+   "count": 28
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -759,8 +759,8 @@
   {
    "id": "eu-citizenship-investment",
    "name": "Google News – Châu Âu – Quốc tịch đầu tư (Malta…)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-blue-card",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 35
+   "count": 34
   },
   {
    "id": "eu-student",
@@ -825,8 +825,8 @@
   {
    "id": "eu-sheet-dau-tu-2",
    "name": "Sheet – Châu Âu – Đầu tư (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "eu-sheet-khac-1",
@@ -843,8 +843,8 @@
   {
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "nz-smc",
@@ -873,8 +873,8 @@
   {
    "id": "nz-student",
    "name": "Google News – New Zealand – Du học NZ",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "nz-post-study",
@@ -916,7 +916,7 @@
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 34
+   "count": 33
   },
   {
    "id": "ae-sheet-chung-2",
@@ -1768,6 +1768,35 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "b72afecb37fcb5ba",
+   "src_group": "chung",
+   "src_country": "US",
+   "title": "Section 245(i) Adjustment Still Shapes Green Card Cases 25 Years On - immigration-analytics.com",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdWZQSEpRRllOWWlzOXdhSXJCRmhMZWRDclZLbmJGRjlkTXI2akxpZWdIMjdfOG5aV0IzWlFERUthaEJVVG4wMHZqY0g0ZXdtWVZEbjdjLWpQOEU1RnVpVllLenVRbU9GNU84TGRvY1dQY3FUR0gtQ1djMWJReDl4clRRMGJMdw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "immigration-analytics.com",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-chung-1",
+   "published": "2026-12-26T18:51:07+00:00",
+   "fetched": "2026-12-27T13:13:31.037142+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
   },
   {
    "id": "ddf58eece385cca9",
@@ -9207,6 +9236,31 @@
    "score": 0.0
   },
   {
+   "id": "d2455b6a28820002",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Six common claims about immigration, fact-checked. - Substack",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCZkkyRGdsYXltdE1lYmVBdW0zYkYwWlZ4Z2JkR3gwME5JdGg3TTlyQUMzT0dSXzByaVplMjFveWtGTDZpelRzMFZEME9iV01nZEFMVk5UblJ1aEZWUmp3WXQyVklGUUpyWGx3SjgzTXBJbjgxdDlLNg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Substack",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-23T08:15:17+00:00",
+   "fetched": "2026-12-27T13:13:31.037142+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "c588bd60b7ad0812",
    "src_group": "chung",
    "src_country": "CA",
@@ -11469,6 +11523,35 @@
    "fetched": "2026-12-22T16:05:08.494599+00:00",
    "visas": [
     "work"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "451093de44f6db18",
+   "src_group": null,
+   "src_country": "US",
+   "title": "H-1B to F-1 Change of Status: Where the Rules Actually Bite - immigration-analytics.com",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUTE2NktkUllKNThPMUZad0oyTTJhd1NJLTNDUUlrZlRtSnBuemI0YXZraWpIMmNWRWlhRGRCYWtMbHRkRV9Ndll3dGRRejN4OS1WdHFpbmllMjdNd3BYU2FBcVdBX01KZ1FET3pQMnluZnlJRUtvNC0zYTJ4czd5QTFkTElaOHM?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "immigration-analytics.com",
+   "country": "US",
+   "type": "news",
+   "source": "us-h1b",
+   "published": "2026-12-22T15:51:40+00:00",
+   "fetched": "2026-12-27T13:13:31.037142+00:00",
+   "visas": [
+    "h1b"
    ],
    "groups": [
     "khac"
@@ -14242,6 +14325,31 @@
    "programs": [],
    "si": false,
    "score": 4.0
+  },
+  {
+   "id": "4c2a12674eb08cc9",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "ICE expands surveillance technology to push immigration arrests - News.com.au",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMFhWWGJpNWIzNUxtdEsyUml3Nmt3WjRjUjkzeWEzYjVaS3lTdHVsYmE5dnpKX3lJbTA3cGtzNVppcUFrcHcyaVhFMXZiOGVLZWt3RFA2dlYtcFZyUG1uWURjdUc2YV85VzVPZnB0NHJmTlFIWFI1VjZJWWdmaXhQVFh5ZkpVYzVTanFlQVB5clVxVXVySmpWSTlLa2c0RF9oQ1paWFl3b1BSTlZYakNMbll5UF9GNUQzdmRtU29MZVV4cUVsdTV1X1FGVG9JM25U0gHWAUFVX3lxTFBwQ2RWSWRPYmpZRExoTmVGR0hzRzFMRmFTYkFPMC1PN25oSUVYaVhtNUNDSE5zbEtONFdqTGVXWDd4Z2RiZHBkTkRuOXh1VE4xUG9iNktjbFBDY1gtdFFsWHpjNUIyMzloWjVCOFRqS1lJT0E4Vm9iYlEtR0YzaDlpWDFMT2c2RTZta0lIT0FaNmdOWVR6cGR4SHhwTEFoNngyUlhjU2xHMExjNV96Z3FtZWl5OTRCNm5zMlZBVUc1Vk9aeWlXTnFSU1JkUHNLcXh4dkM1Mnc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "News.com.au",
+   "country": "US",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-21T18:19:20+00:00",
+   "fetched": "2026-12-27T13:13:31.037142+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "9d915c0e1fce2685",
