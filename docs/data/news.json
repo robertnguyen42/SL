@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T23:20:23.909853+00:00",
+ "updated": "2026-12-27T23:22:29.236427+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -376,7 +376,7 @@
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
    "ok": true,
-   "count": 17
+   "count": 18
   },
   {
    "id": "cb-gov",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 32
+   "count": 33
   },
   {
    "id": "au-travel-vn",
@@ -406,7 +406,7 @@
    "id": "ca-travel-vn",
    "name": "Google News – Du lịch CA cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   {
    "id": "eu-travel-vn",
@@ -562,7 +562,7 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 13
+   "count": 14
   },
   {
    "id": "au-sheet-khac-1",
@@ -658,7 +658,7 @@
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "us-sheet-khac-2",
@@ -718,7 +718,7 @@
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -958,7 +958,7 @@
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "id": "cb-antigua",
@@ -1032,7 +1032,7 @@
    "type": "news",
    "source": "ca-sheet-chung-1",
    "published": "2026-12-27T22:55:25+00:00",
-   "fetched": "2026-12-27T23:20:23.909853+00:00",
+   "fetched": "2026-12-27T23:22:29.236427+00:00",
    "visas": [
     "express-entry"
    ],
@@ -1064,7 +1064,7 @@
    "type": "news",
    "source": "ca-pnp",
    "published": "2026-12-27T22:00:33+00:00",
-   "fetched": "2026-12-27T22:16:37.259709+00:00",
+   "fetched": "2026-12-27T23:22:29.236427+00:00",
    "visas": [
     "pr-citizenship"
    ],
@@ -6608,7 +6608,7 @@
    "type": "news",
    "source": "us-sheet-khac-2",
    "published": "2026-12-24T02:25:04+00:00",
-   "fetched": "2026-12-27T22:48:30.720912+00:00",
+   "fetched": "2026-12-27T23:22:29.236427+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -9913,6 +9913,35 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "4b53d0814ef226c4",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Indian Families pay over ₹1 Lakh upon Canada Study Permit refusal - The Indian EYE",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWWlrMWxVQmNOWlVTb0ZYc0MxNF84THRZRFJuSnRtLUJ0YXpjQkdmNkRDaFd5ZEJKTVlhazQ4OWRqVWxiSG5yb20wTTdIWEUtdWxTU0FXT3RkUUg2Z1FlRGJmb2JIdUN4bmE1S0lSWXRpRVRhdVVxckdSZXNaMjZUdkdXeWE4bGQ5MjVzMFcxTWdJUzNwamUwdU91T3c5bTlGNllnNW93aXRROFM1azBB?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Indian EYE",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-student",
+   "published": "2026-12-23T07:48:48+00:00",
+   "fetched": "2026-12-27T23:22:29.236427+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "2a7644c2ef7dfd29",
@@ -49197,6 +49226,33 @@
    "visas": [
     "residence"
    ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "87edbb4015931c85",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "The hidden cost of putting onshore migrants first - e61 INSTITUTE",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TUG1NeG16ZkhCNkhyRUE2RHdyUVR4YXo1T0h6dXlBUmxmX0RSbS14bjNzOXNnREdWUUlnUEVSYTA5T1Izb2RnVUNNWUJfemlGNkhNNFlBaHNUNmVlWHJHU28xbWFpTDZIdlFDbEplN1N3VFU?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "e61 INSTITUTE",
+   "country": "AU",
+   "type": "news",
+   "source": "au-citizenship",
+   "published": "2026-12-10T21:04:14+00:00",
+   "fetched": "2026-12-27T23:22:29.236427+00:00",
+   "visas": [],
    "groups": [
     "chung"
    ],
