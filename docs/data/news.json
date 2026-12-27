@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T12:39:40.447301+00:00",
+ "updated": "2026-12-27T12:41:45.114350+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -357,8 +357,8 @@
   {
    "id": "us-gov-state",
    "name": "Bộ Ngoại giao Mỹ – Visa Bulletin & thị thực",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-gov-dol",
@@ -472,7 +472,7 @@
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "au-skilled",
@@ -562,7 +562,7 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 16
+   "count": 15
   },
   {
    "id": "au-sheet-khac-1",
@@ -718,7 +718,7 @@
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
    "ok": true,
-   "count": 28
+   "count": 24
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 23
+   "count": 22
   },
   {
    "id": "eu-golden-visa",
@@ -837,8 +837,8 @@
   {
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 10
   },
   {
    "id": "eu-sheet-khac-3",
@@ -873,8 +873,8 @@
   {
    "id": "nz-student",
    "name": "Google News – New Zealand – Du học NZ",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-post-study",
@@ -916,7 +916,7 @@
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "id": "ae-sheet-chung-2",
@@ -958,7 +958,7 @@
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
    "ok": true,
-   "count": 34
+   "count": 33
   },
   {
    "id": "cb-antigua",
@@ -1032,7 +1032,7 @@
    "type": "news",
    "source": "us-visitor",
    "published": "2026-12-27T12:30:40+00:00",
-   "fetched": "2026-12-27T12:39:40.447301+00:00",
+   "fetched": "2026-12-27T12:41:45.114350+00:00",
    "visas": [
     "visitor"
    ],
@@ -1061,7 +1061,7 @@
    "type": "news",
    "source": "ca-sheet-chung-1",
    "published": "2026-12-27T11:12:52+00:00",
-   "fetched": "2026-12-27T12:07:48.348381+00:00",
+   "fetched": "2026-12-27T12:41:45.114350+00:00",
    "visas": [
     "pr-citizenship"
    ],
@@ -1078,33 +1078,6 @@
    "score": 1.0
   },
   {
-   "id": "55fb645626d3b4bb",
-   "src_group": "tay-nghe",
-   "src_country": "CA",
-   "title": "Francophone Immigration Outside Quebec: 2026 StatCan Data - ImmigCanada Immigration Consulting Services",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSHlqSFNnRk9qTTlLX2E0ZUhfZFAyVTV4NVlNZG04dl9QTmZkM3lHZkN6UXdKb090U2hDUFRHc0VXM2Nka0I2NHR4c3ZwZHFVWDNFemtUdXlQTTRhaHFEMmpSMmVMRmd3QjRUaHhLR3V5eGF5RW9iZjlUT0dYdkM1WUo1d1dYM0tER20xUFRPQ0o3ODZnX3BMYktjb0x2b3h6U3VYblpROXpIT3g0QTRF?oc=5",
-   "summary": "",
-   "src_summary": false,
-   "publisher": "ImmigCanada Immigration Consulting Services",
-   "country": "CA",
-   "type": "news",
-   "source": "ca-sheet-tay-nghe-2",
-   "published": "2026-12-27T10:45:23+00:00",
-   "fetched": "2026-12-27T11:35:56.978476+00:00",
-   "visas": [],
-   "groups": [
-    "tay-nghe"
-   ],
-   "lang": "en",
-   "policy": false,
-   "direction": null,
-   "prio": true,
-   "tier": "agency",
-   "programs": [],
-   "si": false,
-   "score": 0.0
-  },
-  {
    "id": "94dfcb625e3a903a",
    "src_group": "tay-nghe",
    "src_country": "CA",
@@ -1117,7 +1090,7 @@
    "type": "news",
    "source": "ca-sheet-tay-nghe-1",
    "published": "2026-12-27T10:11:42+00:00",
-   "fetched": "2026-12-27T10:32:15.254469+00:00",
+   "fetched": "2026-12-27T12:41:45.114350+00:00",
    "visas": [
     "express-entry"
    ],
@@ -1148,7 +1121,7 @@
    "type": "news",
    "source": "us-visitor",
    "published": "2026-12-27T09:43:02+00:00",
-   "fetched": "2026-12-27T11:04:05.660490+00:00",
+   "fetched": "2026-12-27T12:41:45.114350+00:00",
    "visas": [
     "visitor"
    ],
@@ -1797,33 +1770,6 @@
    "score": 0.0
   },
   {
-   "id": "819b83196c347fd6",
-   "src_group": "tay-nghe",
-   "src_country": "CA",
-   "title": "CBSA Deportations Surge: 34,630 on Removal Track (2027) - ImmigCanada Immigration Consulting Services",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOWZXdllXYUhWOHAtWGhLOVRhSkI4Q0hQTFpEVTFWLU9RbDNkTWlxRF8yblVsLU1SVUl4QzBJLTFVUFlsalBnVlVjM1Bocms4MXVUd2NBZE5xTkJTSU1NRmVyUjAtWnlFTnFsX0V5S0lHRFFOckNkSk5WVjJiX0llY2N2bG9oRE12ZDRkbm9SWnVOTS1BQlc5UG52UGNuQmV0MGxlQmljNFc?oc=5",
-   "summary": "",
-   "src_summary": false,
-   "publisher": "ImmigCanada Immigration Consulting Services",
-   "country": "CA",
-   "type": "news",
-   "source": "ca-sheet-tay-nghe-1",
-   "published": "2026-12-26T18:33:40+00:00",
-   "fetched": "2026-12-27T12:39:40.447301+00:00",
-   "visas": [],
-   "groups": [
-    "tay-nghe"
-   ],
-   "lang": "en",
-   "policy": true,
-   "direction": "siet",
-   "prio": true,
-   "tier": "agency",
-   "programs": [],
-   "si": false,
-   "score": 2.5
-  },
-  {
    "id": "ddf58eece385cca9",
    "src_group": null,
    "src_country": "AU",
@@ -1836,7 +1782,7 @@
    "type": "news",
    "source": "au-en",
    "published": "2026-12-26T18:02:22+00:00",
-   "fetched": "2026-12-27T12:07:48.348381+00:00",
+   "fetched": "2026-12-27T12:41:45.114350+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -2058,7 +2004,7 @@
    "type": "news",
    "source": "us-visitor",
    "published": "2026-12-26T13:37:13+00:00",
-   "fetched": "2026-12-27T10:32:15.254469+00:00",
+   "fetched": "2026-12-27T12:41:45.114350+00:00",
    "visas": [
     "visitor"
    ],
@@ -9740,7 +9686,7 @@
    "type": "news",
    "source": "au-en",
    "published": "2026-12-23T04:40:10+00:00",
-   "fetched": "2026-12-27T09:28:31.875339+00:00",
+   "fetched": "2026-12-27T12:41:45.114350+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -10772,7 +10718,7 @@
    "type": "news",
    "source": "au-en",
    "published": "2026-12-22T20:36:55+00:00",
-   "fetched": "2026-12-27T11:35:56.978476+00:00",
+   "fetched": "2026-12-27T12:41:45.114350+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -16118,7 +16064,7 @@
    "type": "news",
    "source": "au-en",
    "published": "2026-12-21T07:39:32+00:00",
-   "fetched": "2026-12-27T10:00:23.516010+00:00",
+   "fetched": "2026-12-27T12:41:45.114350+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
