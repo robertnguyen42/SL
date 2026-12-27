@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T12:07:48.348381+00:00",
+ "updated": "2026-12-27T12:39:40.447301+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -351,8 +351,8 @@
   {
    "id": "us-gov-uscis",
    "name": "USCIS – Newsroom",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 16
   },
   {
    "id": "us-gov-state",
@@ -375,8 +375,8 @@
   {
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 18
   },
   {
    "id": "cb-gov",
@@ -399,8 +399,8 @@
   {
    "id": "au-travel-vn",
    "name": "Google News – Du lịch AU cho công dân Việt Nam / ĐNA",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 6
   },
   {
    "id": "ca-travel-vn",
@@ -435,8 +435,8 @@
   {
    "id": "au-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch AU",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-du-lich-vi",
@@ -472,7 +472,7 @@
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "au-skilled",
@@ -562,13 +562,13 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 17
+   "count": 16
   },
   {
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 19
+   "count": 20
   },
   {
    "id": "us-eb5",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 20
+   "count": 19
   },
   {
    "id": "us-sheet-khac-1",
@@ -682,7 +682,7 @@
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "id": "ca-student",
@@ -700,7 +700,7 @@
    "id": "ca-family",
    "name": "Google News – Canada – Bảo lãnh gia đình",
    "ok": true,
-   "count": 33
+   "count": 32
   },
   {
    "id": "ca-pr-citizenship",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 22
+   "count": 23
   },
   {
    "id": "eu-golden-visa",
@@ -759,8 +759,8 @@
   {
    "id": "eu-citizenship-investment",
    "name": "Google News – Châu Âu – Quốc tịch đầu tư (Malta…)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-blue-card",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 40
+   "count": 35
   },
   {
    "id": "eu-student",
@@ -784,7 +784,7 @@
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 36
+   "count": 35
   },
   {
    "id": "eu-family",
@@ -825,26 +825,26 @@
   {
    "id": "eu-sheet-dau-tu-2",
    "name": "Sheet – Châu Âu – Đầu tư (2)",
-   "ok": true,
-   "count": 0
-  },
-  {
-   "id": "eu-sheet-khac-1",
-   "name": "Sheet – Châu Âu – Khác (1)",
    "ok": false,
    "error": "HTTP Error 429: Too Many Requests"
   },
   {
+   "id": "eu-sheet-khac-1",
+   "name": "Sheet – Châu Âu – Khác (1)",
+   "ok": true,
+   "count": 40
+  },
+  {
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
-   "ok": true,
-   "count": 11
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-smc",
@@ -856,7 +856,7 @@
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "id": "nz-investor",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "cb-grenada",
@@ -970,7 +970,7 @@
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
    "ok": true,
-   "count": 31
+   "count": 32
   },
   {
    "id": "cb-dominica",
@@ -1018,6 +1018,35 @@
    ],
    "si": true,
    "score": 9.0
+  },
+  {
+   "id": "2d1ba90633d30b9f",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Saudi Arabia extends tourist visa stay to 90 days - The Siasat Daily",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZTY3eU9CRnRqWllvTGp0TEtBeFFoZFZhN1ZCaFBGR1NnVG95MXZHVXRldjVlcy1ZcWswYlZ0OWxMUlNxRVRvSE5vX0lvd3dQTkpfc1JfR216aGF2TkxjTGFhazF2Um9lTU10T21RaEVjcGxGR3Vpc0k0T0lpX0VQNGNIMlJRXy1Q0gGOAUFVX3lxTE9tMTNBbDQ4SzlPNldDaWpqVllpR1lyWmJoeUVVQllkT2dkSEphUVlwb2pOVWV2WHpmcFQ5c2hmME1CZHUtS3ptWFg4dktBWFQwTldBWmt6b2h4eDczZWRwMnd4ZXFsQURuV09SRVVTUnZGSUp0STc4QUo1SUlzQ2NLX3FldUNERk1QM2lJaGc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Siasat Daily",
+   "country": "US",
+   "type": "news",
+   "source": "us-visitor",
+   "published": "2026-12-27T12:30:40+00:00",
+   "fetched": "2026-12-27T12:39:40.447301+00:00",
+   "visas": [
+    "visitor"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "da0b52e81b078211",
@@ -1766,6 +1795,33 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "819b83196c347fd6",
+   "src_group": "tay-nghe",
+   "src_country": "CA",
+   "title": "CBSA Deportations Surge: 34,630 on Removal Track (2027) - ImmigCanada Immigration Consulting Services",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOWZXdllXYUhWOHAtWGhLOVRhSkI4Q0hQTFpEVTFWLU9RbDNkTWlxRF8yblVsLU1SVUl4QzBJLTFVUFlsalBnVlVjM1Bocms4MXVUd2NBZE5xTkJTSU1NRmVyUjAtWnlFTnFsX0V5S0lHRFFOckNkSk5WVjJiX0llY2N2bG9oRE12ZDRkbm9SWnVOTS1BQlc5UG52UGNuQmV0MGxlQmljNFc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "ImmigCanada Immigration Consulting Services",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-tay-nghe-1",
+   "published": "2026-12-26T18:33:40+00:00",
+   "fetched": "2026-12-27T12:39:40.447301+00:00",
+   "visas": [],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": true,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "ddf58eece385cca9",
