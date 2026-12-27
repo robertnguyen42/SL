@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T03:36:33.073605+00:00",
+ "updated": "2026-12-27T04:08:20.557448+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -346,7 +346,7 @@
    "id": "au-gov-minister",
    "name": "Bộ trưởng Nội vụ / Di trú Úc",
    "ok": true,
-   "count": 12
+   "count": 14
   },
   {
    "id": "us-gov-uscis",
@@ -376,7 +376,7 @@
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
    "ok": true,
-   "count": 19
+   "count": 20
   },
   {
    "id": "cb-gov",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 36
+   "count": 35
   },
   {
    "id": "au-travel-vn",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 31
+   "count": 32
   },
   {
    "id": "nz-travel-vn",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "au-du-lich-vi",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 28
+   "count": 27
   },
   {
    "id": "au-partner",
@@ -526,7 +526,7 @@
    "id": "au-sheet-chung-2",
    "name": "Sheet – Úc – Chung các loại (2)",
    "ok": true,
-   "count": 38
+   "count": 39
   },
   {
    "id": "au-sheet-chung-3",
@@ -651,14 +651,14 @@
   {
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 21
   },
   {
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "us-sheet-khac-2",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 30
+   "count": 35
   },
   {
    "id": "eu-student",
@@ -3765,6 +3765,31 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "3ba9ef21428829c1",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Planning to stay longer in Australia? The government is changing its Working Holiday visa rules - El Cronista",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUzlkV09wQzkwd2RpU0JpUDZSeTFmNUhreXVHTUFJajY4d0k4a0V4Tk5WdHRUa3psTWV1eXdVc0JPRHNTdUFBNUJSeTNBbzJETlNPS1owUXo5bnRfQkUtXzlzbEhyZlhFWS1ZVjRVbEd1ZXp6dGFKS1NOaWFrX3NUZUlva0VSUTVXUHd5aEVkOGdsU3dQUEJEQXljUGItVlhwLWk3V2lBNmlCTlZLZ2RtVkFLbzQ3ZHp4ZG5QbGl4OF9BejJ3S3djcjVlZ2dxdw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "El Cronista",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-24T17:42:38+00:00",
+   "fetched": "2026-12-27T04:08:20.557448+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "13e8bd6297b4c66e",
@@ -15533,6 +15558,31 @@
    "score": 0.0
   },
   {
+   "id": "ee9f2674dec2ae99",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Why Is Australia's Home Affairs Department Probing a Cyberattack? - Tempo.co English",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTkFadnVsU2ZtQW9SUldGdWNxOWJGRXFqYjV0TUtSUnhJOWM3UnNPRkRENjljbWJQa09BeGxPLWxZcWZmZjBUaDllOVRXMDBndFM2R0hqWEVtdnZfaTFfZEZINmE3VjkyWFRTN2M2Z0hvSFJ5TmpyVDV6NnB3WElNM1FnWmVmN0RRMXp5THBrMWlQZ1hFMWQ3SnF5TW0?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Tempo.co English",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-21T02:16:55+00:00",
+   "fetched": "2026-12-27T04:08:20.557448+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "89488e7ecca80818",
    "src_group": "khac",
    "src_country": "US",
@@ -26392,6 +26442,35 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "91b048f0c39d35a7",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Immigration Rush To Judgment – No Good Cause For New H-1B Rules In A Hurry - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNjBlVHFoRXY5LVNFQnU2d3ROdVdkSEdDTm9MeHp6MlJhYWVXSDFocXhLSUpuMzFPNjh2NkFkbDlfSnFMSWJDNWNjQldSNFlNaHFyZm80eUZjTzI3djFUNEZXbGRDR2UxZ1pSQ01hSkNXS3VJUzVUcUxNLXFnVzlVNHlhR3ZpcXRDTnd6M0lwcld2N0VlQ2JRZXRWcFR4UVpkYkVRb18tYlMtSUxPdU94d2ZqSkRPVlBIUFJjRnRXdjJCc3AzT21LR2twNGxVdlB0SHl1bUZyMkluZHF6UmhZ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal 500",
+   "country": "US",
+   "type": "news",
+   "source": "us-h1b",
+   "published": "2026-12-17T12:43:02+00:00",
+   "fetched": "2026-12-27T04:08:20.557448+00:00",
+   "visas": [
+    "h1b"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "8826bae0649aa975",
