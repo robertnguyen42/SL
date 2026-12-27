@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T14:16:59.326540+00:00",
+ "updated": "2026-12-27T14:48:45.048761+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -376,7 +376,7 @@
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
    "ok": true,
-   "count": 19
+   "count": 18
   },
   {
    "id": "cb-gov",
@@ -424,13 +424,13 @@
    "id": "ae-travel-vn",
    "name": "Google News – Du lịch AE cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 7
+   "count": 6
   },
   {
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "id": "au-du-lich-vi",
@@ -568,7 +568,7 @@
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 22
+   "count": 24
   },
   {
    "id": "us-eb5",
@@ -658,7 +658,7 @@
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "us-sheet-khac-2",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 24
+   "count": 22
   },
   {
    "id": "eu-golden-visa",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 34
+   "count": 33
   },
   {
    "id": "eu-student",
@@ -886,7 +886,7 @@
    "id": "nz-family",
    "name": "Google News – New Zealand – Bảo lãnh gia đình · Parent Boost",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "nz-residence",
@@ -897,8 +897,8 @@
   {
    "id": "nz-sheet-chung-1",
    "name": "Sheet – New Zealand – Chung các loại (1)",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-sheet-tay-nghe-1",
@@ -916,7 +916,7 @@
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "id": "ae-sheet-chung-2",
@@ -927,8 +927,8 @@
   {
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
-   "ok": true,
-   "count": 9
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -1018,6 +1018,35 @@
    ],
    "si": true,
    "score": 9.0
+  },
+  {
+   "id": "2fde193c12df91a1",
+   "src_group": "chung",
+   "src_country": "CA",
+   "title": "Canadian citizenship by descent opens the door for... - arabcanadanews.ca",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPbGItWWhraDZpYTB3ZjV1UzhBY3pkSThvbmp6SVUwU0ZTYzN2M01rY1gyZzNhQXlVZ1BEeUhfQ0VJMmYxakZBc2FJQWk2bm9OWjh4LVNyRzNuNXFhTlVYS0IwZnpJQTNnOVJjY3dPdmg5aUFhT2NucDNZYU1nWXZhaEFtMVpQY1pTSFI3MVFkLXdNbHRIT25XSUltLTVCVDRnX1ZITHd2MUsxVV9LOXpUaWNMZmhpYWlpaGRtMDBqSGkwa2JHTDBJVWJHaDRMb1lWOXhDWmdJTFNMZ3gyVzFRbVNSQ1hIeG5rUlFDQXlyTXJxcW0tcVZrZURvcnlYVVU?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "arabcanadanews.ca",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-chung-2",
+   "published": "2026-12-27T14:48:08+00:00",
+   "fetched": "2026-12-27T14:48:45.048761+00:00",
+   "visas": [
+    "pr-citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "dbcd83964d255586",
@@ -16856,6 +16885,31 @@
    "source": "au-en",
    "published": "2026-12-21T00:00:00+00:00",
    "fetched": "2026-12-21T04:34:12.326028+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "635d6184506396be",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia Cyber Wave Reaches Government: Home Affairs Takes Portals Offline - Around Prague",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSml1STBsRkJBb2JDekFEWkJ1dHhFYVdLeDgzenlEUnN1YXZLZWJhd0xYYllDNVlxT3o3ckRHa3luOTNsdVZUSkhGYUJlQ2tkeUNQczQ5QjdUQ1FkS1dDTmlkTzNPR01HczhKOUU1SnBVQXA2a21aQnpKV3JVVjlfRDNFSWJZMVFZMzJabGZSR0xjazAyVlFnY0RUdlB3amFuMG9jQVg2MDZxN1VYVW42anBB?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Around Prague",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-20T23:55:43+00:00",
+   "fetched": "2026-12-27T14:48:45.048761+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
