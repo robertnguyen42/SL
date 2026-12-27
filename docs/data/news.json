@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:55:18.801868+00:00",
+ "updated": "2026-12-27T01:27:10.503329+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -406,7 +406,7 @@
    "id": "ca-travel-vn",
    "name": "Google News – Du lịch CA cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 2
+   "count": 3
   },
   {
    "id": "eu-travel-vn",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 25
+   "count": 27
   },
   {
    "id": "au-du-lich-vi",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "id": "au-partner",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 22
+   "count": 23
   },
   {
    "id": "us-sheet-khac-1",
@@ -717,8 +717,8 @@
   {
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 33
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -747,8 +747,8 @@
   {
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 23
   },
   {
    "id": "eu-golden-visa",
@@ -759,8 +759,8 @@
   {
    "id": "eu-citizenship-investment",
    "name": "Google News – Châu Âu – Quốc tịch đầu tư (Malta…)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-blue-card",
@@ -855,8 +855,8 @@
   {
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 11
   },
   {
    "id": "nz-investor",
@@ -11867,6 +11867,33 @@
    "source": "au-sheet-chung-1",
    "published": "2026-12-22T06:30:00+00:00",
    "fetched": "2026-12-23T20:03:57.428400+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "2159982e5dfea38f",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Investor sees both climate and economic benefits in wooden onshore wind towers - EnergyWatch",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lUDdQZXZFRjlBSzQ4bjFFNmNSdXhQSWxwWU1Ya3FsRlFUWnJnWUs1NnJtOGlmdjNaSDVuUmRmSDdZaW56ZlRMSjhnZHpFQkZROThjTnNTZHZSYVhScWtJR29rSFZiN2J3UC1J?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "EnergyWatch",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-1",
+   "published": "2026-12-22T06:30:00+00:00",
+   "fetched": "2026-12-27T01:27:10.503329+00:00",
    "visas": [],
    "groups": [
     "chung"
