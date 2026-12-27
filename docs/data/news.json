@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T13:45:15.054390+00:00",
+ "updated": "2026-12-27T14:16:59.326540+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -376,7 +376,7 @@
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
    "ok": true,
-   "count": 18
+   "count": 19
   },
   {
    "id": "cb-gov",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 32
+   "count": 33
   },
   {
    "id": "nz-travel-vn",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 26
+   "count": 27
   },
   {
    "id": "au-partner",
@@ -556,7 +556,7 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 10
+   "count": 11
   },
   {
    "id": "au-sheet-dau-tu-1",
@@ -652,19 +652,19 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 20
+   "count": 19
   },
   {
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "us-sheet-khac-2",
    "name": "Sheet – Mỹ – Khác (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-express-entry",
@@ -681,8 +681,8 @@
   {
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 14
   },
   {
    "id": "ca-student",
@@ -700,7 +700,7 @@
    "id": "ca-family",
    "name": "Google News – Canada – Bảo lãnh gia đình",
    "ok": true,
-   "count": 32
+   "count": 33
   },
   {
    "id": "ca-pr-citizenship",
@@ -747,8 +747,8 @@
   {
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 24
   },
   {
    "id": "eu-golden-visa",
@@ -916,7 +916,7 @@
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 34
+   "count": 33
   },
   {
    "id": "ae-sheet-chung-2",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "cb-grenada",
@@ -1018,6 +1018,63 @@
    ],
    "si": true,
    "score": 9.0
+  },
+  {
+   "id": "dbcd83964d255586",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia migration: 4 occupation groups get zero invitations in latest round - Tuko News",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRzl1N2tDNUcwemdzb2d6MTgwNlREbldhN1VuUHlKSnoxMWlaWHQ4R0pTNUR3NzVRVVhkYUlUb1dwaEJHVndKSFFDQ28xZUN3Nl8tbkVaNG9SZHJUbUhIQTdyOWZXOG91WGhUVUQyUDVzZ2F5R0FyUVloanhjUktVdWVkTWZSbEZkbzlGTXdqaXhUMTBrNzRsVGRtS0hUSHd3QVFBbmJkNEZuaW8?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Tuko News",
+   "country": "AU",
+   "type": "news",
+   "source": "au-skilled",
+   "published": "2026-12-27T14:09:37+00:00",
+   "fetched": "2026-12-27T14:16:59.326540+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "db33836abb8f1026",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Official | USCIS confirms the 10 requirements permanent residents must meet to apply for naturalization with Form N-400 - El Cronista",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNQm5FU3g1QnVFTGRubWJ2bzhoNGthNTRsU3dqYVlvRHBlSGgzWkVVbk1EeG50cTFNVlJ5UDZzZnRKUUlYX1N5SnRycVFDSERmbGd5cm1xOGxCakMzMHpvQk9lSDBGTDB5Z3hMOERiQW9zWmhXbkFFcXlTYUlYYnN4ZW5GcEZXWkw4MHUtdU4xc2JKLWtBMWdFeVhwNGRXTHJIUWpMd2swNGlYN1R0NUVWd2h1SndISnpScTk4Yl9YU0JCcndIeWFPUDI4ZUtyVmJRSWVpejZodnNRM09Ka3NPN2hOeGVIYTVsWHliRlNHTQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "El Cronista",
+   "country": "US",
+   "type": "news",
+   "source": "us-citizenship",
+   "published": "2026-12-27T13:58:29+00:00",
+   "fetched": "2026-12-27T14:16:59.326540+00:00",
+   "visas": [
+    "green-card",
+    "citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
   },
   {
    "id": "2d1ba90633d30b9f",
@@ -39881,6 +39938,35 @@
    "programs": [],
    "si": false,
    "score": 1.0
+  },
+  {
+   "id": "12ab2e54942af212",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "UK Skilled Worker visa holders face 28-day deadline for 5-year settlement route - The Financial Express",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYVFzbU4yWm1LZWVyQlJhSE9BRGttSmR5cTVaQ2t3dFgzSC1EVm1Zb1BJNG50TFllNHhJWVBSU1BVZXlKVm9BbUF2bHF0VjZDMmFuczF5R0VwbmV6a3J1TDFzYWd1RVBLTFJVNl81UEN4VVM3NllnTEdkVndYNzY2d294eExodkxWYVRXcENSd1lJUHhiQlBYcE1NamdTYXBUOEdCbFJUQ01NelZTTzlkT3E1MHBPVUZWYy12TVJzS182bDBjQXfSAcwBQVVfeXFMTjFDYmFaODQtVllDU0lyUF9Zb0dBMkJRd0thSTlsZTJvMW9Cb1dVZGxYUDVMb0VfOXUtMXNGTjI4cWZ0U2l6c3ZhbWpvalQ5Skd5VFRJODBjT3ZFSm0xZDFVVjQ1TE9QNVB1cXZKQTJULXlxNHZENkU2UVFwcXBYZ3N4OTNFXy1TTFVfVHZFZGtHQ3cydlUzT0JtdWJRbXVoZzR2a0lIWW0zYnBlUVdJV3FCLVJNZ18wMXczYXpBMkRrUVoteDdpc3dvY2pw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Financial Express",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-uk",
+   "published": "2026-12-14T14:13:37+00:00",
+   "fetched": "2026-12-27T14:16:59.326540+00:00",
+   "visas": [
+    "uk"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "bb2022ea2ab9a2a5",
