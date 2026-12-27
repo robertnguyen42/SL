@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:23:26.693066+00:00",
+ "updated": "2026-12-27T00:55:18.801868+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -406,7 +406,7 @@
    "id": "ca-travel-vn",
    "name": "Google News – Du lịch CA cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   {
    "id": "eu-travel-vn",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 27
+   "count": 25
   },
   {
    "id": "au-du-lich-vi",
@@ -568,7 +568,7 @@
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 22
+   "count": 21
   },
   {
    "id": "us-eb5",
@@ -717,8 +717,8 @@
   {
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
-   "ok": true,
-   "count": 33
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -747,8 +747,8 @@
   {
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
-   "ok": true,
-   "count": 23
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-golden-visa",
@@ -759,8 +759,8 @@
   {
    "id": "eu-citizenship-investment",
    "name": "Google News – Châu Âu – Quốc tịch đầu tư (Malta…)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-blue-card",
@@ -855,8 +855,8 @@
   {
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
-   "ok": true,
-   "count": 11
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-investor",
@@ -904,7 +904,7 @@
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -916,7 +916,7 @@
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 35
+   "count": 34
   },
   {
    "id": "ae-sheet-chung-2",
@@ -17292,6 +17292,31 @@
    "programs": [],
    "si": false,
    "score": 1.5
+  },
+  {
+   "id": "e1232df013100e6d",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia’s Home Affairs hit by cyberattack on online services - The Straits Times",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNd05zSWc2WjVkRjBmcjlYRXpvcnczSGpnWlpvWTVsQl9BNGFRM2lZaFdSVHdYem8ydjlyOFBNcWZSNDFEb0s2NXNmdElrU0JKQXJhcEM1cERzUjFfc3B2Q3Y3OXB6X3ZkaW12dkxMMFFPckt2czJMNjJpTVJONl9TR08zeEJEbkJRMEJqYUlobjJxcXVXbDZMTmtCUGxjQmNlbEJBWVBiclRWdFU?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Straits Times",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-20T02:01:00+00:00",
+   "fetched": "2026-12-27T00:55:18.801868+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "061773ea46e51ba0",
