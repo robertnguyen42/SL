@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T17:59:18.928022+00:00",
+ "updated": "2026-12-27T18:01:17.562702+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -333,8 +333,8 @@
   {
    "id": "nz-en",
    "name": "Google News – NZ Immigration",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-gov-immi",
@@ -369,8 +369,8 @@
   {
    "id": "ca-gov-canada",
    "name": "Canada.ca – Di trú",
-   "ok": true,
-   "count": 4
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-wam",
@@ -381,26 +381,26 @@
   {
    "id": "cb-gov",
    "name": "Đơn vị CBI chính phủ Caribe (Grenada, St Kitts, Antigua, St Lucia, Dominica)",
-   "ok": true,
-   "count": 8
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "cb-en",
    "name": "Google News – Quốc tịch đầu tư Caribe",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
-   "ok": true,
-   "count": 33
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-travel-vn",
    "name": "Google News – Du lịch AU cho công dân Việt Nam / ĐNA",
-   "ok": true,
-   "count": 6
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-travel-vn",
@@ -417,14 +417,14 @@
   {
    "id": "nz-travel-vn",
    "name": "Google News – Du lịch NZ cho công dân Việt Nam / ĐNA",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-travel-vn",
    "name": "Google News – Du lịch AE cho công dân Việt Nam / ĐNA",
-   "ok": true,
-   "count": 6
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-du-lich-vi",
@@ -441,14 +441,14 @@
   {
    "id": "ca-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch CA",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch EU",
-   "ok": true,
-   "count": 6
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-du-lich-vi",
@@ -459,8 +459,8 @@
   {
    "id": "ae-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch AE",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-skills-in-demand",
@@ -489,8 +489,8 @@
   {
    "id": "au-graduate",
    "name": "Google News – Úc – 485 · Tốt nghiệp ở lại làm việc",
-   "ok": true,
-   "count": 13
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-investor",
@@ -507,8 +507,8 @@
   {
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
-   "ok": true,
-   "count": 12
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-citizenship",
@@ -633,8 +633,8 @@
   {
    "id": "us-sheet-chung-1",
    "name": "Sheet – Mỹ – Chung các loại (1)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-sheet-tay-nghe-1",
@@ -658,7 +658,7 @@
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "us-sheet-khac-2",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 25
+   "count": 24
   },
   {
    "id": "eu-golden-visa",
@@ -16105,6 +16105,31 @@
    "score": 0.0
   },
   {
+   "id": "e3a93cd5671fa7c5",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia's Home Affairs Department Takes Some Services Offline after Cyber Incident - اسلام تايمز",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZHlHTHBJVWl5NTJVa0JvU0R5SlFIdGRZSDd4MGR6MEJxRUlDX2IwRlp3SlZwd0VRVzFmOHB5bldYZG9nT3hidHExNzNkNTlObUJNVFdkR0Y0WGtzZG1MQUR4ajBldTF1eFVRRXpFTmk3Y195ZU1BTXg3Mkpmb2Q5OW0wd1hKNU43UkN6dXZPeUNmNHV0Sm8tVVFQbkp3RlVRY1lZRWJEaHdZMTlFVzlkaFRYVnNnVXJ4cjZKSW5PampEUHhwbmc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "اسلام تايمز",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-21T09:17:01+00:00",
+   "fetched": "2026-12-27T18:01:17.562702+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "50d73fcc5cd6931a",
    "src_group": "chung",
    "src_country": "AU",
@@ -23905,6 +23930,56 @@
    "programs": [],
    "si": false,
    "score": 1.0
+  },
+  {
+   "id": "82224a04cb4e1f91",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada changes border rules for Americans entering remote areas: What travelers need to do - El Cronista",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQmp4MjhXYzJ6dGdLVl9jM1pTUEhHQ0dsNnlyb19RZl9jdVI0TEpjTjI0WnZodkxGdVp6YUJaRVJuMEZGQTd2bEF6VnlNSDkySWpDcDhUTHlQbzFWZXFVT3JnUVIxeVhoWDNTOTBjYWp4OHlxMm11eW43VHEyMmxOQzBZWllfWTZUYUU4TzUwbGtmQWJVLXVnMHhJc19TbmNyU25zUXNaTHhaUlRzRGJYMi1JM0xBYlVNOF9xNXFOZGZsSTg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "El Cronista",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-pr-citizenship",
+   "published": "2026-12-18T08:00:00+00:00",
+   "fetched": "2026-12-27T18:01:17.562702+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "6ae8275115e997a7",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Boat Carrying 49 Migrants Hits Rocks Off Lampedusa, At Least 14 Dead: 17 outlets compared - NewsCord",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQM1A5R0cyeG1MYTd4UExNdWw0Tk92QzJ0b0JoTjc2UnFjWl9jczlxYmlGaUZVSTFsVExvOGkzS0x0dHk3TnRkM1E0MjdyWThsaWE4amFrWGdIMnIzZkRhbTZGaFpGYTdwZ01qa1E2VG5ZX0twVGVIYmladnUyOG5VRnRiaks0QTRNQ2Z6TXBtRlpuVXFnblJJWl9pZks2RjdodDRJOXNCMlhuc3gtX09tYmU3VHRzb25vLUowaTBiRGc4WkxjYmgyM2tUenRuaDh6SVlRdkdIc2o?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "NewsCord",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-family",
+   "published": "2026-12-18T08:00:00+00:00",
+   "fetched": "2026-12-27T18:01:17.562702+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "6c38eaa5fcfeba3b",
