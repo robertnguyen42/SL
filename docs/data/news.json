@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T07:22:46.743559+00:00",
+ "updated": "2026-12-28T07:54:36.626770+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -315,8 +315,8 @@
   {
    "id": "eu-gov",
    "name": "Ủy ban châu Âu – Di cư & Nội vụ",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 30
   },
   {
    "id": "uk-gov",
@@ -376,7 +376,7 @@
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
    "ok": true,
-   "count": 17
+   "count": 18
   },
   {
    "id": "cb-gov",
@@ -406,7 +406,7 @@
    "id": "ca-travel-vn",
    "name": "Google News – Du lịch CA cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 2
+   "count": 3
   },
   {
    "id": "eu-travel-vn",
@@ -453,8 +453,8 @@
   {
    "id": "nz-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch NZ",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-du-lich-vi",
@@ -658,7 +658,7 @@
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "us-sheet-khac-2",
@@ -682,7 +682,7 @@
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
    "ok": true,
-   "count": 15
+   "count": 14
   },
   {
    "id": "ca-student",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 25
+   "count": 26
   },
   {
    "id": "eu-golden-visa",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 31
+   "count": 30
   },
   {
    "id": "eu-student",
@@ -879,14 +879,14 @@
   {
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
-   "ok": true,
-   "count": 27
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-family",
    "name": "Google News – New Zealand – Bảo lãnh gia đình · Parent Boost",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "nz-residence",
@@ -958,7 +958,7 @@
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
    "ok": true,
-   "count": 37
+   "count": 35
   },
   {
    "id": "cb-antigua",
@@ -986,6 +986,66 @@
   }
  ],
  "items": [
+  {
+   "id": "3ada529b1fba3240",
+   "src_group": null,
+   "src_country": "US",
+   "title": "State Department advances green card line nine months for EB-2 workers - Bushwick Daily",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaFUxTGlmVnZNUW00SjUzOW1PdzkwTlNKTEFmSW9NTUpWLVh0aEY4WWJaN0FkOS1fOGNWU3RfTmxnTWZxSTlLZEg3X2dMSnZ5M2JyUlIzbEtYdVRyNjVmQ3ZtaXZyYTI3LVEyZE5wRzBFMk5ER1A1TmE3RkdnejhVM2xoQUhLbzhTTmR4WjBFdjNUVEpxYXEtdDBKTW5lMndKVVBuMg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Bushwick Daily",
+   "country": "US",
+   "type": "news",
+   "source": "us-eb-work",
+   "published": "2026-12-28T07:29:41+00:00",
+   "fetched": "2026-12-28T07:54:36.626770+00:00",
+   "visas": [
+    "eb-work",
+    "green-card"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "c75b44a82cba915d",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "New Zealand to Change Green List Rules for 17 Jobs From March 2027 - GistReel",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HcGxTVFhsTE5pWS1kV2trZmg3bTdHbGpXT0R2VFE4Y19KTGhNUlZsNjdFdE53akpVeGZhbFcyRGpIcVBVQ1VtMnhiQ2RPYWdyVVU3emNKZEFWOUdaQk01MFJfTmdnNURzQjJFNDZR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "GistReel",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-smc",
+   "published": "2026-12-28T07:02:19+00:00",
+   "fetched": "2026-12-28T07:54:36.626770+00:00",
+   "visas": [
+    "smc"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
   {
    "id": "e8f6a90bb215840f",
    "src_group": null,
@@ -2279,6 +2339,31 @@
    "lang": "en",
    "policy": true,
    "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "cff0b35256ddb9c7",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Atlantic Magazine Misleads on 'Sweeping Immigration Restrictions' in Germany - NewsBusters",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMlNHcEhUTjZja1U1MGVDdzZia0M4VlZRc2lOMHZxa29IckhhS0VyNnVBYlJMQUdBaTZhZlE2NFZERVdBemh3eUhWek5vQUIxZF9RZ00tZjNVdkZycVhwRHdtWURjSjdqWmtxbDNWeDNXNlFkeVNCYjVya0JYSzR3SWdfOFZVNGhNY21UWURvMjQta0tSMjZlWWpKWGlqd1dGUUozUVg1dEI5V3p3OS1rbkVwZGNIOWM?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "NewsBusters",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-family",
+   "published": "2026-12-27T03:57:47+00:00",
+   "fetched": "2026-12-28T07:54:36.626770+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
    "prio": false,
    "tier": "press",
    "programs": [],
