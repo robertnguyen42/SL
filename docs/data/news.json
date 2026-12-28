@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T09:30:06.935426+00:00",
+ "updated": "2026-12-28T10:01:57.625115+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -357,8 +357,8 @@
   {
    "id": "us-gov-state",
    "name": "Bộ Ngoại giao Mỹ – Visa Bulletin & thị thực",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-gov-dol",
@@ -376,13 +376,13 @@
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
    "ok": true,
-   "count": 17
+   "count": 18
   },
   {
    "id": "cb-gov",
    "name": "Đơn vị CBI chính phủ Caribe (Grenada, St Kitts, Antigua, St Lucia, Dominica)",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "id": "cb-en",
@@ -562,7 +562,7 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "id": "au-sheet-khac-1",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 28
+   "count": 27
   },
   {
    "id": "us-visa-bulletin",
@@ -645,20 +645,20 @@
   {
    "id": "us-sheet-dau-tu-1",
    "name": "Sheet – Mỹ – Đầu tư (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 2
   },
   {
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 19
+   "count": 20
   },
   {
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "us-sheet-khac-2",
@@ -675,8 +675,8 @@
   {
    "id": "ca-pnp",
    "name": "Google News – Canada – PNP · Đề cử tỉnh bang",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-startup",
@@ -699,8 +699,8 @@
   {
    "id": "ca-family",
    "name": "Google News – Canada – Bảo lãnh gia đình",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 32
   },
   {
    "id": "ca-pr-citizenship",
@@ -718,13 +718,13 @@
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
    "ok": true,
-   "count": 27
+   "count": 26
   },
   {
    "id": "ca-sheet-tay-nghe-1",
    "name": "Sheet – Canada – Tay nghề (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-sheet-tay-nghe-2",
@@ -741,8 +741,8 @@
   {
    "id": "ca-sheet-dau-tu-2",
    "name": "Sheet – Canada – Đầu tư (2)",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-sheet-khac-1",
@@ -753,8 +753,8 @@
   {
    "id": "eu-golden-visa",
    "name": "Google News – Châu Âu – Golden Visa · Đầu tư cư trú",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-citizenship-investment",
@@ -873,8 +873,8 @@
   {
    "id": "nz-student",
    "name": "Google News – New Zealand – Du học NZ",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "nz-post-study",
@@ -904,25 +904,25 @@
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "nz-sheet-dau-tu-1",
    "name": "Sheet – New Zealand – Đầu tư (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 8
   },
   {
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 36
+   "count": 37
   },
   {
    "id": "ae-sheet-chung-2",
    "name": "Sheet – Dubai (UAE) – Chung các loại (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 3
   },
   {
    "id": "ae-sheet-dau-tu-1",
@@ -958,7 +958,7 @@
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
    "ok": true,
-   "count": 35
+   "count": 37
   },
   {
    "id": "cb-antigua",
@@ -986,6 +986,35 @@
   }
  ],
  "items": [
+  {
+   "id": "fc6d1e9dec548b9c",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Saudi Arabia extends tourist visa stay to 90 days, eases rules for Indians - Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONjRkMHVYT0FMTG1sYjRsY0ZuOFh2RjJ5Sy1WeHpuZ1RJajk0blppT2FyR1dVNlY1dVBfVml4MERNZDFoS2NmN0VtNFVWcjZJTkg3QXBBVEotV21wTjVJamppckhITHNabjBENmlIVUpETDJwcWZDZ2xIUUxnRldyVTRRUUtiN0FZRjZLTXRGWmZpYm1vX2IzZDZldDhjS2xRdTFMQnkzTC11dm9raktOTXdVU0JfckhwbGxCakhxNHZTeW1kaDJTeUpEZ0dCQ0RrM2dLRXNR0gHbAUFVX3lxTE5WeF83TGcwTFMySVRPMUR5TFRfRjVQZ3ZIbDVmcWVrWWlRZkczRFRMenJKWjVrSTVHRXp5VW5rNlhFT19hSTlfVjJYOU5ZZ1JFYTgxWVVkYjgyOUktaTZoSWhaMHJncHh6WWhQTUlGNTFRekczN2RMeWtlTjQ3TXFrYzRGTk1Ybmx3eldtcG1HLTRnb29TcFV2ZldGb3ozZkQxQnJObE9ZV2VPb2E5WkljX0ZNVnhGS0x6UDBXTENmOWhQSFN1bVpDZEhYSUlfR0lxLVlwZEFpQ3dkTQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Business Standard",
+   "country": "US",
+   "type": "news",
+   "source": "us-visitor",
+   "published": "2026-12-28T09:38:19+00:00",
+   "fetched": "2026-12-28T10:01:57.625115+00:00",
+   "visas": [
+    "visitor"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
   {
    "id": "50ea249baf6de7c2",
    "src_group": "chung",
