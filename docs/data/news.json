@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T10:35:44.965033+00:00",
+ "updated": "2026-12-28T11:07:27.379643+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 31
+   "count": 32
   },
   {
    "id": "au-travel-vn",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "nz-travel-vn",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 40
+   "count": 39
   },
   {
    "id": "au-du-lich-vi",
@@ -508,7 +508,7 @@
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
    "ok": true,
-   "count": 12
+   "count": 11
   },
   {
    "id": "au-citizenship",
@@ -562,7 +562,7 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 10
+   "count": 11
   },
   {
    "id": "au-sheet-khac-1",
@@ -592,7 +592,7 @@
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
    "ok": true,
-   "count": 12
+   "count": 11
   },
   {
    "id": "us-student",
@@ -682,7 +682,7 @@
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
    "ok": true,
-   "count": 12
+   "count": 14
   },
   {
    "id": "ca-student",
@@ -730,7 +730,7 @@
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 16
+   "count": 17
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 30
+   "count": 29
   },
   {
    "id": "eu-student",
@@ -867,8 +867,8 @@
   {
    "id": "nz-business",
    "name": "Google News – New Zealand – Doanh nhân · Business Investor",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 3
   },
   {
    "id": "nz-student",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 26
+   "count": 27
   },
   {
    "id": "nz-family",
@@ -916,7 +916,7 @@
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 37
+   "count": 38
   },
   {
    "id": "ae-sheet-chung-2",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "cb-grenada",
@@ -958,13 +958,13 @@
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
    "ok": true,
-   "count": 36
+   "count": 35
   },
   {
    "id": "cb-antigua",
    "name": "Google News – Caribe – Antigua & Barbuda · CBI",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "cb-st-lucia",
@@ -986,6 +986,95 @@
   }
  ],
  "items": [
+  {
+   "id": "3ed15161109d2d01",
+   "src_group": "dau-tu",
+   "src_country": "EU",
+   "title": "Costa Rica Residency by Investment 2027 : Investor Guide - Get Golden Visa",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03d0dablBPTGVyZG40WE44eHR6SXJHb3Y2N2ZOYmFobzgtZFFSNUpfaVc4TUFYNEYwZGdLTnpkZjU1LTV3Vmo0VkpkaEIyaEs4T3JPUzAwMGRILTJKRG5BZ0VNMHZsUVI3d3JxMg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Get Golden Visa",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-dau-tu-1",
+   "published": "2026-12-28T11:02:31+00:00",
+   "fetched": "2026-12-28T11:07:27.379643+00:00",
+   "visas": [
+    "golden-visa"
+   ],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [
+    "eu-golden-visa"
+   ],
+   "si": true,
+   "score": 2.0
+  },
+  {
+   "id": "7361b94a234d3f19",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Saudi Arabia Tourist Visa Allows 90 Days on One Entry - JournalArta",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVGZwMXh6YmgwQy1tZnpGSlZHOVZFY25zS1E0SHNBd2kxX0N4WU9Ob2FaVWNhVk1EaG1ScFVnX1I1amV4N1BSRjBXLS12TE5sVXplY2lFYjFXN3N6T2Z1ZjZHQnl3bGEzaEtRN2NTY3JhQzN2bFl6UTZWV3N1a2dCWDhqZkpLeV9YSTBOUFd3?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "JournalArta",
+   "country": "US",
+   "type": "news",
+   "source": "us-travel-vn",
+   "published": "2026-12-28T10:52:24+00:00",
+   "fetched": "2026-12-28T11:07:27.379643+00:00",
+   "visas": [
+    "visitor"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "e5feae83f225799e",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia Names 5 Occupations With Over 20 Permanent Residency Invitations for Foreigners - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNS0JJNUlkUnVlaFByRTB3ZTBFYUFoWm43RjJDN0lnUlZvZVE1bXg5RFRTNHBibzRQd2ZZVElnaXQzQ3RqRVZzc2ZBVC1rOHdVTm1CVjk4MEo5ejVHTzVFUE41NGRBMkhwTGh4VERYSnZMZmxaU3FnRVNUWG9HSzVENnlKUldQYk9hZGoyTUF6T28wTU1obXZHOHdPdGFMQmNTNlBkMmZTMTR1LThYRUhVRA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "AU",
+   "type": "news",
+   "source": "au-skilled",
+   "published": "2026-12-28T10:42:20+00:00",
+   "fetched": "2026-12-28T11:07:27.379643+00:00",
+   "visas": [
+    "citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "fc6d1e9dec548b9c",
    "src_group": null,
@@ -1009,6 +1098,35 @@
    "lang": "en",
    "policy": true,
    "direction": "noi",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "460e271e9c273b42",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Netherlands to cut waiting period for asylum seekers looking for jobs - Yen News",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbzMwalRlVXQ2RVZIRE9kQWNBcS15clBYUG9OR3gxRE5tTUJ2dHUxRWpQazdrN0RNbHNtVDJIT1JjdW9iTGdXWW1JQjJwSDNWT0N6X053c3NobUZ5SGUtLVpadm9tdVZZY3VZNkRCR2l6Vmp4TGRzMk9tQi1iSkk1ZkxyVkRfRGJoaUFKX3lWRnlzU2lHT0k2VTdYc1Jpd3pFLVE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yen News",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-work",
+   "published": "2026-12-28T09:08:55+00:00",
+   "fetched": "2026-12-28T11:07:27.379643+00:00",
+   "visas": [
+    "asylum-policy"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
    "prio": false,
    "tier": "press",
    "programs": [],
