@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T23:54:25.964526+00:00",
+ "updated": "2026-12-28T00:26:17.115069+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -376,7 +376,7 @@
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
    "ok": true,
-   "count": 18
+   "count": 17
   },
   {
    "id": "cb-gov",
@@ -406,7 +406,7 @@
    "id": "ca-travel-vn",
    "name": "Google News – Du lịch CA cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 2
+   "count": 0
   },
   {
    "id": "eu-travel-vn",
@@ -568,7 +568,7 @@
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 25
+   "count": 24
   },
   {
    "id": "us-eb5",
@@ -663,8 +663,8 @@
   {
    "id": "us-sheet-khac-2",
    "name": "Sheet – Mỹ – Khác (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-express-entry",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 24
+   "count": 25
   },
   {
    "id": "eu-golden-visa",
@@ -784,7 +784,7 @@
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 29
+   "count": 37
   },
   {
    "id": "eu-family",
@@ -3510,6 +3510,35 @@
    "programs": [],
    "si": false,
    "score": 1.5
+  },
+  {
+   "id": "56a222bca3ac00c5",
+   "src_group": "khac",
+   "src_country": "CA",
+   "title": "Eta Aquariids 2027: 50 Meteors an Hour at 66 km/s on May 6, Peaking Hours Before a New Moon - stupidDOPE",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYWEtUG5yUC1KTGdlN0xvbVR4T1VCWWZtREtldEZSenNxQzNpc1lrWmJCbXZlbDdyZnBzaFR4NFRLT19ZZmJhTXNRRUpYcFJ3WUctOFlBbmlMcW5YQ081UllrLWVFU3dXcVg4WWFYbTJmQjZXdXg3ZEVFOEVpNy1jOThMdG8zX19SbEF3bVBkeG9udVg0blp5MkwxWDlMYV9zUmphNTJ3YUMtSHN3czVTc0VpS3BiWGo1bEFuMVZR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "stupidDOPE",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-khac-1",
+   "published": "2026-12-26T05:59:29+00:00",
+   "fetched": "2026-12-28T00:26:17.115069+00:00",
+   "visas": [
+    "visitor"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "a8857b2ce082f27a",
