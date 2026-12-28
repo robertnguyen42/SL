@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:21:28.632873+00:00",
+ "updated": "2026-12-28T22:53:25.595325+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 21
+   "count": 20
   },
   {
    "id": "au-partner",
@@ -579,8 +579,8 @@
   {
    "id": "us-eb-work",
    "name": "Google News – Mỹ – EB-1 / EB-2 / EB-3 · Định cư diện việc làm",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-h1b",
@@ -592,7 +592,7 @@
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
    "ok": true,
-   "count": 12
+   "count": 11
   },
   {
    "id": "us-student",
@@ -621,8 +621,8 @@
   {
    "id": "us-citizenship",
    "name": "Google News – Mỹ – Nhập tịch – Quốc tịch",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-visitor",
@@ -718,7 +718,7 @@
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
    "ok": true,
-   "count": 25
+   "count": 24
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "eu-student",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "cb-grenada",
@@ -958,7 +958,7 @@
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
    "ok": true,
-   "count": 37
+   "count": 36
   },
   {
    "id": "cb-antigua",
@@ -970,7 +970,7 @@
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
    "ok": true,
-   "count": 27
+   "count": 29
   },
   {
    "id": "cb-dominica",
@@ -1014,6 +1014,35 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "a874edb19f292cda",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Which EU Countries Offer Digital Nomad Visas in 2027? The Rules in 14, as Spain’s Income Bar Rises - SchengenVisaInfo",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNXY3bjJ1MmxidVJnRGxLVXo1ZjlrRHFCOVNLYzNUd3hYT0xGaWl5NWJUU3BXTmhZRFBhYVNNSi1IX1NWYkdWeFNUS1JPVWUtVnVpVUJEcS01UVVTcDZiNll2LWNYbF9RbG96V1ZhazY4TUtHRVpnVHhCMDVIVE92RTN6cDFLZw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "SchengenVisaInfo",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-digital-nomad",
+   "published": "2026-12-28T21:49:34+00:00",
+   "fetched": "2026-12-28T22:53:25.595325+00:00",
+   "visas": [
+    "digital-nomad"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 1.0
   },
   {
    "id": "cfa884ea553cf549",
@@ -28247,6 +28276,35 @@
    "score": 2.5
   },
   {
+   "id": "40bb5141a0790ad0",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Trump Targets Tech Teams (And Others) Through H-1B Crackdown - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQODlydC15bUY0eTR3UktDT1FZdmNUTEFuWG9ubVNDTHltdTljanpDaDNTdmxDdlRkT2lkOXExOGpVdGhnOTlhYU1qTmN2V2FualcwR2ZTaFcyS3ZFcTdzWnF2eVNiUExjc1prd0gyRGpxNnVXWG4xZE9pOFVsaU5kbHUtMmcyLVlQYzhra1d1SnZiYXdPR09Cb1ZoV0tUajR4bjFVNU9PeTJlSEZLdFBBZjNwVUR0NUhPSTNDYV9Ibw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal 500",
+   "country": "US",
+   "type": "news",
+   "source": "us-h1b",
+   "published": "2026-12-17T19:48:29+00:00",
+   "fetched": "2026-12-28T22:53:25.595325+00:00",
+   "visas": [
+    "h1b"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
    "id": "34eabaf305421d48",
    "src_group": "khac",
    "src_country": "US",
@@ -49612,6 +49670,37 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "88aad044a70a87e0",
+   "src_group": null,
+   "src_country": "US",
+   "title": "US raises salary thresholds for H-1B workers and green card applicants - PRESS Insider",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOVN4X3ZUcUlHWkJOVWpIY3V1VFhkN1N4NEI0alpKY25QZHg5STJTQUhPZWowcjYxeFJzMHlxTXRKOVA0WnVJQmpXcndxM19DSk5yMkVQTnlQTGhwTGVXNFZudDdpVTV5Wi11UU9XOVFBQ1VsYk9MdzhmZ0NPRTdHRE0tejhSSXY4b3p2WU03WE1oM1Y0bW9EUS1pWmlFajY5LUVqaWxR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "PRESS Insider",
+   "country": "US",
+   "type": "news",
+   "source": "us-eb-work",
+   "published": "2026-12-11T08:00:00+00:00",
+   "fetched": "2026-12-28T22:53:25.595325+00:00",
+   "visas": [
+    "h1b",
+    "green-card"
+   ],
+   "groups": [
+    "chung",
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
   },
   {
    "id": "eeb8ee42c4961fc1",
@@ -79239,6 +79328,37 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "b59f6f7df715ebf3",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Despite Midterms Shake-Up, Companies Should Continue to Prepare for Enhanced Scrutiny of Immigration and PERM Programs - WilmerHale",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNaHJRLW84N1duZkxRSkxXSFZ6X25yeGU1WmlPbzFSXzVPN19pUVR5aHBYM3ViU3h3d2FOYkl2ZGRKZEh0LUJRMnVHeC0zRUN0Vm9zV3hMS2U2eEl1ci1qVXhpMjc0N05vVEhFNW4xYlVVQkdTR2d6MzhVWG1tVUFRWm03cW9vT1FJSEhjM2VVYndwSFRsQVM2cHM2Qmx4V1d2TUdDTkhuZkFMcVVMOWZMWU1JMVFJLWx4U2RJYm5QSUpnU1hSRFg5dWFoaXRxZzZsLUZPd0tvYU9PVzVRc3hQNlk5bnZtakQ0SEdQS1Axa2RMUDhIWDcyLUE3Rks3VVNia2VfZGQ4TjFjUlU?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "WilmerHale",
+   "country": "US",
+   "type": "news",
+   "source": "us-eb-work",
+   "published": "2026-12-03T08:00:00+00:00",
+   "fetched": "2026-12-28T22:53:25.595325+00:00",
+   "visas": [
+    "eb-work"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "us-eb3"
+   ],
+   "si": true,
+   "score": 6.0
   },
   {
    "id": "97a8a76a6f45e0b2",
