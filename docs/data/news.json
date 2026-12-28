@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T02:01:49.701794+00:00",
+ "updated": "2026-12-28T02:33:51.683872+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -291,8 +291,8 @@
   {
    "id": "au-en",
    "name": "Google News – Australia Immigration",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-gov",
@@ -327,8 +327,8 @@
   {
    "id": "nz-gov",
    "name": "Immigration New Zealand",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "nz-en",
@@ -351,8 +351,8 @@
   {
    "id": "us-gov-uscis",
    "name": "USCIS – Newsroom",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 16
   },
   {
    "id": "us-gov-state",
@@ -381,8 +381,8 @@
   {
    "id": "cb-gov",
    "name": "Đơn vị CBI chính phủ Caribe (Grenada, St Kitts, Antigua, St Lucia, Dominica)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 8
   },
   {
    "id": "cb-en",
@@ -399,14 +399,14 @@
   {
    "id": "au-travel-vn",
    "name": "Google News – Du lịch AU cho công dân Việt Nam / ĐNA",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 6
   },
   {
    "id": "ca-travel-vn",
    "name": "Google News – Du lịch CA cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 2
+   "count": 3
   },
   {
    "id": "eu-travel-vn",
@@ -447,8 +447,8 @@
   {
    "id": "eu-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch EU",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 5
   },
   {
    "id": "nz-du-lich-vi",
@@ -466,13 +466,13 @@
    "id": "au-skills-in-demand",
    "name": "Google News – Úc – 482 · Tay nghề tạm trú (Skills in Demand)",
    "ok": true,
-   "count": 0
+   "count": 10
   },
   {
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 9
   },
   {
    "id": "au-skilled",
@@ -508,7 +508,7 @@
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
    "ok": true,
-   "count": 12
+   "count": 11
   },
   {
    "id": "au-citizenship",
@@ -549,8 +549,8 @@
   {
    "id": "au-sheet-tay-nghe-3",
    "name": "Sheet – Úc – Tay nghề (3)",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-tay-nghe-4",
@@ -562,13 +562,13 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 13
+   "count": 12
   },
   {
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 25
+   "count": 24
   },
   {
    "id": "us-eb5",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 32
+   "count": 40
   },
   {
    "id": "eu-student",
@@ -790,13 +790,13 @@
    "id": "eu-family",
    "name": "Google News – Châu Âu – Đoàn tụ gia đình",
    "ok": true,
-   "count": 0
+   "count": 40
   },
   {
    "id": "eu-schengen",
    "name": "Google News – Châu Âu – Schengen · Du lịch, ETIAS/EES",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-uk",
@@ -856,7 +856,7 @@
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "id": "nz-investor",
@@ -885,8 +885,8 @@
   {
    "id": "nz-family",
    "name": "Google News – New Zealand – Bảo lãnh gia đình · Parent Boost",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-residence",
@@ -916,7 +916,7 @@
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 36
+   "count": 35
   },
   {
    "id": "ae-sheet-chung-2",
@@ -1020,6 +1020,35 @@
    "score": 9.0
   },
   {
+   "id": "8597b41f37826343",
+   "src_group": "chung",
+   "src_country": "US",
+   "title": "Green Card Interview Arrests: How Entry Route Shapes Each Case - immigration-analytics.com",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcUpXYnJRcVFlNUZGaE45Rk1FTVhoalNJSGtzd2MwOEVzUW9STk52QVZYQnBDbV9OTzBIM2g0MjNKMUNHVWVyekxPb3Q2MHdLdDB5QXVWcWo3RkVBdENiMnJLamdyV3lnN2dtb2hyeFRUbTl0U19Hb1NLY0piTnpJQm9TSWozR0d2Uy0zaHBicw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "immigration-analytics.com",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-chung-1",
+   "published": "2026-12-28T02:21:19+00:00",
+   "fetched": "2026-12-28T02:33:51.683872+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
    "id": "840b26afe4cbace5",
    "src_group": null,
    "src_country": "AU",
@@ -1043,6 +1072,31 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "89b213ca8a494f4d",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "How did the dictation test in the Immigration Restriction Act restrict non-European immigration to Australia? - Britannica",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNjBaWjl3UkR5V3p1c3NHdFhlQ3pJNk5nMlFvU0NQdDQ4a0NyREF3QW1nOVpnZmd1TXMtbldpUmtnVWdZeDdSVTFoV0NXUVFWMHJELTR2RGJSQjdMV1hjbl9ham1JbjVUZmdyRktDOU95OUotTVlSc0JkY0pMM2ZfN1gyakRJeUtHQmFLQVF1QVFBbHo0YUV0dlpxQVNUSjVILWMyZ2dXSlZnZGZkOW9RN0Q3WkxJeGxPenhCYUxWZDl1dkJOQ1dxNzc1d0xON2FjX2tBUUExcWw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Britannica",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-28T00:31:38+00:00",
+   "fetched": "2026-12-28T02:33:51.683872+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "a8308c30cd655ebd",
@@ -1338,6 +1392,35 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "6064c269b8484c8a",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Denmark opens work permit route with DKK 333,000 minimum salary for 16 countries - Yen News",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNW1JYUV5dnBqMDZYeDU4Y1FRUF9hM1BpZE9iN0JBam1GaHV1NnRkeHdIMkNXc0Y1Tm8yYlVieHdFcmpIUVYzczBnUV9Wbnlhc2VKZkphbXlmZmJMS1htT2w2R25ySWlNUlYtTzhPQ0V3T0V0ekZESmJUQ3ptd1g1YzlJbkZ0eEhlZDU4cldUMTN5UG1NTTh3WDdPLVUxdzJRNVE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yen News",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-work",
+   "published": "2026-12-27T18:06:18+00:00",
+   "fetched": "2026-12-28T02:33:51.683872+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "6b4d204541a2a31f",
@@ -11058,6 +11141,35 @@
    "programs": [],
    "si": false,
    "score": 5.5
+  },
+  {
+   "id": "5922c09627db3c3b",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Italy Opens 2027 Work Permit Pre-Applications For Foreigners Seeking Jobs - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONUNRdEV6Z21zUlFmd3ZNZW03bVNVelBPcUllSXVBUlc0N0cxc2VLOFFkYUxBeEZMS3pBZGlzWmtfdjZEX0VLZHliVkVPUEJrcl9JQUcyX3p0UExndVRKY1NqaDBSNlBiaERRNHBFYzRGVmZUUnZQVHlHU3lrdGx3VG45RC1yOWRU?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-work",
+   "published": "2026-12-22T22:56:09+00:00",
+   "fetched": "2026-12-28T02:33:51.683872+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "6d22140e0b23afec",
