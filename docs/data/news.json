@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T04:09:35.911941+00:00",
+ "updated": "2026-12-28T04:41:27.129235+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 38
+   "count": 39
   },
   {
    "id": "au-du-lich-vi",
@@ -549,8 +549,8 @@
   {
    "id": "au-sheet-tay-nghe-3",
    "name": "Sheet – Úc – Tay nghề (3)",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-tay-nghe-4",
@@ -718,7 +718,7 @@
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
    "ok": true,
-   "count": 29
+   "count": 28
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -730,7 +730,7 @@
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 18
+   "count": 17
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -7342,6 +7342,31 @@
    "programs": [],
    "si": false,
    "score": 4.0
+  },
+  {
+   "id": "944479306e00f3cb",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "What's new about studying abroad in 2027 regarding visas, tuition fees, and employment? - Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTEpPeVljYWhoQTdRV2NCX0hmS1FSN1pOaWFHZmlCUWlsVHNUdXhPeFJ1VjJuUzgyWTZ4U25fZk0xVC1ibThrZHZpT1FES09kWnotVWxzenNvVHRXeVlHdlJBWXBuYTJraVdPWXItT3lQVjMxa0djUVRXMnp5OVE4Vjh3?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Vietnam.vn",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-student",
+   "published": "2026-12-23T23:32:33+00:00",
+   "fetched": "2026-12-28T04:41:27.129235+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "d1b5e0ff77cd9e5d",
