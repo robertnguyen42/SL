@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T15:21:08.490564+00:00",
+ "updated": "2026-12-28T19:09:44.714893+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -352,7 +352,7 @@
    "id": "us-gov-uscis",
    "name": "USCIS – Newsroom",
    "ok": true,
-   "count": 16
+   "count": 17
   },
   {
    "id": "us-gov-state",
@@ -369,8 +369,8 @@
   {
    "id": "ca-gov-canada",
    "name": "Canada.ca – Di trú",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 4
   },
   {
    "id": "ae-wam",
@@ -382,7 +382,7 @@
    "id": "cb-gov",
    "name": "Đơn vị CBI chính phủ Caribe (Grenada, St Kitts, Antigua, St Lucia, Dominica)",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "id": "cb-en",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 29
+   "count": 28
   },
   {
    "id": "au-travel-vn",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 22
+   "count": 21
   },
   {
    "id": "au-partner",
@@ -508,7 +508,7 @@
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
    "ok": true,
-   "count": 11
+   "count": 12
   },
   {
    "id": "au-citizenship",
@@ -538,7 +538,7 @@
    "id": "au-sheet-tay-nghe-1",
    "name": "Sheet – Úc – Tay nghề (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "au-sheet-tay-nghe-2",
@@ -556,7 +556,7 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 11
+   "count": 13
   },
   {
    "id": "au-sheet-dau-tu-1",
@@ -568,7 +568,7 @@
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 27
+   "count": 26
   },
   {
    "id": "us-eb5",
@@ -592,7 +592,7 @@
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
    "ok": true,
-   "count": 12
+   "count": 11
   },
   {
    "id": "us-student",
@@ -657,8 +657,8 @@
   {
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 9
   },
   {
    "id": "us-sheet-khac-2",
@@ -682,13 +682,13 @@
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "id": "ca-student",
    "name": "Google News – Canada – Study Permit · Du học",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-work",
@@ -699,8 +699,8 @@
   {
    "id": "ca-family",
    "name": "Google News – Canada – Bảo lãnh gia đình",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 32
   },
   {
    "id": "ca-pr-citizenship",
@@ -711,14 +711,14 @@
   {
    "id": "ca-sheet-chung-1",
    "name": "Sheet – Canada – Chung các loại (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
    "ok": true,
-   "count": 25
+   "count": 24
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -730,7 +730,7 @@
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 16
+   "count": 18
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -747,8 +747,8 @@
   {
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 25
   },
   {
    "id": "eu-golden-visa",
@@ -784,7 +784,7 @@
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 34
+   "count": 33
   },
   {
    "id": "eu-family",
@@ -838,7 +838,7 @@
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "eu-sheet-khac-3",
@@ -861,8 +861,8 @@
   {
    "id": "nz-investor",
    "name": "Google News – New Zealand – Active Investor Plus · Đầu tư",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-business",
@@ -927,8 +927,8 @@
   {
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
-   "ok": true,
-   "count": 9
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "cb-grenada",
@@ -957,8 +957,8 @@
   {
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
-   "ok": true,
-   "count": 35
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "cb-antigua",
@@ -981,11 +981,218 @@
   {
    "id": "cb-regional",
    "name": "Google News – Caribe – Quy định chung CBI Caribe (ECCB, OECS, EU/Mỹ)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   }
  ],
  "items": [
+  {
+   "id": "a10e05e10d8790e4",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "10 countries Nigerians should know about as new visa and travel rules take effect in 2027 - GistReel",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbkJvd0lHX0ZpampIOWlwVlN4bU1GVi1Ha21HZW9maXJQYlA2a05Ra2RmMndaM00tNEFnNW13b0lPZGFaQi1Fd2s2bVh3VXNYVEFDS2kxUUt4UGIzc3hKdXZRdjFvOGF4cU5vY0Z6cllhcEtnYkVaaVlVc0RuNUZZZ21OakdKb0s1M21WeUhFeW1sS3dhMnFEamZ1X18yZERfY1RyNEQ0UUlmc2RMY1lyTFNQc1QzZw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "GistReel",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-2",
+   "published": "2026-12-28T18:42:22+00:00",
+   "fetched": "2026-12-28T19:09:44.714893+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "a5c38c5fd5a4a198",
+   "src_group": null,
+   "src_country": "US",
+   "title": "EB-5 Investment Threshold Increase for 2027 - The Tennessean",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTmN0ZDcyMk91bmd5UjVfRjZIeWp2T2x5UlFIX19zM0ZNS1J0Tm5VeXNPd3JWUVFBWkpnRmIwYTVObEhtX29nUkpDa21heUhRdEk4V3l5OUNSbHpqd3Y1d1JoRjRoTnJDZ1p0RDViWDNmRjgtUm9YNXV5VllkZ05zMWVybHY4RTJjb0NZZUpNZk1BQ0pJeXBsSUNiRVZFTzA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Tennessean",
+   "country": "US",
+   "type": "news",
+   "source": "us-eb5",
+   "published": "2026-12-28T18:38:03+00:00",
+   "fetched": "2026-12-28T19:09:44.714893+00:00",
+   "visas": [
+    "eb5"
+   ],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "us-eb5"
+   ],
+   "si": true,
+   "score": 6.0
+  },
+  {
+   "id": "58aed1f3891b6d2d",
+   "src_group": null,
+   "src_country": "US",
+   "title": "The Visa Bulletin for January 2027: Dates for Filing Chart and an Employer’s Immigration Action Plan - JD Supra",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQUp4Y2tCaHpsU09IbzZzZnYwZGJRWEVBY0NUQVg3b3BFMHl2NlZ4dEFocmJCVjBRcHE3MTdNYjI3d3BXUGRJRF9JMDdqNXA2TWNmdmFQRGNzeE9Xa2VxMzgyRENlUTFDUGR2QjBSaE03eFhkbmdMRU5WMS1NLWxVY1FGWQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "JD Supra",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-28T17:20:53+00:00",
+   "fetched": "2026-12-28T19:09:44.714893+00:00",
+   "visas": [
+    "visa-bulletin"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "us-visa-bulletin"
+   ],
+   "si": true,
+   "score": 6.0
+  },
+  {
+   "id": "5ba20216d858fdf5",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Turks rival Americans in European golden visa demand ahead of 2027 rule changes - IntelliNews",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM0plUktHLVl4ZWhGN2JmUmFIcThXVl9OZmVJRTlFaVY1b2lHWkpMUktmN2huUHhvUDd5dmY5SjhORWc5NUItTFRlVU1yOVZmMHktYllheWUwVVJNWXluM2RKT2c3dWpCbVZHU0JIemhhcE1mckJjeFRsaXRTZkUwUGlxRVc3amNFVGdyRVp0RGJpUGhuS0pncDZMQjJuSE43UGg4RGY0X1dycDhC?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "IntelliNews",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-golden-visa",
+   "published": "2026-12-28T16:28:05+00:00",
+   "fetched": "2026-12-28T19:09:44.714893+00:00",
+   "visas": [
+    "golden-visa"
+   ],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "eu-golden-visa"
+   ],
+   "si": true,
+   "score": 6.0
+  },
+  {
+   "id": "b2e63ac5c825cc08",
+   "src_group": null,
+   "src_country": "CB",
+   "title": "Why Is Nigeria Leading the Race for Grenadian Citizenship? - Daily Trust",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUEdUUGgxN2JOaExCNldYY3NzUW5yX29ld0xwaFVjQnllWjU0NmVTRnRoN2M1Q0RDSTc0eVRVVWJuMHFzSThUT0lMbGkzZDluXzBmaWtiYkdWWUl4MXlsaGRtWEdUbzI3dXhGMUZrUHJsR19kUzVaM2VHT1Z0a2J1bFZSVThRNUF0?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Daily Trust",
+   "country": "CB",
+   "type": "news",
+   "source": "cb-en",
+   "published": "2026-12-28T16:21:20+00:00",
+   "fetched": "2026-12-28T19:09:44.714893+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "b6bb636f16d9bf0c",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada’s Immigration Overhaul Leads to Sharp Decline in Study Permits for Indian Students in 2026 - INDIA New England News",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSG10RkQwRDctMWNlb3Q2b0tpelJlVzVVaTFQcnQxSUsxZDVzQlRGREVpOWNvemp5a1d6bWI5Vm1INFVOaGtmTDhvTEF4V2pYeW1KbjBLVnY2Ny1pOUlheHNKdHJQREdaamJCTkIyZXY5WmtjTXRLQnM2WXlRbGd5RXdDMlFMOTlQVWlabjRWai1kS3lWRHdfQ3BkVzB2YmhyMGF2TzBLRWdjTkYtTzRPZWplbEM2cHROWGxVZDF4SXBuMTQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "INDIA New England News",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-student",
+   "published": "2026-12-28T15:43:13+00:00",
+   "fetched": "2026-12-28T19:09:44.714893+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "03402597e3aac00f",
+   "src_group": null,
+   "src_country": "US",
+   "title": "January 2027 Visa Bulletin: EB-2 Final Action Date Advances Nine Months, No Employment-Based Date Retrogresses - The National Law Review",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNktUMWtkdnY3T3NjbTdsNGJRd0NEb3dXT3R3MjQ5akowakdueWVEMmFYRFQ3bnhWMm1HVjZmOTFqeHZ3SmZxelBWSTYzOXg4aDBlUmtNZTVpRlllUTdfbVhfLUdCWVpCazB0bFVlMHdETDNvcUJKVVVBd1BQNDlpdkxSVmEwYlR1YjVtNUo3N2huRldfOFUyTmh5b2s0Sk96MmM4N1E2RE9Ed9IBrwFBVV95cUxNVUFlcEx6TmlTZjJnVUVIZ3VMU19PckdLTUNvU3FjdjctejRMOXduRjN1MzdFaktuSkhfNkFVR1Z3TVhBMFZFU3VBTDgyMENBYV9NeHg5cUxuS3VyNURXcU1Vay1kMGJvWjBlQXl4NzYtNHFvejY2M2owS3BwTDktSkNjNUxtWkNjcmZMTkV4d0VLMC1vUHdnV2RQN0JEbndNWGEyRVh1MExlaEhVU05B?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The National Law Review",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-28T14:55:30+00:00",
+   "fetched": "2026-12-28T19:09:44.714893+00:00",
+   "visas": [
+    "eb-work",
+    "visa-bulletin"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "us-visa-bulletin"
+   ],
+   "si": true,
+   "score": 6.0
+  },
   {
    "id": "7e7e7518eff19f2a",
    "src_group": "chung",
@@ -1191,6 +1398,31 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "92a5421f550c4ce5",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Italy awards 1.4 GW of onshore wind capacity in FER X auction - Windtech International",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdUJXZzBhbzlpQjdoN2xzODF0dWRTeFF4RmQ0YUwxbGg2djRYaFVjVExlWFE0MU5SUy1SRmFKRDJoMk5FSVZWV2JLa3dLZUt6UldJcVJCTmc4YjIwMEJvS1FqQm1KRmlPVDdwYTBJWlJmYUxEQ1FQSExDSnMwMk85Ql9pd0JkY1BiNlNFcUFvRGFoN0hIeThDSjFzS2JGNVBNWG9qWGtJdE92eEhGS1F5SkxQelQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Windtech International",
+   "country": "EU",
+   "type": "news",
+   "source": "au-sheet-chung-1",
+   "published": "2026-12-28T09:43:55+00:00",
+   "fetched": "2026-12-28T19:09:44.714893+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "fc6d1e9dec548b9c",
@@ -16304,6 +16536,33 @@
    "score": 4.0
   },
   {
+   "id": "d8c8d3a8e52bafa8",
+   "src_group": "khac",
+   "src_country": "EU",
+   "title": "ECB Interest Rate Hike: 2.75% Effective Wednesday – What Does This Mean for Commerzbank Stock and the DAX? - AktienCheck.de",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQX2duLVplNnJvVWNZZ2VFTEhpMjU1Ymw5VmJXOXBrYVM4TXgyTmhUWWlPeXdCMUtRc0txVlpGSE5vYTNCZGdtMUpJX3Z5VEoyYlY0YjhRS0JQY3h1MkFwb3FHTUFCbUV5NXBPLVk2VDdJWk1UNWl5NENWbmpOd1JXb2w0QXdxVWtTRHdYay1zczJlN3d0MzVIdFcwQk1vN293Z05oOTM0UExpWUlaanR6NllwYXE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "AktienCheck.de",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-khac-1",
+   "published": "2026-12-21T18:34:30+00:00",
+   "fetched": "2026-12-28T19:09:44.714893+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "4c2a12674eb08cc9",
    "src_group": null,
    "src_country": "AU",
@@ -20431,6 +20690,35 @@
    "fetched": "2026-12-20T12:33:06.519545+00:00",
    "visas": [],
    "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "07ec08a3c578a38d",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Introduction of ETIAS in 2027 - upcoming changes to Travel Requirements for the Schengen Area and Cyprus - Gov.pl",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNXgxc3JiMmhpcWFDZHpuWDVoVVFkbnB5UVBoY3h0R3F6QjFVVlBnLWQ1Wk95NEtjOHozTzFncHhGalUzTEFKWUhRMV9VSmcwSHVjczdEUGFSNGhENUZRRmd2M0dRamNLai1PT3NMdDhQNWN5WGFSRkNUMk14ekhCMmt4MWZDVWlabzc3eHB5SmRGUHA3NlYtUE8zOVIxUkJMSWgxamRJaDRueEVjMG1fbDY2b25ic0c3cVYtNlBEektGT1FDMzNaTlJDaVk?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Gov.pl",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-schengen",
+   "published": "2026-12-20T08:00:00+00:00",
+   "fetched": "2026-12-28T19:09:44.714893+00:00",
+   "visas": [
+    "schengen"
+   ],
+   "groups": [
+    "chung"
+   ],
    "lang": "en",
    "policy": false,
    "direction": null,
