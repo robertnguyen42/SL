@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:53:25.595325+00:00",
+ "updated": "2026-12-28T23:25:19.464819+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 20
+   "count": 21
   },
   {
    "id": "au-partner",
@@ -538,7 +538,7 @@
    "id": "au-sheet-tay-nghe-1",
    "name": "Sheet – Úc – Tay nghề (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "au-sheet-tay-nghe-2",
@@ -568,7 +568,7 @@
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 27
+   "count": 26
   },
   {
    "id": "us-eb5",
@@ -658,7 +658,7 @@
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "us-sheet-khac-2",
@@ -718,7 +718,7 @@
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
    "ok": true,
-   "count": 24
+   "count": 25
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 30
+   "count": 40
   },
   {
    "id": "eu-student",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -970,7 +970,7 @@
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
    "ok": true,
-   "count": 29
+   "count": 28
   },
   {
    "id": "cb-dominica",
@@ -1378,6 +1378,35 @@
    ],
    "groups": [
     "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "f876e6700d11e532",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia is hunting for South Africans with these skills, offering healthcare, education benefits, and permanent residency - BusinessTech",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOcGw1RllpdEhaQVhsbS1nanhYaGtFZFE5TUZDUTZ1M05BTmJaSU5MRG1IX3ZXOE84T2hDZHp6b2xpOWpoYmFUY2liUDRDenNvVDB0dGwwQlM1Umh6WTZQVkRSM01oeS12ajUtWmhyU1RDeDdJbXVBeXJubzVVMHZQakwzbG5BS1RSaFlRM1RCbHpvek1GRG9yQ2wyS2RMQ1B2TDlUTUpTUEI0Q1d5cVVuNWtTaDNWNVY5Qm53cHY5aFl1cG5GNGM2dzBBUFRwSjZlZi0xaHZOdlc0VTZPaWpHbk9EY0tuQ1p4a1pxMkQ3bGRYM2dtZXZFeW5PM3BKQQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "BusinessTech",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-28T15:04:26+00:00",
+   "fetched": "2026-12-28T23:25:19.464819+00:00",
+   "visas": [
+    "citizenship"
+   ],
+   "groups": [
+    "chung"
    ],
    "lang": "en",
    "policy": false,
@@ -1845,6 +1874,35 @@
    "lang": "en",
    "policy": true,
    "direction": "noi",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "a669b23548989d26",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Netherlands Introduces Plan to Cut Waiting Period for Asylum Seekers Looking for Jobs - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQkhmbjZPdGt0ckRqRzNvNlZwV3hqTktHZGRYRmw4YUZkcXJEdWFmanZfNjE5MWM5NnoyOTNQRHc3V1NBaGhBRDZxMVJzY2lESHk0RHJwU2RmSkxXY25OQVI4Zmhqbl8zVXZfVFc0Vm9wT1RWWUQxeTdBZXh4T2VaOF94T3Q4aGFpQko4dnQyc0Rsd2Mydlc2Q0lDMmxxMFdnSFE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-work",
+   "published": "2026-12-28T07:33:05+00:00",
+   "fetched": "2026-12-28T23:25:19.464819+00:00",
+   "visas": [
+    "asylum-policy"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
    "prio": false,
    "tier": "press",
    "programs": [],
@@ -11106,6 +11164,35 @@
    "fetched": "2026-12-25T20:19:47.386510+00:00",
    "visas": [],
    "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "ac7493c0cbe2e291",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Italy sets 4 submission dates for 2027 work permit applications for foreigners - Yen News",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOd21JYXdDWktHaXhNV09IM0w0YldPV21XNS1EbnA1b2VSN1g0OXprWmlsTWFremROWHhjSzhxbW9vRmlkR0JES3c3U2JBM1Z3SWJIZTQ4SldVUFZ0eG5pMm54VGVxMG8yQlNvMGtkaXFYdjNuRExiejNwY0NBWDNudTMzZDZWRHNfYnFiTkxXNXp5d3h3a245ZE12b2dTS0NBQTNBNjU5NA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yen News",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-work",
+   "published": "2026-12-23T11:00:47+00:00",
+   "fetched": "2026-12-28T23:25:19.464819+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "khac"
+   ],
    "lang": "en",
    "policy": false,
    "direction": null,
@@ -66192,6 +66279,35 @@
    "lang": "en",
    "policy": true,
    "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "99aa1aa608a89190",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Denmark Cuts Post-Study Work Permit for Foreign Graduates from 3 Years to 1 - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaXAtYW9DZ3NMdjdPcXcwVjl0WHFaS0xnT3M2OGRhMnktY3YtbmlQYTJUaUZsMENUdWpVMGtMajM3dWo2S2xvcnNKRldtUmZ6UGNOZ2wtcDBYYl84Nl9XSEJQeF9SQkZwNk9NXzE5S1ZfZXA0Mm9Xa3lnVWRYSG9jQXpYb0x3bzZwRlJjbkxtUTR4REw5cGVlNWpVZnpQZzla?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-work",
+   "published": "2026-12-07T08:00:00+00:00",
+   "fetched": "2026-12-28T23:25:19.464819+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
    "prio": false,
    "tier": "press",
    "programs": [],
