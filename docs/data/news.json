@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T03:05:45.103364+00:00",
+ "updated": "2026-12-28T03:37:44.506475+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -424,7 +424,7 @@
    "id": "ae-travel-vn",
    "name": "Google News – Du lịch AE cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 6
+   "count": 5
   },
   {
    "id": "us-du-lich-vi",
@@ -471,8 +471,8 @@
   {
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 9
   },
   {
    "id": "au-skilled",
@@ -495,8 +495,8 @@
   {
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
-   "ok": true,
-   "count": 24
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-partner",
@@ -508,7 +508,7 @@
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
    "ok": true,
-   "count": 11
+   "count": 12
   },
   {
    "id": "au-citizenship",
@@ -682,7 +682,7 @@
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
    "ok": true,
-   "count": 14
+   "count": 12
   },
   {
    "id": "ca-student",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 26
+   "count": 25
   },
   {
    "id": "eu-golden-visa",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 28
+   "count": 27
   },
   {
    "id": "nz-family",
@@ -916,7 +916,7 @@
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 35
+   "count": 36
   },
   {
    "id": "ae-sheet-chung-2",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "cb-grenada",
@@ -958,7 +958,7 @@
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
    "ok": true,
-   "count": 34
+   "count": 35
   },
   {
    "id": "cb-antigua",
@@ -1018,6 +1018,33 @@
    ],
    "si": true,
    "score": 9.0
+  },
+  {
+   "id": "d457c0b3a68298a9",
+   "src_group": "chung",
+   "src_country": "EU",
+   "title": "El Salvador Plans to Shut Down $1 Million Bitcoin Citizenship Program, Visa-Free Status Becomes Key Variable - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5hb19qMW0wdWNmYm5jTHdtZTRWYXE4SHJfTHRuMGpoNEN6eE5iRUhfRnhMX0hMSkpnenNicGUyT1F3VTY2LU5DbG9LM0U2N2VEZEdMdXZvbjZFbWNUdEV1R2toMzdrMVMtcFhFYXZ3V1NRN2NpQkE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "BigGo Finance",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-chung-2",
+   "published": "2026-12-28T02:35:00+00:00",
+   "fetched": "2026-12-28T03:37:44.506475+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "8597b41f37826343",
@@ -15338,6 +15365,31 @@
    "score": 2.5
   },
   {
+   "id": "1be1a667a1753527",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Latin America’s Golden Visas Compared: From US$48,200 to US$300,000 - IMI Daily",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4yS1ZaMkNyOHpJWkM4a2hlSjQwRmx6RE15U3M5U1RjQlh5MHI4Q3F0ZEp4V2dIOVNnc2ttbml0U1dlcVM4MUpUZm9ta0hLNk9mQlJzQlQwYm1PWS1KUWZNY0ZhejVJaXFGd1NZOVJUa1VxcTN0RFdpYlJR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "IMI Daily",
+   "country": "US",
+   "type": "news",
+   "source": "eu-golden-visa",
+   "published": "2026-12-21T18:03:59+00:00",
+   "fetched": "2026-12-28T03:37:44.506475+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": -1.5
+  },
+  {
    "id": "9d915c0e1fce2685",
    "src_group": "dau-tu",
    "src_country": "EU",
@@ -16814,6 +16866,31 @@
    "score": 0.0
   },
   {
+   "id": "80137648a515dfce",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia’s Home Affairs takes online portals offline after cyberattack - Cybernews",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdkIzdmJveXR1WmxRdElYRjJUMnJfbXpYM2Q0TmdTUDBZMUhOeUJ3RS04alNTcHRfSVhKMVFUZE4zU2ZfeGk5RFpTSWY4YTZvOWZVdnlEYUhyUGs5NnlnOGozdVdrd29zakFzaVN2VXRHdkpQWE1VSm5nLXpQaWZicTVBYzYxTG8?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Cybernews",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-21T09:19:02+00:00",
+   "fetched": "2026-12-28T03:37:44.506475+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "e3a93cd5671fa7c5",
    "src_group": null,
    "src_country": "AU",
@@ -17490,6 +17567,31 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "82eac97495d2d8be",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Brief | Australia’s Home Affairs takes some forms offline after a cyber incident - Daily Host News",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOLXFtdVhrVXo3LWRjT1pRdUZiWk54U3hFbDRadW9ueDFaVF9Yamgwek9aZzBJZTUtaW51U1YtOXNxNk5OaUVlUWhILVlybFEtenB3WG1iWWMxMkpiejA4X2JRNFBIVEVRbjNkajB5OGtBOWtJeXpsY3Z5eUljNnZFOXlSSVNYVTBoME1LTi01SWU?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Daily Host News",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-21T04:02:04+00:00",
+   "fetched": "2026-12-28T03:37:44.506475+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "750c0aa68badee99",
