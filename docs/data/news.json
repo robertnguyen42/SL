@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T08:26:26.668505+00:00",
+ "updated": "2026-12-28T08:58:17.206797+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -382,7 +382,7 @@
    "id": "cb-gov",
    "name": "Đơn vị CBI chính phủ Caribe (Grenada, St Kitts, Antigua, St Lucia, Dominica)",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "id": "cb-en",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 32
+   "count": 31
   },
   {
    "id": "au-travel-vn",
@@ -406,7 +406,7 @@
    "id": "ca-travel-vn",
    "name": "Google News – Du lịch CA cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   {
    "id": "eu-travel-vn",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 39
+   "count": 40
   },
   {
    "id": "au-du-lich-vi",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 23
+   "count": 22
   },
   {
    "id": "au-partner",
@@ -585,8 +585,8 @@
   {
    "id": "us-h1b",
    "name": "Google News – Mỹ – H-1B · Lao động chuyên môn",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-l1-e2",
@@ -718,7 +718,7 @@
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
    "ok": true,
-   "count": 26
+   "count": 27
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 27
+   "count": 26
   },
   {
    "id": "eu-golden-visa",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "eu-student",
@@ -957,8 +957,8 @@
   {
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 36
   },
   {
    "id": "cb-antigua",
@@ -981,11 +981,69 @@
   {
    "id": "cb-regional",
    "name": "Google News – Caribe – Quy định chung CBI Caribe (ECCB, OECS, EU/Mỹ)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   }
  ],
  "items": [
+  {
+   "id": "50ea249baf6de7c2",
+   "src_group": "chung",
+   "src_country": "AE",
+   "title": "Can You Return On A UAE Residence Visa After 180 Days Abroad? - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWUlURzgzd1JDMjJrTVlBUDRRQVE1TmNVMkRnMWNfalBrTmFyM0g0SEpqWDN2UHpIWkV1YWVubHB1Z0dVTEF6OVdvaTNUMkJfT1NXQVJkVFdTNDBOMnV4M01mWEZhR09jV1NmeTNDV00xNHJQTGdiWl9fZHRCSlRTeU1Seld1WnlfN2ZuN3ZjcXJOVU8tQkpZcDJjOFI1LWl2NnJtUEZzWF9ud1dhZDZBV09TNEVfYjJPXy1HNXJmdURwMXFDZFg2LXFEVQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal 500",
+   "country": "AE",
+   "type": "news",
+   "source": "ae-sheet-chung-1",
+   "published": "2026-12-28T08:56:17+00:00",
+   "fetched": "2026-12-28T08:58:17.206797+00:00",
+   "visas": [
+    "residence"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "275f1d4f2bc346d0",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "US green card holders, investors face new immigration requirements in January - The Kenyan Diaspora Media",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaGVuLVZ5YVk1QU02dU9taGFWYjRyajNaMUN4LUJjRGgycXVVMFB5VVIwUllKakE1dDFNdWwyRGluUmI2eGFzblRWMUlFdXRDWG4xa0RJdGMzaXlRMy1KWUJObTJzdVFTeGVzYWpYd1hpSGdyZVU3ZVY0WWROWmF5REY0TnRLazhUTjg3dnB6ak5ZN0NoSzZ5QW5FaDBJZVVxREQzVFJ6Nl80U3ZRSXpGZWVPeHB4OWk4NFRZRQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Kenyan Diaspora Media",
+   "country": "US",
+   "type": "news",
+   "source": "au-citizenship",
+   "published": "2026-12-28T08:20:31+00:00",
+   "fetched": "2026-12-28T08:58:17.206797+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
   {
    "id": "3ada529b1fba3240",
    "src_group": null,
@@ -1045,6 +1103,35 @@
    "programs": [],
    "si": false,
    "score": 4.0
+  },
+  {
+   "id": "90abc7aba0eb2d40",
+   "src_group": null,
+   "src_country": "US",
+   "title": "F-1 to H-1B Change of Status: The Days Before the Approval Notice - immigration-analytics.com",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX0RnSjR4TzdVN1V6MWkwNTFYbXRGcmltVERzc0FFMjFJaGhaZ1FQcWlEVmFTNkdfSzlRc0dWbDJlWGlLN2U0TVphdVM5MDkyenJoVVhPSW10akNNM05WU0xQWmY0OEw1N19uQ2NHUkdlTm9pWm14YUV4Y0xvRTNuX0otQzZYaDBrbklxSVlablAzbVprNGtnVl9n?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "immigration-analytics.com",
+   "country": "US",
+   "type": "news",
+   "source": "us-h1b",
+   "published": "2026-12-28T07:01:15+00:00",
+   "fetched": "2026-12-28T08:58:17.206797+00:00",
+   "visas": [
+    "h1b"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "1286428fa6ff8c0b",
@@ -12401,6 +12488,35 @@
    "score": 4.0
   },
   {
+   "id": "e445546c37e2208d",
+   "src_group": "tay-nghe",
+   "src_country": "US",
+   "title": "EB-2 NIW Approval Rate 2026: Latest USCIS Data by Quarter - Visa Franchise",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xQjlTX3hGMnl4WkdjT3NyckNZd2hwbEE1bDh6NzhUUEJmZVYwLTVFdFJsWG9EQ0t5emRzUmc1UVplN0NLeUJweVZTaUR1Q2swdnluMFdIWjU5aUwxNHF0bXk4X0YzeHc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Visa Franchise",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-tay-nghe-1",
+   "published": "2026-12-22T18:20:20+00:00",
+   "fetched": "2026-12-28T08:58:17.206797+00:00",
+   "visas": [
+    "eb-work"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "d5546d87b89431a6",
    "src_group": "khac",
    "src_country": "AE",
@@ -12703,6 +12819,35 @@
    "lang": "en",
    "policy": true,
    "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
+  {
+   "id": "8b5e9f1646156895",
+   "src_group": null,
+   "src_country": "US",
+   "title": "US tightens green card rules, could trigger 10-year ban for immigrants - The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPV1Y5cE91U2kwVUNoLUpEeDh6LXFoa2VHaWE3bFNxSjU1djlYMkN5YmltQzFvcHlQbEIxeUFPLUZsZUhXUnNnNTJYY1c4bG5BRF9GWFNQZzVJUWpxSElRMjcwdHZ4dXRJZzJCeG82eUtjMDJHU1RXWXkycUgtbEJJVnlhM0hwYWtuZTNUQTluTzRPSHFJbEHSAZsBQVVfeXFMUEg0VjBtb2FrcHFlNzZQOVA0eGRUckh0dFRjUklfSUlkQVlvSzVzQld4bUdMMHlZTkk1blRpMG1fbXFQdEFSTTFUNjBWeEVITE1SRF9XNWF2NnFZd1pJNUNTdW5xajd1U3F5eXR6WHBEc2YyWERHSTFGWXRob2llbGcxWVpidW91MEZOUjJmMHQ3dS10akNMVzR3NjQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Times of India",
+   "country": "US",
+   "type": "news",
+   "source": "us-green-card",
+   "published": "2026-12-22T17:10:00+00:00",
+   "fetched": "2026-12-28T08:58:17.206797+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
    "prio": true,
    "tier": "press",
    "programs": [],
@@ -14694,6 +14839,33 @@
    "visas": [
     "schengen"
    ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "82abd94980bfe330",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Offshore ‘capable criminals’ behind cyber hack surge - Starts at 60",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYUdJNVhKeGZGdC1QX0dTb3cxVU9VdURUa0tOYW5SZ1JFLXZvUVJJT2dWb0hzUzV4Nll6eXBnYXlxYmdaSVZzeDY4bXIzU05BbTlmVjFGME5ka1pfM3hENWxPdnFlNW1jeVRBZFZwbHFyM3VZOGhwQzdHb3NUWU90MDRVRjNkQWZqbkZwOQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Starts at 60",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-1",
+   "published": "2026-12-22T03:21:50+00:00",
+   "fetched": "2026-12-28T08:58:17.206797+00:00",
+   "visas": [],
    "groups": [
     "chung"
    ],
