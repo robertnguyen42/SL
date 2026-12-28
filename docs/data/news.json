@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T11:07:27.379643+00:00",
+ "updated": "2026-12-28T11:39:09.169696+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -382,7 +382,7 @@
    "id": "cb-gov",
    "name": "Đơn vị CBI chính phủ Caribe (Grenada, St Kitts, Antigua, St Lucia, Dominica)",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "id": "cb-en",
@@ -526,7 +526,7 @@
    "id": "au-sheet-chung-2",
    "name": "Sheet – Úc – Chung các loại (2)",
    "ok": true,
-   "count": 36
+   "count": 37
   },
   {
    "id": "au-sheet-chung-3",
@@ -538,7 +538,7 @@
    "id": "au-sheet-tay-nghe-1",
    "name": "Sheet – Úc – Tay nghề (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-sheet-tay-nghe-2",
@@ -568,7 +568,7 @@
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 26
+   "count": 27
   },
   {
    "id": "us-eb5",
@@ -592,7 +592,7 @@
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
    "ok": true,
-   "count": 11
+   "count": 12
   },
   {
    "id": "us-student",
@@ -753,8 +753,8 @@
   {
    "id": "eu-golden-visa",
    "name": "Google News – Châu Âu – Golden Visa · Đầu tư cư trú",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-citizenship-investment",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "eu-student",
@@ -880,13 +880,13 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 27
+   "count": 26
   },
   {
    "id": "nz-family",
    "name": "Google News – New Zealand – Bảo lãnh gia đình · Parent Boost",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "nz-residence",
@@ -963,8 +963,8 @@
   {
    "id": "cb-antigua",
    "name": "Google News – Caribe – Antigua & Barbuda · CBI",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "cb-st-lucia",
@@ -986,6 +986,64 @@
   }
  ],
  "items": [
+  {
+   "id": "e138ac8318d9f098",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia Lists 5 Occupations With Over 20 Permanent Residency Invitations for Foreigners - Yen News",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdHVpaGJPaC0yUy1jcURjTzlCc2xoVkJCRFVlcE45UjZ0YW9CaUFodEJncnRIRzRIYV90X1BlcUZTTk1VMjRmMV8yZkx3NENvNU1nbS1sWm5uYm5NeU1UTjVYUWwtSVZmNkJCMi1rLWlCeWVrbHNCeWc2X2tLSTNhWHkyT2VUaWlaRHFQS2J3cmVNTXBSZTNsZ2F0enRnX1FRcDlSZWxKVjNTdw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yen News",
+   "country": "AU",
+   "type": "news",
+   "source": "au-citizenship",
+   "published": "2026-12-28T11:20:03+00:00",
+   "fetched": "2026-12-28T11:39:09.169696+00:00",
+   "visas": [
+    "citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "a8c8c7b10e8bd388",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Saudi Arabia triples tourist visa stay to 90 days for visitors - Daily Voice Of Asia",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbDJ6MWxjalBwa1dyZlg2OVRQQ2VTaS05dVVfOFZwNzQ0UzdrTzJmZ2dFZThEY2dQS25QenNJRVk1WWRvUlhqNVMwTE82c3l0QWF4emYtelFBc2NBR3Y2ZjZHWklXRXV2Z253NmNUakVuRlNhWVk3M1B0Q2FuQmVKZHFCRTdyVVlDaU1oNFJPZm41WFlZWGVUVVZR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Daily Voice Of Asia",
+   "country": "US",
+   "type": "news",
+   "source": "us-visitor",
+   "published": "2026-12-28T11:11:35+00:00",
+   "fetched": "2026-12-28T11:39:09.169696+00:00",
+   "visas": [
+    "visitor"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "3ed15161109d2d01",
    "src_group": "dau-tu",
@@ -4077,6 +4135,31 @@
    "score": 0.0
   },
   {
+   "id": "4c954d7a97a23361",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Applying for a Working Holiday Visa to Australia – The ultimate step-by-step guide with screenshots - pvtistes.net",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLVR5LUtIWWJ5ZmZiZ1hteFlpNUJRM0ZtWnNVX2JueUx4WEV0ZzlnMHRHV1FoUlY3NktJSlZkSWh5bk1tQ1UwVVRHYU0tanQ0bkZMWi1pcGVPaFZ1M29FQ1FnRHNGbkhidEVtR2ZkT2NoM0VCbjFYVk8yQkRFWG9HRFk1LU5nd3ZUU2JwUw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "pvtistes.net",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-26T08:00:00+00:00",
+   "fetched": "2026-12-28T11:39:09.169696+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "49b275668b4ae535",
    "src_group": null,
    "src_country": "US",
@@ -5718,6 +5801,31 @@
    "programs": [],
    "si": false,
    "score": 1.5
+  },
+  {
+   "id": "acb0041338f5b0f5",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "PM steps in to tackle immigration delays hampering businesses - Cook Islands News",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQU1VjaHhlTlBEQUZ6NFdtdkJkSXV6SXpWTmtqYXRkSUJadlpTNWN3d0hQSW1CVUpUQWJQVmZraXJRSjNEWEVoLW5ZNXZwQUF0dGJ2WFVMcEduUmFiLXh2MFE4MHpjVHBNTFhnMzVSVFNZWUYyUXJxVTR6WC04T3g3MVlNS3FkNzAxRW1IZnlQeF9GTHB3NVlkUWRKQzZFNjdSeE9BeEliRXBRZUY3STZyT0IzelBRelFXMzBwX0pwTmY0SWJI?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Cook Islands News",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-24T19:50:21+00:00",
+   "fetched": "2026-12-28T11:39:09.169696+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "2fc28ef8b1dc1cb8",
