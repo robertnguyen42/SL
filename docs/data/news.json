@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T12:10:52.557781+00:00",
+ "updated": "2026-12-28T12:42:34.611033+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -382,7 +382,7 @@
    "id": "cb-gov",
    "name": "Đơn vị CBI chính phủ Caribe (Grenada, St Kitts, Antigua, St Lucia, Dominica)",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "id": "cb-en",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 40
+   "count": 38
   },
   {
    "id": "au-du-lich-vi",
@@ -489,8 +489,8 @@
   {
    "id": "au-graduate",
    "name": "Google News – Úc – 485 · Tốt nghiệp ở lại làm việc",
-   "ok": true,
-   "count": 13
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-investor",
@@ -508,13 +508,13 @@
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
    "ok": true,
-   "count": 11
+   "count": 12
   },
   {
    "id": "au-citizenship",
    "name": "Google News – Úc – Quốc tịch – Thường trú (PR)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-chung-1",
@@ -537,8 +537,8 @@
   {
    "id": "au-sheet-tay-nghe-1",
    "name": "Sheet – Úc – Tay nghề (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 9
   },
   {
    "id": "au-sheet-tay-nghe-2",
@@ -592,7 +592,7 @@
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
    "ok": true,
-   "count": 12
+   "count": 11
   },
   {
    "id": "us-student",
@@ -705,8 +705,8 @@
   {
    "id": "ca-pr-citizenship",
    "name": "Google News – Canada – Thường trú (PR) – Quốc tịch",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-sheet-chung-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 27
+   "count": 26
   },
   {
    "id": "eu-golden-visa",
@@ -759,8 +759,8 @@
   {
    "id": "eu-citizenship-investment",
    "name": "Google News – Châu Âu – Quốc tịch đầu tư (Malta…)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-blue-card",
@@ -789,8 +789,8 @@
   {
    "id": "eu-family",
    "name": "Google News – Châu Âu – Đoàn tụ gia đình",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-schengen",
@@ -831,8 +831,8 @@
   {
    "id": "eu-sheet-khac-1",
    "name": "Sheet – Châu Âu – Khác (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-sheet-khac-2",
@@ -903,8 +903,8 @@
   {
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -916,7 +916,7 @@
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 38
+   "count": 39
   },
   {
    "id": "ae-sheet-chung-2",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "cb-grenada",
@@ -986,6 +986,38 @@
   }
  ],
  "items": [
+  {
+   "id": "7e7e7518eff19f2a",
+   "src_group": "chung",
+   "src_country": "AE",
+   "title": "UAE Announces 10-year Golden Visa - Bloom Pakistan",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85VWZuSHV3RGhnbjVJc3BKT05tb1pZRG53aDBtaXN3Q1I5aTlyTjdQdFRFY1o4cWJjQnRMeUNCYlZOazFidFhQcmNEdFhjZXNFbFJ1a3pQY3VwTzQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Bloom Pakistan",
+   "country": "AE",
+   "type": "news",
+   "source": "ae-sheet-chung-1",
+   "published": "2026-12-28T12:17:42+00:00",
+   "fetched": "2026-12-28T12:42:34.611033+00:00",
+   "visas": [
+    "golden-visa"
+   ],
+   "groups": [
+    "chung",
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "ae-golden-visa"
+   ],
+   "si": true,
+   "score": 6.0
+  },
   {
    "id": "e138ac8318d9f098",
    "src_group": null,
@@ -30949,6 +30981,36 @@
    ],
    "si": true,
    "score": 6.0
+  },
+  {
+   "id": "d980248b6c82d8a0",
+   "src_group": "tay-nghe",
+   "src_country": "US",
+   "title": "US Changes Foreign Degree Declaration Process For Green Cards: What It Means For Indians - News18",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQd1piYzBEbE9WYzB1c0ZhVG92UzU1U2RjSEM1MFJTSzZEczQ1b1k3SFlaY3ZMM21FRWExSVk1b3VzWkJMUGMzTG1xSVNibEh4RnN4LXoxeUdpMTktTUVkM3NYNEh1Wk4tdjhIN0hBcXlOSTBmY2pWdkkyUmN6aGFmcFdsSkhnUVVQSXJ6eHB3cXFBeFJFVDJKUjNYNkZ1ZTdFOVJGdEZTdnItelg1NjNNakt1QXhDeDdxVlZtS3lHaXMxRkFfYkFQYWI5TGFjTS1OWi1MM2hmNW7SAd4BQVVfeXFMTWpnbjQyRFlON0dMNHdvRzBCdzNMdUVEZlR6aFhyUWdFZXlqUE5qTlYyc0NJamRaa283Y3doNDFXRjFoSlQteGlrektGcnB4cDJTQnlnWGJRdlR6Z2NJNmRheFNwdmRSOERiX1Z0VF9ObVNwSndPTFM0Ymp3RUlLSjBJSzljNUZWbGNBVHRjc3ExQjVNS0lfYk1qYnlTVGtMd096QlVSaXFhSXh5Q2FWRXBZYVJHSEZFVTk5enJhWWxGbHFMeU5JQzJaLUhNNzQ0NXE2YkNPRGdRWHRqeFh3?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "News18",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-tay-nghe-1",
+   "published": "2026-12-17T08:00:00+00:00",
+   "fetched": "2026-12-28T12:42:34.611033+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
   },
   {
    "id": "7590165ac6438981",
