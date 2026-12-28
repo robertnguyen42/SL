@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T20:45:37.337237+00:00",
+ "updated": "2026-12-28T21:17:36.893552+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -430,7 +430,7 @@
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
    "ok": true,
-   "count": 39
+   "count": 40
   },
   {
    "id": "au-du-lich-vi",
@@ -508,7 +508,7 @@
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
    "ok": true,
-   "count": 11
+   "count": 12
   },
   {
    "id": "au-citizenship",
@@ -538,7 +538,7 @@
    "id": "au-sheet-tay-nghe-1",
    "name": "Sheet – Úc – Tay nghề (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-sheet-tay-nghe-2",
@@ -567,8 +567,8 @@
   {
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 26
   },
   {
    "id": "us-eb5",
@@ -592,7 +592,7 @@
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
    "ok": true,
-   "count": 11
+   "count": 12
   },
   {
    "id": "us-student",
@@ -633,14 +633,14 @@
   {
    "id": "us-sheet-chung-1",
    "name": "Sheet – Mỹ – Chung các loại (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-sheet-tay-nghe-1",
    "name": "Sheet – Mỹ – Tay nghề (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-sheet-dau-tu-1",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 21
+   "count": 22
   },
   {
    "id": "us-sheet-khac-1",
@@ -723,8 +723,8 @@
   {
    "id": "ca-sheet-tay-nghe-1",
    "name": "Sheet – Canada – Tay nghề (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-sheet-tay-nghe-2",
@@ -838,7 +838,7 @@
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "eu-sheet-khac-3",
@@ -986,6 +986,37 @@
   }
  ],
  "items": [
+  {
+   "id": "05023488d244ed4f",
+   "src_group": null,
+   "src_country": "US",
+   "title": "EB-5 Investment Threshold Increase for 2027 - The Clarion-Ledger",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZWlCWlZObUd3NS1nYUw5SUFhQzFreGNKLUNhcUVfUy05MkR3Mk12U3JfQTRHOEpOVkl3a1RsTVBiMWZhZFFjb21paTdsTEhDSy1SX2diMUhGdVk0OWp3ZjdZbjNwRVJaUXNfbTZUUldDMU5NWFpNYlctVlV6d3JUM1RlSExFSFRfRjJ3cDZRcGZ4ZG52NFdXanZlUkVkOEtLV253?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Clarion-Ledger",
+   "country": "US",
+   "type": "news",
+   "source": "us-eb5",
+   "published": "2026-12-28T18:51:03+00:00",
+   "fetched": "2026-12-28T21:17:36.893552+00:00",
+   "visas": [
+    "eb5"
+   ],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "us-eb5"
+   ],
+   "si": true,
+   "score": 6.0
+  },
   {
    "id": "a10e05e10d8790e4",
    "src_group": "chung",
@@ -53802,6 +53833,31 @@
    "groups": [
     "chung"
    ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "0b2d057b6e2ab52c",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Immigration Salary List closure: transitional arrangements extended - NHS Employers",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVGtNX21hOXVvVWFaM2hqX2hOYUZ4SDlIT19hZXRrR2RvMkJ2Q3RPYXA3NFlIbEZlZ1hGeUEtUFptRlhBbldHNWFQZFNMOThicGVIUDZheHRZWGJqOVNmVHpISGxRMkJmeGVpTllqQi1lbmNOSlUtYU45ODFYWmRfbU0tQmlNSThyMHVBVXRYN25RTld2cWwwUjBpT0M4cWthMDVESVVDRQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "NHS Employers",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-uk",
+   "published": "2026-12-10T08:00:00+00:00",
+   "fetched": "2026-12-28T21:17:36.893552+00:00",
+   "visas": [],
+   "groups": [],
    "lang": "en",
    "policy": true,
    "direction": "siet",
