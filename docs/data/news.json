@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T19:41:42.690124+00:00",
+ "updated": "2026-12-28T20:13:40.752682+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -472,7 +472,7 @@
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-skilled",
@@ -489,14 +489,14 @@
   {
    "id": "au-graduate",
    "name": "Google News – Úc – 485 · Tốt nghiệp ở lại làm việc",
-   "ok": true,
-   "count": 13
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 23
+   "count": 21
   },
   {
    "id": "au-partner",
@@ -508,7 +508,7 @@
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
    "ok": true,
-   "count": 11
+   "count": 12
   },
   {
    "id": "au-citizenship",
@@ -562,7 +562,7 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "au-sheet-khac-1",
@@ -592,7 +592,7 @@
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
    "ok": true,
-   "count": 12
+   "count": 11
   },
   {
    "id": "us-student",
@@ -658,7 +658,7 @@
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "us-sheet-khac-2",
@@ -784,7 +784,7 @@
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 33
+   "count": 32
   },
   {
    "id": "eu-family",
@@ -1099,6 +1099,33 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "ed50d5552debbee4",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "U.S. And Europe Airlines Cancel Flights Following FAA's Cuba Travel Ban - TheTravel",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRk5NUEJTemJ0NEJROGZoak1HWjMzOHhSdjJsd2dSZFFVWEhhNm1Va0x2LVZqTHhqYS1aYWxvTTJoRmtxU3RpWm1YM1FpYXlveVhvMl9nT1RxckFrbTBnQ1Y2RkRsRklQbnZCX01qekFaQk04S1N6YlVFRG5oNjdBOGFlb0JlOUhEcjNSZDdNLXIzbXkyNE1EbGZwZw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "TheTravel",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-28T17:39:34+00:00",
+   "fetched": "2026-12-28T20:13:40.752682+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "58aed1f3891b6d2d",
@@ -1649,6 +1676,35 @@
    "programs": [],
    "si": false,
    "score": 1.5
+  },
+  {
+   "id": "82dd264f404f465a",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Saudi Arabia extends tourist visa stays to 90 days and widens eligibility - Travel Daily News International",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTWtvM0xCR0RCdG5xN3o1V2ZCT2xwZ3pUOVk5a2JYQ0x3cy0wa0VTQkZfRmNselJ5VnJIUFhveU1iYmpoOWFqR3lXeXNJUVZPMFA3cG9SdnpzQVhPQWhadjFQd0VUdGlOLWwxMnpZMm5UTnRydksxYVg0bm9mVUx5QWF4TEc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Travel Daily News International",
+   "country": "US",
+   "type": "news",
+   "source": "us-visitor",
+   "published": "2026-12-28T07:41:21+00:00",
+   "fetched": "2026-12-28T20:13:40.752682+00:00",
+   "visas": [
+    "visitor"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "3ada529b1fba3240",
