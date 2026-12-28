@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T14:17:41.922544+00:00",
+ "updated": "2026-12-28T14:49:26.401125+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -424,7 +424,7 @@
    "id": "ae-travel-vn",
    "name": "Google News – Du lịch AE cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 7
+   "count": 6
   },
   {
    "id": "us-du-lich-vi",
@@ -568,13 +568,13 @@
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 28
+   "count": 27
   },
   {
    "id": "us-eb5",
    "name": "Google News – Mỹ – EB-5 · Đầu tư định cư",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-eb-work",
@@ -658,7 +658,7 @@
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "us-sheet-khac-2",
@@ -718,7 +718,7 @@
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
    "ok": true,
-   "count": 26
+   "count": 25
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 26
+   "count": 25
   },
   {
    "id": "eu-golden-visa",
@@ -855,8 +855,8 @@
   {
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 11
   },
   {
    "id": "nz-investor",
@@ -885,8 +885,8 @@
   {
    "id": "nz-family",
    "name": "Google News – New Zealand – Bảo lãnh gia đình · Parent Boost",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 10
   },
   {
    "id": "nz-residence",
@@ -904,7 +904,7 @@
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -1755,6 +1755,31 @@
    "score": 3.5
   },
   {
+   "id": "6ae1bf68167d6b19",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Dhaka urges Australia to ease visa procedures for Bangladeshis - New Age BD",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1aVjBRdWpST29SMENxR0xNa0gzeTBpQk5HbEdmejhvekdDczh6UVRlN3JvTFpFcmpGNm0xX2QtREVLb19fRFFaODdLeS1wNFlXZnZRYnJuYlhZaDNhRlI2SjlDQnB0Z2loX0F2bTEwbldyaWJhbkdqYXhiTlM1Zw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "New Age BD",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-27T23:37:41+00:00",
+   "fetched": "2026-12-28T14:49:26.401125+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
    "id": "6bdc7296eab6f574",
    "src_group": null,
    "src_country": "US",
@@ -2292,6 +2317,33 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "767021bfccb28397",
+   "src_group": "chung",
+   "src_country": "AE",
+   "title": "Dubai residents return thousands of dirhams in lost cash, gold jewellery to police - Gulf News",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZG8tdWlTNUxRemlmVzJERjRoM1pZaEdHaUlNalRuUWVkekc3cEUzcVpGYWJvbFpwV19DUGZOUzhId2cwZDlzME10X2J4LVJUaVU1SmxiVVgwaUxQVHJrNVpKOUsyRVVuOGppUEJhMDM4dkM1elN6MXZiQ0lhYUwwczZoNXlRV1lLUVY1VnhucTBfUFd1SHNKTGg3elhCTzFqeHJPS0ktS21oaXhmMXhyMHU4WE5BSUJfVHp5QUNySUo2QdIB1AFBVV95cUxPa3R3MWluSlhKVDlkMlNnMFRjYUZodnh5blJyZ2p6MFpGUml1X1p1RXhpNjBxckZwRjdqa01vMkxmb0FJUDdDaWhhMVNzS2hWd0xzN1F2bkJENElVaDVuYjNUUjQ4bWhwbzljRXoyYkxaMG1LSENlSEZiLWZLampGNl8zZGNNZ0RLVDdJRjVEZUU2QVJTOU1SelJJMmVXakFhMENROXd4a0dIY0I4TWUzcFlaS3VYQmFBdTdMYVhtVzBkdThwNl9IRXBBRnI3elZTdnExOQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Gulf News",
+   "country": "AE",
+   "type": "news",
+   "source": "ae-sheet-chung-1",
+   "published": "2026-12-27T13:15:25+00:00",
+   "fetched": "2026-12-28T14:49:26.401125+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "bddf7b88b930afa6",
