@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T19:09:44.714893+00:00",
+ "updated": "2026-12-28T19:41:42.690124+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 28
+   "count": 27
   },
   {
    "id": "au-travel-vn",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 21
+   "count": 23
   },
   {
    "id": "au-partner",
@@ -508,7 +508,7 @@
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
    "ok": true,
-   "count": 12
+   "count": 11
   },
   {
    "id": "au-citizenship",
@@ -562,7 +562,7 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-sheet-khac-1",
@@ -592,7 +592,7 @@
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
    "ok": true,
-   "count": 11
+   "count": 12
   },
   {
    "id": "us-student",
@@ -682,7 +682,7 @@
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
    "ok": true,
-   "count": 15
+   "count": 14
   },
   {
    "id": "ca-student",
@@ -718,7 +718,7 @@
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
    "ok": true,
-   "count": 24
+   "count": 25
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -861,8 +861,8 @@
   {
    "id": "nz-investor",
    "name": "Google News – New Zealand – Active Investor Plus · Đầu tư",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "nz-business",
@@ -927,8 +927,8 @@
   {
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 9
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -957,8 +957,8 @@
   {
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 37
   },
   {
    "id": "cb-antigua",
@@ -981,8 +981,8 @@
   {
    "id": "cb-regional",
    "name": "Google News – Caribe – Quy định chung CBI Caribe (ECCB, OECS, EU/Mỹ)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   }
  ],
  "items": [
@@ -1043,6 +1043,62 @@
    ],
    "si": true,
    "score": 6.0
+  },
+  {
+   "id": "28d15313ec62f0f3",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Declining EB-1A And NIW Approval Rates: Changes In USCIS Adjudications - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVmlLNWJXVzV0cDF1cG5JNGtXUFowZktfRzh1TXFTS2xCVTgxYkFoZmsxOVF2MTJDNFlIem5ZSXNJUkdEZlVRUE5YaUpFZEp5NGhZYjdhVV9kLVRvbVMzdzVGWGhmalUzQTloQzZjTTFSUmZ5c0lETEpyeV9OeUFJNFRka1pmX1pMMlQ4SHh3Wk9rOGJ3dVJjZkV6OHUzNVBoTWNZMDh3YTFuN2RaN2VBM1RFeERlN0NlaHNBOEdSYXItUlNDRzdQLWZCS3ozQQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal 500",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-28T18:31:37+00:00",
+   "fetched": "2026-12-28T19:41:42.690124+00:00",
+   "visas": [
+    "eb-work"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "0ccd5f0e7dd6571d",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Offshore readers see AI and oil and gas investment driving 2027 activity - Offshore Magazine",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQmNGZlBmcHF4cU9lZk5oblNHbDJlVHoxT2RvMC00N0l5aG14UnhON0Z6XzRZcGJISjlUcE40RW1HUkhyaVEzUW54TXp6ZGROc1c1MXhpSVU5d2E2b21wN19UMEZaZjRoQ0pVUGwzb2tVNmRIb0sxZVdxckJfU2kwZkU1aXgtb0RsLVhyV0JjMEFfVkR4WmlUblE5TVJsSU9PUnUtVnZxWmZ2aHVfWjhqYXdmVkkwbXc4bXRacE9EVnk4OGtWZmtqY2pwZzFPUWs?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Offshore Magazine",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-1",
+   "published": "2026-12-28T18:14:49+00:00",
+   "fetched": "2026-12-28T19:41:42.690124+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "58aed1f3891b6d2d",
@@ -4491,6 +4547,31 @@
    "source": "au-en",
    "published": "2026-12-26T08:00:00+00:00",
    "fetched": "2026-12-28T11:39:09.169696+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "85c8916a6be61ab9",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "How to apply for a 2nd or 3rd Working Holiday Visa to Australia (full guide) - pvtistes.net",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTbVl3aTlNM3VKcTJBQVU1V2VsNHoyQ2NWTGRqTVA1bFAtZE81R19DamM2TnN6dzlWaUpla3ltb1dHZ0wwNGdLUmFJbm8wdjVqcDdLRXNJNlJWRlo3bm5faHBZcEVaTWxkbG1iRk5zZmduM193ZEtr?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "pvtistes.net",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-26T08:00:00+00:00",
+   "fetched": "2026-12-28T19:41:42.690124+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -23840,6 +23921,33 @@
    "programs": [],
    "si": false,
    "score": -1.5
+  },
+  {
+   "id": "9ad8fee11ba32ead",
+   "src_group": "tay-nghe",
+   "src_country": "US",
+   "title": "Immigration and Global Mobility Roundtable – Denver Q1 | Events | Insights - Faegre Drinker Biddle & Reath LLP",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVll1SVJIZTF3Z2lGVGh6OXVjN0xOZlFZOUtxcnFKek1NckZhcktZbm1lY2lHdzI2bmdNZVNCclpQb0Q4Snl1QmdGQzhvM0tjV1Rud3Z6TmI0cXpHUXltU0dGemRtYm1GR2VjWU8yQ1BQUDJESmpzelRvZUZ4T2swQk13Q2VIeDUtb0Q3NDJSTWxwZFpJamN6Uk03ZmVfWEE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Faegre Drinker Biddle & Reath LLP",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-tay-nghe-1",
+   "published": "2026-12-18T18:10:06+00:00",
+   "fetched": "2026-12-28T19:41:42.690124+00:00",
+   "visas": [],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "b5b685ef3f3ec927",
