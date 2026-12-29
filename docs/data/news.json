@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T10:04:06.496300+00:00",
+ "updated": "2026-12-29T10:36:01.315070+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -303,8 +303,8 @@
   {
    "id": "us-en",
    "name": "Google News – US Immigration",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-gov",
@@ -333,8 +333,8 @@
   {
    "id": "nz-en",
    "name": "Google News – NZ Immigration",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-gov-immi",
@@ -346,7 +346,7 @@
    "id": "au-gov-minister",
    "name": "Bộ trưởng Nội vụ / Di trú Úc",
    "ok": true,
-   "count": 16
+   "count": 15
   },
   {
    "id": "us-gov-uscis",
@@ -490,7 +490,7 @@
    "id": "au-graduate",
    "name": "Google News – Úc – 485 · Tốt nghiệp ở lại làm việc",
    "ok": true,
-   "count": 12
+   "count": 13
   },
   {
    "id": "au-investor",
@@ -568,7 +568,7 @@
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 28
+   "count": 27
   },
   {
    "id": "us-eb5",
@@ -723,8 +723,8 @@
   {
    "id": "ca-sheet-tay-nghe-1",
    "name": "Sheet – Canada – Tay nghề (1)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-sheet-tay-nghe-2",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 25
+   "count": 24
   },
   {
    "id": "eu-golden-visa",
@@ -759,14 +759,14 @@
   {
    "id": "eu-citizenship-investment",
    "name": "Google News – Châu Âu – Quốc tịch đầu tư (Malta…)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-work",
@@ -832,13 +832,13 @@
    "id": "eu-sheet-khac-1",
    "name": "Sheet – Châu Âu – Khác (1)",
    "ok": true,
-   "count": 39
+   "count": 40
   },
   {
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
    "ok": true,
-   "count": 10
+   "count": 11
   },
   {
    "id": "eu-sheet-khac-3",
@@ -922,7 +922,7 @@
    "id": "ae-sheet-chung-2",
    "name": "Sheet – Dubai (UAE) – Chung các loại (2)",
    "ok": true,
-   "count": 3
+   "count": 4
   },
   {
    "id": "ae-sheet-dau-tu-1",
@@ -986,6 +986,31 @@
   }
  ],
  "items": [
+  {
+   "id": "69cab90ef189d9b9",
+   "src_group": "chung",
+   "src_country": "EU",
+   "title": "Argentina Raises CBI Program Minimum to US$500,000, Adds Residency Rule - IMI Daily",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQWtyTDdPR0k3WHRqRHY5WGU4OWFsczNtWUpIekFXZnV2X0tKX3NtclpMMGh6cERraWV4aFJ0cnAxUTYtQXM4Q3dGU0pnUWFwUGFVUHY2N002dXREQlFmSWJtckVZRl9mZlg5ckFmWGduR1VTTm1RZl9OSFpXQVFINGVGTUpxYjNoRWt3WXVIOEVwR1Vy?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "IMI Daily",
+   "country": "US",
+   "type": "news",
+   "source": "eu-sheet-chung-2",
+   "published": "2026-12-29T09:48:08+00:00",
+   "fetched": "2026-12-29T10:36:01.315070+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 1.0
+  },
   {
    "id": "0bb8606f4824ef2e",
    "src_group": null,
@@ -1917,6 +1942,33 @@
    "visas": [
     "citizenship"
    ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "f22d85cba1a27a7b",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "AIMS Study Finds Endangered Sharks and Rays Thriving Around Offshore Infrastructure - eco magazine",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaS1ZVGdHOGIta25NQTBCQUVSbEVEN3V4U2NocHB0VDd3dEVORG5EZldDUk9hMTdHaExpbnVWVWlQS1lycG1RY2hhS3lOTG9hMUtQQVFCMHF2akxVbzl1UWtST0UzZGJOeHd2X09BbndiazQxcnplbE9hSDgyZENKWjRpcUhxcFNjRzMyekVId0x5U2FLT2hJWEdwYnJuY1lDeUZuYXlRR3N0b1hIRU1IR0U4ZkxobGEyc2hMZm51aw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "eco magazine",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-1",
+   "published": "2026-12-28T14:59:58+00:00",
+   "fetched": "2026-12-29T10:36:01.315070+00:00",
+   "visas": [],
    "groups": [
     "chung"
    ],
@@ -3824,6 +3876,31 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "c00be4fac2ecccba",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "Green Card rules are changing for these applicants starting January 1, here's what will be different and - The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNUy1pdXpsLW0wbG9UMDFJWVUzLWlJNmVVUlVIQ1VLeXpLanJ0aGlQWVhib2pHVElXUERoRi16NXc2dS1DTzgzTldVSFQ2YVhYR0Z3b1V0MnZodEZpclFFNWpVdnN3T3FoR09PUUVxTmdaWjQtYUhQRkRUUkkzaElqQmlwMVY1TmdZcTZsc2JyTkVPdW1LZUNaRndrT1dHeGdwUGlNVVlmZkxGQ1UzbzRXb1hZRTViTGJpM2tIS3UzYVJOVGcycEJfNjBOQzA4WHY0bWFpbTh2MVRRSXpFOWx3enB4QS0xYk1qYmV2VFpSMEUydmNHX3ZqcWs4RUJOQUpHYi14YTc2UnBtZlF5cmRDZjE3WXBVRVRr0gGeAkFVX3lxTE5VczVOUVNoUm9GVEZDX2xreVRfS3J4Yk96Z01zcmxkSHZaYzJabmRoRVpPbFNjNjdTUU1GR0lfMzE5VFk0MWI4bFo3RzlhQUVXU0NkUDNPajRJNDVTaUEtdlYyOGVxRmVKREg5UHJyQlVqTGNvLWRYZklDTDYycWlOOGFoanBWXzlodUU5ZWYwVG9zMUFQSGQ2U0dlbkctZGxNdWZwNlR3TTlwV2xXMXRiQ3NrNktvOUt2MlRrS0daZ2RyOEVKYkctaGhGaGFwamJlTEh2ZUpIR2NrZmwzbkxLTHM0YlJFM2FsaXJMaWZoTDNQdDIzOUNXbkw1YXhFT3NvdzNZTlRBS0hSenJvU0w4cXRUR1pvTGoxNzBUOEE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Times of India",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-residence",
+   "published": "2026-12-27T04:46:00+00:00",
+   "fetched": "2026-12-29T10:36:01.315070+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "f56b9afe347e7280",
