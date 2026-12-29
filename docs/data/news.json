@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T07:45:10.760648+00:00",
+ "updated": "2026-12-29T10:04:06.496300+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -376,7 +376,7 @@
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
    "ok": true,
-   "count": 18
+   "count": 19
   },
   {
    "id": "cb-gov",
@@ -393,14 +393,14 @@
   {
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 27
   },
   {
    "id": "au-travel-vn",
    "name": "Google News – Du lịch AU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 6
+   "count": 5
   },
   {
    "id": "ca-travel-vn",
@@ -448,7 +448,7 @@
    "id": "eu-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch EU",
    "ok": true,
-   "count": 4
+   "count": 5
   },
   {
    "id": "nz-du-lich-vi",
@@ -490,19 +490,19 @@
    "id": "au-graduate",
    "name": "Google News – Úc – 485 · Tốt nghiệp ở lại làm việc",
    "ok": true,
-   "count": 13
+   "count": 12
   },
   {
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 21
+   "count": 20
   },
   {
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
    "ok": true,
-   "count": 21
+   "count": 19
   },
   {
    "id": "au-parent",
@@ -526,7 +526,7 @@
    "id": "au-sheet-chung-2",
    "name": "Sheet – Úc – Chung các loại (2)",
    "ok": true,
-   "count": 40
+   "count": 34
   },
   {
    "id": "au-sheet-chung-3",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 27
+   "count": 28
   },
   {
    "id": "us-visa-bulletin",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 21
+   "count": 20
   },
   {
    "id": "us-sheet-khac-1",
@@ -700,7 +700,7 @@
    "id": "ca-family",
    "name": "Google News – Canada – Bảo lãnh gia đình",
    "ok": true,
-   "count": 33
+   "count": 32
   },
   {
    "id": "ca-pr-citizenship",
@@ -747,8 +747,8 @@
   {
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 25
   },
   {
    "id": "eu-golden-visa",
@@ -759,8 +759,8 @@
   {
    "id": "eu-citizenship-investment",
    "name": "Google News – Châu Âu – Quốc tịch đầu tư (Malta…)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-blue-card",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 30
+   "count": 29
   },
   {
    "id": "eu-student",
@@ -807,8 +807,8 @@
   {
    "id": "eu-sheet-chung-1",
    "name": "Sheet – Châu Âu – Chung các loại (1)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-sheet-chung-2",
@@ -838,7 +838,7 @@
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "id": "eu-sheet-khac-3",
@@ -856,7 +856,7 @@
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
    "ok": true,
-   "count": 12
+   "count": 11
   },
   {
    "id": "nz-investor",
@@ -873,8 +873,8 @@
   {
    "id": "nz-student",
    "name": "Google News – New Zealand – Du học NZ",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "nz-post-study",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -940,13 +940,13 @@
    "id": "ae-sheet-khac-1",
    "name": "Sheet – Dubai (UAE) – Khác (1)",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "cb-grenada",
@@ -957,8 +957,8 @@
   {
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 37
   },
   {
    "id": "cb-antigua",
@@ -970,7 +970,7 @@
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
    "ok": true,
-   "count": 29
+   "count": 27
   },
   {
    "id": "cb-dominica",
@@ -987,6 +987,147 @@
  ],
  "items": [
   {
+   "id": "0bb8606f4824ef2e",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada Mentions 10 Occupations Where Foreigners Received Permanent Residency Invitations in December - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdlltRjJjTHFQSDY3cTlwUHZTNXk4UGcwVXRaVS1wSWJXVlNsUTQ5RTJQM2N5LXRGelNtZVh5NmhEWmR0bFA3eExuOVVraEI0V1Z1S3FadHYtQ1cxUGs3cDBfRnN6blpJT1NOZDl6Uzkxai1iOWJlTjlDM1pTSENEalVRU2hjdmo0MVpZMUszRVd5SjlTNG5hRmdyWjZ3bjIxQm5yMVdDbDYwWVBaNTcyQVdRakx5ZnJPY2NGeHo0RkJkQXRkR0E?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-pnp",
+   "published": "2026-12-29T09:31:56+00:00",
+   "fetched": "2026-12-29T10:04:06.496300+00:00",
+   "visas": [
+    "pr-citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "6e93b307936a755e",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "With immigration surge coming, some permanent resident applicants are still in limbo - CHAT News Today",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNempnRF9YUmlBM01pS3Jxb2tkbFlKUERDNU0zRDJac1psRmswbkJlYVJXUDBiVHJ0b3ZmMW9vbWNMWnNudjF0akdQeUJ5cERKWDhDQkozMzhzdko1R1o5UEdPNDVRTG1qamx0OV9PNGJUYkdQeWV4TkNvOGRsOVItX0FQZUVqM1FNQU9Bd3g0YW9MOTQyNGtHZWI1WGJsb3pqT05WSGthV2YtTkRpbXBqWTBldGNJQUtPNVJPdA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "CHAT News Today",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-pr-citizenship",
+   "published": "2026-12-29T09:13:42+00:00",
+   "fetched": "2026-12-29T10:04:06.496300+00:00",
+   "visas": [
+    "pr-citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "36a0e4949184b9f6",
+   "src_group": null,
+   "src_country": "US",
+   "title": "USCIS Updates Address Change Guidance for Noncitizens - The Presidential Prayer Team",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPT2ktMmVLa2dfVENabEpCMFQzYUVDWUlXdFJBLUJCMDQwREhLVm5JVm9odmNwSjlEaS05UDdDd0lsNE05Q3FpcEc3UHRoc1RvQnZPY0VQZFdXMTNKb2tsZ1R6aVZEb2V2VllaazNjal9sX2I1R2xEMU14bVd3ZnllRksycEwxcG9LV2hVMTllazAtZTFXNFZOM25lNU1mb19hTlN2dUV6SQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Presidential Prayer Team",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-29T08:30:00+00:00",
+   "fetched": "2026-12-29T10:04:06.496300+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "cebcaa7a6fcae978",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Immigration to Revise Investor Visa Regulations to Prevent Misuse - Indonesia Expat",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWFktSklBS2dWd3JTSWJQOU9hamR2N3lETTB3UFFrTUxRR05mak9qQWlxYUtrZkJMMU5ZMlFma1pjbXFuR1VDRTNQMXhGMW9hUWpMQ1BwbFhBNGZGSTdYVjU3Z2tLVUpEZjlDdG5CR0t0SDJnZldjaW9YdHJROFMxUXowWUh3MXllYnVHWlU3NU13SWs5bnNFR09VRXZVUQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Indonesia Expat",
+   "country": "AU",
+   "type": "news",
+   "source": "au-investor",
+   "published": "2026-12-29T08:16:23+00:00",
+   "fetched": "2026-12-29T10:04:06.496300+00:00",
+   "visas": [
+    "investor"
+   ],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
+  {
+   "id": "bc7214b3b5fc0bab",
+   "src_group": "khac",
+   "src_country": "CA",
+   "title": "eTA Canada, US Visa Expired: Under Canada’s immigration rules, can you fly on an existing eTA after the US visa that qualified you expires - Hassan KOHEN",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBORlhTcDlDUU1hRTA2MmRLekZWQzFOclNaR19nVF9uV2pVdy1fWU4ydmJIWUM0NXZUaFRLbDhEVC1IQm1jcGNXTW1XbFEySmZMbWwwWVZRVW5PczJ4dV9scGFOTWdPRm5wWk53ZWVLa3RyaUU1c1V1X2JHOUY?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Hassan KOHEN",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-khac-1",
+   "published": "2026-12-29T07:09:08+00:00",
+   "fetched": "2026-12-29T10:04:06.496300+00:00",
+   "visas": [
+    "visitor"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
    "id": "5a3765489c7b02a6",
    "src_group": "khac",
    "src_country": "AU",
@@ -1000,6 +1141,35 @@
    "source": "au-sheet-khac-1",
    "published": "2026-12-29T06:10:53+00:00",
    "fetched": "2026-12-29T06:41:34.942645+00:00",
+   "visas": [
+    "visitor"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "400444ed0cbf6b72",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Saudi Arabia Extends Single-Entry Tourist Visa To 90 Days For Travellers - Travel and Leisure Asia",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYmhXZTEwc2RrcW9FemdnQlFVZ251eDN1ckxlNFhNNnJaa282T1BlQVJzWmo2THViOW5uTFRuek53V09oTGxvNHVHcnlZQ1B5M0dIQlFsZzV4LXVUajhqRG5XSzV3ZV9sTDNHeXpOS1NtcGJiOERQQUg0YWtPWmtiN0JLQ2JFR0dEZ0JRMmNRcng2LUlPSFNHMWRnd0dCYVp4aExzWEtiNjBxYmdIanhCcHlDenZlMENnRzJ2VjE3N29KM1l60gHKAUFVX3lxTFBra25rZ2FiNU5YSXdOdWY3ZjZaY1Z2VlVTaWdwcGR6blVDRHJ0dG9LX0c4VmpnbnNkWHdCYXd3ZkdjQ1cwTDA4S255ckJIN1ZoazZ6Tzg1Mmp0T01sSkVvcWFpWkZtOVJ1M2pad1lDbzZPbjNlb1k5QWhob0FUb2daR2R3T1BES1pVR3V6Tm5qZEg1T1hfTzR6djU5bXI5RU1tT3JKTUI3RWxDYVp0WGYzT1QxTnhtUUhibzNkMURHRE1QbUY4cGsxM0E?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Travel and Leisure Asia",
+   "country": "US",
+   "type": "news",
+   "source": "us-visitor",
+   "published": "2026-12-29T06:00:00+00:00",
+   "fetched": "2026-12-29T10:04:06.496300+00:00",
    "visas": [
     "visitor"
    ],
@@ -1296,6 +1466,31 @@
    "groups": [
     "chung"
    ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "52285fdf2b3808f1",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "ESTA Jun 2027 90.000 call (ESTA270617C00090000) interactive stock chart - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBvQVhId1FhRTRrUHVvNGd6WjlfU0tYZl93UjJVOVlWUXNTeDNsMGpYcHJJdWQwYXpjZm1wdVludkpfMkRQakZNb1E4VUw2aVBJQzJrbWpGbmhFQjVMTzlPWi13dm5mWjRleV93X3BB?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yahoo Finance UK",
+   "country": "EU",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-28T20:47:31+00:00",
+   "fetched": "2026-12-29T10:04:06.496300+00:00",
+   "visas": [],
+   "groups": [],
    "lang": "en",
    "policy": false,
    "direction": null,
@@ -11258,6 +11453,31 @@
    "groups": [
     "khac"
    ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "770067bb93ae0ccc",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "New: Clear Immigration At London Heathrow Without Showing Your Passport - One Mile at a Time",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVG4zVG44amxJZFE3ZmsybURNYjRnRzNqWUVWanFVa0ZPQUVCejdMcXZJSHVkZE15bkpYVGpFZzk0YXgxQ2p1S0x1d0F3a3hhVVhvNnJHZkF5YWRwd2NIbXEteG1XRjJBa0dnYjd6QnVWZHZlcWNHdWppSHJPZXhKdXJFSkZhUEloX28xbHhudUVubkJkSUE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "One Mile at a Time",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-en",
+   "published": "2026-12-23T12:29:31+00:00",
+   "fetched": "2026-12-29T10:04:06.496300+00:00",
+   "visas": [],
+   "groups": [],
    "lang": "en",
    "policy": false,
    "direction": null,
@@ -84255,6 +84475,35 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "5d400c6bb7d07c8e",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "UK Student Asylum FOI Data: University Visa Rules - CASRAI",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRDM4VFBBRFJDWjIwT0U1cjVnZnVkaWkyN25hb3JLZ3A2Tmc5MHZCdXhEQjkwNElhck1sRVduUWVmMjJqMlFONUVQYjMyS2toRWFXZ1lJQWtacW04NWVfWmt3VExGNUFFVU1aU2FQenFzNGdfRmgwWFk3U3o0bjZwWnVwZU5KMmV6azRaTXpobF9ELTE0aFM0aFJlSDFjUQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "CASRAI",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-uk",
+   "published": "2026-12-02T08:00:00+00:00",
+   "fetched": "2026-12-29T10:04:06.496300+00:00",
+   "visas": [
+    "asylum-policy"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "964503d4125d57ad",
