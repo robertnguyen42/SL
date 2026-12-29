@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T04:34:20.677557+00:00",
+ "updated": "2026-12-29T05:06:10.245421+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -333,8 +333,8 @@
   {
    "id": "nz-en",
    "name": "Google News – NZ Immigration",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-gov-immi",
@@ -417,8 +417,8 @@
   {
    "id": "nz-travel-vn",
    "name": "Google News – Du lịch NZ cho công dân Việt Nam / ĐNA",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-travel-vn",
@@ -448,7 +448,7 @@
    "id": "eu-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch EU",
    "ok": true,
-   "count": 5
+   "count": 4
   },
   {
    "id": "nz-du-lich-vi",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 20
+   "count": 21
   },
   {
    "id": "au-partner",
@@ -508,7 +508,7 @@
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
    "ok": true,
-   "count": 11
+   "count": 12
   },
   {
    "id": "au-citizenship",
@@ -526,7 +526,7 @@
    "id": "au-sheet-chung-2",
    "name": "Sheet – Úc – Chung các loại (2)",
    "ok": true,
-   "count": 40
+   "count": 39
   },
   {
    "id": "au-sheet-chung-3",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 20
+   "count": 21
   },
   {
    "id": "us-sheet-khac-1",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 30
+   "count": 40
   },
   {
    "id": "eu-student",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "cb-grenada",
@@ -970,7 +970,7 @@
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
    "ok": true,
-   "count": 29
+   "count": 28
   },
   {
    "id": "cb-dominica",
@@ -1503,6 +1503,35 @@
    ],
    "si": true,
    "score": 6.0
+  },
+  {
+   "id": "54abaf5a1403a30f",
+   "src_group": null,
+   "src_country": "US",
+   "title": "H-1B in 2026: A year of sweeping changes and mounting uncertainty - The American Bazaar",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWjFLbDE4Z2Z0SmNobmxSalR4bmFJYm9abEl0VXlDYl94b1BrN00zcUt1aXVxb0pNb0tydVZ4ay0wU0ZYLXpMeVZYN1hXbFZ1RHU2VW1wX0prRWNIOHk5UU1RUlJrclY5d2ROUXBKUEV2TmE1cGVDMTRDZ3pfOHBtZVBCSXFmZjZxZXI2cmpZaWJpQzVXN3M5bTZRamRYdVFOUXYzQXNXNmtKN1JITzg5RG8zWWt3Qmta?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The American Bazaar",
+   "country": "US",
+   "type": "news",
+   "source": "us-h1b",
+   "published": "2026-12-28T16:58:48+00:00",
+   "fetched": "2026-12-29T05:06:10.245421+00:00",
+   "visas": [
+    "h1b"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "5ba20216d858fdf5",
@@ -62257,6 +62286,60 @@
    "programs": [],
    "si": false,
    "score": 4.0
+  },
+  {
+   "id": "095b9e78aff2e6e8",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "USCIS expands digital immigration services, opens online form to applicants - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLWtwUkp3VVUzZUJ0cTdaUkM1ZnNIeUlSYmp4Uk1WNjBoWTAyMjZnNEJJamNER3NvaFdDSXU5RDdSSXc1U3RyM0RlM2FnRElVMmVWclBobUNsbkVjRG55cFJYeWpqZWozNFRFSGhmN2tnd1E4X3Q0bFhQVFA3bjJGcGFoN3dFc3FBQ2ZpY1E0dUI4Zmo2S09qRktDakRaOTNPMTNUeEMxa3NfU3kySVZTbTFxVkQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "US",
+   "type": "news",
+   "source": "eu-work",
+   "published": "2026-12-08T08:00:00+00:00",
+   "fetched": "2026-12-29T05:06:10.245421+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "357ac905fa4fc116",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Denmark Removes 22 Jobs From Work Permit Positive List for Skilled Foreigners - Yen News",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTFV0ZHdBMTFWUHR0MWpUNmZ5NFk0QkE3M1hxZGliYVRqbFZLaFhhQW9BNzBVb0ktWkVPRkV3VXcyYlNJQ25ISWN1NW82RkpNejdDUmM2eE42Z0ZLdzRLZlNERlh0bHdDZTZ6al9pUUJIZzBZQ2RKcXlWdTBWMWIwRVp2ZUZPM2RZNkZhY2ZFeU4xZ1Z0VVY0cThCNTFpeTZnLXQ4dVJNOUw2dnpz?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yen News",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-work",
+   "published": "2026-12-08T08:00:00+00:00",
+   "fetched": "2026-12-29T05:06:10.245421+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "e4a5b132de8c9b72",
