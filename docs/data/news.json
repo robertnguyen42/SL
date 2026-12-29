@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T14:51:26.952795+00:00",
+ "updated": "2026-12-29T15:23:27.469550+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 26
+   "count": 25
   },
   {
    "id": "au-travel-vn",
@@ -406,7 +406,7 @@
    "id": "ca-travel-vn",
    "name": "Google News – Du lịch CA cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 0
+   "count": 2
   },
   {
    "id": "eu-travel-vn",
@@ -448,7 +448,7 @@
    "id": "eu-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch EU",
    "ok": true,
-   "count": 5
+   "count": 4
   },
   {
    "id": "nz-du-lich-vi",
@@ -496,19 +496,19 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 20
+   "count": 19
   },
   {
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
    "ok": true,
-   "count": 19
+   "count": 18
   },
   {
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 12
   },
   {
    "id": "au-citizenship",
@@ -526,7 +526,7 @@
    "id": "au-sheet-chung-2",
    "name": "Sheet – Úc – Chung các loại (2)",
    "ok": true,
-   "count": 35
+   "count": 36
   },
   {
    "id": "au-sheet-chung-3",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 18
+   "count": 17
   },
   {
    "id": "us-sheet-khac-1",
@@ -718,7 +718,7 @@
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
    "ok": true,
-   "count": 25
+   "count": 24
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 25
+   "count": 24
   },
   {
    "id": "eu-golden-visa",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "id": "eu-student",
@@ -838,7 +838,7 @@
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
    "ok": true,
-   "count": 10
+   "count": 11
   },
   {
    "id": "eu-sheet-khac-3",
@@ -945,8 +945,8 @@
   {
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 9
   },
   {
    "id": "cb-grenada",
@@ -958,7 +958,7 @@
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
    "ok": true,
-   "count": 37
+   "count": 38
   },
   {
    "id": "cb-antigua",
@@ -970,7 +970,7 @@
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
    "ok": true,
-   "count": 26
+   "count": 27
   },
   {
    "id": "cb-dominica",
@@ -986,6 +986,87 @@
   }
  ],
  "items": [
+  {
+   "id": "445de6326c524c1c",
+   "src_group": "chung",
+   "src_country": "AE",
+   "title": "Dubai launches 5-minute online visa applications for property investors - Khaleej Times",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQzVYQUlwWUhvODl2d1RWWHl5MDU2dUZBYkhHaDAxWkFuX3REZXNCWFZoLTBXdGE0YVJWV2k5MFlxMTVFUWR0cnFTaV92cU1fdUx1MDdHRE9kY194R0VsVnBEOUZrYXN2Rm1jTURBb1hWNDVGM2U4emFFR3llMFc3Q1pRbFU3Y3QzSzFacXJkTHZNSkprN3FaNUZXMHZPak5jVGxXS2hsYlRYVW1mUHfSAbYBQVVfeXFMTjBHRVlaYUJJajk0a3hnWU03SG5Wb2ZaeldTMzU0RkxoSDhuQjItLW84aFg3bDR1SDBzUUpPS1Y5NjdnTUIyb3Rwd0dZbnZRaTlpM2N3Y0p1bjljZWxaM28wMk55X2RlWmtDeVQ4UEhTZzBqSEpIa2hjMndFRncwd012Y2M4MVB0c3lfTVk4ZnNDV2ZzQzVrSXNZaF9lNG5lWW1mNjZZWUxqUFFGb2FocDNrNE05V0E?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Khaleej Times",
+   "country": "AE",
+   "type": "news",
+   "source": "ae-sheet-chung-1",
+   "published": "2026-12-29T15:15:53+00:00",
+   "fetched": "2026-12-29T15:23:27.469550+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "bc9a82909f1fcff0",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Motive Offshore Names Greg Smith Managing Director Of C-Kore - Ocean News & Technology",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPa2ltc1E5QkI4bU1JUWhzOXJCMlRZX0JtS04tdDdNVW9wSTZZMnpKb050UGRnYW9fRFZiYmJlMnA2N3l3NDQ4LUJ6dG9MNzFaNG0zd1ludFVHMl9GY2REMVA1TVVPZUVfenpveWlpWUloeW9TRmhkTUdIcGhzVFBubDE1THZDbWo5bkFDRHZtVjI4cmNwQ0pjUzViVkoyNUJw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Ocean News & Technology",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-1",
+   "published": "2026-12-29T15:06:03+00:00",
+   "fetched": "2026-12-29T15:23:27.469550+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "6aec7881b8fdf2b2",
+   "src_group": "tay-nghe",
+   "src_country": "US",
+   "title": "90.3% of USCIS RFEs in Promo Panda’s sample sought peer review records or an editor’s letter - The Des Moines Register",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTVlqM0s3dm40bWlMTVplZ2tiUWs1eGVzajAzc2YzSVpzNElJYW4wcE1jUFA4Q2tTTDhEV3pUZmN2Z3pCLWdYRHpOUUFQN09ZanJnMFVRZUlaTExMNEYwVDJQUFlZRk1pbldBXzRBWGhLTGxhSy1MNFBxQW42Rnk4UFBkODRiaHRiX1VjNG1pdERST1Z4QVhmcDE4Vkx4bVBXUGFKQXMyNTByQS1jMk9lUWZHZm1uMXFMR2E5NTlxRWNkeFhWblFtYkVDSXE1QjV4ZVRVYzRvTHc4RVU4NGZTdXpSMUtVZw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Des Moines Register",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-tay-nghe-1",
+   "published": "2026-12-29T15:01:07+00:00",
+   "fetched": "2026-12-29T15:23:27.469550+00:00",
+   "visas": [],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
   {
    "id": "4895b5e8ea7b201f",
    "src_group": "chung",
@@ -24318,6 +24399,31 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "b078debfa8d156ad",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "4,300 People Have Applied for Russia's Shared Values Visa - IMI Daily",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaF83NU1FbnptQTBGUlo4WHZwbHUwdXk4eE5Ycm1XV19LUlFRU3NjTlhwS2FOSDNaZ3JNYzVtZFR0aHBpejdYWHlJYXA3Wi1rOFRqVXlRaFM2Zjg0QWFmMmdQOC1UQVJfTU1FUDlfQXhwQzFXeGF1Vl9vamw3SzE3VA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "IMI Daily",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-golden-visa",
+   "published": "2026-12-19T08:00:00+00:00",
+   "fetched": "2026-12-29T15:23:27.469550+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": -1.5
   },
   {
    "id": "8c3918955c8d8e60",
