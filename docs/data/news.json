@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T11:07:54.618259+00:00",
+ "updated": "2026-12-29T11:39:49.396125+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -363,8 +363,8 @@
   {
    "id": "us-gov-dol",
    "name": "Bộ Lao động Mỹ – H-1B / PERM",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-gov-canada",
@@ -382,7 +382,7 @@
    "id": "cb-gov",
    "name": "Đơn vị CBI chính phủ Caribe (Grenada, St Kitts, Antigua, St Lucia, Dominica)",
    "ok": true,
-   "count": 6
+   "count": 7
   },
   {
    "id": "cb-en",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 27
+   "count": 26
   },
   {
    "id": "au-travel-vn",
@@ -406,7 +406,7 @@
    "id": "ca-travel-vn",
    "name": "Google News – Du lịch CA cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 2
+   "count": 0
   },
   {
    "id": "eu-travel-vn",
@@ -429,8 +429,8 @@
   {
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-du-lich-vi",
@@ -472,7 +472,7 @@
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-skilled",
@@ -496,13 +496,13 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 20
+   "count": 19
   },
   {
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
    "ok": true,
-   "count": 19
+   "count": 20
   },
   {
    "id": "au-parent",
@@ -526,7 +526,7 @@
    "id": "au-sheet-chung-2",
    "name": "Sheet – Úc – Chung các loại (2)",
    "ok": true,
-   "count": 34
+   "count": 36
   },
   {
    "id": "au-sheet-chung-3",
@@ -562,7 +562,7 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "au-sheet-khac-1",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 27
+   "count": 28
   },
   {
    "id": "us-visa-bulletin",
@@ -652,13 +652,13 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 20
+   "count": 19
   },
   {
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "us-sheet-khac-2",
@@ -682,7 +682,7 @@
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
    "ok": true,
-   "count": 12
+   "count": 14
   },
   {
    "id": "ca-student",
@@ -748,13 +748,13 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 24
+   "count": 25
   },
   {
    "id": "eu-golden-visa",
    "name": "Google News – Châu Âu – Golden Visa · Đầu tư cư trú",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-citizenship-investment",
@@ -765,8 +765,8 @@
   {
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-work",
@@ -783,8 +783,8 @@
   {
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
-   "ok": true,
-   "count": 31
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-family",
@@ -795,14 +795,14 @@
   {
    "id": "eu-schengen",
    "name": "Google News – Châu Âu – Schengen · Du lịch, ETIAS/EES",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-uk",
    "name": "Google News – Châu Âu – Anh (UK) · Skilled Worker, Du học, ILR",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-sheet-chung-1",
@@ -825,14 +825,14 @@
   {
    "id": "eu-sheet-dau-tu-2",
    "name": "Sheet – Châu Âu – Đầu tư (2)",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-sheet-khac-1",
    "name": "Sheet – Châu Âu – Khác (1)",
    "ok": true,
-   "count": 39
+   "count": 40
   },
   {
    "id": "eu-sheet-khac-2",
@@ -880,13 +880,13 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 26
+   "count": 27
   },
   {
    "id": "nz-family",
    "name": "Google News – New Zealand – Bảo lãnh gia đình · Parent Boost",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "nz-residence",
@@ -910,7 +910,7 @@
    "id": "nz-sheet-dau-tu-1",
    "name": "Sheet – New Zealand – Đầu tư (1)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "ae-sheet-chung-1",
@@ -922,7 +922,7 @@
    "id": "ae-sheet-chung-2",
    "name": "Sheet – Dubai (UAE) – Chung các loại (2)",
    "ok": true,
-   "count": 3
+   "count": 4
   },
   {
    "id": "ae-sheet-dau-tu-1",
@@ -970,7 +970,7 @@
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
    "ok": true,
-   "count": 27
+   "count": 26
   },
   {
    "id": "cb-dominica",
@@ -986,6 +986,90 @@
   }
  ],
  "items": [
+  {
+   "id": "39421689652e7a18",
+   "src_group": "khac",
+   "src_country": "CA",
+   "title": "The new UK-Ireland border rules coming into force in January - Yahoo News UK",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5NRFB4TnNMdVp6Wjc3Rm5aWkVWQ1hxNkdtamNtRUEwTWRBaUlCTFpsYWJYRllPVVNlR3JEb2Zfd04yZkFldGtPNUVmNGRiek9LR1YzZUtZRlJQN3hWZ0dMbEEwWU1GQm40ZXJNRkpYUkdoNHJicTJfQW9lZw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yahoo News UK",
+   "country": "EU",
+   "type": "news",
+   "source": "ca-sheet-khac-1",
+   "published": "2026-12-29T11:27:28+00:00",
+   "fetched": "2026-12-29T11:39:49.396125+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "82a92e15416c1eac",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Foreign Workers in 10 Occupations Receive Canada Permanent Residency Invitations in December - Yen News",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSmluMm1aSGh2SW5ERmVueF9meE01SEdsM3dQZmZVaVIzZmRyeS1DazlFZDQ4cDFDWFZpUFZHS253Z1lLeWh5bHgwZ05Fam9wcjBZdXF3UnlpLXNXQi1tSHRoZC1ZaHIyRkhXc1lfQU44Ym5PU2h3UlJqcUZJbW5HU1Y2cVgzOF9yWVpmS0RCMWgtSS1HM3g2UmdId0ZnVzlxc25oM0xBUThxVVRZdjJ6MnZnWkhlQlJ6dy13?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yen News",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-pnp",
+   "published": "2026-12-29T11:20:44+00:00",
+   "fetched": "2026-12-29T11:39:49.396125+00:00",
+   "visas": [
+    "pr-citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "08d60e5097d39661",
+   "src_group": "tay-nghe",
+   "src_country": "CA",
+   "title": "Canada’s New Brunswick Issues Permanent Residency Invitations to Foreigners in 7 Fields - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZVUxcE5kWWlzcjR3Nzc1MUZ6eG9ualdsUzdQUXBLLVNISlhtT3FaMWQ3UHd6b0N2TXVyTF9EX0xZYVpwMl9ERnVibGswRjk5X3BTR21QVmtYOHVyelVuNWlXcjlmTGdQLVJId1JoZzJjMEVKOTgwc0hpdFZDbTRRUmVaSXhpRTVyeU80Z2tJOWNjaXVRdGpHZGlVaEVnZVc5MkpXSGwtUEtScGV0c0Q1b1ln?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-tay-nghe-2",
+   "published": "2026-12-29T11:20:10+00:00",
+   "fetched": "2026-12-29T11:39:49.396125+00:00",
+   "visas": [
+    "pr-citizenship"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
   {
    "id": "6d309d6b19035d7f",
    "src_group": "chung",
@@ -1164,6 +1248,31 @@
    "source": "nz-en",
    "published": "2026-12-29T07:54:30+00:00",
    "fetched": "2026-12-29T11:07:54.618259+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "25db0120ce80519b",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Dousa Opens the Door to More Immigration—Despite Promises of a Strict Policy - FrihetsNytt",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQX01TVXNfVVotN2p4eXFZQTVHRkNSUXhlei1SaGllY3dGaUtKUUtwYnJERUdKQVBxVFJkdGxUeVBHTzMyaVJBalpya0J1eXU4TGR6N0lTY2NiWjhuT3Y3MWNtVl9YQ0MzWWVOblpGTVFkaFFfdXlvSFZVdGY3T3ZSRC1yOUYzTjhWY1hNbzlmV05UQQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "FrihetsNytt",
+   "country": "US",
+   "type": "news",
+   "source": "us-family",
+   "published": "2026-12-29T07:39:12+00:00",
+   "fetched": "2026-12-29T11:39:49.396125+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
