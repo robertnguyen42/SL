@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T11:39:49.396125+00:00",
+ "updated": "2026-12-29T12:11:47.131097+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -363,8 +363,8 @@
   {
    "id": "us-gov-dol",
    "name": "Bộ Lao động Mỹ – H-1B / PERM",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "ca-gov-canada",
@@ -382,7 +382,7 @@
    "id": "cb-gov",
    "name": "Đơn vị CBI chính phủ Caribe (Grenada, St Kitts, Antigua, St Lucia, Dominica)",
    "ok": true,
-   "count": 7
+   "count": 6
   },
   {
    "id": "cb-en",
@@ -406,7 +406,7 @@
    "id": "ca-travel-vn",
    "name": "Google News – Du lịch CA cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 0
+   "count": 2
   },
   {
    "id": "eu-travel-vn",
@@ -429,8 +429,8 @@
   {
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "au-du-lich-vi",
@@ -441,8 +441,8 @@
   {
    "id": "ca-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch CA",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-du-lich-vi",
@@ -472,7 +472,7 @@
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "au-skilled",
@@ -495,14 +495,14 @@
   {
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
-   "ok": true,
-   "count": 19
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
    "ok": true,
-   "count": 20
+   "count": 19
   },
   {
    "id": "au-parent",
@@ -592,7 +592,7 @@
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "id": "us-student",
@@ -652,13 +652,13 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 19
+   "count": 20
   },
   {
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "us-sheet-khac-2",
@@ -718,7 +718,7 @@
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
    "ok": true,
-   "count": 23
+   "count": 24
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -748,13 +748,13 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 25
+   "count": 24
   },
   {
    "id": "eu-golden-visa",
    "name": "Google News – Châu Âu – Golden Visa · Đầu tư cư trú",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-citizenship-investment",
@@ -765,14 +765,14 @@
   {
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 28
   },
   {
    "id": "eu-student",
@@ -783,8 +783,8 @@
   {
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 23
   },
   {
    "id": "eu-family",
@@ -795,14 +795,14 @@
   {
    "id": "eu-schengen",
    "name": "Google News – Châu Âu – Schengen · Du lịch, ETIAS/EES",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-uk",
    "name": "Google News – Châu Âu – Anh (UK) · Skilled Worker, Du học, ILR",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-sheet-chung-1",
@@ -819,20 +819,20 @@
   {
    "id": "eu-sheet-dau-tu-1",
    "name": "Sheet – Châu Âu – Đầu tư (1)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-sheet-dau-tu-2",
    "name": "Sheet – Châu Âu – Đầu tư (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "eu-sheet-khac-1",
    "name": "Sheet – Châu Âu – Khác (1)",
    "ok": true,
-   "count": 40
+   "count": 39
   },
   {
    "id": "eu-sheet-khac-2",
@@ -856,13 +856,13 @@
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
    "ok": true,
-   "count": 11
+   "count": 12
   },
   {
    "id": "nz-investor",
    "name": "Google News – New Zealand – Active Investor Plus · Đầu tư",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-business",
@@ -880,13 +880,13 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 27
+   "count": 26
   },
   {
    "id": "nz-family",
    "name": "Google News – New Zealand – Bảo lãnh gia đình · Parent Boost",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "nz-residence",
@@ -986,6 +986,63 @@
   }
  ],
  "items": [
+  {
+   "id": "c60f4b4ef0291381",
+   "src_group": "tay-nghe",
+   "src_country": "CA",
+   "title": "Canada Invites 500 Foreign University Professors and Lecturers for Permanent Residency, Lists Rules - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVUpNZ09UaTI1Qm5FRFFxblNGMFJhUnUwRHo4UnloN2dVQnRYektweFlnTnVVSHZ3bXljNmU3S1BscEJZVm81d0pyck5veThSeEZnUGZQcVpOc2p4WmIxeGNYSUtBSS1BeE5Id000d0pNYkpveHB2a1BWNkVzMFNWb3dqVEVpN05EVnctMnIyUUVlOXZqWmNZWWp4a3VrX0Y5ZGROdjNQcTFIcjZ0cXR3X3dCeEhhZ1dfcnkyaGZmSDdmb3NZ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-tay-nghe-1",
+   "published": "2026-12-29T12:02:24+00:00",
+   "fetched": "2026-12-29T12:11:47.131097+00:00",
+   "visas": [
+    "pr-citizenship"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
+  {
+   "id": "024d332105b7269c",
+   "src_group": "chung",
+   "src_country": "AE",
+   "title": "Dubai Residency offers property investors three residency options of up to 10 years - Emirates 24|7",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNM3Bfb0JmUlJrakI2bzNjYzQzcG5oSXVJcmZvYkpONDMyQkZndTc2eTdUdUpZa1RPNnZkTzZrUTBOX2Vpd0ZrTUlrNS1aclUwcS14dVZsZ183VUdsb05yb3dvUmRhcXJUeGI5MzdqeHBlWTVCN0hmX3d3dmVJRFZhOXZ6QlFOXzJTclVUWW5WZVZ6NGlmQ1kwOTZCa3NPY2RLaS1tOGNWRnFiRkl0MGtNVG8xeXJZOFBMd2IwWNIB1wFBVV95cUxQems0OGV4dFQwMEQxaUFkSzZvZzRLUGdGY3hNTVNEdXJpUzg5eE0wOXdWdjRQNXBzVkVHcFJvR0piTVlyWDRzTGtyVWZNbWdjaHBtaFRWOVVzRVpEOVNWc3U3SUd4Qkw4QUZSTDF0cWM5Z1VMaW5pWWpvQm9zMThRZG1tZ1ZDanhWVnVOS0ZtRXJEMm50R2lQYVllSHFxTlhPbE1JbkZWQTdBSURqajdFNkpVaE9SYTZYRHMzVjNWSkROaGlKaUhPbkFQMEo0bnBwekpmcmFuMA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Emirates 24|7",
+   "country": "AE",
+   "type": "news",
+   "source": "ae-sheet-chung-1",
+   "published": "2026-12-29T11:35:00+00:00",
+   "fetched": "2026-12-29T12:11:47.131097+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "39421689652e7a18",
    "src_group": "khac",
@@ -3500,6 +3557,35 @@
    ],
    "groups": [
     "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "91717c4f016db647",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Germany’s 2027 Work Visa Allows Nigerians Without University Degrees to Qualify for IT Jobs Paying Over €4,000 Monthly - Nigeria Startup News",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbUNSSlVTNjRWVWRqQi1sQktUbzdldmpvSkVtVG8tdW5QaFBNTU1tYVNKLWEzRERCcjdaZWpzX1lRVGpZTkdDWVhfUkF2VVhWZVJwZ0hGT1RTOC1iOE9UZjlza2RLYXR0cWxGMks3UEdPZjYxak5FcE9FSE90ZTFtd3I5V3A0eVdGWVhVaURIalR2M2JwT0tOZDh1bFZiSG9qOU9lWG1PeWh4ZzFPVzE0cEF2dDlPUF9KU21xdzc0Vkt0N2tVd2tFaU8wNVM1ZFpxWmkzVlVCSW1YUXoySGtwemlWaGc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Nigeria Startup News",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-blue-card",
+   "published": "2026-12-27T14:31:16+00:00",
+   "fetched": "2026-12-29T12:11:47.131097+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "khac"
    ],
    "lang": "en",
    "policy": false,
@@ -27477,6 +27563,35 @@
    "source": "us-l1-e2",
    "published": "2026-12-18T08:00:00+00:00",
    "fetched": "2026-12-29T06:41:34.942645+00:00",
+   "visas": [
+    "l1-e2"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "04d48daaaa2cc83f",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Global Immigration Partners Publishes 2027 Guidance on E-2 Visa Business Eligibility and Investment Requirements - Abilene Reporter-News",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxON0lMbVhRQmp4VjJNZV9sNWNXSl9Ma1pNNDVmTFp0QjBOMjg4UWhSNXZJOWdoT1I4c1h4NXY1OG5mZ2VrWm5uSFFiT2N6NXd2eTJlZmpxZVJjU1FPMHM1QlhKZ05tYVJVV1M1amkybllsalNsdWVrY0FQQlNQaFk5V1JFTC1IX0Fib3Vrdl8yYUxkZm5UV0ZlVmVJMkQ5dndTa2xGRV9LNWNSb1NzTC14a294UVVQZF9PbllybkVJenZ0aHJOY0pRU1k2Rk9jQWU0M3NLdUxNQ0IzSkdOSUlkZW82TGJud25TVVhhcEYwTHN1eVNITEV4bHg0ZzUzZw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Abilene Reporter-News",
+   "country": "US",
+   "type": "news",
+   "source": "us-l1-e2",
+   "published": "2026-12-18T08:00:00+00:00",
+   "fetched": "2026-12-29T12:11:47.131097+00:00",
    "visas": [
     "l1-e2"
    ],
