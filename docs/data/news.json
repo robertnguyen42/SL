@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T14:19:30.073394+00:00",
+ "updated": "2026-12-29T14:51:26.952795+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -382,7 +382,7 @@
    "id": "cb-gov",
    "name": "Đơn vị CBI chính phủ Caribe (Grenada, St Kitts, Antigua, St Lucia, Dominica)",
    "ok": true,
-   "count": 7
+   "count": 6
   },
   {
    "id": "cb-en",
@@ -406,7 +406,7 @@
    "id": "ca-travel-vn",
    "name": "Google News – Du lịch CA cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 2
+   "count": 0
   },
   {
    "id": "eu-travel-vn",
@@ -496,19 +496,19 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 19
+   "count": 20
   },
   {
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
    "ok": true,
-   "count": 18
+   "count": 19
   },
   {
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
-   "ok": true,
-   "count": 12
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-citizenship",
@@ -526,7 +526,7 @@
    "id": "au-sheet-chung-2",
    "name": "Sheet – Úc – Chung các loại (2)",
    "ok": true,
-   "count": 36
+   "count": 35
   },
   {
    "id": "au-sheet-chung-3",
@@ -549,14 +549,14 @@
   {
    "id": "au-sheet-tay-nghe-3",
    "name": "Sheet – Úc – Tay nghề (3)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 13
   },
   {
    "id": "au-sheet-dau-tu-1",
@@ -568,7 +568,7 @@
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 27
+   "count": 26
   },
   {
    "id": "us-eb5",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 19
+   "count": 18
   },
   {
    "id": "us-sheet-khac-1",
@@ -718,7 +718,7 @@
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
    "ok": true,
-   "count": 24
+   "count": 25
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 24
+   "count": 25
   },
   {
    "id": "eu-golden-visa",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 29
+   "count": 28
   },
   {
    "id": "eu-student",
@@ -856,7 +856,7 @@
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
    "ok": true,
-   "count": 12
+   "count": 11
   },
   {
    "id": "nz-investor",
@@ -886,13 +886,13 @@
    "id": "nz-family",
    "name": "Google News – New Zealand – Bảo lãnh gia đình · Parent Boost",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "nz-residence",
    "name": "Google News – New Zealand – Thường trú – Quốc tịch",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "nz-sheet-chung-1",
@@ -909,26 +909,26 @@
   {
    "id": "nz-sheet-dau-tu-1",
    "name": "Sheet – New Zealand – Đầu tư (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 9
   },
   {
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ae-sheet-chung-2",
    "name": "Sheet – Dubai (UAE) – Chung các loại (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 4
   },
   {
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 9
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -945,8 +945,8 @@
   {
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
-   "ok": true,
-   "count": 9
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "cb-grenada",
@@ -986,6 +986,33 @@
   }
  ],
  "items": [
+  {
+   "id": "4895b5e8ea7b201f",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Offshore generators could turn ocean waves into electricity while helping beaches hold onto sand - Phys.org",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNX19ZRmo4emZFUGRKamhlbjNHNkUwS29DbFNLZmxSZ3dHUVBfaGxVZjVIaTlvcUw3SlZFb2F3VW9oRldiWGtUZzBzcjBYTHgxVGZReUJpbjVXdGl3N1JqVnhYZkZkdVZhR245QzRRVHVDWGFpdndSNmZFRzJiRUFTZWVJUHlCMUk?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Phys.org",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-1",
+   "published": "2026-12-29T14:40:01+00:00",
+   "fetched": "2026-12-29T14:51:26.952795+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "febbd6f94b6e4540",
    "src_group": null,
@@ -1133,6 +1160,37 @@
    "programs": [],
    "si": false,
    "score": 1.5
+  },
+  {
+   "id": "dc57d6f3d4b2de1f",
+   "src_group": "dau-tu",
+   "src_country": "EU",
+   "title": "How to Meet Portugal Golden Visa Stay Rules While Working at Sea - Crew Center",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcEVQZnFvWE1Tcno1TWtqcUdTajFjTGpwTW83OW1FSmNTY3FHZk4zd3lhNGFpVG80TVI2NENtYWM3UVR1RmQwTkVxX20zVWNvN0JZT3Z3RUZSVmVQdnRCbTRjZkhFNzJ1andjTnhBQldEVGtRTXFBUWUwekNTel9kNUlLSDdUVkJqcENfYkI2QzZ4OWVRQUE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Crew Center",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-dau-tu-1",
+   "published": "2026-12-29T13:03:07+00:00",
+   "fetched": "2026-12-29T14:51:26.952795+00:00",
+   "visas": [
+    "golden-visa"
+   ],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "eu-golden-visa"
+   ],
+   "si": true,
+   "score": 6.0
   },
   {
    "id": "18f36c10cf50a240",
@@ -48915,6 +48973,31 @@
    "groups": [
     "chung"
    ],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "d578b30493aac22f",
+   "src_group": null,
+   "src_country": "US",
+   "title": "White House Expands Immigration Screening to Include Visa Applicants' Views and Conduct - LeadingAge",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbUxQdlgwVFktNWFzYldIRnpLS3ZvSk95M2l3T3RIYzM5Z0lmQlFrTnBtWE9LV00taExTOUYtTFRJSXh0c2MtRm43TV94X1Z1a09MLUdlaDdzMkJ3UGNiU3I0YUF2YkxZOEYwRFNaMnZseWRVbzBIOTZzMEVIMHJ4ZnlCRUZKWmpXQnF3Qm45Y2ZDd1NmNk5TQWhjWTdLOEdWaDlIV0hwSHowaXZkUlBZ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "LeadingAge",
+   "country": "US",
+   "type": "news",
+   "source": "us-green-card",
+   "published": "2026-12-11T18:18:40+00:00",
+   "fetched": "2026-12-29T14:51:26.952795+00:00",
+   "visas": [],
+   "groups": [],
    "lang": "en",
    "policy": true,
    "direction": "noi",
