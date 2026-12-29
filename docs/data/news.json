@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T19:40:05.354756+00:00",
+ "updated": "2026-12-29T20:11:54.814768+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -291,8 +291,8 @@
   {
    "id": "au-en",
    "name": "Google News – Australia Immigration",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-gov",
@@ -345,8 +345,8 @@
   {
    "id": "au-gov-minister",
    "name": "Bộ trưởng Nội vụ / Di trú Úc",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 15
   },
   {
    "id": "us-gov-uscis",
@@ -393,8 +393,8 @@
   {
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 27
   },
   {
    "id": "au-travel-vn",
@@ -526,7 +526,7 @@
    "id": "au-sheet-chung-2",
    "name": "Sheet – Úc – Chung các loại (2)",
    "ok": true,
-   "count": 37
+   "count": 38
   },
   {
    "id": "au-sheet-chung-3",
@@ -592,7 +592,7 @@
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "id": "us-student",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 17
+   "count": 18
   },
   {
    "id": "us-sheet-khac-1",
@@ -699,8 +699,8 @@
   {
    "id": "ca-family",
    "name": "Google News – Canada – Bảo lãnh gia đình",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 33
   },
   {
    "id": "ca-pr-citizenship",
@@ -832,7 +832,7 @@
    "id": "eu-sheet-khac-1",
    "name": "Sheet – Châu Âu – Khác (1)",
    "ok": true,
-   "count": 39
+   "count": 40
   },
   {
    "id": "eu-sheet-khac-2",
@@ -910,7 +910,7 @@
    "id": "nz-sheet-dau-tu-1",
    "name": "Sheet – New Zealand – Đầu tư (1)",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "ae-sheet-chung-1",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -987,6 +987,85 @@
  ],
  "items": [
   {
+   "id": "30b83dc54c916fba",
+   "src_group": null,
+   "src_country": "US",
+   "title": "CBP warns U.S. visitors: Going beyond visa limits or working without authorization can lead to cancellation - El Cronista",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQR1lsdTh4Vk4xOXIybGFmSFhzZDc4d09RM0FZVW9fazVkMjhNM3p3UnhEYUNtaUk3QjdDRzllY1pQUDBlZnZXQmpuOUxMbFpwcEV4bks0eVBaRHRoNWN0Tm1HYzNETlpuY2tfWm5OVndCdC1GNkh4cmYxRG5zVTVMczRjZzRubTlYY0h2bFZ0NWFfaWJZeUNTVFVxX0Z4SWZsbUF6dHdqUFRHajU2ZFZKX3RuRGhUUDJQdjI1VWtNdTdwYTJUR3pfRmtydXhXU28wWWRzQUpyeFd4b3hTWmc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "El Cronista",
+   "country": "US",
+   "type": "news",
+   "source": "us-visitor",
+   "published": "2026-12-29T20:05:21+00:00",
+   "fetched": "2026-12-29T20:11:54.814768+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "46397b3a16d482bc",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Tax Residency in Australia: 4 ATO Tests, Hard $18,200 Rule - NRI Affairs",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1uVmQxcEhSVjM2blE5ODlvcFJ3Snc1elpDWFo5dzdzanUwS00tRTJhVEpwLXNFMXNNcFJVa1hWMFZDQ1B6U1BmNUlGc2tSY2VXRzg5bkk3RFJiWXNZdnRNZk10ZmJkN2NDMHpyNnZlaw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "NRI Affairs",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-2",
+   "published": "2026-12-29T20:00:00+00:00",
+   "fetched": "2026-12-29T20:11:54.814768+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "b4024582d44d2858",
+   "src_group": "chung",
+   "src_country": "EU",
+   "title": "Argentina Sets $500K Fee for Citizenship Program - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQl9NeWNUb01lSkcwTURoZ3FsMzR5OERTYkxsSFZpM1hKRFJxbzZqdm5nZ2dCNGJyWWs4ZVR3bEpSZTNiVjJ2MWw4eWNuOGlYRENKS0NVcGpPQU1tZU9lY3FReG1ad1pDR0lCOTdzN3ZMbFV2aVhFaENNOVlqUzFQLWtwZ2QzaWduaU4wSDV2OXRSQQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Briefs Finance",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-chung-2",
+   "published": "2026-12-29T19:37:00+00:00",
+   "fetched": "2026-12-29T20:11:54.814768+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
    "id": "6b3706dc1a35f21b",
    "src_group": null,
    "src_country": "US",
@@ -1037,6 +1116,31 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "7daaf34b06070bb0",
+   "src_group": null,
+   "src_country": "US",
+   "title": "DOJ secures revocation of US citizenship of former diplomat who spied for Cuba - The National Desk",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOcV9Oa00wZFlCTktZeXFVODdnTUNGVWp5OElqY3VLOTkydW1QQzdONDlaczd4dmVJeHBlcnBSbGxwM2VEOVgtcXYxc2FxX1ZNRXliaVRTdl92N1ctR2VKWDV4aWdpRlNUMlMxQ2REYnhHUGUzT0NjMEhEQ19TUm91RzBfZUlfaFExcG9xcG9iclJTellGbjJHMEVYc1NZVG9YQlJvUkxTakpQbGJnT1Y4MjZuT0c4b0MwaWNOWDRfNERaaFBsMTd1cnBCZW9EeTJFMlNTQlkwYVo4dUdnWU52X2J0TFJGOE12S0tpT1hSbXJ6ZzV4bkM0TVVYQ1M?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The National Desk",
+   "country": "US",
+   "type": "news",
+   "source": "us-citizenship",
+   "published": "2026-12-29T18:58:21+00:00",
+   "fetched": "2026-12-29T20:11:54.814768+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "76cb350850ec3763",
@@ -1286,6 +1390,33 @@
    ],
    "si": true,
    "score": 6.0
+  },
+  {
+   "id": "c8d8d41bc06cd93f",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "New Public Charge Rule Subjects Adjustment Applicants And Nonimmigrants To Higher Scrutiny - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONVBYcHlSMlh4VDVzdThRdXhVSXh3QTRHZUhsbDhDdTQxdkVNME04X2lYRkZJMXptYmlrYWFOX2x1ekdMa1hjRmpneFhJdkV6NlhNV01KZHA1ZFQzOXBGZ1lHeFBGNUFaUml6OWtiNF9Ib3pRdUE5Ym5fNTdJQmtWWDRGeU9INDE1RG9UTVJteTQ1Q0Ewdmp3bkhBWlpmSXFzSkZkdWNqY0RlV3Jfbzlad3RRdGVCOTNBRzR2MVRjWm1Yb09jODBIZWl1TWNtMEdYalNobWFnZXJ1YXVxVlFNLVprcWFqSUdjR1E?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal 500",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-29T16:40:15+00:00",
+   "fetched": "2026-12-29T20:11:54.814768+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "ee67ab120094940d",
@@ -5546,6 +5677,35 @@
    "score": 0.0
   },
   {
+   "id": "5d8a29c001cbf401",
+   "src_group": "tay-nghe",
+   "src_country": "AU",
+   "title": "South Australia issues 296 Skilled Visa invitations in December 2026 round; rules for Nigerians - GistReel",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOT1VOdXo1ZUVZeE1Lbkw2MUhjVXdjX3ZFTVhwdkNTYVowT0VTNjQwd2VBdG1sUThYU0FXM0ZOWE0zZm9mVFhsLVEyMTVHaGtaMUVMSmQ5cVhFRGFwUXA0TS1GdVJSYkdFa0JlS3J0SVA4eFlFRlBsMnA0cVRjWHVnUzVFbUZwektXdTNURFRhc0tyY3g3UTk2UmZrSjlIdnFfS0JN?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "GistReel",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-tay-nghe-2",
+   "published": "2026-12-26T20:14:39+00:00",
+   "fetched": "2026-12-29T20:11:54.814768+00:00",
+   "visas": [],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "au-migration-program"
+   ],
+   "si": true,
+   "score": 6.0
+  },
+  {
    "id": "dbac76dc2ec684f6",
    "src_group": null,
    "src_country": "AU",
@@ -9341,6 +9501,33 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "82958ea1b6a1f092",
+   "src_group": "tay-nghe",
+   "src_country": "AU",
+   "title": "2026 visa rule changes alter study abroad plans for Indians - NewsBytes",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOakRwSzVsSEFTd0plbE9ycmgyUWhIR3F5OVh4a0pmeEQyQTJBNHBZWGlpZWxhRUFscmYxdENsYXdGdGtIS29ybVRPRWVVV0tvYkgySTI3aDVENjdOQWRGdUgzRzc1MVNINVJXNnN0UTFDTjFjcGdjVkpVcmtOdGxONDRXeVBwY2Rkb2prWmNtZGUxOXFYWnRtXy1oUG81MWVra2pRc25jYw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "NewsBytes",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-tay-nghe-2",
+   "published": "2026-12-24T11:45:39+00:00",
+   "fetched": "2026-12-29T20:11:54.814768+00:00",
+   "visas": [],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
   },
   {
    "id": "5e6e27e217dfe17a",
