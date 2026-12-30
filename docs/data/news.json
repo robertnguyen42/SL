@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T10:18:56.615800+00:00",
+ "updated": "2026-12-30T11:21:03.280397+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -375,8 +375,8 @@
   {
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
-   "ok": true,
-   "count": 18
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "cb-gov",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 33
+   "count": 37
   },
   {
    "id": "au-travel-vn",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 34
+   "count": 37
   },
   {
    "id": "nz-travel-vn",
@@ -424,7 +424,7 @@
    "id": "ae-travel-vn",
    "name": "Google News – Du lịch AE cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "us-du-lich-vi",
@@ -472,7 +472,7 @@
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-skilled",
@@ -502,7 +502,7 @@
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
    "ok": true,
-   "count": 17
+   "count": 18
   },
   {
    "id": "au-parent",
@@ -526,7 +526,7 @@
    "id": "au-sheet-chung-2",
    "name": "Sheet – Úc – Chung các loại (2)",
    "ok": true,
-   "count": 37
+   "count": 38
   },
   {
    "id": "au-sheet-chung-3",
@@ -652,13 +652,13 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 13
+   "count": 14
   },
   {
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 7
+   "count": 9
   },
   {
    "id": "us-sheet-khac-2",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 27
+   "count": 29
   },
   {
    "id": "eu-golden-visa",
@@ -784,7 +784,7 @@
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 30
+   "count": 29
   },
   {
    "id": "eu-family",
@@ -832,13 +832,13 @@
    "id": "eu-sheet-khac-1",
    "name": "Sheet – Châu Âu – Khác (1)",
    "ok": true,
-   "count": 40
+   "count": 39
   },
   {
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
    "ok": true,
-   "count": 10
+   "count": 11
   },
   {
    "id": "eu-sheet-khac-3",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "cb-grenada",
@@ -987,6 +987,114 @@
  ],
  "items": [
   {
+   "id": "a8f0c5b8576af9b9",
+   "src_group": "chung",
+   "src_country": "US",
+   "title": "ICE Detains Married Hospital Workers at Green Card Interview - Newsweek",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdkhTM2FKdTNNai1BbDFlMFJxcnNxZDhOZHg5ZTZmT29RY01qdDJKbXNnXy1tQ0tUSUlqcWhXZVIwWFpxTmMxS3psTXVhclI0aE1OVjNIYXA4a3k2WGtpN3VabHBld0tZUVFaNjUyZTVqeGRqT1RaLUtJWWZBMTNaMkhQQmZyX1VlTU5LRkdtSjlNLVdDU0E?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Newsweek",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-chung-1",
+   "published": "2026-12-30T10:56:00+00:00",
+   "fetched": "2026-12-30T11:21:03.280397+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "56a631146600d389",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia introduces new student visa rule for International students changing Universities from July 2027 - India Today",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQQ2lKcVEwMnVBVjdwcWlweTNsN2tEY3BRcHFtNmZSdkUxcHBsdF9wR2dadGFxY21rcXlxbGxJYlg1aDZhbjF5blR4TEE0Y3N4cVlVTzd1UmhlNWQ5NGhNVG9sZ2lSMEJoUmlFMTRtMGQ3aFhWc0Y0SFZ6NnJTQktfT0h2NHVlTFItQllDR0VqdmFXRWQ0dEVfbUdNNDRNYVhJdFZaRTdqTVAtaXhaSmRMWGh4ZzJDbFpqeFRvN2Fuam9nYmZVbzdjYVVHZmo1V2VESkd6ekJDQ0FUQW9scXdkdWRWN0p4a0ZaU19PU2tFaE5ldw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "India Today",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-30T10:44:20+00:00",
+   "fetched": "2026-12-30T11:21:03.280397+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
+  {
+   "id": "8dcc6b2b8b2f3fa7",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia’s immigration system likened to an ‘arranged marriage’ dictated by government - www.news24.com.au",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNdUFCU3pXeHFJaGJDYlFiTlJSQ0xKb0FUYmZhaVYzX3hsWE0xbG9uMkcyQlZRUk40bzNNM2lpNTYzZS1LeTNMdTNwZnNKOU5SVDAxNWxwTENUNGtuMGt3UFhhekw2N0ZSeFRpUlNTVXZoc0ZtRmVHdmlZNmxxVTFTQlhUUm92TGJzSjB0YXNleWthZ0dUblV3WW9vak5meUtwTWpXekJqNG1zSnVNRm5wTUtHc2pHMnp1Mm9tMDFuRkZmVXZ2X1FDWHhOZEhxaEFpNUY5QW5DWlcyU0g4czl1U3lxVUZsb0xTTTNLM2pHbkpNNF8zcGZMV3hQYWZEenBWeXlEN0pUei1CUQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "www.news24.com.au",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-30T10:28:32+00:00",
+   "fetched": "2026-12-30T11:21:03.280397+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "fb8cf785173d1d24",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Canada resets study and work immigration pathways for Indians heading into 2027 - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObFBMUnVVa0hxeEV2b3BGSTZzMGhCTmltS3k5Nno0bUFfNVFFci14MUx3MEt5aEM5YTExX1JpNnFGT1NVdTNZbFNQeFlfN1QzSm9Pb0h5QkEtdFB1OGVQaWFVcG9OOXRJUjVacWVxOVRhdG5mb2lfUGl4dFJTSEVaM2ctSlY5OFVlU3pkdlFkWGVZV3VlNFFiRFNsUHNubHZwNFVJZnZhZmJQSnc5a2ZVUkw1VFMwc0MwUktmT2lfcG9Fc0ZGUnM4YW43N3ozcEdkSTBhVWpHNm5rNUHSAeABQVVfeXFMUE83amtOTzVRNlppbklBNFIwTDhIRm83cm12NFMyMk5iS3hyc21yQVhubFdBMlFodXBuTzk2VExhQzJKbThlcTVHa1NadEVmZEZyMVlxNndzbno3WTZCR2tMOWVYalhsS2RKMl9SX3RxVnRteHBIcWp1VE1Ka0xQcFhUVGkzYXM5R0JGbnpqVm5BNjdhcVl5N2tGTHdZRkRuTVNWcVQ2bnlZRFdSZ2MtQXo2Vzd2TlZYb3dxSFN2RFdWVXZ0MmxlVThtMlphdVN4dEstSUFNNUdGSzg4d0g3UkE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Economic Times",
+   "country": "CA",
+   "type": "news",
+   "source": "au-sheet-chung-2",
+   "published": "2026-12-30T10:25:40+00:00",
+   "fetched": "2026-12-30T11:21:03.280397+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
    "id": "e71f92528bdfee28",
    "src_group": null,
    "src_country": "AU",
@@ -1014,6 +1122,35 @@
    "programs": [],
    "si": false,
    "score": 4.0
+  },
+  {
+   "id": "2670f400f0746282",
+   "src_group": "tay-nghe",
+   "src_country": "AU",
+   "title": "Australia To Require New Student Visa For University Transfers From July 2027 - Times Now",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPU3JSeVYxQTYwZnB5cjRzNDAyM3ItUmVYeTN0LWEzVVlvRlNhaG5yaGppNkx1OE96U3pINFV3R1U5dUoxUG5rSG1GYlR4Y3J0RXh5WVgyQTg1OVNHNEZCcDhtU0FKWm1oRFFnblZDeGpHeVRkQTJNZ1pQbU5RSU9GWkg0M0ppeFoyd29CMHV4TEVvaVo0XzFPOG5zRTNvZFVBR29vR0xsVjA2ekViRllqaTJqckp1MGpHd0dsdmxwR3lOZ0ZCZnpCUmdwMEFydU3SAdQBQVVfeXFMTkhjMDBERlVlYnpYWEc1TlNEM0xOUHE2ekl3M2N0TW8zaE5mLTJkNW90SnB5RU1wLVlSZnM4d2k2dmFOUG5jV2pyVWpITUdPMjZJWTJsVmtQQlc3ZWFMUTluY09rUnNWbEZ3T3NwWHZ6Zi1YdWhsTERXSE5TTV9jR0VqVVc0Mlc4NXRvS0dQZEprZFp0cjJKeFFjMWVTc0UyVFllaWRoNWdjY04xVUZTc1dPY3d5NVRyd2s3anlGYWRGaV9vUnFxZ252QU9raDFRcmo1TW4?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Times Now",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-tay-nghe-2",
+   "published": "2026-12-30T09:36:08+00:00",
+   "fetched": "2026-12-30T11:21:03.280397+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
   },
   {
    "id": "faf676464132caf1",
@@ -2292,6 +2429,31 @@
    "groups": [
     "chung"
    ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "61b5721073745684",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Former U.S. ambassador who spied for Cuba officially stripped of citizenship - Florida’s Voice",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNkx2ZVo2eU5zOUpESERwZm5la1BTbFNsRU1iV2pFRkFjM2lNZ1FLRTZKVlBSWGRZYngwM19ETHFCUGtIbU1yZXVpWGtiVkFMb1FuVlNacjFtYm9ENTlTbEY3ZDR3a0tyWjdNVGlCQlZydzhPa25weXV1SG84SUNIbGJORnFWLVFCWWJLZlBGQVROaXNOU29oVnFhdmloQ2MtWGc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Florida’s Voice",
+   "country": "US",
+   "type": "news",
+   "source": "us-citizenship",
+   "published": "2026-12-29T18:11:00+00:00",
+   "fetched": "2026-12-30T11:21:03.280397+00:00",
+   "visas": [],
+   "groups": [],
    "lang": "en",
    "policy": false,
    "direction": null,
