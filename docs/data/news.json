@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T04:59:30.490265+00:00",
+ "updated": "2026-12-30T05:01:41.485476+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -393,8 +393,8 @@
   {
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
-   "ok": true,
-   "count": 30
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-travel-vn",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 32
+   "count": 31
   },
   {
    "id": "nz-travel-vn",
@@ -447,8 +447,8 @@
   {
    "id": "eu-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch EU",
-   "ok": true,
-   "count": 3
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-du-lich-vi",
@@ -459,8 +459,8 @@
   {
    "id": "ae-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch AE",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-skills-in-demand",
@@ -477,14 +477,14 @@
   {
    "id": "au-skilled",
    "name": "Google News – Úc – 189 / 190 / 491 · Tay nghề độc lập & đề cử",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-student",
    "name": "Google News – Úc – 500 · Du học",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-graduate",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 17
+   "count": 19
   },
   {
    "id": "au-partner",
@@ -718,7 +718,7 @@
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
    "ok": true,
-   "count": 23
+   "count": 24
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -832,13 +832,13 @@
    "id": "eu-sheet-khac-1",
    "name": "Sheet – Châu Âu – Khác (1)",
    "ok": true,
-   "count": 39
+   "count": 38
   },
   {
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
    "ok": true,
-   "count": 11
+   "count": 12
   },
   {
    "id": "eu-sheet-khac-3",
@@ -945,8 +945,8 @@
   {
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 8
   },
   {
    "id": "cb-grenada",
@@ -958,7 +958,7 @@
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
    "ok": true,
-   "count": 39
+   "count": 38
   },
   {
    "id": "cb-antigua",
@@ -999,7 +999,7 @@
    "type": "news",
    "source": "us-citizenship",
    "published": "2026-12-30T04:00:00+00:00",
-   "fetched": "2026-12-30T04:27:49.160822+00:00",
+   "fetched": "2026-12-30T05:01:41.485476+00:00",
    "visas": [
     "citizenship"
    ],
@@ -1028,7 +1028,7 @@
    "type": "news",
    "source": "au-en",
    "published": "2026-12-30T03:55:00+00:00",
-   "fetched": "2026-12-30T04:27:49.160822+00:00",
+   "fetched": "2026-12-30T05:01:41.485476+00:00",
    "visas": [
     "parent"
    ],
@@ -1057,7 +1057,7 @@
    "type": "news",
    "source": "eu-sheet-dau-tu-1",
    "published": "2026-12-30T03:24:24+00:00",
-   "fetched": "2026-12-30T04:59:30.490265+00:00",
+   "fetched": "2026-12-30T05:01:41.485476+00:00",
    "visas": [
     "golden-visa"
    ],
@@ -1284,7 +1284,7 @@
    "type": "news",
    "source": "eu-sheet-chung-2",
    "published": "2026-12-29T22:23:00+00:00",
-   "fetched": "2026-12-30T04:27:49.160822+00:00",
+   "fetched": "2026-12-30T05:01:41.485476+00:00",
    "visas": [],
    "groups": [
     "chung"
@@ -4345,7 +4345,7 @@
    "type": "news",
    "source": "au-sheet-chung-1",
    "published": "2026-12-28T07:21:38+00:00",
-   "fetched": "2026-12-30T04:59:30.490265+00:00",
+   "fetched": "2026-12-30T05:01:41.485476+00:00",
    "visas": [],
    "groups": [
     "chung"
@@ -5012,6 +5012,33 @@
    "programs": [],
    "si": false,
    "score": 1.5
+  },
+  {
+   "id": "5f954b952b1e0f6f",
+   "src_group": "chung",
+   "src_country": "US",
+   "title": "Cuban Adjustment Act Eligibility Now Turns on How Cubans Entered - immigration-analytics.com",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPa1dMeXZmVU5WLTVTdzhzVm1xbDFfSVJNVDRGTFViM19wNk42SEM4Skg2UVVYOG9xbUhCSG56UktSdVNRcmZTclFMeXJobm9ERlNUMURyMXAzZGpwdGhDVUFYOXNmSUl2Y1pDZlNBOFU4dllzRHBtOWRsRm1IQUdJRFdlQ3lfR1BmRmQ5bg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "immigration-analytics.com",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-chung-1",
+   "published": "2026-12-27T18:45:57+00:00",
+   "fetched": "2026-12-30T05:01:41.485476+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "aeaf37e57a090a86",
