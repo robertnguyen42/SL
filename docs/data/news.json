@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:36:14.473837+00:00",
+ "updated": "2026-12-30T16:08:10.598342+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -352,7 +352,7 @@
    "id": "us-gov-uscis",
    "name": "USCIS – Newsroom",
    "ok": true,
-   "count": 17
+   "count": 18
   },
   {
    "id": "us-gov-state",
@@ -526,7 +526,7 @@
    "id": "au-sheet-chung-2",
    "name": "Sheet – Úc – Chung các loại (2)",
    "ok": true,
-   "count": 38
+   "count": 39
   },
   {
    "id": "au-sheet-chung-3",
@@ -633,8 +633,8 @@
   {
    "id": "us-sheet-chung-1",
    "name": "Sheet – Mỹ – Chung các loại (1)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-sheet-tay-nghe-1",
@@ -718,7 +718,7 @@
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
    "ok": true,
-   "count": 23
+   "count": 22
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -730,13 +730,13 @@
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 16
+   "count": 17
   },
   {
    "id": "ca-sheet-dau-tu-1",
    "name": "Sheet – Canada – Đầu tư (1)",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-sheet-dau-tu-2",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 35
+   "count": 34
   },
   {
    "id": "eu-golden-visa",
@@ -832,7 +832,7 @@
    "id": "eu-sheet-khac-1",
    "name": "Sheet – Châu Âu – Khác (1)",
    "ok": true,
-   "count": 38
+   "count": 39
   },
   {
    "id": "eu-sheet-khac-2",
@@ -1350,6 +1350,31 @@
    "programs": [],
    "si": false,
    "score": 1.5
+  },
+  {
+   "id": "ce831b3c23f2d9b4",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australians Moving to Greece in 2027: Work and Holiday Visa, Funds and Fees - stupidDOPE",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUmFjYm15a1FDVFQ1bms5Z0xqRjQ5X2JtMGRjSkhGbHZabDNVSFJPWlZ3azduWnlUUXo5d1FMZWtxcC11NDlwOVlJZm1wdV9nTXlFYzhBZ19uNklVX0d5dGZwcm1aeXpwbGkyWlVnTXd4MEV6d2VCRkU4cDUzQ2RGRDhaU0JBZHVMV2lvMHJSMzNZeGY1VFZhOHBZVGZzajlxYWdCUkpfd096RkdaWS1IcnVMcndrZVlUNnJlbGtMdw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "stupidDOPE",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-30T10:48:02+00:00",
+   "fetched": "2026-12-30T16:08:10.598342+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "56a631146600d389",
@@ -28851,6 +28876,33 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "9de8bb14ceaa336c",
+   "src_group": "tay-nghe",
+   "src_country": "US",
+   "title": "Lawsuit alleges Iowa company exploited, intimidated immigrant workers - The Des Moines Register",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNzJNOG9CTzNfTjVBWkoyMXJDRUFoMHRlREhZVUlod0w5QWlKbW5Mc25xM0dZMm92NGlaZExzdjhnU1c1X0VGOWMzTHA0a3pHMmJGanJPdk1pVlhBdTFzYW1MZENRclZ0RWV2cjRiZjdyZTdWNzB0ZlBwMFJrejJIVFZ4VUx1YTVGVzBCQUFycWQ3MU94bk13SW1iQ0xNTHlYTHA2Yl9IUThIU2l5akdPT3FYcWRKYWp2eXV0dTlpZEhXcFh1Q3NDeFRkWG5tcWNqa3pKMmtmbw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Des Moines Register",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-tay-nghe-1",
+   "published": "2026-12-18T18:28:00+00:00",
+   "fetched": "2026-12-30T16:08:10.598342+00:00",
+   "visas": [],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
   },
   {
    "id": "64cb0ae953a2b67b",
