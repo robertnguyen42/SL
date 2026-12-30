@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:58:16.703059+00:00",
+ "updated": "2026-12-30T23:30:00.733650+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -351,8 +351,8 @@
   {
    "id": "us-gov-uscis",
    "name": "USCIS – Newsroom",
-   "ok": true,
-   "count": 17
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-gov-state",
@@ -568,7 +568,7 @@
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 22
+   "count": 23
   },
   {
    "id": "us-eb5",
@@ -718,19 +718,19 @@
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
    "ok": true,
-   "count": 22
+   "count": 23
   },
   {
    "id": "ca-sheet-tay-nghe-1",
    "name": "Sheet – Canada – Tay nghề (1)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
-   "ok": true,
-   "count": 18
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -784,7 +784,7 @@
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 30
+   "count": 29
   },
   {
    "id": "eu-family",
@@ -807,8 +807,8 @@
   {
    "id": "eu-sheet-chung-1",
    "name": "Sheet – Châu Âu – Chung các loại (1)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-sheet-chung-2",
@@ -837,14 +837,14 @@
   {
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 39
+   "count": 40
   },
   {
    "id": "nz-smc",
@@ -861,8 +861,8 @@
   {
    "id": "nz-investor",
    "name": "Google News – New Zealand – Active Investor Plus · Đầu tư",
-   "ok": true,
-   "count": 34
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-business",
@@ -873,8 +873,8 @@
   {
    "id": "nz-student",
    "name": "Google News – New Zealand – Du học NZ",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-post-study",
@@ -909,8 +909,8 @@
   {
    "id": "nz-sheet-dau-tu-1",
    "name": "Sheet – New Zealand – Đầu tư (1)",
-   "ok": true,
-   "count": 8
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-sheet-chung-1",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "id": "cb-grenada",
@@ -975,17 +975,71 @@
   {
    "id": "cb-dominica",
    "name": "Google News – Caribe – Dominica · CBI",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "cb-regional",
    "name": "Google News – Caribe – Quy định chung CBI Caribe (ECCB, OECS, EU/Mỹ)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   }
  ],
  "items": [
+  {
+   "id": "ad71da1524e41691",
+   "src_group": null,
+   "src_country": "US",
+   "title": "H-1B Wage Levels Rise On February 9, 2027: What Employers Can Do Now - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOR0VIMUtOMU9qc3EycFptOTZIdERCTnZDbk9ZMGJYeWt2UUV5YWp0dHVyMW5ZQzhUZHQ2ZHBHYlZ6d0d1aVdwVUZzek5CWEExaTctbWhJRkFFYzQ5cUlscXE2R3EtZV9yZTBFUHdGdWhGRFJpZkV3bldRSTZIUzFQdml6Zm9kR3R4OXVTdEpJR1ZucDd6Wk9qWTQtTGNieVVSeEF5dmltcXRfbzNqeFNPbWlJa3lZcEVXbUJoM2xkeXRGVkVqdW9zWUVn?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal 500",
+   "country": "US",
+   "type": "news",
+   "source": "us-h1b",
+   "published": "2026-12-30T23:18:58+00:00",
+   "fetched": "2026-12-30T23:30:00.733650+00:00",
+   "visas": [
+    "h1b"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "03c4349780f12820",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Under USCIS policy, citizenship applicants must provide updated social media handles starting Jan. 19, 2027 - El Cronista",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVFNrS2ZDUFQwNGszRG40MDhkT2lRdVd4OU1nQmxlMGc4TDlkd0VpYmJRb2N1SjQ5RDdwM3prRXRDYU9KVmt1cl9WaVdvUTlhUFUwc3AzSlhpRnRNMEVWdFRIRWN1c2hYMkN2MWtiQ2xvZ0p1dFBqOVB1ZDdOcVk0MTZuTXMya0hUV3phQ0NVczlOeWh2UWVhU3dwZzZmbl9qN1Bncy1ZaE8tNVJfamJvSXVnNmQ1S3pKNkhUdzhFU3FpREpwYTdZY1l2TEZQVlYxbk1HbVRHaWNRNmItWGc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "El Cronista",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-30T23:11:00+00:00",
+   "fetched": "2026-12-30T23:30:00.733650+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
   {
    "id": "c77726ef367380c7",
    "src_group": null,
@@ -1074,6 +1128,35 @@
    ],
    "si": true,
    "score": 2.0
+  },
+  {
+   "id": "17085a45c83dde6a",
+   "src_group": "chung",
+   "src_country": "US",
+   "title": "Healthcare Workers Detained by ICE at a Green Card Interview: Is It Legal? - Diplomacy and Law",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4xZUJ5bVZMd3hNMTFieldNTXVvOWgzOGJQWElxbHd3NmFFRDktbzRPWkExTVI3VVN0bWtIRmRSSHlDWmRoTnBtT0tpMWVzcC1YczFGRS1DWFl1MnZ2dS13QW9pZVRpVTF0RS1JbXlFUTYzSnlhZ1BQS3NvRQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Diplomacy and Law",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-chung-1",
+   "published": "2026-12-30T21:42:57+00:00",
+   "fetched": "2026-12-30T23:30:00.733650+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
   },
   {
    "id": "5287464b4fa70950",
