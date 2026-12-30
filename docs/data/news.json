@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:16:04.805643+00:00",
+ "updated": "2026-12-30T19:47:53.977310+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -291,8 +291,8 @@
   {
    "id": "au-en",
    "name": "Google News – Australia Immigration",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-gov",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 36
+   "count": 37
   },
   {
    "id": "au-travel-vn",
@@ -472,7 +472,7 @@
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "au-skilled",
@@ -508,7 +508,7 @@
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
    "ok": true,
-   "count": 11
+   "count": 12
   },
   {
    "id": "au-citizenship",
@@ -526,7 +526,7 @@
    "id": "au-sheet-chung-2",
    "name": "Sheet – Úc – Chung các loại (2)",
    "ok": true,
-   "count": 39
+   "count": 38
   },
   {
    "id": "au-sheet-chung-3",
@@ -700,7 +700,7 @@
    "id": "ca-family",
    "name": "Google News – Canada – Bảo lãnh gia đình",
    "ok": true,
-   "count": 34
+   "count": 33
   },
   {
    "id": "ca-pr-citizenship",
@@ -723,8 +723,8 @@
   {
    "id": "ca-sheet-tay-nghe-1",
    "name": "Sheet – Canada – Tay nghề (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-sheet-tay-nghe-2",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 33
+   "count": 32
   },
   {
    "id": "eu-golden-visa",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "cb-grenada",
@@ -986,6 +986,64 @@
   }
  ],
  "items": [
+  {
+   "id": "7d410a82f4188440",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Confirmed by USCIS | People who travel without a visa and stay 30 days or more in the United States could face fines, prison and even deportation if they do not report an address change - El Cronista",
+   "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPMDc0OGt3NmJfSkRBOUVMY0lObnFYQWN6Vk9lOFBlUy0wcnVNaVRYMkp5R0VONlRtQUVTWmdLX0phVk9DTDJhSjZFNTJ1dlcxTGNDZ24zT3hIQmJsUm54Y1JSbXMyY3FPMVh4RkxuN2syZldIOHZ0ZU1jQlpBQmkxMVZiTW0xSEpGcG5SenJ5NkxzTmJQQmdEanZpWWE5bHRFaUlwakc2d2w4bHdSRjRDVmo2b1lhUDlVVVhDcjBBcU9DUFRhNW1JaGdJd3hld1laX2tCcDZ2T1BlaWZESDllZmdxQ011TUV1VHFpTTF4NENOR2k2VGx1N3ZVb3hYd1NRaWg0RE43dXFxRU4ydjZHb2dBaDcxMVFIdjNvM0hlNVdwQUNTam9FOXVuWEhoTW5hb284ZnBMZ1BNbmVBNEFUdFEzMmREUQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "El Cronista",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-30T19:31:24+00:00",
+   "fetched": "2026-12-30T19:47:53.977310+00:00",
+   "visas": [
+    "asylum"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "da59d64507e3a152",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia’s 485 visa just got harder to plan around – here’s what changed - The PIE News",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YdWJNemxqVGUwdXF5SExJZzRsdXloVlpqUlVmb0lXamRlZ29zQ0VxRi1lRTVqd2ZlV1VwdENsZnREM01ueFMzQXRuVE50RTBWYXhrdzNUZ0hYcDZ6VElXR1hFN3lBZw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The PIE News",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-30T19:27:34+00:00",
+   "fetched": "2026-12-30T19:47:53.977310+00:00",
+   "visas": [
+    "graduate"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "f183ba523a4f1201",
    "src_group": null,
@@ -1230,6 +1288,33 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "291f0bc68579a83e",
+   "src_group": "khac",
+   "src_country": "AE",
+   "title": "Dubai Real Estate Investment in 2027: Is Dubai Real Estate Market Overpriced or Does It Still Offer Opportunities - TopNews",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQM21Od0VkRDh6aElUa2x1cU1BNF9POGR5QkNiMXhFTWZ1M1FZVzFKZlpBMzA4N2RiZlB3bktMeThZLUFQckcxRC1Gd0xFYjN1eEcteFducmdhLTFsMGFSeGRBbGxBZjRjQW5hSExuMUhjZ0sxUEprMTRzRlBWSk1zc1NGYUFWS05rb3FScWpXc05XUnVjRU9iLW9tLS1kUDJUMXM2cTlSTWtyNTJzVFNuZTlMckg0U2pYanJF?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "TopNews",
+   "country": "AE",
+   "type": "news",
+   "source": "ae-sheet-khac-2",
+   "published": "2026-12-30T13:44:26+00:00",
+   "fetched": "2026-12-30T19:47:53.977310+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "16224612afe5ac9a",
@@ -4030,6 +4115,35 @@
    ],
    "si": true,
    "score": 2.0
+  },
+  {
+   "id": "fe9000782a27a205",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "UK Skilled Worker Visa 2027: 7 Things Indians Must Check Before Accepting a Job Offer - IndianEagle",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVy1sR00xcDJ6V2NJNmx2WERaZ2xKRFcwVi1jYTNRQ2QyYVpwVWdGS29kZlBwZTNTZHhqNzFjbjdFOHdJNVpvdnlYRHAyY2pFaGlfaGJRYXJzQnFaNXlEZUlCX1UtY0d3VWpKTjFlamE0TTBOSVhmTzN6UTF0TFdZM3MxYlkzWmtpaUNUUV96cXF1czdPcW1jLQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "IndianEagle",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-uk",
+   "published": "2026-12-29T12:45:09+00:00",
+   "fetched": "2026-12-30T19:47:53.977310+00:00",
+   "visas": [
+    "uk"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "9180abd4d49eee12",
@@ -59494,6 +59608,35 @@
    "fetched": "2026-12-29T06:09:47.437503+00:00",
    "visas": [],
    "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "3cc60b30c668e7b6",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Earned Settlement: A First Look At The Announced ILR Reforms - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOWl2SDNHSUZ0WURKTE5BQkMydkljMzZqSnhHSHM2c2VTUDV4bU8yZDN3cnFHYWRGXzRyOTI1NnZNQ0tUU3ZmU0ttd3lMOU5LQk1JdzJzNW1kbm1TdURBUkhldVQwbHdsNzA4VDVyQUtGeXl4a3dTZmJFb19UaFVzMUVZX2t0VkcwZDM3UU1VbVozVFBhY0QwYi00bEF0Yk1FbmRZVDQ4WW9RRkQ1VHp4bGFET3VrcnJobDE5MTNPUHA3QQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal 500",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-uk",
+   "published": "2026-12-10T08:00:00+00:00",
+   "fetched": "2026-12-30T19:47:53.977310+00:00",
+   "visas": [
+    "uk"
+   ],
+   "groups": [
+    "khac"
+   ],
    "lang": "en",
    "policy": true,
    "direction": null,
