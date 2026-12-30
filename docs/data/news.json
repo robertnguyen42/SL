@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:42:08.959519+00:00",
+ "updated": "2026-12-30T00:13:55.000601+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -472,7 +472,7 @@
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "au-skilled",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 25
+   "count": 26
   },
   {
    "id": "eu-golden-visa",
@@ -759,8 +759,8 @@
   {
    "id": "eu-citizenship-investment",
    "name": "Google News – Châu Âu – Quốc tịch đầu tư (Malta…)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-blue-card",
@@ -886,7 +886,7 @@
    "id": "nz-family",
    "name": "Google News – New Zealand – Bảo lãnh gia đình · Parent Boost",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "nz-residence",
@@ -910,7 +910,7 @@
    "id": "nz-sheet-dau-tu-1",
    "name": "Sheet – New Zealand – Đầu tư (1)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "ae-sheet-chung-1",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "cb-grenada",
@@ -986,6 +986,35 @@
   }
  ],
  "items": [
+  {
+   "id": "e5910a918a7f036f",
+   "src_group": "khac",
+   "src_country": "AU",
+   "title": "The United States will allow these travelers to enter legally without a U.S. visa: how to complete the ESTA application form - El Cronista",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNb3dXaUdHaHNhT2UycHM4WWp1Zl8wZFIwWnNPNzhBQWR6ZU5SM3dDbDVGVmg2Nm9pbTVDcDB3ME1va2gwbUNNT015WVFIRmFCaFVkSzdQT082ak85QlN4QW1CS3NReDdRdDFpTTN4cVE4VnJpSEtfVjN3WW9KQ3pDRlZBM0ZXdFhhdVhFRmsyMThQN1Y2a2JOY0ZTQWYzamxlSC1GZWE0QmROT2xwbVJscDJRWE1iN1dXUE9XTnZMcWhDQ2JxSmdGclRnT1BuTnFONVJDdGVLYm5qWkU0bHpDcm5EdjRnenVZTFAzcg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "El Cronista",
+   "country": "US",
+   "type": "news",
+   "source": "au-sheet-khac-1",
+   "published": "2026-12-29T23:57:00+00:00",
+   "fetched": "2026-12-30T00:13:55.000601+00:00",
+   "visas": [
+    "visitor"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "406951175ccc787d",
    "src_group": "chung",
