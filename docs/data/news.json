@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T11:52:54.838503+00:00",
+ "updated": "2026-12-30T12:24:46.787626+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -381,8 +381,8 @@
   {
    "id": "cb-gov",
    "name": "Đơn vị CBI chính phủ Caribe (Grenada, St Kitts, Antigua, St Lucia, Dominica)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 6
   },
   {
    "id": "cb-en",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 36
+   "count": 38
   },
   {
    "id": "au-travel-vn",
@@ -472,7 +472,7 @@
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-skilled",
@@ -658,7 +658,7 @@
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "us-sheet-khac-2",
@@ -700,7 +700,7 @@
    "id": "ca-family",
    "name": "Google News – Canada – Bảo lãnh gia đình",
    "ok": true,
-   "count": 34
+   "count": 31
   },
   {
    "id": "ca-pr-citizenship",
@@ -741,14 +741,14 @@
   {
    "id": "ca-sheet-dau-tu-2",
    "name": "Sheet – Canada – Đầu tư (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "id": "eu-golden-visa",
@@ -801,8 +801,8 @@
   {
    "id": "eu-uk",
    "name": "Google News – Châu Âu – Anh (UK) · Skilled Worker, Du học, ILR",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-sheet-chung-1",
@@ -862,7 +862,7 @@
    "id": "nz-investor",
    "name": "Google News – New Zealand – Active Investor Plus · Đầu tư",
    "ok": true,
-   "count": 36
+   "count": 32
   },
   {
    "id": "nz-business",
@@ -986,6 +986,89 @@
   }
  ],
  "items": [
+  {
+   "id": "de0f92a996e01eb7",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Germany raises the salary you need for its EU Blue Card to €53,100 from 1 January - 3News",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9IbnZiSnNhdjkyeVRVVEMyYnJnZ0dkWVVyWjF6WjhlbjBnU1d2R2RpY1I4dDVLa0drODQ4OU5saW42MXV6T0RiUkV6cWxHSHNtVlRScUpuRW5NMW9PTUNIZ0JDS2d1NUF1aHdRRTczeGg2dw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "3News",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-blue-card",
+   "published": "2026-12-30T12:11:04+00:00",
+   "fetched": "2026-12-30T12:24:46.787626+00:00",
+   "visas": [
+    "blue-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "78c40068ff2e6993",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada Sets Processing Timeframe for Most IEC Work Permit Applications - Yen News",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZkhOd0hnUnV5bWlGeS1TLWVxOTZFam15Qnp1a3k3SFd5enhjUEJyejQtd1Ric1VMWjhJQjFZNGNxYl9ZYXlGTlhWWEp1emxzOEZmaGpHSjVtdmJzakFYRGxWdHZ5X3BvUkhXOWFCRF9JWFkzNldXakEyTE5WelFPZTNkaFBncGtLQS1FX3hFSmRxbWI1ZE5JRFV3?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yen News",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-work",
+   "published": "2026-12-30T12:06:48+00:00",
+   "fetched": "2026-12-30T12:24:46.787626+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "01a3501836b9ec8a",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Man with valid visa denied Vietnam flight, airline ordered to pay over Rs 60,000 - The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZk1aTUcxTU1MZi1VVE56emtwdWtQeWVVZEFQVlBmRkdSNVJCMUdWSmN5YmN4eWg5X0VKSUd0X3FpV3p5WXhPMThiSEFmV0cxRHdBOHVlYWhNaEsyYVl3WHBqbXpFTUhLR3phVngxMDBKeXhFeEdpRHgzNC1MQU9Ibmpnc1R3NnVEWVBBVUQ3OUU3TUN3V0lxU1NadEZzTE1Y0gGnAUFVX3lxTE1IOVN3aWJlUV9TVFhqVWstTGllQXEtSEI5aWI3M1NxY1NrRFQ1LWpoWUwzVURSclcwWmtfRklPNWpmZ0lsVTFnME5iaW1VQ1N6YU5lVHh0R3RrWjNLMjZwZWUxbVFQel9NbTYyaThWNF8wejljQ3JfZHVXQS1YTFBubUZTaVBuZmtMbGJyY003WWRnMUJjLTJDYzhLcVpIV25Sd1BXQ0VZ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Indian Express",
+   "country": "US",
+   "type": "news",
+   "source": "us-travel-vn",
+   "published": "2026-12-30T12:00:01+00:00",
+   "fetched": "2026-12-30T12:24:46.787626+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "54f43eed09105d5a",
    "src_group": null,
@@ -54018,6 +54101,33 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "13f90ad36a199a27",
+   "src_group": null,
+   "src_country": "CB",
+   "title": "Antigua budgets EC$180m from citizenship scheme for 2027 - Antigua News",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTVphZlZtUW5nUnN6VnZlUXdTeWJieTNIMkJIQ2NBamFja3VZQVBreEY2Z09MRWZEc2N6dVFOc3lfOVJ6OGxTN3NjSU1TSW1PTE1uZHFMQUo5Nmt1Y2dTWU9yOWpjRTZDTzB3NnV2cE5PTnJYWFpJdmhOUUhEc1RscEdnZjVtdzJwRGExYlQ0WmJUVDBXRFZGZGtkQVJnelZoVjhXVGhPa2lqRlF4Z240ZkMzbUZtWXNnd2RoeGtGdFZKbzU3MzB4bEhMQ1U?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Antigua News",
+   "country": "CB",
+   "type": "news",
+   "source": "cb-antigua",
+   "published": "2026-12-11T08:00:00+00:00",
+   "fetched": "2026-12-30T12:24:46.787626+00:00",
+   "visas": [
+    "antigua"
+   ],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
   },
   {
    "id": "eeb8ee42c4961fc1",
