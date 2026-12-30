@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T21:54:49.921906+00:00",
+ "updated": "2026-12-30T22:26:32.754174+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -375,8 +375,8 @@
   {
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 19
   },
   {
    "id": "cb-gov",
@@ -508,7 +508,7 @@
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
    "ok": true,
-   "count": 12
+   "count": 11
   },
   {
    "id": "au-citizenship",
@@ -718,7 +718,7 @@
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
    "ok": true,
-   "count": 23
+   "count": 22
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -730,7 +730,7 @@
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 17
+   "count": 18
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -838,7 +838,7 @@
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "id": "eu-sheet-khac-3",
@@ -904,7 +904,7 @@
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 9
+   "count": 7
   },
   {
    "id": "cb-grenada",
@@ -986,6 +986,66 @@
   }
  ],
  "items": [
+  {
+   "id": "55506c5f2d07a206",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Carney is China’s ‘man of the year’; many refugees on welfare long after becoming permanent residents; and more - Yahoo News Canada",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9RNTAxaGFkbFFkSWtKa1l1UEk1em1wQTRMU1pFQUpDaC1vcjhiOGxQYmRldENFRkdkUWw2ejlvWWJhb2FZUDM2eFQtYVhYSG55QkV1d2VBcHA0bWk5MHdHMEJsaVYyZG4wdTcya0picDQ4a1YwQ3FNejVsTQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yahoo News Canada",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-pr-citizenship",
+   "published": "2026-12-30T22:05:19+00:00",
+   "fetched": "2026-12-30T22:26:32.754174+00:00",
+   "visas": [
+    "pr-citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "dd1a55c11c5f71a0",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Christian Triantaphyllis and Catharine Yen Recognized Among Top Immigration Attorneys by ‘EB5 Investors Magazine’ - Jackson Walker LLP",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LYnp0aE5FZ0xJY2gtZkpyQks1ZE05Z0c1QjdLMEJmVmNmX21jRmJkVGpURnRnTW9VUkxrWlB0WnM2Wl85REFBanNPeWxtQ3pSbnBVWng0T3JTd3paaDlpUEFHbXE1VUZQTVRiTXhnMDg2dGppem5EeUZRWQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Jackson Walker LLP",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-30T21:55:58+00:00",
+   "fetched": "2026-12-30T22:26:32.754174+00:00",
+   "visas": [
+    "eb5"
+   ],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [
+    "us-eb5"
+   ],
+   "si": true,
+   "score": 2.0
+  },
   {
    "id": "5287464b4fa70950",
    "src_group": null,
