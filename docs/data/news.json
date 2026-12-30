@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:08:10.598342+00:00",
+ "updated": "2026-12-30T16:40:04.433636+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 36
+   "count": 34
   },
   {
    "id": "au-travel-vn",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 17
+   "count": 18
   },
   {
    "id": "au-partner",
@@ -526,7 +526,7 @@
    "id": "au-sheet-chung-2",
    "name": "Sheet – Úc – Chung các loại (2)",
    "ok": true,
-   "count": 39
+   "count": 38
   },
   {
    "id": "au-sheet-chung-3",
@@ -579,8 +579,8 @@
   {
    "id": "us-eb-work",
    "name": "Google News – Mỹ – EB-1 / EB-2 / EB-3 · Định cư diện việc làm",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-h1b",
@@ -603,8 +603,8 @@
   {
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
-   "ok": true,
-   "count": 27
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-visa-bulletin",
@@ -633,8 +633,8 @@
   {
    "id": "us-sheet-chung-1",
    "name": "Sheet – Mỹ – Chung các loại (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-sheet-tay-nghe-1",
@@ -652,13 +652,13 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 14
+   "count": 13
   },
   {
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "us-sheet-khac-2",
@@ -682,7 +682,7 @@
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "id": "ca-student",
@@ -730,13 +730,13 @@
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 17
+   "count": 16
   },
   {
    "id": "ca-sheet-dau-tu-1",
    "name": "Sheet – Canada – Đầu tư (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 1
   },
   {
    "id": "ca-sheet-dau-tu-2",
@@ -784,7 +784,7 @@
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "id": "eu-family",
@@ -795,8 +795,8 @@
   {
    "id": "eu-schengen",
    "name": "Google News – Châu Âu – Schengen · Du lịch, ETIAS/EES",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-uk",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 24
+   "count": 25
   },
   {
    "id": "nz-family",
@@ -904,7 +904,7 @@
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -963,8 +963,8 @@
   {
    "id": "cb-antigua",
    "name": "Google News – Caribe – Antigua & Barbuda · CBI",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "cb-st-lucia",
@@ -1597,6 +1597,35 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "ea93bba28f4942d1",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Preparing for the H-1B Cap: April 1st Filings - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUHlvcEUyekVzSFU2RUJyMHRCOUpPZVRHZmRQZnhLOTdfcUhrTXFPT3dDVkhDUmU2cnJxazhmRlpFaDlfdWNVYXVyTGpDVjZla0I2ZkRyY2lIcXBJR3pTQVB5RjM0dFJxbjNRa1Brb3F3U0s0WHFsWl82bjFUTWM4dmdZVG9WWXAwVXFIVDJ5MW9Yakk1clpaUndNSTJJR01Lc3FaNXFXQlNSdl9T?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal 500",
+   "country": "US",
+   "type": "news",
+   "source": "us-h1b",
+   "published": "2026-12-30T09:11:33+00:00",
+   "fetched": "2026-12-30T16:40:04.433636+00:00",
+   "visas": [
+    "h1b"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "e86ad26f8ec1645b",
@@ -2569,6 +2598,35 @@
    ],
    "si": true,
    "score": 6.0
+  },
+  {
+   "id": "6d8bb64f6cde57ea",
+   "src_group": null,
+   "src_country": "US",
+   "title": "USCIS updated FY 2027 fees for inflation: how much asylum, TPS, and work permits cost now - El Cronista",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOblVodlN3N0x5U2Zxb1pmT1piWGpGMFZxUlpOOXhaSUlHVElmMjdDcTdHMldmRFZYYkdGYUt2bTRNQnZYSzJzVTZoSGNLLUFHMEVMcUtlNlMzUHkyNUpLWWtNQ3R4YzRtVE85N2dlUk53eVoxMDlRVG9BRGxVSWV1czdnNkIwN3E2WWtlbzl4cTFqUWdNRnByU3VWLTZVckVOOTNnUDF1ZlR1RllSTVAzZldnVmx5TWdhUURpd2JFQlhxWU1UakE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "El Cronista",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-29T23:07:00+00:00",
+   "fetched": "2026-12-30T16:40:04.433636+00:00",
+   "visas": [
+    "asylum"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "406951175ccc787d",
@@ -331819,32 +331877,6 @@
     "khac"
    ],
    "tier": "press",
-   "programs": [],
-   "si": false
-  },
-  {
-   "id": "14839e49e0ea1a1f",
-   "title": "New EMN Asylum and Migration Overview explores main asylum and migration developments of 2025",
-   "link": "https://home-affairs.ec.europa.eu/news/new-emn-asylum-and-migration-overview-explores-main-asylum-and-migration-developments-2025-2026-07-20_en",
-   "summary": "The European Migration Network has published the Asylum and Migration Overview (AMO) 2025, outlining the legal, policy and operational developments in asylum and migration across EMN Member and Observer Countries. Dive into the full overview and relevant statistics.",
-   "publisher": "Ủy ban châu Âu – Di cư & Nội vụ",
-   "country": "EU",
-   "type": "official",
-   "source": "eu-gov",
-   "published": "2026-09-01T16:31:02+00:00",
-   "fetched": "2026-10-05T02:21:52.485743+00:00",
-   "visas": [
-    "asylum-policy"
-   ],
-   "lang": "en",
-   "policy": true,
-   "direction": null,
-   "prio": false,
-   "score": 5.5,
-   "groups": [
-    "chung"
-   ],
-   "tier": "gov",
    "programs": [],
    "si": false
   }
