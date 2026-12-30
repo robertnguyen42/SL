@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:47:53.977310+00:00",
+ "updated": "2026-12-30T20:19:38.673343+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -556,7 +556,7 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 11
+   "count": 12
   },
   {
    "id": "au-sheet-dau-tu-1",
@@ -730,7 +730,7 @@
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 17
+   "count": 15
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 32
+   "count": 33
   },
   {
    "id": "eu-golden-visa",
@@ -856,7 +856,7 @@
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
    "ok": true,
-   "count": 12
+   "count": 11
   },
   {
    "id": "nz-investor",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 25
+   "count": 24
   },
   {
    "id": "nz-family",
@@ -910,7 +910,7 @@
    "id": "nz-sheet-dau-tu-1",
    "name": "Sheet – New Zealand – Đầu tư (1)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "ae-sheet-chung-1",
@@ -951,8 +951,8 @@
   {
    "id": "cb-grenada",
    "name": "Google News – Caribe – Grenada · CBI",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "cb-st-kitts",
@@ -986,6 +986,64 @@
   }
  ],
  "items": [
+  {
+   "id": "aaabd29a375a5a1a",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada extends work permit measure for PSTQ applicants through 2027 - CIC News",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ21ZT281NHVnWXB0cE1UaUtFbFM0LTFVNnU1V3FzWlgwMFpLNXB1OUotWm1RcGVhVUUwTDhfU0h4VkdrZnpWb2xDcXRmRHluZVQzczFfRXVXX0JZdmRDcGhBNHhGNVdtd05ZOWdKRl9TN0I0SEdzRkNoczNlalVlZ3BxV2RPVnVRUzJoNThHNUg0R2NLRkFIUzFnVW1wdWpHWkkzZkk2bG90WFp5RUxpM3h30gG3AUFVX3lxTE1UV2J0V3A4YjhMekprOHgxbDdlM01OUXYyb3VIUGtidFVwNUN1TmNYdWtnWm9xR1MtN2lEbGFNQkpLdFg4YkxudWtFOXJaVkVENlRKYWFFX2FiLXNhRXBrYTh4RUZPZ3VkSXIzMkc3RHRBY29heGJIZTBuYVFZdzRVdU50THEtRDVSdEV1SWFnMnpmSWE1akdBbjBiOWhNYTUwenh3dEpmMkZtMHBKUG9QWHZmdXpVVQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "CIC News",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-work",
+   "published": "2026-12-30T20:14:36+00:00",
+   "fetched": "2026-12-30T20:19:38.673343+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "34126051b1bd350a",
+   "src_group": "chung",
+   "src_country": "CA",
+   "title": "Two pathways to dual citizenship with Canada for Americans in 2027 - CIC News",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOExqS2FlVFNXV2ZQYmx0R29JRmY3UVNiVUllaHN1cXhGSTl3UGZleDZHNWFZQkE3RThxeWdDeHpVNXF5SDVZLXJkSlZxRU5HdmpCX0haMXpVVW5KaENoTDdUSjJuU2wtT2lqbHNwSm1leEtQSjI4akVLRHQxejk3LWFyYV8xY0drYWhLNVlBRlV0ZDNlVzA5Z0hyTVEwbmVmbVZCV3RuY2V5TVF1aDBPcdIBtgFBVV95cUxOSW5HMnRTYVpjTG9FOWN6RVVPNU83SFpfblVURGdNdzdyTUFyYmdoNlRwdDNyMnZRSlBZbjV4QXdxVEQ0Um5PbTZPaXd3c2xETmVWQ3VzY0xNTHFQd1M0ZzlNeHJJdVotZDcyTGlPODc3N0UxcnhwdWdYMDFXSk5NcHFoVE1RT1dhbkdoZThUYTI1TkVoRW9BOEp3YUF2aFZrUTExMjBqVTJUOXBaSnplUDg2cktIZw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "CIC News",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-chung-1",
+   "published": "2026-12-30T20:03:08+00:00",
+   "fetched": "2026-12-30T20:19:38.673343+00:00",
+   "visas": [
+    "pr-citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 1.0
+  },
   {
    "id": "7d410a82f4188440",
    "src_group": null,
@@ -1032,6 +1090,33 @@
    "visas": [
     "graduate"
    ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "ce0934f19f658f5f",
+   "src_group": "khac",
+   "src_country": "EU",
+   "title": "The Central Bank of the Russian Federation set the official euro exchange rate at 88.4976 rubles on December 31. - AKM.RU",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOC11ZmN3MF9va1BfVEs3M1gxZXJ5RUYzLU5zNU5pOS1BNThybVNJNkhFU1M3bkg1bTE2S01veDdacG1TVFBRXzhDQWtZMjV4YmN1WmpVZnczNXlaTEl0YWlsQ3JTeGlwRm5Cd2FPWDIzRy1kNGNWMUhfQkJDMG9wMm45OHAwcERMaG1SWEdvcGRCbmlmcW1tNnRad3pMaklDVFlZamN4eXRuVzJOemg4QV9HY3licEd0X3dZcnBBWFFJN3pwSjYtWA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "AKM.RU",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-khac-1",
+   "published": "2026-12-30T18:26:07+00:00",
+   "fetched": "2026-12-30T20:19:38.673343+00:00",
+   "visas": [],
    "groups": [
     "khac"
    ],
