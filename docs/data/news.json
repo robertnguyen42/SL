@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T04:27:49.160822+00:00",
+ "updated": "2026-12-30T04:59:30.490265+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -304,7 +304,7 @@
    "id": "us-en",
    "name": "Google News – US Immigration",
    "ok": true,
-   "count": 40
+   "count": 0
   },
   {
    "id": "ca-gov",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 31
+   "count": 30
   },
   {
    "id": "au-travel-vn",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 31
+   "count": 32
   },
   {
    "id": "nz-travel-vn",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 17
+   "count": 16
   },
   {
    "id": "us-sheet-khac-1",
@@ -718,7 +718,7 @@
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
    "ok": true,
-   "count": 24
+   "count": 23
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -730,13 +730,13 @@
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 16
+   "count": 17
   },
   {
    "id": "ca-sheet-dau-tu-1",
    "name": "Sheet – Canada – Đầu tư (1)",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "id": "ca-sheet-dau-tu-2",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 27
+   "count": 26
   },
   {
    "id": "eu-golden-visa",
@@ -832,7 +832,7 @@
    "id": "eu-sheet-khac-1",
    "name": "Sheet – Châu Âu – Khác (1)",
    "ok": true,
-   "count": 40
+   "count": 39
   },
   {
    "id": "eu-sheet-khac-2",
@@ -862,7 +862,7 @@
    "id": "nz-investor",
    "name": "Google News – New Zealand – Active Investor Plus · Đầu tư",
    "ok": true,
-   "count": 38
+   "count": 37
   },
   {
    "id": "nz-business",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -945,14 +945,14 @@
   {
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
-   "ok": true,
-   "count": 9
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "cb-grenada",
    "name": "Google News – Caribe – Grenada · CBI",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "cb-st-kitts",
@@ -981,8 +981,8 @@
   {
    "id": "cb-regional",
    "name": "Google News – Caribe – Quy định chung CBI Caribe (ECCB, OECS, EU/Mỹ)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   }
  ],
  "items": [
@@ -1043,6 +1043,37 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "68e6385d4a70d611",
+   "src_group": "dau-tu",
+   "src_country": "EU",
+   "title": "5 European Golden Visa Programs for a Part-Time Life Abroad - Saratoga Living",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVmtNcW01a0dzZUVqLWY2V09kc25IVm43Rk1DaGo4bzlJM0FpSms2TmFkMjUya2JPLTdWTmlmR2QtNndsWGhLMnlLR2UtSzNoM1llYjhXSkZQUzBkVGg5UjQwLUROTjNxY0pYMzNodDdHYUJObFZzMDJkNEJiQ2ZxRVRudjNkQ2dHbTRoU1hwcFFtVFYwTXFwTXI4VWwzMDQwN2hxUg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Saratoga Living",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-dau-tu-1",
+   "published": "2026-12-30T03:24:24+00:00",
+   "fetched": "2026-12-30T04:59:30.490265+00:00",
+   "visas": [
+    "golden-visa"
+   ],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "eu-golden-visa"
+   ],
+   "si": true,
+   "score": 6.0
   },
   {
    "id": "0568b41a735ffae7",
@@ -4300,6 +4331,33 @@
    "programs": [],
    "si": false,
    "score": 1.5
+  },
+  {
+   "id": "7d34732f255f16d4",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Chinese city approves 720 MW offshore solar project with 800 MWh of storage - pv magazine Global",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTlVhZldHLWRPcXd5UmdkLVRZNlpTM1NUSHJUSFA5YWNWRWxQbExNWVVUUFZLYU1SSDd3NmNGV2RIb18ybW9WYWQta0ZURFJaTXlNdUZBTGVnODhhRHBMLWF0WDhKdDRpVkNFdmM3QTRDM2VVSW9zOEgwLXpURl8tb29zNERSWjF4cVo4aVB4SnNIalN3ekhTYTE4bjcyRFo2TEtFeG9LTk5ZcmVsUXYwSFdDeDFmNC1l?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "pv magazine Global",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-1",
+   "published": "2026-12-28T07:21:38+00:00",
+   "fetched": "2026-12-30T04:59:30.490265+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "c75b44a82cba915d",
