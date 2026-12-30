@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:56:41.994763+00:00",
+ "updated": "2026-12-30T13:28:34.749876+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -376,7 +376,7 @@
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
    "ok": true,
-   "count": 17
+   "count": 18
   },
   {
    "id": "cb-gov",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 37
+   "count": 35
   },
   {
    "id": "au-travel-vn",
@@ -459,8 +459,8 @@
   {
    "id": "ae-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch AE",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "au-skills-in-demand",
@@ -537,8 +537,8 @@
   {
    "id": "au-sheet-tay-nghe-1",
    "name": "Sheet – Úc – Tay nghề (1)",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-tay-nghe-2",
@@ -556,7 +556,7 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 13
+   "count": 12
   },
   {
    "id": "au-sheet-dau-tu-1",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 26
+   "count": 25
   },
   {
    "id": "us-visa-bulletin",
@@ -658,7 +658,7 @@
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "us-sheet-khac-2",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 29
+   "count": 31
   },
   {
    "id": "eu-golden-visa",
@@ -832,7 +832,7 @@
    "id": "eu-sheet-khac-1",
    "name": "Sheet – Châu Âu – Khác (1)",
    "ok": true,
-   "count": 39
+   "count": 38
   },
   {
    "id": "eu-sheet-khac-2",
@@ -891,8 +891,8 @@
   {
    "id": "nz-residence",
    "name": "Google News – New Zealand – Thường trú – Quốc tịch",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-sheet-chung-1",
@@ -986,6 +986,35 @@
   }
  ],
  "items": [
+  {
+   "id": "c6656f858608df17",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "UK student visa costs £558 as graduate visa drops to 18 months from January 2027 - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTVZBSFMzaUJJQlNTalpBb3NleDltNnREOUpEUUhJTFpQdFprQnkzZk9HNUxZb1RQOExOQUVBUHZxSWpFbVlrY051OExsdVRMMkFxM25rcnp1SlJOYnpmSlMwMXhXdEpfRmg5MExVME5FVklPcWo0NGZBZjBJQW5nVlRRckg0dGlMRDJ6alBn?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-student",
+   "published": "2026-12-30T12:25:46+00:00",
+   "fetched": "2026-12-30T13:28:34.749876+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "de0f92a996e01eb7",
    "src_group": null,
@@ -4067,6 +4096,31 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "beaad76f5a316a98",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Under USCIS policy, anyone who intentionally changed personal information to obtain immigration benefits will be barred from permanent residency for life - El Cronista",
+   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNTEZpdXhWZGw0c295NXJWWGtZNEdlN2FNREpPTks3b0pEcXRwUXVkZ00wT0ZCR3ZSZmFJektwd3dmLTBKcVhQcTJqbzNVeG5SbGlNVV9odDRaQUQ0SDBEald5SzlwTE5sbEZDUmlHMWFDeWcwQ2lsNUNUWThXNkhlT21XY2V2X0V2YVVqdTc4RXlKbVltNC1vRWJBUHNUWWo4MDlPTzFUUzNmRlVPckNpcFJVa0VVUmdza1BkaXFCR25tM1AzVG5zRTVaZWVYMnFybkU0SEFmVnVqbzJNSzhnSmxGMDBTRmhnU0h1RVBxYVhUZGxHbTdrSDRBR0VYNzItMFBJcUc0Z0NPYUowZ0pOUldibGlLS0l5ZjliVHZB?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "El Cronista",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-29T01:18:08+00:00",
+   "fetched": "2026-12-30T13:28:34.749876+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "f2936b1d88b7137c",
