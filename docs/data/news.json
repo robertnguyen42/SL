@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T03:56:03.629601+00:00",
+ "updated": "2026-12-30T04:27:49.160822+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -303,8 +303,8 @@
   {
    "id": "us-en",
    "name": "Google News – US Immigration",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-gov",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 32
+   "count": 31
   },
   {
    "id": "nz-travel-vn",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 18
+   "count": 17
   },
   {
    "id": "au-partner",
@@ -508,7 +508,7 @@
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
    "ok": true,
-   "count": 12
+   "count": 13
   },
   {
    "id": "au-citizenship",
@@ -658,7 +658,7 @@
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "us-sheet-khac-2",
@@ -718,7 +718,7 @@
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
    "ok": true,
-   "count": 23
+   "count": 24
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -736,7 +736,7 @@
    "id": "ca-sheet-dau-tu-1",
    "name": "Sheet – Canada – Đầu tư (1)",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "id": "ca-sheet-dau-tu-2",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 22
+   "count": 27
   },
   {
    "id": "eu-golden-visa",
@@ -832,7 +832,7 @@
    "id": "eu-sheet-khac-1",
    "name": "Sheet – Châu Âu – Khác (1)",
    "ok": true,
-   "count": 39
+   "count": 40
   },
   {
    "id": "eu-sheet-khac-2",
@@ -958,7 +958,7 @@
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
    "ok": true,
-   "count": 37
+   "count": 39
   },
   {
    "id": "cb-antigua",
@@ -986,6 +986,64 @@
   }
  ],
  "items": [
+  {
+   "id": "e8f5a2da40325914",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Updated federal naturalization application to require applicants to list social media usernames - guampdn.com",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQWVlMY2p5dEJLajBPZHluQTQ4SUt6ZTVYUzE2R2ZNVk9hMVY1bW0tRDM4UV8xVGdnVXJFSnJrREVhUW95RHhCc2RMaHNVQVBNaE4yamRGbEtBVUg4ckhJZm1vQ1pkMGEtSWR0WkgxYUdvUHpRenVmRmZwZ0FaYWY0WURkR2xudUtjUGlvSzNGYThwbGRRbVhyU2k2WEhNQ3JtM2ZCYjRnSGFrNGxUbk8xekVsQmx3WTN6Q1E1QjEwcTJFMFgycjRqSTYyRmJneS10Y2lNMVdRaUF0YjhfOEk4Zk41QUZuc1d1NVNGSEhLTXJVZU5PSUV4NVlicVdWMHp5TWVSZA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "guampdn.com",
+   "country": "US",
+   "type": "news",
+   "source": "us-citizenship",
+   "published": "2026-12-30T04:00:00+00:00",
+   "fetched": "2026-12-30T04:27:49.160822+00:00",
+   "visas": [
+    "citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "70ffd9406fa74e68",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australian residency at 100: Punjabi veteran’s 14-year wait highlights parent visa crisis - The Statesman",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQTE2elB6Z0p6ZUw1eWRibkUwWFhLZnZWMlUwNnhwNC0wR1NKWWdEM3hySkdVSkRtVlU0SXp6UjVraW9DWmJrV0dOUTQyaUhCRjlxTU55dE43WElDNTRQOU1NNURjQXlwR2RTSHBINW5leEpqNlFzeFZLLXVLS1VpYjgyOVIxbXZrQ0RQb2Vja0ZKUVZQRldONVh1RWZyc3lzTHpKRlJYeThOaTdncEIwMm9LeXpnUmpJQUlQYjM5d0ZXTjExRURtVk9HQW1IM0pNYUdmNtIB2gFBVV95cUxQOGxLZ2gyMXc0UEVnbE9ONGlpbzRxYXkwMS11N1JDdnVYcVRoNkdzaVdDUDRrRXpIN3RPbHd3Nzltd1NGNmZQUlZzd3BDYXBDY2tJSDlHOHoxR0NGUVJHMU1FZ0pidkxJSHJ3VmNWTUg0cm9KMlgza2RSanN0MUF0WXU1NkVpUGVkWmQxQkJ5aTN3MmRTSHNGSnhtbEROcGNHRGJLMUxucHFlUEQzOHhsWjVDZVEtbDBDQmJCYjl4dVVka050Z000MXZzREJwbGU4dzZVcTZWZDRZUQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Statesman",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-30T03:55:00+00:00",
+   "fetched": "2026-12-30T04:27:49.160822+00:00",
+   "visas": [
+    "parent"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "0568b41a735ffae7",
    "src_group": "khac",
@@ -1181,6 +1239,35 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "e63bd275ab01dae0",
+   "src_group": "chung",
+   "src_country": "EU",
+   "title": "Argentina tightens citizenship-by-investment requirements - Apa.az",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNM0hSaTZwQ3JHcGpHejJYTjFKN05JdUdrZVBDQ0IxODBGdTNtN1o4ODFCNGJIVXVxVmljOUJMc0d1UEVybW1jU3paUEZRa19lMGNnc1ZtRjVlZW1nUjdpOHdxUV9qVXZKdmVBUWR2Zm5GRWlVTkhTX2pibFBKaW5GTUZUTG55aVVGRlRJT1liT2x3N29faUhGV2w0WjU?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Apa.az",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-chung-2",
+   "published": "2026-12-29T22:23:00+00:00",
+   "fetched": "2026-12-30T04:27:49.160822+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [
+    "eu-cbi"
+   ],
+   "si": true,
+   "score": 4.5
   },
   {
    "id": "6493e6e40448d479",
