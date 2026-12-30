@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T08:43:48.067933+00:00",
+ "updated": "2026-12-30T09:15:30.253965+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "id": "au-travel-vn",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "id": "nz-travel-vn",
@@ -424,7 +424,7 @@
    "id": "ae-travel-vn",
    "name": "Google News – Du lịch AE cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "us-du-lich-vi",
@@ -502,7 +502,7 @@
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
    "ok": true,
-   "count": 18
+   "count": 17
   },
   {
    "id": "au-parent",
@@ -585,8 +585,8 @@
   {
    "id": "us-h1b",
    "name": "Google News – Mỹ – H-1B · Lao động chuyên môn",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-l1-e2",
@@ -658,7 +658,7 @@
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 9
+   "count": 7
   },
   {
    "id": "us-sheet-khac-2",
@@ -747,8 +747,8 @@
   {
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 27
   },
   {
    "id": "eu-golden-visa",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 29
+   "count": 40
   },
   {
    "id": "eu-student",
@@ -897,8 +897,8 @@
   {
    "id": "nz-sheet-chung-1",
    "name": "Sheet – New Zealand – Chung các loại (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "nz-sheet-tay-nghe-1",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -986,6 +986,112 @@
   }
  ],
  "items": [
+  {
+   "id": "e86ad26f8ec1645b",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Argentina Raises Citizenship Investment Threshold To $500m, Introduces Residency Rule - Arise News",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTWZ1X0kzWm5XMWpCZ3dZMkt2RlQ0VE81MlpYa0ZtTGRqZVpjYmNDQzdaZTJpSVJQV0pxZzNWV3M2ZDM0eTdfN2N6UVVpRW16dmJlZkZLM3pwb2hiRm1SNUl2aVAzYnlfWWJ0ektSWk95OHU4T0k1aUlLVG1qTTcwVG1JTzk2RDFMRVJlbFFJejVyX0xfZ0RxV2hpRVl1RC1XZUd6RmcwWko?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Arise News",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-citizenship-investment",
+   "published": "2026-12-30T09:11:24+00:00",
+   "fetched": "2026-12-30T09:15:30.253965+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "fb71cafc38cab61c",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada Announces 3 Requirements for Foreigners to Get Work Permit While in the Country - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOUVjeVVaRmhacDNIM2xyQkdWNlZRUmcyZGRsbkF5M2ZmZklzSVJPV0dxMlFhLU9xZEJGeXBKTGVxTEhZQ0VQR0hkbFY0clZ1OEFoQzZFOUJKUkJrU3ZXLWxCVHpDcF9mUTMwVk1hVlc3UDJUNzlnTU91ZUZ0d3pMRGt5LXZGVW4tdlJ0ZEYzd1ZPMXBEdDFSRzEyRXczdVk?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-work",
+   "published": "2026-12-30T09:00:59+00:00",
+   "fetched": "2026-12-30T09:15:30.253965+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
+  {
+   "id": "8c60186509fc51d1",
+   "src_group": "chung",
+   "src_country": "CA",
+   "title": "These Palestinian migrants can come to Canada, but only after a court ordered IRCC to stop delaying a decision - CBC",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb0JCS2JxcnBmdXU5aUJpVFNESVFPSW1nLWFDOTM5WDd5WHUzYXJoYlZPM09TdTdudFRGd08wanRuSXJwM2kzNlFKRklzV1poR0VCQjZkS01qcllUc3Fwc3dKS3h0bDlKM0VTSEpUb3ZRaXQ1NWpNSzNsN21tZHJMdGFpZUFBWmxQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "CBC",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-chung-1",
+   "published": "2026-12-30T09:00:33+00:00",
+   "fetched": "2026-12-30T09:15:30.253965+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "771304273dfbe640",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia tightened student and family visa routes in 2026; what Indians need to know for 2027 - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPTkIwaUtlekphU3R1SXB6YVZueXVkRWRSNXVaeGVFb1pNV3lYbTBackVpRGtUVWZhWHNRRnRVRUM5N2lMVGVmQWExQUI4anJjWjB0YUhBb1gwRGJoeEpCOTJ2TDB5LURXajZfZEFhMGllOHJrSk5lZkVGdzZ0YmtjZkZLdjFwWngxcDUxVmM1bkdfbFhrUXdGcnBxTkI0bjFiZ3I5d3c1UWxZN0F5TTRLN2VhN3FLUVpnbExoelNESVU2QlNDbnN0dUtLb29leDlyNmJqOXotTkIzQUZzelNRWm1OeVFDYWtoTmRyM1pB0gHzAUFVX3lxTE9BRmota0xweHFCU2tUd0NtZW10QUp3SUVha1ZkdGVDVV9DU0t0Y0FkN2k1RW5EWUxvZks5VnAwTVhTNTZaMmdFSlhNNUd4VjJhVWw0Uzdqbm1kS0dmRHBBeFh2b0k3U3RXdHprLXdyM3FFRkM3bHB1dXlfdUZMb3VEQzBXcWRUaWM2YzdRbUhYeVJzb2xQVWU4ckJfVFR2U1pranVfbGxTU3VaVVdsT3R5aGJES1AxeGctVEVZYXd5Y3hnVWRodkZNeTJxcEUzMi1TNHNmOXh3VUwxMFdPQXp3RF94TUNiMjM2Uzk5TEFlNUpJcw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Economic Times",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-30T08:46:29+00:00",
+   "fetched": "2026-12-30T09:15:30.253965+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
   {
    "id": "63fb9991e80de90f",
    "src_group": "chung",
@@ -1494,6 +1600,36 @@
    ],
    "si": true,
    "score": 4.5
+  },
+  {
+   "id": "1ed6d5d2d58388f4",
+   "src_group": "tay-nghe",
+   "src_country": "US",
+   "title": "AI Coding Tools Cut Junior Hiring, Narrowing the F-1 to H-1B Path - immigration-analytics.com",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNM3lQYnZiVmkwdnZhaG5MMTRnS2E3aWo1dEViYzU4VUFJdGVpTVB1Um5GNGU0aVZlejFPNEU0RUZiVFBZazMtT1p1M2puLUJMUmhtdF9kdzFzTkxCb1IzazJpdXF2SXlrQktBTGl3YTlTODFqTS1RVXNiaUJEZDROMVJQSEU5M0k?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "immigration-analytics.com",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-tay-nghe-1",
+   "published": "2026-12-30T00:51:50+00:00",
+   "fetched": "2026-12-30T09:15:30.253965+00:00",
+   "visas": [
+    "h1b"
+   ],
+   "groups": [
+    "tay-nghe",
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
   },
   {
    "id": "0294457a657b53b2",
@@ -15433,6 +15569,36 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "88b2ae27f7e5aa37",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "Mamdani officials warn fear of green card rule could keep 145,000 NYC kids from food aid and doctors - Bushwick Daily",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPa2VsQ0tSa0E2NGE3WHBtMTRHZVNEeUEwXy1Oa3BsTnFqTk1zY1V2WEtjcDd4LWRVMFpoVzlUeFhIYXJqWGExX3ZiQWZudGVvRUJMM0tRanplZzBFcUJmR3pYdzZlOC1peU8zNldtNzhWN0s1aXdBNkZtc3NuZG9mSk9peWtYTFVkRWZ3QW96cmo4UHBJRUVpVVJnNlNPLVM3T19zUV9DMTYwY3ZNdFl3VFhLaXo4TFVES0tFMUpXclBiWmI3RDU3Q2I2dGc1aGlL?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Bushwick Daily",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-23T03:31:57+00:00",
+   "fetched": "2026-12-30T09:15:30.253965+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung",
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
   },
   {
    "id": "32a79fc446d2e854",
