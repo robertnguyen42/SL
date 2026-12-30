@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T00:45:39.040702+00:00",
+ "updated": "2026-12-30T01:17:23.119505+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -472,13 +472,13 @@
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-skilled",
    "name": "Google News – Úc – 189 / 190 / 491 · Tay nghề độc lập & đề cử",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "au-student",
@@ -489,8 +489,8 @@
   {
    "id": "au-graduate",
    "name": "Google News – Úc – 485 · Tốt nghiệp ở lại làm việc",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 13
   },
   {
    "id": "au-investor",
@@ -502,7 +502,7 @@
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
    "ok": true,
-   "count": 19
+   "count": 20
   },
   {
    "id": "au-parent",
@@ -519,8 +519,8 @@
   {
    "id": "au-sheet-chung-1",
    "name": "Sheet – Úc – Chung các loại (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "au-sheet-chung-2",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 15
+   "count": 16
   },
   {
    "id": "us-sheet-khac-1",
@@ -784,7 +784,7 @@
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 31
+   "count": 32
   },
   {
    "id": "eu-family",
@@ -832,7 +832,7 @@
    "id": "eu-sheet-khac-1",
    "name": "Sheet – Châu Âu – Khác (1)",
    "ok": true,
-   "count": 39
+   "count": 40
   },
   {
    "id": "eu-sheet-khac-2",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "cb-grenada",
@@ -958,7 +958,7 @@
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
    "ok": true,
-   "count": 38
+   "count": 39
   },
   {
    "id": "cb-antigua",
@@ -986,6 +986,31 @@
   }
  ],
  "items": [
+  {
+   "id": "0294457a657b53b2",
+   "src_group": null,
+   "src_country": "AE",
+   "title": "Saudi Arabia eases visa regulations to attract tourists. - Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRUQ5NU0wT3BMdXFtNTZFVnczclR3Nlh1VW1nd29qWWdwUy1taFNfUUxvajZ1MXpNSWdidHRUNGJTZzNpV25DX2tHUGJpdkx0LXZmSVNYbENYYmltemkxNFRWczJybUtUdEZVdWFJSGRVYi0tRUt5WjBrYW5lckxLc1hNZTE1cmVyY3pnVm5B?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Vietnam.vn",
+   "country": "AE",
+   "type": "news",
+   "source": "ae-travel-vn",
+   "published": "2026-12-30T00:25:50+00:00",
+   "fetched": "2026-12-30T01:17:23.119505+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
   {
    "id": "e5910a918a7f036f",
    "src_group": "khac",
@@ -29143,6 +29168,33 @@
    "visas": [
     "l1-e2"
    ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "daa274b347c2d373",
+   "src_group": "khac",
+   "src_country": "AE",
+   "title": "Dubai Real Estate: Prices Fall by 6.8% Year-on-Year, New Housing Boom Raises Concerns - Idéal Investisseur",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZDBnNndGc25HalpkU1RGX05oc3lzeUFKQlNqVFdKQzVFV3RqZGxzbGN1c3JIRE1CMV9GNWIwQjIwdXAyQ1lINDNmdG95Rlk1c3NtYmd5U0dmaU5SdXdzQ1dUMzNpT3dSVHBmcy1ESXVhVWNxSnRKbzJsdmpHWXM1QWw2N3NtU3JGYXJLbWhNcFRWdWZPWGN6U2I2QkJCdjZRaFNTQWJ6QVVodS1EWWNRYzJVQ3czRVJKLWRPSEZSNnZhTmZvbHBzZ2ZRYzNSbk92bU5FYWpQM0FpQQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Idéal Investisseur",
+   "country": "AE",
+   "type": "news",
+   "source": "ae-sheet-khac-2",
+   "published": "2026-12-18T08:00:00+00:00",
+   "fetched": "2026-12-30T01:17:23.119505+00:00",
+   "visas": [],
    "groups": [
     "khac"
    ],
