@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T09:47:13.788618+00:00",
+ "updated": "2026-12-30T10:18:56.615800+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 34
+   "count": 33
   },
   {
    "id": "au-travel-vn",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "id": "nz-travel-vn",
@@ -526,7 +526,7 @@
    "id": "au-sheet-chung-2",
    "name": "Sheet – Úc – Chung các loại (2)",
    "ok": true,
-   "count": 38
+   "count": 37
   },
   {
    "id": "au-sheet-chung-3",
@@ -562,7 +562,7 @@
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-sheet-khac-1",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 15
+   "count": 13
   },
   {
    "id": "us-sheet-khac-1",
@@ -687,8 +687,8 @@
   {
    "id": "ca-student",
    "name": "Google News – Canada – Study Permit · Du học",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-work",
@@ -987,6 +987,35 @@
  ],
  "items": [
   {
+   "id": "e71f92528bdfee28",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia Visa Changes 2027: New Student Visa rules, higher fees and restrictions Indians must know - Education Times",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOLVExU1lrTUtQaFB2ZVI2aGctLTlSM2ZhN3FhNHJ4bS1tTnBvTnkyR1JHbjN1emVQNFVtN2NNNHdpRW8wN1EyUk1qd2FhTkN3blFmdlRobVZWYzFZTlNUa3dLZTYxRnIzc05RSFpXQVRvbXJPUjBjWDltZ0ZtLWtwQW40Mk1fWWR1ZFRQUm1udWhxbG1lSnVQWUJjUUNxNVBrY3ZtTmhQcHNVTGV3ZjN3QVlWZldSODdEbFpBY05IRTdsTzV5TXVMWU5TTG14RG5JNHBmX2VtaG52SkJrQ0Z2UTNtLW1JQVR4QmhLV0tfcExvWkNpYXJfbXU4MNIBgAJBVV95cUxOdzB3TWxGc0doQVBRS3lnZFNqN3daaU44UGw4OFlLeDROWlVBRlBlZEY1WnRvLURPbDVIN1p6bkZHRzAtNklNc0NFR3BZdURMOGVIbWxFdERVVDdCVVY0a3cxNDF6MnpQZFd4UUpPVFVJVE13dEdSbnZUZl9qbGpQbk1ydDlwTlBYQTdYb3pnWVZYSUxBdWxNZFhGSHowMXdWaFBXcktQSXdpdGtkTjhIWVhCdF9NVnFJay1uYlhCSEZNTEtNS1VrblJiRVVvdmNVTE1PRkt2azhhamRfWHlfNjVxdVh5Mk9URFpIeVpJVjQ4QTRKUWxXNFVhbnZaVl90?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Education Times",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-30T09:55:00+00:00",
+   "fetched": "2026-12-30T10:18:56.615800+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
+  {
    "id": "faf676464132caf1",
    "src_group": null,
    "src_country": "EU",
@@ -1006,6 +1035,31 @@
    "groups": [
     "khac"
    ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "eed84a8fb8d34bc6",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Travelling To Australia With Family Or Friends? This Group ID Feature Makes Visa Applications Easier - NDTV",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVGxacUpDelh0NmxHdHNuTTEtanhkSEtuazJoZ25mNm5WSG94VUhRLXM0bHFsRVhYUHQyTlp6eFBUOHZmcHZ1dmdWaEZKbFkzU1lWLTE2V3BlLUFrOVZqTnNZTHN5TXIyQXNYMUNFQVM3UUVzc1pWLTZGOFp3azI4ODZtMjkySlQ1emdMVFB1RDFPSm1jdDg0WUMwbVhOSGd6TmloRVRUanNCckhvanp6Znd4UGdKOGF4Q3NMV2xvWFF5ZWQ1Vm1WeWlRbktpdDJJYWFMT2NB0gHeAUFVX3lxTFA3Mng5RGR2N2pKRDZmYUNRYzdFRS1hWlhiakJWUzkzNFh6dU1Od3NyR09la0NfT1RwbzVURHRBOHdzUzlnN2JacDNEX09VSXJpdnlhY0s4b0NDSXlwaGtfZDcyNVY0YUdWRy1Kc2ExLTM4elBVTkprYTYtWVpCN1NrRTVwekY2My1BS2NhMkRyOVB0ZzJHWW5EUEZPZ19KQjktWUd1YkJuWWc4NUVrZU9tOUc1d2JtU3F1M0xXdWIzRWlnZDgyUGx0NGh4MnUtUnlQWkllbEVZQ2VsSUFvQQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "NDTV",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-30T09:15:52+00:00",
+   "fetched": "2026-12-30T10:18:56.615800+00:00",
+   "visas": [],
+   "groups": [],
    "lang": "en",
    "policy": false,
    "direction": null,
@@ -11695,6 +11749,35 @@
    "fetched": "2026-12-25T11:43:13.501888+00:00",
    "visas": [],
    "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "d483670bc94e3273",
+   "src_group": null,
+   "src_country": "US",
+   "title": "STEM OPT probe: ICE finds students unable to identify projects at US firms - Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaHd5QkFZcFZBang5azVfbEdRa3JuTUk5NC1RU1htRXF1M0pjcXdJX0NuVG9HbWMtWnRkdlJ1ZkQ1MWpteXpoWm83VXZubkdIa2E4RDB5eEx6UWJESkxKNktfekxHejQ4LVlpQ1RvLTBJZEdWbEJQSDU3ZDhsX0QtdS1xZ0E1bjYwTkRYc29QSFZoQVlFLWNRVHA0cExIcUxqX2IwR1cwbHBtS1lEUTBHMFZGR2RSeV9xM3V3Q0lPWUNnM0c1aEdWSjNqbDY3NXNBZEZ1MW5B0gHbAUFVX3lxTFBRMlUyLXkyYS1QaUVEcUpSa0l2SW0yTTZTYlFBRXNvYUN3Tjl3dmg2WVBDTHpJdnA2Q0t1NGgzM3dVX2ZUZ1JJdzBVMm5ONFR4VHoyRlFtbGxlWEJvQ0d6eVJ6cGxHUzN4TzJGazJDZ1djWXVYLS1vZlBYbkc5T1gySnc3bktfaHdwazRfc2s3aTFtOVBPYmJuRzloa1VhLVRmT3haX3hONzhvdEJZTGZTUHU3QjdXY2tiLUQwUmRJY2t4akluZ2JDTXRpamRMX2ZhelR5V3NOLVJ2RQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Business Standard",
+   "country": "US",
+   "type": "news",
+   "source": "us-student",
+   "published": "2026-12-24T06:39:49+00:00",
+   "fetched": "2026-12-30T10:18:56.615800+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
    "lang": "en",
    "policy": false,
    "direction": null,
