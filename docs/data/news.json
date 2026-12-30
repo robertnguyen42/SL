@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T00:13:55.000601+00:00",
+ "updated": "2026-12-30T00:45:39.040702+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -424,7 +424,7 @@
    "id": "ae-travel-vn",
    "name": "Google News – Du lịch AE cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "us-du-lich-vi",
@@ -448,7 +448,7 @@
    "id": "eu-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch EU",
    "ok": true,
-   "count": 3
+   "count": 4
   },
   {
    "id": "nz-du-lich-vi",
@@ -477,8 +477,8 @@
   {
    "id": "au-skilled",
    "name": "Google News – Úc – 189 / 190 / 491 · Tay nghề độc lập & đề cử",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-student",
@@ -489,8 +489,8 @@
   {
    "id": "au-graduate",
    "name": "Google News – Úc – 485 · Tốt nghiệp ở lại làm việc",
-   "ok": true,
-   "count": 13
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-investor",
@@ -519,8 +519,8 @@
   {
    "id": "au-sheet-chung-1",
    "name": "Sheet – Úc – Chung các loại (1)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-chung-2",
@@ -652,13 +652,13 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 16
+   "count": 15
   },
   {
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "us-sheet-khac-2",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 26
+   "count": 25
   },
   {
    "id": "eu-golden-visa",
@@ -759,8 +759,8 @@
   {
    "id": "eu-citizenship-investment",
    "name": "Google News – Châu Âu – Quốc tịch đầu tư (Malta…)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-blue-card",
@@ -910,7 +910,7 @@
    "id": "nz-sheet-dau-tu-1",
    "name": "Sheet – New Zealand – Đầu tư (1)",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "ae-sheet-chung-1",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "cb-grenada",
@@ -958,7 +958,7 @@
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
    "ok": true,
-   "count": 39
+   "count": 38
   },
   {
    "id": "cb-antigua",
@@ -1014,6 +1014,38 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "d53a7c97406f8512",
+   "src_group": "chung",
+   "src_country": "EU",
+   "title": "The Argentine Government Introduces Regulatory Changes to the Citizenship by Investment Program - Allende & Brea",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNnhNUTNsRDlfY0M0TU9URF8xNVRLSlJ4cTdRSHNLYkxHNEJ0OE10UEdYRXM4VXlVdXVjRkVFRGFfa194cUFlRlNzTEU4Rm9WNDFZZmp0cmFuNkt4aXFORzFBazFubkpQY1VFbi1ZRDVDM2lQblExcnhMVjhwOUdWT2c1a0h2d3pDbGtMYzFfNkNjU1dvekxkdGhTLV9BRFJ1WkdfTDBoakVocGZTbmwtcGRBT0RtTVBBbmlMVXQ2VnhKXzJpNXNXMnVVMTJaek44Z2FzZEVTN1QwQQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Allende & Brea",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-chung-2",
+   "published": "2026-12-29T23:09:52+00:00",
+   "fetched": "2026-12-30T00:45:39.040702+00:00",
+   "visas": [
+    "citizenship-investment"
+   ],
+   "groups": [
+    "chung",
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "eu-cbi"
+   ],
+   "si": true,
+   "score": 6.0
   },
   {
    "id": "406951175ccc787d",
