@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T02:20:52.390322+00:00",
+ "updated": "2026-12-30T02:52:36.169510+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -393,8 +393,8 @@
   {
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 29
   },
   {
    "id": "au-travel-vn",
@@ -424,7 +424,7 @@
    "id": "ae-travel-vn",
    "name": "Google News – Du lịch AE cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 10
+   "count": 8
   },
   {
    "id": "us-du-lich-vi",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 17
+   "count": 20
   },
   {
    "id": "au-partner",
@@ -658,7 +658,7 @@
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "us-sheet-khac-2",
@@ -718,7 +718,7 @@
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
    "ok": true,
-   "count": 24
+   "count": 23
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -730,7 +730,7 @@
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 16
+   "count": 17
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 26
+   "count": 27
   },
   {
    "id": "eu-golden-visa",
@@ -784,7 +784,7 @@
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 32
+   "count": 31
   },
   {
    "id": "eu-family",
@@ -855,8 +855,8 @@
   {
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 12
   },
   {
    "id": "nz-investor",
@@ -958,7 +958,7 @@
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
    "ok": true,
-   "count": 39
+   "count": 38
   },
   {
    "id": "cb-antigua",
@@ -8672,6 +8672,31 @@
    "groups": [
     "chung"
    ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "afe4c8f76473468a",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Attention | USCIS issues a new warning for immigrants planning to travel outside the US - El Cronista",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVW9udTdHZllfM0N0MUJGMk9IbjVKN2ppXzZJajdrc0h0cFRXRHpFYmRsYTk4RkEyUktpNlFXSjRvWjE0ZEI0c0lRc1F6VzNGM2lCRDJpdzlQSEc2UjhwZ1EzRklOSDdncnhUUUpaR1QtbzF3UmQ0aHZwZzEydUJDZ25DbmNiMWtWLUtpSldGYVRndWdHMkxJMFpoQW9YMS1VU3E1MTFZZlQ1TUNqX1RxRXQ3aW5MQzk5ZG9VRi0zd2N5UWZ3?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "El Cronista",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-24T21:38:00+00:00",
+   "fetched": "2026-12-30T02:52:36.169510+00:00",
+   "visas": [],
+   "groups": [],
    "lang": "en",
    "policy": false,
    "direction": null,
