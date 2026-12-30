@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:19:38.673343+00:00",
+ "updated": "2026-12-30T20:51:22.363193+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -502,7 +502,7 @@
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
    "ok": true,
-   "count": 19
+   "count": 18
   },
   {
    "id": "au-parent",
@@ -526,7 +526,7 @@
    "id": "au-sheet-chung-2",
    "name": "Sheet – Úc – Chung các loại (2)",
    "ok": true,
-   "count": 38
+   "count": 39
   },
   {
    "id": "au-sheet-chung-3",
@@ -730,7 +730,7 @@
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 15
+   "count": 17
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -784,7 +784,7 @@
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 31
+   "count": 30
   },
   {
    "id": "eu-family",
@@ -951,8 +951,8 @@
   {
    "id": "cb-grenada",
    "name": "Google News – Caribe – Grenada · CBI",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "cb-st-kitts",
@@ -970,7 +970,7 @@
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
    "ok": true,
-   "count": 26
+   "count": 25
   },
   {
    "id": "cb-dominica",
@@ -986,6 +986,35 @@
   }
  ],
  "items": [
+  {
+   "id": "c41720867596fd28",
+   "src_group": "chung",
+   "src_country": "US",
+   "title": "Green Card Interview Arrest: Haitian Couple Held in Separate States - immigration-analytics.com",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaVUtS29XcVlCc3VwSGpYTGQwaUVRVHBJcUxjbHZNckJDa0RSdXNHWVY2bFZ6MDZQbmZsQi1jaXVZX1dyTXZKVEo4TXRRVHpCNUZiZU5SX19fc3J6aXJFSkVfMHJDN1ZweGFSQVF5ZEh1a01QUmhtVm1WSFliRENFQlc4cXZTWExicTZrMDVtdkNpZw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "immigration-analytics.com",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-chung-1",
+   "published": "2026-12-30T20:32:19+00:00",
+   "fetched": "2026-12-30T20:51:22.363193+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
   {
    "id": "aaabd29a375a5a1a",
    "src_group": null,
