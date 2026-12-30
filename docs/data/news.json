@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T14:32:25.628467+00:00",
+ "updated": "2026-12-30T15:04:21.172422+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -298,7 +298,7 @@
    "id": "us-gov",
    "name": "Federal Register – USCIS",
    "ok": true,
-   "count": 16
+   "count": 40
   },
   {
    "id": "us-en",
@@ -346,7 +346,7 @@
    "id": "au-gov-minister",
    "name": "Bộ trưởng Nội vụ / Di trú Úc",
    "ok": true,
-   "count": 16
+   "count": 15
   },
   {
    "id": "us-gov-uscis",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 35
+   "count": 36
   },
   {
    "id": "au-travel-vn",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 38
+   "count": 39
   },
   {
    "id": "nz-travel-vn",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 16
+   "count": 17
   },
   {
    "id": "au-partner",
@@ -568,7 +568,7 @@
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 22
+   "count": 23
   },
   {
    "id": "us-eb5",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 27
+   "count": 26
   },
   {
    "id": "us-visa-bulletin",
@@ -621,8 +621,8 @@
   {
    "id": "us-citizenship",
    "name": "Google News – Mỹ – Nhập tịch – Quốc tịch",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-visitor",
@@ -645,20 +645,20 @@
   {
    "id": "us-sheet-dau-tu-1",
    "name": "Sheet – Mỹ – Đầu tư (1)",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
-   "ok": true,
-   "count": 14
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "us-sheet-khac-2",
@@ -736,7 +736,7 @@
    "id": "ca-sheet-dau-tu-1",
    "name": "Sheet – Canada – Đầu tư (1)",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "id": "ca-sheet-dau-tu-2",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 40
+   "count": 34
   },
   {
    "id": "eu-golden-visa",
@@ -832,7 +832,7 @@
    "id": "eu-sheet-khac-1",
    "name": "Sheet – Châu Âu – Khác (1)",
    "ok": true,
-   "count": 38
+   "count": 40
   },
   {
    "id": "eu-sheet-khac-2",
@@ -986,6 +986,119 @@
   }
  ],
  "items": [
+  {
+   "id": "e16ed9ace22b41ca",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "UK, Canada, Australia To New Zealand: Visa Rules Indian Students Must Know For 2027 - Times Now",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbTFNOG5UVjhjQURmNlJDLUczMWdrOC1fSjRsRHBPeTdBZkFBZTd0RVB2VTVfSEJaNllXWmZ4dnpMQ0hQV0xCMXpuU2tnMU00X19sVWJ1NzY1STM5d2NzT2FXNjBhSWJfaTZ5MUlwZjRwRTE2NkJ1dFdPUi1BZFAzcEd4a044TVpiUC1DWkNBWWhxSkplTGEzZGFYaFoxNE4yTzI1alJ0aU51SFZPd19KTzdLa19MV2NpTTl5amR0YU96UFZkVXM3ZndWcWhYQnM4ZkNV0gHYAUFVX3lxTFBQdkV6QmtUM3RFb1otM1FGSjY1anA3SE40VjVjR0d6UDdKNGh3NU9remRyZnB5b3dkSXV5NjZiSTR0WG1GRHJLSDNOd2RoS3h1c2w3NmhYSmFBVldPM3ZPdDU0eVJ6Z19PaXN2elFqVURSUjJ0Q29uUHhfTVZSclR1S0xoNkVVR0RqNGoxYXVaaTBnMDlUblhoUjhyWkluTmFKOVNBUG93NXk3M0FRNW1iemF5NHhGOXpJUXR6SWJTM1ZQcG1XMk5lY09QQ0F0VzB6Tkg4Si14Rw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Times Now",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-student",
+   "published": "2026-12-30T14:38:29+00:00",
+   "fetched": "2026-12-30T15:04:21.172422+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "36804c61dc4dbe47",
+   "src_group": "khac",
+   "src_country": "EU",
+   "title": "ANALYSIS The leu at a crossroads: why 2027 could bring a euro exchange rate of 5.50 lei and what this means for Romanians’ money - Informat.ro",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLVdkRjdiLXFvSjMxODNPU3hIenNTc0hGTWx2eTM0SGpfMEwxYUxHdHNtVVMxMWU0ZFJOZ2w0UHFqdHdGVy11SFJMS01YbUwyUWFLNms2enR5Z0lEYlBZTHBMZFR0SDZLZVYxbmk0N08wdWNOZUJ5WmVZMkNDbzlYMTJSbXVUWFh2?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Informat.ro",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-khac-1",
+   "published": "2026-12-30T14:34:17+00:00",
+   "fetched": "2026-12-30T15:04:21.172422+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "7d04aed211182087",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Hundreds of international students face possible deportation in BC and Ontario - KelownaNow",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTG1rRWdMU0lIMEhCa0pLSVlVU05mUmxBaDF1NHkwd0RTbWhCelNHRzNjY1J3bXB3ZDctOGk4VDhNa0stS3pVUlF6cFJHZnB4MUZ5TF82WG94NjhEVERmZUpvaFotZ0RyQnlPN3FoVGFKQjZiVkJKNFZPbld2ZmZYNmhDRG9Wc1RpMmxQTlhqZnd6bnpDWlFDODY4R3ZXQ0NKV3pJVjZ2eVU4d0JXUjY5WkJpV0dLQQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "KelownaNow",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-student",
+   "published": "2026-12-30T14:25:35+00:00",
+   "fetched": "2026-12-30T15:04:21.172422+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "16224612afe5ac9a",
+   "src_group": "chung",
+   "src_country": "EU",
+   "title": "São Tomé Says Citizenship by Investment Money Waits for Documents - IMI Daily",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeHBSV19jeDBHRmd6MGpiM1NwUmNpUXlpMEkyN2hmamJudU5idWhJbklraklUUUdmelFoa3pZRHNkelkxNXJVMl83UUQ4STVfQzhNN1ZfMVJQbGowRGs3alREOXNiWHRZWDF6UE5jY29CTXRFWE9iNkZuRzFfSmVNZ3NXdFBGLWpsM19V?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "IMI Daily",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-chung-2",
+   "published": "2026-12-30T12:55:56+00:00",
+   "fetched": "2026-12-30T15:04:21.172422+00:00",
+   "visas": [
+    "citizenship-investment"
+   ],
+   "groups": [
+    "chung",
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [
+    "eu-cbi"
+   ],
+   "si": true,
+   "score": 2.0
+  },
   {
    "id": "c6656f858608df17",
    "src_group": null,
@@ -1154,6 +1267,33 @@
    "score": 0.0
   },
   {
+   "id": "c873701403715d6c",
+   "src_group": "khac",
+   "src_country": "CA",
+   "title": "Uruguay Allows Chinese Tourists Visa-Free Stays of Up to 90 Days From 1 Jan 2027 - Travel And Tour World",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUkNiamRUbkZYUDJPTF8xc2hTay03MDlxZ25palBFQ3lvZ1A3TWZNZ0FUZHd6QXFYcGllLTJNa2NNVWVSUVNwTnpaWE9lTnNJeDlPMDgwWm5zWjd6dnY1OG5xRmJoWVRwU2ZGeG42aTdGU2ViRTVEdkpFVnhadEtXa2UwXzBCUGJ1RlQwUVcxOE9pQW9Gd0Judy05T2hwOEhzaUl0YmxIUDJHd0pjOFZYczhubUN1aGdhQk56ZkNyZVh4QQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Travel And Tour World",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-khac-1",
+   "published": "2026-12-30T11:15:36+00:00",
+   "fetched": "2026-12-30T15:04:21.172422+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "a8f0c5b8576af9b9",
    "src_group": "chung",
    "src_country": "US",
@@ -1210,6 +1350,37 @@
    "programs": [],
    "si": false,
    "score": 4.0
+  },
+  {
+   "id": "d921ff90a12bc747",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Hungary Residency by Investment: Current Rules, Proposed Changes, and What To Expect - Nomad Capitalist",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaXJYazg1QktoVVQtV2RPeXlqenpBRl9iQlhNZUhlMWFLTjRpVlo4TzdjOUNtMHRfQTM1X3Fpa2dJR0NBa09CYWFoVmhoczZ6RVJQc04tU2ExZEFoaG9DbjZSRWVhaENReWJpYkZsVlo0VFN4ODRZUmZTVGtUblNXNA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Nomad Capitalist",
+   "country": "EU",
+   "type": "news",
+   "source": "au-sheet-chung-2",
+   "published": "2026-12-30T10:37:31+00:00",
+   "fetched": "2026-12-30T15:04:21.172422+00:00",
+   "visas": [
+    "golden-visa"
+   ],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [
+    "eu-golden-visa"
+   ],
+   "si": true,
+   "score": 4.5
   },
   {
    "id": "8dcc6b2b8b2f3fa7",
@@ -1480,6 +1651,35 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "bfda8a477bed5f36",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Significant Investor Visa programme (SIV) impacted by the government Industry Innovation and Competitiveness Agenda - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOUTlvT2l3TEdUSUlTZU1UX3ZkbS1DdmNhd0YyMlJZSzNBb1RHOHVSaGxVbnFieF9rd2NRWFRaNVd2RjcxaVR1ZVNtcEYyLWc1dGkxRjl6YzNRVHZFbXltRXdLZ0xtYUdHQzZzNk5DSHEwRVd5MGZYNm9va3E3UjlTOUV1WDZIelFVZnhTWHNsQlZtUGpuWU9aeV8yeU4xUXNRZFhhMi1idDM0ejBQMDFDeGtGTG9HNGgwcWxiRndONWVwRDV6dDV3ZXRLTjVMOW15bElpVFFhb3laVDR6eDhCM1NVTERnU19mYm5Rb3ZxYW16U0I4UGt3N3djeGNnTUdRUEdZUnFtT2dqSTRzM1hUMXZVSFFoUTY0?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal 500",
+   "country": "AU",
+   "type": "news",
+   "source": "au-investor",
+   "published": "2026-12-30T08:58:32+00:00",
+   "fetched": "2026-12-30T15:04:21.172422+00:00",
+   "visas": [
+    "investor"
+   ],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
   },
   {
    "id": "771304273dfbe640",
@@ -1844,6 +2044,108 @@
    "score": 0.0
   },
   {
+   "id": "5ac28d2f36b36c8f",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Application for Provisional Unlawful Presence Waiver",
+   "link": "https://www.federalregister.gov/documents/2026/12/30/2026-26530/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+   "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance…",
+   "src_summary": true,
+   "publisher": "Federal Register – USCIS",
+   "country": "US",
+   "type": "official",
+   "source": "us-gov",
+   "published": "2026-12-30T05:00:00+00:00",
+   "fetched": "2026-12-30T15:04:21.172422+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "gov",
+   "programs": [],
+   "si": false,
+   "score": 5.5
+  },
+  {
+   "id": "125d19de218e515b",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Application for Waiver of Grounds of Inadmissibility",
+   "link": "https://www.federalregister.gov/documents/2026/12/30/2026-26529/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+   "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance…",
+   "src_summary": true,
+   "publisher": "Federal Register – USCIS",
+   "country": "US",
+   "type": "official",
+   "source": "us-gov",
+   "published": "2026-12-30T05:00:00+00:00",
+   "fetched": "2026-12-30T15:04:21.172422+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "gov",
+   "programs": [],
+   "si": false,
+   "score": 5.5
+  },
+  {
+   "id": "28101ad5f354c2b4",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Immigrant Petition by Standalone Investor; Immigrant Petition by Regional Center Investor",
+   "link": "https://www.federalregister.gov/documents/2026/12/30/2026-26527/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+   "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance…",
+   "src_summary": true,
+   "publisher": "Federal Register – USCIS",
+   "country": "US",
+   "type": "official",
+   "source": "us-gov",
+   "published": "2026-12-30T05:00:00+00:00",
+   "fetched": "2026-12-30T15:04:21.172422+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "gov",
+   "programs": [
+    "us-eb5"
+   ],
+   "si": true,
+   "score": 7.5
+  },
+  {
+   "id": "3c6f02258044eaa9",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Petition for Amerasian, Widow(er), or Special Immigrant",
+   "link": "https://www.federalregister.gov/documents/2026/12/30/2026-26526/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+   "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance…",
+   "src_summary": true,
+   "publisher": "Federal Register – USCIS",
+   "country": "US",
+   "type": "official",
+   "source": "us-gov",
+   "published": "2026-12-30T05:00:00+00:00",
+   "fetched": "2026-12-30T15:04:21.172422+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "gov",
+   "programs": [],
+   "si": false,
+   "score": 5.5
+  },
+  {
    "id": "e8f5a2da40325914",
    "src_group": null,
    "src_country": "US",
@@ -2098,6 +2400,35 @@
    "programs": [],
    "si": false,
    "score": 4.0
+  },
+  {
+   "id": "f6f7b4e65a81d07d",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Under USCIS policy, fines, jail time, or deportation apply to anyone who fails to report an address change within 10 days starting in 2027 - El Cronista",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNdFJWSE16dGE4SEw2el8zWkFrX3ZhMGJHb1BsMGswd1Q1TnlGbFRqNm5sdVA1SDZYY0kyZEJmcmxZaE9XT2VBa21IYm5GMWpPQUVZLWU1cktKU1lMY01MbGNrVE0tNHA4SHhveU5HeEtjUHdKZVVEOUJPZUdoR2Y0N3ZSd2pvYUgzZXg0d3RrWTg5TUEtUzV4WVJsTFhNQlZTUUdUdmNfV3FWa05OanE0Zmp3UUJBLUc0VUJpelZxTUlYQTlORnlTQTBzeHhCZ05WcHFPWW1hYW5VQzVKMDUwbV9JOHY5RnpDZjVzbDVWSkZ4N1lpLVhnZ2dGWHk2Wkw3U2pONUZMcw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "El Cronista",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-30T00:44:55+00:00",
+   "fetched": "2026-12-30T15:04:21.172422+00:00",
+   "visas": [
+    "asylum"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "0294457a657b53b2",
