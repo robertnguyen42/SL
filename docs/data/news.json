@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T18:44:19.085743+00:00",
+ "updated": "2026-12-30T19:16:04.805643+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -291,8 +291,8 @@
   {
    "id": "au-en",
    "name": "Google News – Australia Immigration",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-gov",
@@ -472,7 +472,7 @@
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-skilled",
@@ -556,7 +556,7 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 12
+   "count": 11
   },
   {
    "id": "au-sheet-dau-tu-1",
@@ -723,8 +723,8 @@
   {
    "id": "ca-sheet-tay-nghe-1",
    "name": "Sheet – Canada – Tay nghề (1)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-sheet-tay-nghe-2",
@@ -4148,6 +4148,33 @@
    "score": 0.0
   },
   {
+   "id": "4d5c5a3401113df6",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "2026 in the eyes of the renewables sector: A Swedish wind record, offshore tailwinds in Denmark, and Norway’s first permit in years - EnergyWatch",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1pcWdWVXJhM0JxbW9aR01WNGtCVXcxNW9DdUhycHBRUTQyTVppcWs1ajRUdTZBNF9aRmNla3FVRXYzeDZTOXhCVU9waVNfSHUyTmJtVkV3ZThIcVdjN3BTc2NuMHRfV0FrU3oyRGt1QzYzZkE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "EnergyWatch",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-1",
+   "published": "2026-12-29T11:30:00+00:00",
+   "fetched": "2026-12-30T19:16:04.805643+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "39421689652e7a18",
    "src_group": "khac",
    "src_country": "CA",
@@ -5433,6 +5460,31 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "ad85a108da61189a",
+   "src_group": null,
+   "src_country": "NZ",
+   "title": "10 Countries Changing Visa Rules In 2027: What Nigerians Should Know - Naija News",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTkJleXBYY2JTRDVHeGVBczJBcHJVOGNVdlJBSkRmWUVRdzFRWmxHd2Y5eVJVbHEyV0RzS0RqOUdVNG5ULXJnM0JBZUFxNTFjQW9NUzhHb0pnd0lfeTRUQVRUWFpSS1pmWGVyX1plZUxVUU1BQzNzRXFndXZfZ3oyekFoa0lIdkZpWk5od0N6NWI0clp6a1J5alNCdTZidDMzeGJPUw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Naija News",
+   "country": "NZ",
+   "type": "news",
+   "source": "nz-student",
+   "published": "2026-12-28T16:38:24+00:00",
+   "fetched": "2026-12-30T19:16:04.805643+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "5ba20216d858fdf5",
