@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T01:49:07.672725+00:00",
+ "updated": "2026-12-30T02:20:52.390322+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -393,8 +393,8 @@
   {
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
-   "ok": true,
-   "count": 30
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-travel-vn",
@@ -424,7 +424,7 @@
    "id": "ae-travel-vn",
    "name": "Google News – Du lịch AE cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "us-du-lich-vi",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 18
+   "count": 17
   },
   {
    "id": "au-partner",
@@ -526,7 +526,7 @@
    "id": "au-sheet-chung-2",
    "name": "Sheet – Úc – Chung các loại (2)",
    "ok": true,
-   "count": 40
+   "count": 39
   },
   {
    "id": "au-sheet-chung-3",
@@ -652,13 +652,13 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 16
+   "count": 17
   },
   {
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "us-sheet-khac-2",
@@ -700,7 +700,7 @@
    "id": "ca-family",
    "name": "Google News – Canada – Bảo lãnh gia đình",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "id": "ca-pr-citizenship",
@@ -784,7 +784,7 @@
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 33
+   "count": 32
   },
   {
    "id": "eu-family",
@@ -832,7 +832,7 @@
    "id": "eu-sheet-khac-1",
    "name": "Sheet – Châu Âu – Khác (1)",
    "ok": true,
-   "count": 39
+   "count": 40
   },
   {
    "id": "eu-sheet-khac-2",
@@ -855,8 +855,8 @@
   {
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
-   "ok": true,
-   "count": 12
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-investor",
@@ -986,6 +986,33 @@
   }
  ],
  "items": [
+  {
+   "id": "c1b67f0ed61b1b2d",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Argentina Raises Prices for Citizenship-by-Investment - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaXNRSVRfak5waTNwdzBibWl5d1dNanZyQWpjT3lFaV9kRzBsSllHVk9XSU1jaDltLXV4QlBGLTlmTDhURnJQbHo3MHVlWWFYYXZsaDAtYTJ1T0x1X1VZN0tMcW5NZ2ZKVWpsRUZhVUpPVjFleGVDX254NEVDeFpyaEtvNE9PZEpQWHBBbDZfV2pBUQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Briefs Finance",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-citizenship-investment",
+   "published": "2026-12-30T02:15:00+00:00",
+   "fetched": "2026-12-30T02:20:52.390322+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [
+    "eu-cbi"
+   ],
+   "si": true,
+   "score": 2.0
+  },
   {
    "id": "88d4a724a937a615",
    "src_group": "chung",
@@ -52554,6 +52581,31 @@
    ],
    "si": true,
    "score": 6.0
+  },
+  {
+   "id": "3b09abde5bccce05",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "‘They moved the goalposts’: how UK plans to change immigration rules are putting lives on hold - The Guardian",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYktleHkzaDVjZ253NFFFeW5pNDhLczMxMDVUQU00VzJVVUg5SWJjMThNOC0wOEp0dGFQaVd3YnhHWmVkaXFpd3FLSFZTWmJpZW80VGpNeDdva0tFc3ZLR0Ffd1J5ZFBwMkpTd1FwbDRMdEdFdGtNWVhtUFRyN0FwcGViZGZhd3p2WEYtcWZFdWduTWdmWFdTR05xNWFGbTFtMmc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Guardian",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-uk",
+   "published": "2026-12-11T08:00:00+00:00",
+   "fetched": "2026-12-30T02:20:52.390322+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "eeb8ee42c4961fc1",
