@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:44:36.027907+00:00",
+ "updated": "2026-12-31T11:16:22.083036+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 38
+   "count": 39
   },
   {
    "id": "au-travel-vn",
@@ -459,8 +459,8 @@
   {
    "id": "ae-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch AE",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "au-skills-in-demand",
@@ -501,14 +501,14 @@
   {
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 14
   },
   {
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
    "ok": true,
-   "count": 11
+   "count": 12
   },
   {
    "id": "au-citizenship",
@@ -621,8 +621,8 @@
   {
    "id": "us-citizenship",
    "name": "Google News – Mỹ – Nhập tịch – Quốc tịch",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-visitor",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "us-sheet-khac-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 34
+   "count": 33
   },
   {
    "id": "eu-golden-visa",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 30
+   "count": 24
   },
   {
    "id": "eu-student",
@@ -927,8 +927,8 @@
   {
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 9
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -986,6 +986,66 @@
   }
  ],
  "items": [
+  {
+   "id": "403a1dfdc31063db",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada PNP 2026 Review: 86,110 PRs & Record Oct Surge - ImmigCanada Immigration Consulting Services",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQ3dHS1I1OGZmaFNZckV3ekRseXNPUlhtRVlMYUUzU09mZDR5Si1HaFZvak9YSW9uQ0NIcHpxSzJwaVBqRnZsdWg1b3JUOHNxa0ZUNGlSRG55WC0tbzR6STA2MkZKbmFxZDJfT0oyNl94bDRsamNwa2RuWEtjeU1JczhZU1QzQlBGOUVzaWRaTjZNaHZFSVdEMjFQTy1DUXFTZmIwdlM0dEJodw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "ImmigCanada Immigration Consulting Services",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-pnp",
+   "published": "2026-12-31T11:03:28+00:00",
+   "fetched": "2026-12-31T11:16:22.083036+00:00",
+   "visas": [
+    "pnp"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [
+    "ca-pnp"
+   ],
+   "si": true,
+   "score": 2.0
+  },
+  {
+   "id": "c41b21276b7d389c",
+   "src_group": "chung",
+   "src_country": "EU",
+   "title": "UK's high-tech borders have made life easier for tourists - while EU Entry/Exit System is still hampered by delays - Daily Mail",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPc1huWDg2aHJ4ejVObENETkZjYjJOZXpxQzczXzJ1Q1pYd1R4Umc1VGFOMXVNNk9MaDlyU1NaczZWN19KYlZjMmoxemVTeTBQVWlPZnhFVXgtM0VSTEgtNklfN21yRVNkVmR5VmZrOWlVMGdPdTYyUnRXcm5uWFVBb1RwbF9mUFlVOHo1djFWQUg3QzdzSE5qSV9KRGh0d28?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Daily Mail",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-chung-1",
+   "published": "2026-12-31T10:24:42+00:00",
+   "fetched": "2026-12-31T11:16:22.083036+00:00",
+   "visas": [
+    "schengen"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "51398de7fa4daec4",
    "src_group": null,
@@ -1842,6 +1902,89 @@
    "fetched": "2026-12-30T23:30:00.733650+00:00",
    "visas": [],
    "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "78bd24773c2ba82d",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia Sets Date For Foreigners With Pending Cases In 1 Visa Category - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUjhxNmxGWE8zX3hYMkxVc09wdHdualNnUFhmaG9vbnJFVG9MUG9EUjZQZGdvbTZVS3J6c1Y4bWNfY0JZTWdBalltTXNkVUFnSU1lQkZ3R1BYOUxXXzhRN1U2NVd1UXNscDZ5cW0xaUhTdldRWDhGT09OOGhtZ0FsN3RhU0xYU3cwbFJOZ0sxS2FfdzhUcVZpLXdpXzc2QQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-30T22:57:20+00:00",
+   "fetched": "2026-12-31T11:16:22.083036+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "c4e486d56947be3f",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia Names 2 Factors That Can Give Foreigners Up to 80 Points Under New Skilled Visa Rules - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVWZFZmcwem0yZ2RmaDlSbkV0SnVQYV8yQzFDQTQtUm1LVmlsczZpQ3VkSVo2Y2tiYm52bU1VRHYtNGZndzAtUnZaZ0hzSjBRdUNMTkV5UWdhangyWTZrQTNIbnYzYVoxSDJrQVpreTZOVDI4Mi1oSGJUUHN0dkYzRmg4Zmd1X09uRWpOc205Zm5iR3hPZ19VeG5vbGJYWWNtdUlYN0llR09oZw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-30T22:53:48+00:00",
+   "fetched": "2026-12-31T11:16:22.083036+00:00",
+   "visas": [],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "au-migration-program"
+   ],
+   "si": true,
+   "score": 6.0
+  },
+  {
+   "id": "584b0b446ec7fa82",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia Changes Permanent Residency Rules for Foreign Workers - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWnBpNDlsNUZfRHl6T0JUOXhTa3RxeHNvak5odTBhRjlCREIyT1Z3Rjg4dDQxZUJmS24ydW0tYlA4Ujg2SXFaZ2w1bTJTY1NKeGFocGhhcm9WaU5EOGhmRmpVLU95bTJKWUF5ME5hYmNLdXg4REloNDhvN0M0QXNsRFZsTmNaM1Q5VmNFaHZtbTU?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "AU",
+   "type": "news",
+   "source": "au-skilled",
+   "published": "2026-12-30T22:49:52+00:00",
+   "fetched": "2026-12-31T11:16:22.083036+00:00",
+   "visas": [
+    "citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
    "lang": "en",
    "policy": true,
    "direction": null,
