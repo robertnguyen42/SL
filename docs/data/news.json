@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T03:50:53.040602+00:00",
+ "updated": "2026-12-31T04:22:38.618386+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -376,7 +376,7 @@
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
    "ok": true,
-   "count": 19
+   "count": 18
   },
   {
    "id": "cb-gov",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 39
+   "count": 40
   },
   {
    "id": "au-travel-vn",
@@ -519,8 +519,8 @@
   {
    "id": "au-sheet-chung-1",
    "name": "Sheet – Úc – Chung các loại (1)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-chung-2",
@@ -700,7 +700,7 @@
    "id": "ca-family",
    "name": "Google News – Canada – Bảo lãnh gia đình",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "id": "ca-pr-citizenship",
@@ -730,7 +730,7 @@
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 17
+   "count": 18
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -970,7 +970,7 @@
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
    "ok": true,
-   "count": 25
+   "count": 26
   },
   {
    "id": "cb-dominica",
@@ -986,6 +986,60 @@
   }
  ],
  "items": [
+  {
+   "id": "7e5e7d7300ca3857",
+   "src_group": null,
+   "src_country": "US",
+   "title": "USCIS Palantir Order Hits $28.8 Million Under DHS-Wide Deal - immigration-analytics.com",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOWZlUkw4dWVPRlJha2xmclVxcEFuYUlWMlY1VTloNjhNVWlmZmZDWHV6dmVUUW5mMlRxQ3E2cERiTjN3TmgyTjFGY2szb2M3WVo5T2s3WFVjMk90X3pWZXpRU1E0YWdPdDNteU5SRm83Q0NkSUV2Qm5rZ3dLYkZhbkN0QnB5dw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "immigration-analytics.com",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-31T04:02:15+00:00",
+   "fetched": "2026-12-31T04:22:38.618386+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "887f7a57f0b883ad",
+   "src_group": "chung",
+   "src_country": "US",
+   "title": "Green Card Holder of 47 Years Wins Bond Hearing After JFK Detention - immigration-analytics.com",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNT2o1NkNMVlpaUmZtM2xDLWJ6X2FtLTZ2bFZlUHFjbWY5b094Q0d0RlVGV093ZUZZN2xRVEZYejhxYUFJRlBuZHZyeUsxbmhEb3MxX21Tc3ZfTTRxSzk0ZkJlVTVTS0l5MENEd2JDbVB1SUdpWEFmcmtBNjllaFl3Z3NjdVZIQW1MdWduQkF5SDI?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "immigration-analytics.com",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-chung-1",
+   "published": "2026-12-31T03:57:22+00:00",
+   "fetched": "2026-12-31T04:22:38.618386+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
   {
    "id": "c6807d0f5605ed1d",
    "src_group": null,
@@ -1325,6 +1379,38 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "73e17926682507f1",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "BREAKING: Manitoba unveils plan for up to 3,000 work permits for provincial nominee candidates - CIC News",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTWNYbVpyN0Q3Snd3eHVZckRXMWQzSGFVWEdoY3QwZVVnSnVucWw2QTZBZTVtbF9ZOUROSzZXNkJFT2lERHRjRUlEYlhTWlVkUWhHcnc3Q05iME10bmRta25VT3hwTHlKZm16RjZ6aktjSjJPZl8yTXNuWkEzVGQzV3BrTnFpMGgwdXEyNDlnOHZHTGJLVUxVOFlOZVAxWldoWktBYjduTEdnU1NHNExxNzBHYm4tUkV4SV92dEtabXUyWGVFbTZjMlFRRnVjbU5rYVV30gHYAUFVX3lxTE9wUzNnN1NjMTNELVFlQldIb056Um9jZlU5MjBmYkxMOTlUeF9PUEtxcWVFb0VvNzl1ekR0T0t3NW5PMWdaZXZoYVQ1OWZseTJBVnRaU0JHSDhZY3owQkVoTDN2Vi1EN01qZDRzVWJjUjVOczVaUVRDcnRlX2p1T2E3UGRyLVhWU1MxdkFpaV9qSHBMbVg3ZXhHUzJiNU1kSWgtdFA1YjVfSFZNaVlyVGpZcnNjd1YyQmVSdk5vRlNqeWFSbXpNT0QyVHR3N3UzZ1pnVWdvRFRmcg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "CIC News",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-pnp",
+   "published": "2026-12-30T23:15:36+00:00",
+   "fetched": "2026-12-31T04:22:38.618386+00:00",
+   "visas": [
+    "pnp",
+    "work"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [
+    "ca-pnp"
+   ],
+   "si": true,
+   "score": 2.0
   },
   {
    "id": "03c4349780f12820",
@@ -38103,6 +38189,31 @@
    "programs": [],
    "si": false,
    "score": 1.0
+  },
+  {
+   "id": "0730963a3e730d51",
+   "src_group": null,
+   "src_country": "US",
+   "title": "2027 List of Visa-Free Countries for Filipinos - Globe Telecom",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYZzhIQkR5LTZCN1QyT25wVVFnSnk0bFluSVRfbWhBWHotRk9sbDAwamNRN0NDakdERTZwTy1Rb0RObG5XZF9Ub0lqV2VzLW04LWVIQnY4ZHNVQnFrY19KZGwtZkt6ajFpZmQwTUMwMDE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Globe Telecom",
+   "country": "US",
+   "type": "news",
+   "source": "us-travel-vn",
+   "published": "2026-12-17T08:00:00+00:00",
+   "fetched": "2026-12-31T04:22:38.618386+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "7590165ac6438981",
