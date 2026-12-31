@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T15:59:02.590973+00:00",
+ "updated": "2026-12-31T16:30:47.923852+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -291,8 +291,8 @@
   {
    "id": "au-en",
    "name": "Google News – Australia Immigration",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-gov",
@@ -357,8 +357,8 @@
   {
    "id": "us-gov-state",
    "name": "Bộ Ngoại giao Mỹ – Visa Bulletin & thị thực",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-gov-dol",
@@ -369,8 +369,8 @@
   {
    "id": "ca-gov-canada",
    "name": "Canada.ca – Di trú",
-   "ok": true,
-   "count": 3
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-wam",
@@ -381,8 +381,8 @@
   {
    "id": "cb-gov",
    "name": "Đơn vị CBI chính phủ Caribe (Grenada, St Kitts, Antigua, St Lucia, Dominica)",
-   "ok": true,
-   "count": 6
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "cb-en",
@@ -393,14 +393,14 @@
   {
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
-   "ok": true,
-   "count": 36
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-travel-vn",
    "name": "Google News – Du lịch AU cho công dân Việt Nam / ĐNA",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-travel-vn",
@@ -423,26 +423,26 @@
   {
    "id": "ae-travel-vn",
    "name": "Google News – Du lịch AE cho công dân Việt Nam / ĐNA",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch US",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch AU",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch CA",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-du-lich-vi",
@@ -459,8 +459,8 @@
   {
    "id": "ae-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch AE",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-skills-in-demand",
@@ -471,8 +471,8 @@
   {
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-skilled",
@@ -483,8 +483,8 @@
   {
    "id": "au-student",
    "name": "Google News – Úc – 500 · Du học",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-graduate",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 16
+   "count": 15
   },
   {
    "id": "au-partner",
@@ -567,14 +567,14 @@
   {
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
-   "ok": true,
-   "count": 24
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-eb5",
    "name": "Google News – Mỹ – EB-5 · Đầu tư định cư",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-eb-work",
@@ -585,8 +585,8 @@
   {
    "id": "us-h1b",
    "name": "Google News – Mỹ – H-1B · Lao động chuyên môn",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-l1-e2",
@@ -603,8 +603,8 @@
   {
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
-   "ok": true,
-   "count": 26
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-visa-bulletin",
@@ -621,14 +621,14 @@
   {
    "id": "us-citizenship",
    "name": "Google News – Mỹ – Nhập tịch – Quốc tịch",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-visitor",
    "name": "Google News – Mỹ – B1/B2 · Du lịch – Công tác",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-sheet-chung-1",
@@ -645,8 +645,8 @@
   {
    "id": "us-sheet-dau-tu-1",
    "name": "Sheet – Mỹ – Đầu tư (1)",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-sheet-dau-tu-2",
@@ -705,8 +705,8 @@
   {
    "id": "ca-pr-citizenship",
    "name": "Google News – Canada – Thường trú (PR) – Quốc tịch",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-sheet-chung-1",
@@ -723,8 +723,8 @@
   {
    "id": "ca-sheet-tay-nghe-1",
    "name": "Sheet – Canada – Tay nghề (1)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-sheet-tay-nghe-2",
@@ -771,8 +771,8 @@
   {
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
-   "ok": true,
-   "count": 30
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-student",
@@ -819,8 +819,8 @@
   {
    "id": "eu-sheet-dau-tu-1",
    "name": "Sheet – Châu Âu – Đầu tư (1)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-sheet-dau-tu-2",
@@ -838,7 +838,7 @@
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "eu-sheet-khac-3",
@@ -861,8 +861,8 @@
   {
    "id": "nz-investor",
    "name": "Google News – New Zealand – Active Investor Plus · Đầu tư",
-   "ok": true,
-   "count": 32
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-business",
@@ -1012,6 +1012,31 @@
    "programs": [],
    "si": false,
    "score": 1.5
+  },
+  {
+   "id": "73d28b292cc767d0",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "RWE wins around 240 MW of onshore wind and solar capacity in latest Italian auction - Energy Global",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRG03cmZLRlhsVVZUWnhvRXVMME9SZTVmWGFQa2FCV2lTdTNMUW45bVJFUENISlJmbTdHUTd5VXBOenpxMFBDU1Baai01bHk5NGtTWGxFODZoOEV0a1lfU2NqV0VKSXRKRzJwcndwbTlydWxFOUtwOUNGUTIxWlNSSHBTZnA4ZVN3VVJkVVB6VVFSaDdZMVVBemNpMmh2YmFMOW5tMi1aakc3NzVSUDh6cm81MGlKZUVBMGJwZGtnVHh2ejlLRG93?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Energy Global",
+   "country": "EU",
+   "type": "news",
+   "source": "au-sheet-chung-1",
+   "published": "2026-12-31T15:06:14+00:00",
+   "fetched": "2026-12-31T16:30:47.923852+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "aa0dfb985bd54951",
@@ -9109,6 +9134,33 @@
    ],
    "si": true,
    "score": 6.0
+  },
+  {
+   "id": "232dc025bbcc3dcb",
+   "src_group": null,
+   "src_country": "CB",
+   "title": "St. Kitts Nevis Riddim – Hon. Dr. Terrance M. Drew – Our Person of The Year 2026. - NevisPages.com",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaTI2eTRnSEJOajc5eXctZ3FNX2pJbXM3V2draUpyTnF2bUFYNHFNSVkxVHNfSEhJRHRvdUxySzFic0JLdDNjMnJzWGpVcy02WnRlNHBSVGt2MGh4bndvNVk1SHpvZE8yOTUzQnBld3AwS2RVVzl3c3pqMzZOTmlGR2V3SjRSeEkyRXpJSnhIUkpHdGFIUHdwTk04bWc1Snc0V3c?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "NevisPages.com",
+   "country": "CB",
+   "type": "news",
+   "source": "cb-st-kitts",
+   "published": "2026-12-27T23:12:22+00:00",
+   "fetched": "2026-12-31T16:30:47.923852+00:00",
+   "visas": [
+    "st-kitts"
+   ],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
   },
   {
    "id": "5452f04408cc4554",
