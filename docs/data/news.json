@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:48:07.600654+00:00",
+ "updated": "2026-12-31T14:55:34.366117+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 38
+   "count": 37
   },
   {
    "id": "au-travel-vn",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 39
+   "count": 40
   },
   {
    "id": "nz-travel-vn",
@@ -472,7 +472,7 @@
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-skilled",
@@ -489,8 +489,8 @@
   {
    "id": "au-graduate",
    "name": "Google News – Úc – 485 · Tốt nghiệp ở lại làm việc",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-investor",
@@ -508,13 +508,13 @@
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
    "ok": true,
-   "count": 12
+   "count": 13
   },
   {
    "id": "au-citizenship",
    "name": "Google News – Úc – Quốc tịch – Thường trú (PR)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-chung-1",
@@ -525,8 +525,8 @@
   {
    "id": "au-sheet-chung-2",
    "name": "Sheet – Úc – Chung các loại (2)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-chung-3",
@@ -568,7 +568,7 @@
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 23
+   "count": 24
   },
   {
    "id": "us-eb5",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 27
+   "count": 26
   },
   {
    "id": "us-visa-bulletin",
@@ -705,8 +705,8 @@
   {
    "id": "ca-pr-citizenship",
    "name": "Google News – Canada – Thường trú (PR) – Quốc tịch",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-sheet-chung-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 35
+   "count": 33
   },
   {
    "id": "eu-golden-visa",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 37
+   "count": 36
   },
   {
    "id": "nz-smc",
@@ -886,7 +886,7 @@
    "id": "nz-family",
    "name": "Google News – New Zealand – Bảo lãnh gia đình · Parent Boost",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "id": "nz-residence",
@@ -904,7 +904,7 @@
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -986,6 +986,317 @@
   }
  ],
  "items": [
+  {
+   "id": "aa0dfb985bd54951",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia to require new visas for international students switching institutions - Punch Newspapers",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZ0Y5SUJ5QzRva29RWlp1cjZqNjNOZEdaTGFVQmpuTG04cERSZEpyUDNQMXBNeHA1VFRtdEItR2tadUhSWUhxWlVFVndfWG9vYmJsQ3YtUEppUXpydVVtRGtMdTlINl9YSWYzMU9LdnY5TVNXcy0wbzVmMmQ0QTExOUtNUVhEeDZMX0FndmNEa1YtM2JvYWxvdV9rc3ZTWlptRjJvOFNuckI?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Punch Newspapers",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-31T14:37:30+00:00",
+   "fetched": "2026-12-31T14:55:34.366117+00:00",
+   "visas": [
+    "student"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "f03e8ff28183d70b",
+   "src_group": null,
+   "src_country": "US",
+   "title": "A Jamaican man entered the US on a tourist visa in 2004, married two American citizens and faced allegati - The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMiigNBVV95cUxOV3RMdzVuaEVMTzFHaEQyVmVhSnJFWEVsT3pES193RDVCSmpSNUV6VG5JeHJWcUVHcmZuZFRZLVk3a1RmNW1nRm5oOWg4QTFGNkVUSFNqMzN1UHdKMm9VOW5oMTlqblFsaHRZRGxmaS1reHJvUENQZFVHdEZSWno4b09tUmRVZm11b0RQVXMxb0JtSy0wbW5vY3NZUEdtZnZDcVpPaFdSbkhZRUlGQWZUVzVDOS1VOEdVVUtMVlFUTTRpczdYYVVGTFBEYVBGWHRJa1F0OGVNNHhnSkZsYmZQT2ZFVzZ2QUVoVVltUHNUcTNrRmJtYkxUMmlQa2RuazkxRVVORVBBTWJ4dmhlQmtERHpmSUJUc2w2bXJWS2dvRzlBR2ZJOHFUMjFzbmtfM09OczloVGQxcldRNHZvUjNZQzc0MjNGak5MQ0JWUTJTX0lfQUVoRXFSNTBKZlprR0tfZTVsS0Y2VkhGUmFlTlVqQ185bWRIMnNRM1luenR5WURJVEpqR0xtYkt30gGPA0FVX3lxTE5sd3VYVHI4QWs3WXRWeGl5c0VzMThkaDFQMEQ4M1otMDdpZ1RXTUlXbjBKaUY3a3FIb19fNmV5MzFQYy1vd3ZNZU9WVUpCRUdzeURYdUg1dE91cS1JSWI0c281YlVod2cwU1B5Qkk2QjRiY3lHVFY0XzdySHVvQkFjdlV3UnJ6MTZKZkREVkU4akVNcXBHS1dwbEVWVTQxZEpXVVJmSU1KLW5RN25zbDBVb0o2N2lReF8zT29EU3B4anREOWtyLUNpTmtQZEFyaFc0czM4WElwTlZhcktKcEVuUkFCbm5TZG5VaVBPcDVHVnJ5UnpLRmdmSnZhOVRxSkYtakxaejNNbXNRQjB3NjRDMFdxNGhNZHJMbWJqYmlTS0U5alB4NzVZZC1ZU3FyVzZ3T21UX2JRQ2tuNFVyVmhIMkk0UWluRTJMcEkyZjQ5VW5nUG1kcXh4QkJoVXhneDZOUkNhQU1oOEY4MWwwRzhubmdpQjZ6QmF5QWlIMHlpdVU0UVdrSjBjSk9hU1Jicw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Times of India",
+   "country": "US",
+   "type": "news",
+   "source": "us-visitor",
+   "published": "2026-12-31T14:25:00+00:00",
+   "fetched": "2026-12-31T14:55:34.366117+00:00",
+   "visas": [
+    "visitor"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "d9feab1c36dfc828",
+   "src_group": "chung",
+   "src_country": "US",
+   "title": "Green Card Rules Tighten in 2027 as Agriculture Awaits H-2A Reform - Ag Bull Trading",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRnpnajhCWmVWTzBmX0prZmtPbzVDNEVtLTRJREFXR1pEbWJPa0doRWlveDNjT2ZzclNnLUVuVjdyMUJJdlJLd2t0d3AxSm85REtuRG5ZV2hfcFhhcEcwYmdBRGc2ZU14OG5HZG1MSW9CUldLRkktQkt6VWxTTEtoelBEQk8zUEh6empOVFMzS19hcG5T?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Ag Bull Trading",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-chung-1",
+   "published": "2026-12-31T14:04:10+00:00",
+   "fetched": "2026-12-31T14:55:34.366117+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
+  {
+   "id": "9a34ee0b0e0be1b7",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Sea Deaths of Refugees and Migrants Rise as Crossings Fall - The European Times",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMlpOaXpIcFYzUG5NYmU0UmFuUUxTcFdUeU0wazhJeE14Z0Y5OHFyOEthOHBqMnNHT0cteEdfNHl0cThEMzhJQ2VRMms4ZXVYV3RyNldxSm5XRGVYaGlHc3FxdUZUdFJpdFllMEdKNTlXaGctRFpQWmhGbnJIU3hwSDRaTnVZcXRBcTRULQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The European Times",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-family",
+   "published": "2026-12-31T13:58:19+00:00",
+   "fetched": "2026-12-31T14:55:34.366117+00:00",
+   "visas": [
+    "asylum-policy"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "e96206ccb49d48e6",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia Announces 2 Key Updates For Foreigners Applying For Family Visas - Legit.ng",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNb2xXN2x4SHhlZVI2WEFDWTdCT1k4WmYycTZTRXkzV3dqVFRBYzh5WWhnc1NnZ0N6bTJJdXVINTJGcmFacTVPZnJubVdNUnpoVzdiR0dhNUczMjZOY2JkNmpmWk1qRXZUV0NIWDNMOU11a25ES2ZkNG9qZDZUZ29qVUtJaXYxV1E5QWVSZHJDS2RXbnZBbnNwWmxVLXZRR05SWG8tbQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legit.ng",
+   "country": "AU",
+   "type": "news",
+   "source": "au-parent",
+   "published": "2026-12-31T13:52:45+00:00",
+   "fetched": "2026-12-31T14:55:34.366117+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "b02a8172aa8a074e",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Migration battle was foreshadowed in 2006, cabinet records reveal - AFR",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPc0Z6eVhjT0tpVTBXMnhxQzdMY2tUM3ZkcUwxcHozTHdpRFduUG9MdGFOSm9COGlZRnlVNUJNT1UycnYzRTRJNEJCVjJJQm9oeTRDcTdLU0ZYcHZXR0tNam5vSmVPR2NsU1hYR0Z0UVFVZGNoajF1QjZSbEVtZm1PNmctdHJhdlZhMTkzSGptQVQ4THVOdHl2R1VIOXNJakxCMXluX0JmcExzSVc3bUdORGZtZGE1Zw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "AFR",
+   "country": "AU",
+   "type": "news",
+   "source": "au-skilled",
+   "published": "2026-12-31T13:00:00+00:00",
+   "fetched": "2026-12-31T14:55:34.366117+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "72a0b44a0a9fd2b3",
+   "src_group": "tay-nghe",
+   "src_country": "CA",
+   "title": "Canada LMIA Approvals Fall 35.1% in H1 2026 Ahead of Jan 8 - ImmigCanada Immigration Consulting Services",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQX0RMZVE0Z1ZSM1FaSkQ0eVljcko1dS0xT1JPTmt6WjFTTjQ2LU1Mb0g2QXBzR05fM2ZtLXRBV2hHN1I1ZnFFMG5fZWl0NGxZYnZTLW9pLU9TZmp1SlFObHduR1hDZGpoNnY4OGhJTjA5Zi13WDc2S3VPRm1NaGFibTZqbldBMnhyWTJzSWM1bXk2TzJFMmhYbGF2ZFk?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "ImmigCanada Immigration Consulting Services",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-tay-nghe-2",
+   "published": "2026-12-31T12:58:44+00:00",
+   "fetched": "2026-12-31T14:55:34.366117+00:00",
+   "visas": [
+    "work"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "8f15e0977d27474a",
+   "src_group": "chung",
+   "src_country": "CA",
+   "title": "Canada's rural immigration programme depends on a job, and it isn't a straightforward process - Firstpost",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQk5OYVBGT05KampIYXlQWlk5TUZBR0k0U3BxOVJKb2JOOTlPZDNDLWMxU0RTa0p6a2ZCaEY2SGJvMklOaW4xY19HMGpkcW5ya1hKaTFVZ0ZtR01vZ21SUjRPMUtmc0t3S2FXUk9kc21QUmFOaVFWdnQtbmNJbUF5aUp2NXJkTGxWNGpGa0VDSFNEMnJRYVpDbjk0MXlfZjQzMkRtbEpHTmhhcHNMcUk4WjZ0d0sxQnVSSEc5MDZWMTJMQVE5Y3NCczVNRVpkcE5pdXVudkVLTE1MbkJ5cVRLWFRMemhBYVXSAewBQVVfeXFMT19zdTFpcWNEUjFmOEZhZzZkemhfR1FLSmRyc1ZOZENuM2ZLZXRTZUZnX0R2MnVyNVVxdjBaeWlFcXE1ZEFSeGF3d09QaVRfNVBKQk12aU1acThDZ0pRVDJYYWwzZFpTdlprQTdFNndMT0RNMVJINXNJZWdVdlVzSklScXVUd2VHdkZLRFlJYzRCMWthUlJnTklEZDBEWDFwd18wSmh6V0VNNkw2czE1YUlkN2RiOXRWS250RUh1bDJWYXR3X3I0aEdURnhDcXlZeC1Zc2IzVWkzS243aElTX0E4cHFXeTJTeVZQN0o?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Firstpost",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-chung-1",
+   "published": "2026-12-31T12:53:25+00:00",
+   "fetched": "2026-12-31T14:55:34.366117+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "85244a3d9403ba3a",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Express Entry 2026 Year in Review: 73 Draws, 168,227 ITAs, Zero General Rounds & 2027 Single-Program Proposals - ImmigCanada Immigration Consulting Services",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeUxLMEFidE9DLWFCTTN2X2VieHoxVktrYUhXUE1URXJWTXdqdHJyM3pMQmQ4d3F4THVSdEtxTnhFaGhfazJHcmk2eE5LQThzWU15ZXJqbHZXOGxjdXVhQUViSW1XdVMzbjZGN3RjYVBPcVFWUTRuVC1EdGJFU19FNkJDa0VWWUJPUmhhOWhyRzF4Y1NCMEI2Rk1NS2ZoYzQyVGZmS0dXenlELXhCdWplTG1XQ1hsX0RLTVoyMFBkbHBHOEYtUTRCMw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "ImmigCanada Immigration Consulting Services",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-express-entry",
+   "published": "2026-12-31T12:28:39+00:00",
+   "fetched": "2026-12-31T14:55:34.366117+00:00",
+   "visas": [
+    "express-entry"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [
+    "ca-express-entry"
+   ],
+   "si": true,
+   "score": 4.5
+  },
+  {
+   "id": "1b6927cd408228ea",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Portugal Gives Golden Visa Investors Their Own AIMA Channel - IMI Daily",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWlpoVkI2Ml8wanhHRzE1NV82QXZUZThURnhSUXE5UW85eF82Wjg4VVI2WlJzVjVzbl82Um9lbGVKQVc3ZDc4dnE4S0Q4QlNWVXBjX3lRQWZ5QzlhaWN3OVZXR0p5bzFQRURkQjBLS3NTUEZud3loQ1dGOFFFb2FkZA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "IMI Daily",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-golden-visa",
+   "published": "2026-12-31T11:45:51+00:00",
+   "fetched": "2026-12-31T14:55:34.366117+00:00",
+   "visas": [
+    "golden-visa"
+   ],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [
+    "eu-golden-visa"
+   ],
+   "si": true,
+   "score": 2.0
+  },
+  {
+   "id": "a03c9ada35833ce2",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Argentina Says CBI Applicants Will Need a Schengen or US Visa First - IMI Daily",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcnVNYzBTdFhYUkRrdW10TFhGdjhtUVRieEFFN0hiQUZJVnBzeVVLbGFWaUZuRl9ic0dEbVdhVUJjSUpyX0NhZGhMblgwZUc4eUJlX3J2XzkyVmZBanQ4S2pZTUhEZlFkX2J6ZGtwX3Q4NDZXdGl4OHJIUzdlSGFBSTV6dkRiWjBPNlE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "IMI Daily",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-citizenship-investment",
+   "published": "2026-12-31T11:04:16+00:00",
+   "fetched": "2026-12-31T14:55:34.366117+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [
+    "eu-cbi"
+   ],
+   "si": true,
+   "score": 0.5
+  },
   {
    "id": "403a1dfdc31063db",
    "src_group": null,
@@ -2617,6 +2928,35 @@
    "score": 6.0
   },
   {
+   "id": "92653f3c3286487d",
+   "src_group": "chung",
+   "src_country": "AE",
+   "title": "Indian Passport Renewal Delayed: Can a UAE Driving Licence Be Renewed Without a Valid Emirates ID? - Hassan KOHEN",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcTlqTkFyaWVyWXNLQ2h6Z1pKSGRVdHlMc1NWYXFBdTM4Nkw1ZXBwNl84NHMybTBuc2hyeEV6VTRhMWNJLU41U1NIQWFRM29uUkVDQ21TSWhoT1J2U1d2UG5CNGJ1NmdtUjF4TndCbEJETmRXWWdaM0JoVE95bS1za2hmNnA3THJuLWduX0RlQjlBMmQ2N1VjUHEzZXhMaGxZRFkyeXRQU0xuUQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Hassan KOHEN",
+   "country": "AE",
+   "type": "news",
+   "source": "ae-sheet-chung-1",
+   "published": "2026-12-30T17:25:12+00:00",
+   "fetched": "2026-12-31T14:55:34.366117+00:00",
+   "visas": [
+    "residence"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "6cc6a14812f30bbd",
    "src_group": null,
    "src_country": "US",
@@ -2864,6 +3204,33 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "8844ba6542010e70",
+   "src_group": "dau-tu",
+   "src_country": "EU",
+   "title": "2026 Global Migration Rankings: Firm Models and Comparison - EIN News",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNN2ZpWkZ3LVJyYWpzOUVmYUFxVTJvVTdYYjBHZV9jX2NxOXg3bXFPSFh1OGFhYllJY1NUNDBmSTI2UWxZQUo2a2MySFZuckVkdlVYZzlXNUVFbTJESEp1YnQ1VUd2aUxWVWRGMkYzcUdIREY0STlNVFFRdEF5cm9jWWZTaUJFdmJOMWtBX202SHB6Qkl2cWh4ZmQ1QS1udHJG?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "EIN News",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-dau-tu-1",
+   "published": "2026-12-30T13:00:00+00:00",
+   "fetched": "2026-12-31T14:55:34.366117+00:00",
+   "visas": [],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
   },
   {
    "id": "16224612afe5ac9a",
@@ -14011,6 +14378,33 @@
    "direction": null,
    "prio": true,
    "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "71bb99b3721f3ef1",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Beijing Tax Authority Tells Wife of Property Tycoon Pan Shiyi to Declare Offshore Trust Income - Yicai Global",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVmNha0lBSXFTM3BYV3lCdjFrb3AxZVJCTXpfY0hudXdwb2pPeC1XZEFUV1FRbUJBZjVhOUhRSmlFNUpabTZkaWJhXzN6WkhaMDVYOW9vdEJfTUsxSkdsaEE3bzRZcEtuZFM3bXF5ZmFmcm1yVFU1Rk9YLWFsdUJKcnZnLWZWeHpOX0xjWVpQNkliVEJHX3VKbUdZZ2w0WGZEaEw2eUUzelRlUGtLUnFqZERCdElJOHNkRldUY2ROUUFqdndqN2g3ZHY2ZThLM3BDMU41YTRSUQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yicai Global",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-1",
+   "published": "2026-12-24T13:01:25+00:00",
+   "fetched": "2026-12-31T14:55:34.366117+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
    "programs": [],
    "si": false,
    "score": 0.0
