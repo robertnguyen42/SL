@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:16:22.083036+00:00",
+ "updated": "2026-12-31T11:48:07.600654+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 39
+   "count": 38
   },
   {
    "id": "au-travel-vn",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 40
+   "count": 39
   },
   {
    "id": "nz-travel-vn",
@@ -621,8 +621,8 @@
   {
    "id": "us-citizenship",
    "name": "Google News – Mỹ – Nhập tịch – Quốc tịch",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-visitor",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "us-sheet-khac-1",
@@ -705,8 +705,8 @@
   {
    "id": "ca-pr-citizenship",
    "name": "Google News – Canada – Thường trú (PR) – Quốc tịch",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-sheet-chung-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 33
+   "count": 35
   },
   {
    "id": "eu-golden-visa",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 24
+   "count": 30
   },
   {
    "id": "eu-student",
@@ -904,7 +904,7 @@
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -1394,6 +1394,31 @@
    "source": "nz-en",
    "published": "2026-12-31T05:51:17+00:00",
    "fetched": "2026-12-31T06:30:09.866105+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "82f30984491fecc1",
+   "src_group": "khac",
+   "src_country": "EU",
+   "title": "Donald Trump - Latest news, photos and analysis of the former US President - The Mirror - Page 70 - The Mirror",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzYTRsTTNrS2g0QTB4dE9sWnNZZm1sQzlZbFM3MG9KaldKd2F0dlNsZi1mNm5lRHJMQ2RXU0gyMUxSb0ZRY1BvMWY4SjFqVDNpOEFGdDRCOGZTVzlwTXpseGZZeTNzaHVMVE1HVXIxcw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Mirror",
+   "country": "US",
+   "type": "news",
+   "source": "eu-sheet-khac-2",
+   "published": "2026-12-31T05:48:28+00:00",
+   "fetched": "2026-12-31T11:48:07.600654+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
@@ -6613,6 +6638,33 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "7bb71d9c72cc8567",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "Albanese calls for de-escalation as DFAT issues Cuba travel ban - AFR",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQU5tUndoa2doTEhnSHkyZzJhLXVTM21oSnloUzI3RGk4MTlrS0R6TDdFQURPbFQyVzhiNmlFTXdRRXhYSjFQY3BDdnNCalNXMDFJR3NSQUlVNVV6OE1BdDkteHJrS0I1alNoMHFzdHBFUlAtcnN0S1JGMXl0VER6aGxTUWJ1c01zWkplYlZSUklJWlAxT3BSNDYwN19SaEhac1JLNzB1TTNyZDJIWFRzdmVjOC1UaXhWZmRtdUNSdw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "AFR",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-29T01:38:00+00:00",
+   "fetched": "2026-12-31T11:48:07.600654+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "64667f946a036a80",
@@ -29859,6 +29911,37 @@
    "programs": [],
    "si": false,
    "score": -1.5
+  },
+  {
+   "id": "8a01db7ac663cf57",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Global Immigration Partners PLLC Releases 2027 L-1 Visa Guidance for Companies Expanding into the United States - Abilene Reporter-News",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQSFlEdWJqQm5zU1JkU194OEhDY0lpcjlCSnhPYjZZX2hHNWNmVEFsYS1COTVPOUZyQ0g4U0NncGo3dXFvc0h4dmd3TEN3NHh4MWdKZ0ZoVmQxT2dpLWdYdjJZS0RzWC1JVHIyNXRNZDBkbnpPSEY4dTVRMUxXb1NBUzM1SUNKSXpRSldlR1BpTUt0ZkYxS3VfbHVab1pUdWdSZy1oaHVzSzE4bWZFV0I3ZmdYUE1FSm5UVV9kRHRrT3ZnUEdJalk2cG1sejNqMFR0ZE84QUpBS2stcFM3eWdSMk5Nd3hKUXVncnFESjBwZXpybG1wUHIweG9qYjU?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Abilene Reporter-News",
+   "country": "US",
+   "type": "news",
+   "source": "us-l1-e2",
+   "published": "2026-12-19T08:00:00+00:00",
+   "fetched": "2026-12-31T11:48:07.600654+00:00",
+   "visas": [
+    "l1-e2"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
+   "prio": false,
+   "tier": "press",
+   "programs": [
+    "us-l1"
+   ],
+   "si": true,
+   "score": 4.5
   },
   {
    "id": "8c3918955c8d8e60",
