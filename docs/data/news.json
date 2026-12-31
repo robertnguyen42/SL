@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T07:02:07.840117+00:00",
+ "updated": "2026-12-31T07:33:55.861695+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -568,7 +568,7 @@
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 24
+   "count": 23
   },
   {
    "id": "us-eb5",
@@ -591,8 +591,8 @@
   {
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 7
   },
   {
    "id": "us-student",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 29
+   "count": 27
   },
   {
    "id": "us-visa-bulletin",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "id": "us-sheet-khac-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 36
+   "count": 40
   },
   {
    "id": "eu-golden-visa",
@@ -904,7 +904,7 @@
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -970,7 +970,7 @@
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
    "ok": true,
-   "count": 24
+   "count": 25
   },
   {
    "id": "cb-dominica",
@@ -986,6 +986,33 @@
   }
  ],
  "items": [
+  {
+   "id": "db545c80f829b32d",
+   "src_group": "tay-nghe",
+   "src_country": "US",
+   "title": "2026 Immigration Year in Review for Indian Nationals - New India Abroad",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeEtuRjVRQ09QdVhyd24wN1lvd1V3dWR4MHVwT1dqZHA3c3hHZ09OWmxwVHRsMnZ2UVdDRzhncDZiSXFxa21kb04wdTBVcnM0V0U3RzFOOEVwRms0QzZiaFBNT1dNeW1iSE1aVkM5cExQUDRveUhoT2k3NXpvZEV2cldfaEh3SGxqQzFvUzVzRmlqc0xhSW1mVEFkN0xzR2ln?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "New India Abroad",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-tay-nghe-1",
+   "published": "2026-12-31T07:17:34+00:00",
+   "fetched": "2026-12-31T07:33:55.861695+00:00",
+   "visas": [],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
   {
    "id": "0e20a35a78dd0d9c",
    "src_group": null,
@@ -1634,6 +1661,35 @@
    "programs": [],
    "si": false,
    "score": 4.0
+  },
+  {
+   "id": "f2e609e18eff9cc9",
+   "src_group": "chung",
+   "src_country": "US",
+   "title": "Can ICE arrest you at your green card interview? Yes, and a Long Island couple was detained at theirs - Nacionale",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcThsOVhjV0VSd2RoclUwRjNoYXZiM2NJcjlEUW1BSzNXTHprOFhxU2ZfQmxPUG0weUV2RXhFM1AxbUVSZk1YQUt5cHhTMUExZDZJeVpOZHFNc0JKbzM0R01UekRXeG13WmN0MkRCNkZMT25MTzY5ckhOeHc3NkJtNGctdG02Zi02Y1BLTkM5U2tRSlh4UFhRRFMzVENFdDFFTzhoQkVpelpqSlRlR1VSVjZqV1NpUnNrUlE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Nacionale",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-chung-1",
+   "published": "2026-12-30T21:26:55+00:00",
+   "fetched": "2026-12-31T07:33:55.861695+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
   },
   {
    "id": "5287464b4fa70950",
@@ -3055,6 +3111,33 @@
    "score": 0.0
   },
   {
+   "id": "52cca0cc280eae7b",
+   "src_group": "chung",
+   "src_country": "CA",
+   "title": "A court had to tell IRCC to make a decision - unpublished.ca",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NaHFJekpNTmtVUFN1V1pueVhFTGtsLUJibjVKMEFGZVVYVS12Tzc2eWlTcW1CbXpSSlIyY2FIY2JWMzRWVjZKRW1vWHJzUTdrbXcxRG9aSEJaaTFORnR2SHBtaFVEcXNNSU9yc2ZnNElLS2Z6QW1UWWZKTnlGMjA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "unpublished.ca",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-chung-1",
+   "published": "2026-12-30T07:44:36+00:00",
+   "fetched": "2026-12-31T07:33:55.861695+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "4adeaa029b431b9c",
    "src_group": "khac",
    "src_country": "CA",
@@ -3540,6 +3623,35 @@
    "fetched": "2026-12-30T09:47:13.788618+00:00",
    "visas": [],
    "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "e8272b12590519ef",
+   "src_group": "khac",
+   "src_country": "CA",
+   "title": "Medical call dispatched near Eta Street in National City, National City CA - NewsBreak: Local News & Alerts",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNERUNEl4anQ5TTE1MmFHQmRvLVhySTR2VG9qREJHaW15TUFkLXExaDk5Wjh4TVRaYzk4T0J3ZnBsVE5UbHhNRUlDWkJpYmFQSlVjNjcxUW1yem5DZ1RJSjhFMmFTLVR2RjBzZ0w2TFFKZHQ1STU5N0RSS2NHbkJvU0JxRVlwaWhNc0lwdFZwOW5CZi1sU3dGUzVIbkc4SjFvOXBvVTgyQl9HT0tkaHpmbkxybVh0SzNNc0N6MjhiWU5JaGRuSGJUeDBiWUlGMFI5Vnc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "NewsBreak: Local News & Alerts",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-khac-1",
+   "published": "2026-12-30T03:33:29+00:00",
+   "fetched": "2026-12-31T07:33:55.861695+00:00",
+   "visas": [
+    "visitor"
+   ],
+   "groups": [
+    "khac"
+   ],
    "lang": "en",
    "policy": false,
    "direction": null,
@@ -5191,6 +5303,31 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "ffce99cea817e60b",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Where Over-65s Get Residence Permits in Europe: Spain Now Issues a Third - IMI Daily",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3cm5SUURsUW5QdmM4MzF5M2RTQXRNZHNtMndzdUlXWkE5UmpLRUVxVl94WGlybHhGZjV1N2RVanVtYnd2Wm91WlFacXVKMHVGQXd5WDJDbDd3dTZadms3Q1c0eUo2djBKRUNNa3pNbHBHbDNReWc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "IMI Daily",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-family",
+   "published": "2026-12-29T12:40:00+00:00",
+   "fetched": "2026-12-31T07:33:55.861695+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": -1.5
   },
   {
    "id": "9180abd4d49eee12",
@@ -90802,6 +90939,37 @@
    ],
    "si": true,
    "score": 2.0
+  },
+  {
+   "id": "1a8a8eb6308925ff",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Spain Digital Nomad Visa : 2027 Complete Guide - Get Golden Visa",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IODI1YU85VzBRYTBuUnl1R01YUVpvZE1Hb1ZqNTFwVGlSblJIZE5QU3VpaFp5elRXMm5rSXhudm5sNFdlejlLdFpxX0dOWXI1cmEwam1DYWZmWFQ3Q0VJ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Get Golden Visa",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-golden-visa",
+   "published": "2026-12-02T08:00:00+00:00",
+   "fetched": "2026-12-31T07:33:55.861695+00:00",
+   "visas": [
+    "golden-visa",
+    "digital-nomad"
+   ],
+   "groups": [
+    "dau-tu",
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "964503d4125d57ad",
