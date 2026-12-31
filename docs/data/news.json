@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:12:50.854941+00:00",
+ "updated": "2026-12-31T10:44:36.027907+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 37
+   "count": 38
   },
   {
    "id": "au-travel-vn",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 39
+   "count": 40
   },
   {
    "id": "nz-travel-vn",
@@ -459,8 +459,8 @@
   {
    "id": "ae-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch AE",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-skills-in-demand",
@@ -496,13 +496,13 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 17
+   "count": 16
   },
   {
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
-   "ok": true,
-   "count": 14
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-parent",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "us-sheet-khac-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "id": "eu-golden-visa",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 31
+   "count": 30
   },
   {
    "id": "eu-student",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 38
+   "count": 37
   },
   {
    "id": "nz-smc",
@@ -904,7 +904,7 @@
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -927,8 +927,8 @@
   {
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
-   "ok": true,
-   "count": 9
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -1099,6 +1099,35 @@
    "score": 2.5
   },
   {
+   "id": "8a6b46959e254128",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "At 100, Indian veteran finally gets Australian PR after a long wait - Indianweekender",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQanBaSXdJRTRrR0JRcEdTX0M3eWFYT1d2RXhnY010UFZpZW85cmVLQXBHdVlxeERnNFZ4QXg5UFMybjE2Z2xESmVnR2huY1pkdXI2c3pWcVNKQ21SUTh0T0M3dXlKVS14cG5TWHNaOHdSSm9yQmdtcFJxZ085U214SDhNWXMzUnVOc0NzSEhMeTAwMTI4R2RkV0tHaFhDSEtCZnpueHdXTl9rZDBTOElyNlFreXhjTzFC0gG4AUFVX3lxTFBqcFpJd0lFNGtHQlFwR1NfQzd5YVhPV3ZFeGdjTXRQVmllbzlyZUtBcEd1WXF4RGc0VnhBeDlQUzJuMTZnbERKZWdHaG5jWmR1cjZzelZxU0pDbVJROHRPQzd1eUpVLXhwblNYc1o4d1JKb3JCZ21wUnFnTzlTbXhIOE1ZczNSdU5zQ3NISEx5MDAxMjhHZGRXS0doWENIS0Jmem54d1dOX2tkMFM4SXI2UWt5eGNPMUI?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Indianweekender",
+   "country": "AU",
+   "type": "news",
+   "source": "au-citizenship",
+   "published": "2026-12-31T08:37:09+00:00",
+   "fetched": "2026-12-31T10:44:36.027907+00:00",
+   "visas": [
+    "citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "ff7a7cb5dcd2bae5",
    "src_group": null,
    "src_country": "AU",
@@ -1259,6 +1288,37 @@
    "programs": [],
    "si": false,
    "score": 1.5
+  },
+  {
+   "id": "ac50cd23bf33b4af",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Hungary to End Its Golden Visa Programme on January 1, 2027 - logos-pres",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPN2RyMlpybDNkbUNlYzZCM3V2alo1YW1zb3hTZTFHUWMzOHdpelJTdjlYY0cwSE9ReWk2czVSQTdYUmwyWlgzbTlCY3h4V2V5dUJvc2JPMC1BRzd3eXdTTnJnd1pVcER2RjU5S1FDbHNralJZekQwSU56Z3ZLdW9GbkI2X0tLYm9GcjVKR3RRbw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "logos-pres",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-golden-visa",
+   "published": "2026-12-31T06:00:32+00:00",
+   "fetched": "2026-12-31T10:44:36.027907+00:00",
+   "visas": [
+    "golden-visa"
+   ],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "eu-golden-visa"
+   ],
+   "si": true,
+   "score": 6.0
   },
   {
    "id": "0e20a35a78dd0d9c",
@@ -4187,6 +4247,31 @@
    "lang": "en",
    "policy": true,
    "direction": "noi",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "5a9a54923c35fb58",
+   "src_group": null,
+   "src_country": "US",
+   "title": "USCIS Enforces 10-Day Address Reporting Rule in January 2027 - cwibc.co.id",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fVmd6UFBLX1BQQ2M2eHExOGxxby0ycHg5X0FiVlphNE0za0pGdXBIQ1lTeEY4aGkzcFViYWRuaU12RFAzWkdSb2JsRTBLODV5bFB0NEF6RjN4cS1rRXlSQkhmd1JuZUREYXpN?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "cwibc.co.id",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-30T00:09:51+00:00",
+   "fetched": "2026-12-31T10:44:36.027907+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
    "prio": false,
    "tier": "press",
    "programs": [],
