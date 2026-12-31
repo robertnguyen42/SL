@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T04:22:38.618386+00:00",
+ "updated": "2026-12-31T04:54:23.891989+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 40
+   "count": 39
   },
   {
    "id": "au-travel-vn",
@@ -406,7 +406,7 @@
    "id": "ca-travel-vn",
    "name": "Google News – Du lịch CA cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 2
+   "count": 3
   },
   {
    "id": "eu-travel-vn",
@@ -519,8 +519,8 @@
   {
    "id": "au-sheet-chung-1",
    "name": "Sheet – Úc – Chung các loại (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "au-sheet-chung-2",
@@ -646,7 +646,7 @@
    "id": "us-sheet-dau-tu-1",
    "name": "Sheet – Mỹ – Đầu tư (1)",
    "ok": true,
-   "count": 2
+   "count": 1
   },
   {
    "id": "us-sheet-dau-tu-2",
@@ -700,7 +700,7 @@
    "id": "ca-family",
    "name": "Google News – Canada – Bảo lãnh gia đình",
    "ok": true,
-   "count": 34
+   "count": 33
   },
   {
    "id": "ca-pr-citizenship",
@@ -730,7 +730,7 @@
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 18
+   "count": 17
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "id": "eu-golden-visa",
@@ -838,7 +838,7 @@
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "eu-sheet-khac-3",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 23
+   "count": 24
   },
   {
    "id": "nz-family",
@@ -904,7 +904,7 @@
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -970,7 +970,7 @@
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
    "ok": true,
-   "count": 26
+   "count": 25
   },
   {
    "id": "cb-dominica",
@@ -986,6 +986,61 @@
   }
  ],
  "items": [
+  {
+   "id": "36f9ea78cb3a4127",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Fourth Circuit Reverses Nexus Ruling in Family-Based Asylum Case - immigration-analytics.com",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTXlyMmVzYjlLeE8wdEF3bFlYWWxkSXh4M2JQRDlEUkZueGE5OFItZVdYX0xvRWFTOV9QN25Jd3Bzd2pWSnJEWjFGdms0aGFkc0pHRkhYdERUZFJjb2hyNEtuNmtHdzg3Z1FEbGJqQ1lXZlZyUUQ4T1hsV1NKZlpyM3dSQVJDR3pjZlhVZ1RoemtzOTYwSy1pZUpkZkw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "immigration-analytics.com",
+   "country": "US",
+   "type": "news",
+   "source": "us-family",
+   "published": "2026-12-31T04:22:48+00:00",
+   "fetched": "2026-12-31T04:54:23.891989+00:00",
+   "visas": [
+    "family",
+    "asylum"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "0a92ad3187b92fe3",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Visa curbs hit US, UK, Canada and Australia as Indian student numbers slide - Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUFNtTkk0dXFQREZaWS1SMGZuNF85MFgxckZ4aDRoTkx6RHR6MmU3bkNMbjFvaGNwVE53d2NCUmRidXltYkNreTNZN3N2ZGZ3d2tFSFBvOUV2WjRUN2FBNVV3UXNSZDVKdTVackctelFGQjF1cDlPaUZXRG1mZWt0NnNRNHdBNENLRFFwRVY1ZWxrZE9YMkpralFmanVxbjNEenRVd1Q3V2JKa29FQks5RU9udmhNcGl0Rng1WFNVeDNhQkhBalE4aU1qSDJ2SUxIblA5T05R0gHbAUFVX3lxTE5uLVFsQ1dqQzVrSmZvalN2NXhIaEM2bjBZd1ZzUmlydXhxcnlHVFZBV0E3bzB2emotSlZlazNEa2liRGdNai1FVXhwYVREZXBGN29TWlJydWdQc3dBTkhJcklpQm9CQ2ZXbnNxLUd5bG02RDR2ejN4VVpBRGIzX2h0Wkd5YXIwZ0pudHNMQlhGeFN3dm1vdkRXS0MxX2ZLU2U1UkF3dUc1NXpRUkRwNGZSdE1fRThGbllNSWtzaEtsUUljVUtuem1CMFdSZVZRZDhsOWxYYmpSZV9VOA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Business Standard",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-31T04:17:08+00:00",
+   "fetched": "2026-12-31T04:54:23.891989+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "7e5e7d7300ca3857",
    "src_group": null,
@@ -38649,6 +38704,38 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "0fa991971bbf26a8",
+   "src_group": "tay-nghe",
+   "src_country": "US",
+   "title": "US Labor Department Changes Foreign Degree Requirements for H-1B and Green Card Applications - SiliconIndia",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNQmhCR1RRLVhwSUV3MmlzX1ljbmw3ZjkxalA5ZzdfQmxaY1d0UW85SjFXWjhHa0tUZXZkMV9lel9jM3d3RERLQUlUQnZmSlVrelVKTnk0SklGRjlRdmYxX0dhWWpmSGdlcVBFaEpkOVdjaFVJMm83NzhEUnFNZjVIVGFOcXp1d1liai1IOV9OYUlnVkIxeVFOVGxyOC1NcUNMcnpvb0FLZk5uTlJyaXp5ZFNCSl90bVYtbzRmcTIyZ1BVdnQ1UXh2TmE1bnRuZ1E4Nktvei1MVkRsSGdOWEg5UTRHVzllb2NYNWt3?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "SiliconIndia",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-tay-nghe-1",
+   "published": "2026-12-17T05:51:58+00:00",
+   "fetched": "2026-12-31T04:54:23.891989+00:00",
+   "visas": [
+    "h1b",
+    "green-card"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe",
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
   },
   {
    "id": "36d85c5e14676127",
