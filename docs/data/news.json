@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T02:15:34.461423+00:00",
+ "updated": "2026-12-31T02:47:21.872707+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 38
+   "count": 39
   },
   {
    "id": "au-travel-vn",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 38
+   "count": 39
   },
   {
    "id": "nz-travel-vn",
@@ -489,14 +489,14 @@
   {
    "id": "au-graduate",
    "name": "Google News – Úc – 485 · Tốt nghiệp ở lại làm việc",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 12
   },
   {
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 17
+   "count": 18
   },
   {
    "id": "au-partner",
@@ -508,7 +508,7 @@
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
    "ok": true,
-   "count": 12
+   "count": 13
   },
   {
    "id": "au-citizenship",
@@ -568,7 +568,7 @@
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 22
+   "count": 23
   },
   {
    "id": "us-eb5",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 25
+   "count": 27
   },
   {
    "id": "us-visa-bulletin",
@@ -621,8 +621,8 @@
   {
    "id": "us-citizenship",
    "name": "Google News – Mỹ – Nhập tịch – Quốc tịch",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-visitor",
@@ -651,14 +651,14 @@
   {
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 11
   },
   {
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "us-sheet-khac-2",
@@ -693,8 +693,8 @@
   {
    "id": "ca-work",
    "name": "Google News – Canada – Work Permit · Lao động",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-family",
@@ -717,8 +717,8 @@
   {
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
-   "ok": true,
-   "count": 22
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 40
+   "count": 33
   },
   {
    "id": "eu-golden-visa",
@@ -838,7 +838,7 @@
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "eu-sheet-khac-3",
@@ -886,7 +886,7 @@
    "id": "nz-family",
    "name": "Google News – New Zealand – Bảo lãnh gia đình · Parent Boost",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "nz-residence",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "id": "cb-grenada",
@@ -958,7 +958,7 @@
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
    "ok": true,
-   "count": 39
+   "count": 40
   },
   {
    "id": "cb-antigua",
@@ -970,7 +970,7 @@
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
    "ok": true,
-   "count": 25
+   "count": 26
   },
   {
    "id": "cb-dominica",
@@ -987,6 +987,62 @@
  ],
  "items": [
   {
+   "id": "45f3c477d9984f17",
+   "src_group": null,
+   "src_country": "CB",
+   "title": "Argentina’s US$500,000 passport gamble, seen from Antigua - Antigua News",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObzJUaUlpeW94Rko3QnZCU3lXV2NzMWhoZ2w3VVdTMEFxTTBhSU1wZVAxY0tWRDNlQ0ZGVkMtQ3N5T0g3WF95Y2pWYnlQeEp5aW1LVS1mTjdIOHdzbmlmQTBXbF9naERZakdYZjNJaU9RT3lVS0ZlbGNPZ0x3aTVJWGdWY3lMSktGQ3c?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Antigua News",
+   "country": "CB",
+   "type": "news",
+   "source": "cb-antigua",
+   "published": "2026-12-31T02:33:49+00:00",
+   "fetched": "2026-12-31T02:47:21.872707+00:00",
+   "visas": [
+    "antigua"
+   ],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 1.5
+  },
+  {
+   "id": "e2af32183459aea0",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "An Indian-origin Army veteran came to Sydney on a visitor visa in 2012; Nachhatar Singh has finally recei - The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMikgNBVV95cUxNM0xuSURtckNGU2RBZE5kU2c0Ti11QzkwRHNueUtWS2J0MGdpRDRJazZ5VmdUZ0l0eHZQa25WU3g1VTJHdnA4MDUza0xlU3RwY2ZtLXdiQ0pZbW52aWVHSGJDM0Y2UTFxdWVlT2Q2TjRsYzY0SXZCS0FKaE5oZGtWQjNBdy00ODR0YUREemFqVlVtb0xfLVZITy1nNm5iNFJndDZwTEdjRVJZLXFMT3VrRFRxSTZWX0NscnZORDZRck53SzZveXJXNVl0cXJPX1JLS1dXMTU3RFlTNXJaMkFnckpQQzBWclNEaHJpeGE2cXZaWUNXekkxbWVyaHA4ZlI1a1dHNlByT0tidkxtSmh1ekJhSTNzcG1xbDA0UDZBNXlueGxyRi1WYlcwY2lsdE9IX0ZsZFFiQndXWDlOWTlGMzhUZzBYUVNwamFXZ1FDS2lhcTNEN0RTQWFLWFJTQkFoOFpwUW5PRUV4S0UzWjExX2c0c01TUllIZWo0TVFrUjFCd1Y1TXlOVHF4QlgyS0ZtNlHSAZcDQVVfeXFMUEN3a0Vrblp5VDdhV3VQWjQ2bEdCYVJad3VEek0yLWhQUHMzaXJsLUhlU0dvMDZLTDVudEZDWUlUMjZGTkV6bi1NRzJEVEtBdllkejZ2R282WV9ITFpZU2xfMVRMQlN6bmFGZGNKc1lweHpUNS1jNkc3UDhSSmVWZGhWcFJLUU83bm42Q3d1bm50NHVLSVdITl9wTVI4Rk00YnoxdnFfZWc5Y0NuU1J3Qmt6cDhveWVWbFJuekRiRnQwM21BN2R2all2eDI4d1M3Si1RQXFPNHE2am9VTXBlNkFLak9GZ2Vfa1NkczBBN3V0LVV6QldLdTVWbjBqd19TVXZYa0pzd241cUVWWTR1VUc3ZXdPbS1rSy1MNEJuMzJqNjZVSGptVmlzaU5TbDV5bmRZNENjYkpIb08zUVFsLXE5RnpMeThvclJDSFdROUxzaDQyREdXNEhRc01yZmFVX3Nma2pjTjVDdVJOVFhPRTR6dzBxM1NZaXNuZVlfcTc4UkJxZmxTT3h4RWo0YkgzeERWcUpFbnM?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Times of India",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-31T02:31:00+00:00",
+   "fetched": "2026-12-31T02:47:21.872707+00:00",
+   "visas": [
+    "visitor"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "89c41dcbc4dc7ed4",
    "src_group": null,
    "src_country": "US",
@@ -1000,6 +1056,35 @@
    "source": "us-green-card",
    "published": "2026-12-31T01:46:15+00:00",
    "fetched": "2026-12-31T02:15:34.461423+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
+  {
+   "id": "7563ecd1b9a35fd5",
+   "src_group": "chung",
+   "src_country": "US",
+   "title": "Stranded in Cuba: How Return Rules Differ for Green Card Holders - immigration-analytics.com",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYmtrREV3cmpBTVQ3QTdEVXc3aUlJRTlHeksxVnNYRG9nUWxWc3FZV2dKemtPRUU0dDI0WWtQRWY1WTg0dXF3UjZabXI5VWc2eVUyNXJEQW5seFdqU09JLVdLRURpajNLbU1vMDl1ZUpabVhVbFFSQXhGYzlQQTdoRUw5bTBDVTRuSVJPa29yNmhpQQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "immigration-analytics.com",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-chung-1",
+   "published": "2026-12-31T01:01:01+00:00",
+   "fetched": "2026-12-31T02:47:21.872707+00:00",
    "visas": [
     "green-card"
    ],
@@ -1407,6 +1492,33 @@
    "direction": null,
    "prio": true,
    "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "3ea097a9c3c39e20",
+   "src_group": "chung",
+   "src_country": "AE",
+   "title": "Dubai Unveils Three New Residency Options for Investors - www.siliconindiahomes.com",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUjVWMlRpdlFYRTRoTlRtXy03VTZyWVlyOGhzdVc1SXI4QURtZlNMVWZwaXhoVllNT3kyN2thWi1XX2NXMUJlYVZTWC1WQUc1MW5WaFBqYUhTTGtGdGpUOUNvVkx1TXFENVI0VnQ2STF6ZFRtZjFRQktIVjhrSVdxbkx6SVM4cmVKTnpHa21ianlaU1lLNnRYemdFSjhKMVAtYVlGRTB2dDFlNVl0QWc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "www.siliconindiahomes.com",
+   "country": "AE",
+   "type": "news",
+   "source": "ae-sheet-chung-1",
+   "published": "2026-12-30T20:44:10+00:00",
+   "fetched": "2026-12-31T02:47:21.872707+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
    "programs": [],
    "si": false,
    "score": 0.0
