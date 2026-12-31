@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:08:26.682745+00:00",
+ "updated": "2026-12-31T00:40:14.098723+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -376,7 +376,7 @@
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
    "ok": true,
-   "count": 19
+   "count": 18
   },
   {
    "id": "cb-gov",
@@ -472,7 +472,7 @@
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "au-skilled",
@@ -603,8 +603,8 @@
   {
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 27
   },
   {
    "id": "us-visa-bulletin",
@@ -658,7 +658,7 @@
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "us-sheet-khac-2",
@@ -675,8 +675,8 @@
   {
    "id": "ca-pnp",
    "name": "Google News – Canada – PNP · Đề cử tỉnh bang",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-startup",
@@ -718,7 +718,7 @@
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
    "ok": true,
-   "count": 22
+   "count": 23
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -765,14 +765,14 @@
   {
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "id": "eu-student",
@@ -801,8 +801,8 @@
   {
    "id": "eu-uk",
    "name": "Google News – Châu Âu – Anh (UK) · Skilled Worker, Du học, ILR",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-sheet-chung-1",
@@ -838,7 +838,7 @@
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "eu-sheet-khac-3",
@@ -945,8 +945,8 @@
   {
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
-   "ok": true,
-   "count": 7
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "cb-grenada",
@@ -986,6 +986,93 @@
   }
  ],
  "items": [
+  {
+   "id": "a80becf7b4a61239",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Military Naturalization Explained: Two Routes and a Five-Year Condition - immigration-analytics.com",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUFE1eFJzbnBQX2xqWHZZbFB4V3hFSlRBUERKUlZ3MW9UTV9LVXNqWjJ0TUQxbUVlRlV6Qlo0VHNUY3VWNDFKMWtZeElqXzNqLWcxVmQ3SXZESFJjcExVXzhNX0RFRWRXUk85YnBReUpLczFSdWRZXy1ReTAxbWlHekFab1RCUQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "immigration-analytics.com",
+   "country": "US",
+   "type": "news",
+   "source": "us-citizenship",
+   "published": "2026-12-31T00:12:15+00:00",
+   "fetched": "2026-12-31T00:40:14.098723+00:00",
+   "visas": [
+    "citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "34bc4191b615ab8b",
+   "src_group": "khac",
+   "src_country": "AU",
+   "title": "Indian visitor visa holder Manishkumar Patel gets house arrest, faces deportation over $100,000 stolen Lululemon goods sold on Facebook Marketplace - The Australia Today",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQS2xCTjM4allCY2ZkcEVhVTMwX1MwSmttTDJSXzdmNXNvNHQ2ckJ4QUNBbS1vOUxEQXlVLW1GTW1DN0xuQTFvRHBmay1Sa3BYRW5XT0JieEMyVHc2NW9hWFpDUXNYRTJMZ1hJdUxmbkZpQlNhTUp0cFBwdTNXQUtyUUNqOG9HMDhUaFlyMkhfRmkydjJJNkg3YUM3VlNtWTZBbTFGY3lOUGMtNDEwek9BZkhnVEhybHZvNkt0Q241eGE4MjdqTmZLbGhyeHFoUDMxcnRadmlYVERQYWN2T2U3bGRBekdIanJCN1hnRXVBLVI2bmdpRm1WMDROMG0wdjJadE1NcHcxbHZ3Nmpqb3Zz?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Australia Today",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-khac-1",
+   "published": "2026-12-31T00:10:39+00:00",
+   "fetched": "2026-12-31T00:40:14.098723+00:00",
+   "visas": [
+    "visitor"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "ee8c177c81a5cd16",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "Establishment Labs Holdings (ESTA) Down 3.1%, Now Undervalued? - GuruFocus",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOM2JhbHkzajJPZFZUeUhvc0lGZWFWWmtrY3RpeEhYang1WFVLVUtqaWhrb21Vb3Vyd0V3RmJxdGlkLWNZc1AxMVlreVI0YWI3RGdsQnlWSjM3NTdES1Znb0s2RERlcU1xY0JyalIycmZPa3dBVHVkOG1XNmRwbXRpSlh5VkNiLWIxNmNlS2J0Qnd3eGdMeEZQQU5Obw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "GuruFocus",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-31T00:00:24+00:00",
+   "fetched": "2026-12-31T00:40:14.098723+00:00",
+   "visas": [
+    "visitor"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "ad71da1524e41691",
    "src_group": null,
@@ -1974,6 +2061,35 @@
    "programs": [],
    "si": false,
    "score": 1.5
+  },
+  {
+   "id": "6cd530182e41c6c3",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Protect And Grow American Jobs Act: New H-1B Bill Targeted At Dependent Employers - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOY29JNGdOS2tHZGs0X2ZfVDJ3aW5taEhZSVRuejdhbExLUVVDWnJfdF82eWV2aFE0SXQ1NEQtNVNUdWJ4SWNEWGNNNVFscjRUQ0VjeEtxUWtydHhkcG1hcTB4UDFtS0dycUcwRHFKRDdWdFF5ZGJ2THBPTlZDZFZVb1JtLV9xYkN2b1VPVHB1UG03aVZRVmlMOER5SVBVdkdrdUJoVDZpNXFkMU9Mc2lVdHBFbnctRmRSbW5KQk9LNkFxbmtzN2cwY3RMckNmak9NZXowQVptdVNWcHNN?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal 500",
+   "country": "US",
+   "type": "news",
+   "source": "us-h1b",
+   "published": "2026-12-30T11:30:00+00:00",
+   "fetched": "2026-12-31T00:40:14.098723+00:00",
+   "visas": [
+    "h1b"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "ca2e28976d393b2e",
