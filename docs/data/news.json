@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T09:50:17.575870+00:00",
+ "updated": "2027-01-01T10:22:03.330390+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -327,8 +327,8 @@
   {
    "id": "nz-gov",
    "name": "Immigration New Zealand",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-en",
@@ -352,7 +352,7 @@
    "id": "us-gov-uscis",
    "name": "USCIS – Newsroom",
    "ok": true,
-   "count": 17
+   "count": 18
   },
   {
    "id": "us-gov-state",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "id": "au-travel-vn",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 39
+   "count": 37
   },
   {
    "id": "nz-travel-vn",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 25
+   "count": 23
   },
   {
    "id": "us-visa-bulletin",
@@ -627,8 +627,8 @@
   {
    "id": "us-visitor",
    "name": "Google News – Mỹ – B1/B2 · Du lịch – Công tác",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-sheet-chung-1",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "us-sheet-khac-1",
@@ -687,8 +687,8 @@
   {
    "id": "ca-student",
    "name": "Google News – Canada – Study Permit · Du học",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-work",
@@ -705,8 +705,8 @@
   {
    "id": "ca-pr-citizenship",
    "name": "Google News – Canada – Thường trú (PR) – Quốc tịch",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-sheet-chung-1",
@@ -729,8 +729,8 @@
   {
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 15
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 30
+   "count": 28
   },
   {
    "id": "eu-golden-visa",
@@ -766,7 +766,7 @@
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
    "ok": true,
-   "count": 34
+   "count": 36
   },
   {
    "id": "eu-work",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 22
+   "count": 25
   },
   {
    "id": "nz-family",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "id": "cb-grenada",
@@ -1014,6 +1014,33 @@
    "programs": [],
    "si": false,
    "score": 5.5
+  },
+  {
+   "id": "9987533fa9f4e4bb",
+   "src_group": "chung",
+   "src_country": "AE",
+   "title": "Dubai launches Strategy of Resilience 2027 to strengthen immigration and border services - Gulf News",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNEx6am5TU24wQnBHRmFEb1RFOW9CWHBsYmNkclNkNmt6WG9KMy1lR0R4OFEzTkl6dDNRSkNjUngybl9aS2s3bW9GWjJEZ2t3bW5zZzlDcTF5c3doRzZ4NXFJUEw0QTJjbEVhSTBkSFdBYWRwam52NmI0MmJlZTNBYVFQZEdGY3g4Y3gxckJWaUZOSUFRb3duclZXNVhxVWZpd3FKd1pOcTRFOTRPWVhGU1dJSnA0NWc3SnRxVHl3YnVFdnR6Ny0ySWpPTkNFbUs3UkHSAeQBQVVfeXFMTVRObTg0a1h6Sm5lYWRwZjg2MWFvQmRSS3BOdVVvSENlLTIyU195SUc2cmRDc2RkSV9VcUNUT21uWnRkZzRLcEYyNTNzdnNZWXlLM042c2lKcnEtZzI0QVhxaVZ4NkZlWk1oYVRFMElzTnk2bmhvM1ZMRXpydnBiNHpWaGhPVWN6UVpWZFQxeklLOVhKNWJMVDlKRkQ0TS1NbUJpVDhJMHEzWDhyUFk1SXhuajhLYy0zdGkyVFU2X3dpN3VMR2JLcWZkU01Sa1EtemtlSXJ3WEJHR0ZRcGxtbTRTajNG?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Gulf News",
+   "country": "AE",
+   "type": "news",
+   "source": "ae-sheet-chung-1",
+   "published": "2027-01-01T09:44:59+00:00",
+   "fetched": "2027-01-01T10:22:03.330390+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "659a425b7fca97ca",
