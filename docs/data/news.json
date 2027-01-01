@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T03:17:08.777400+00:00",
+ "updated": "2027-01-01T03:49:02.499791+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -376,7 +376,7 @@
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
    "ok": true,
-   "count": 20
+   "count": 19
   },
   {
    "id": "cb-gov",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 36
+   "count": 37
   },
   {
    "id": "au-travel-vn",
@@ -472,7 +472,7 @@
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-skilled",
@@ -568,7 +568,7 @@
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 25
+   "count": 24
   },
   {
    "id": "us-eb5",
@@ -682,7 +682,7 @@
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
    "ok": true,
-   "count": 15
+   "count": 14
   },
   {
    "id": "ca-student",
@@ -718,7 +718,7 @@
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
    "ok": true,
-   "count": 23
+   "count": 22
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 29
+   "count": 31
   },
   {
    "id": "eu-golden-visa",
@@ -766,7 +766,7 @@
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
    "ok": true,
-   "count": 35
+   "count": 36
   },
   {
    "id": "eu-work",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 15
+   "count": 13
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "id": "cb-grenada",
@@ -986,6 +986,35 @@
   }
  ],
  "items": [
+  {
+   "id": "85216d088a555bdd",
+   "src_group": "chung",
+   "src_country": "EU",
+   "title": "Turkiye Asks Bulgaria, EU to Ease Schengen Visa Rules for Truck Drivers - БТА",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5vVGg4Vm9JX0JPaEpENmtQV0hhZ1BENzk4WW1TaE5aUjZjZ3BVWk5udTY3eDh1UHRCRjN4Y0FDeE5qcjM3ejNyQjNuVUtlR1JydUFNdktWZU0?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "БТА",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-chung-1",
+   "published": "2027-01-01T01:51:48+00:00",
+   "fetched": "2027-01-01T03:49:02.499791+00:00",
+   "visas": [
+    "schengen"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "noi",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
   {
    "id": "1b6c08d45c7ee1fd",
    "src_group": null,
@@ -4836,6 +4865,33 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "8f0ba910a830490f",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "Travel Ban List | Expansion, Map, & Trump - Britannica",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kdkZhWURtUXNGOU5uZEJEanlTUnp1YVpNTmFubG9rbnFWZEZOclBTVGFPZ1lEXy1wU3FiWDNQMl9DX2JzVURubHlobzBHY1Z0UW5QaHNMcFduS3diMnhwMg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Britannica",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-30T08:00:00+00:00",
+   "fetched": "2027-01-01T03:49:02.499791+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "d883dacc7e45a2fb",
