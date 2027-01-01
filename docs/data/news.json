@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:45:12.438908+00:00",
+ "updated": "2027-01-01T03:17:08.777400+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -376,7 +376,7 @@
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
    "ok": true,
-   "count": 19
+   "count": 20
   },
   {
    "id": "cb-gov",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 37
+   "count": 36
   },
   {
    "id": "au-travel-vn",
@@ -490,7 +490,7 @@
    "id": "au-graduate",
    "name": "Google News – Úc – 485 · Tốt nghiệp ở lại làm việc",
    "ok": true,
-   "count": 11
+   "count": 12
   },
   {
    "id": "au-investor",
@@ -615,8 +615,8 @@
   {
    "id": "us-green-card",
    "name": "Google News – Mỹ – Thẻ xanh – Điều chỉnh tình trạng",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "us-citizenship",
@@ -682,7 +682,7 @@
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "id": "ca-student",
@@ -718,13 +718,13 @@
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
    "ok": true,
-   "count": 22
+   "count": 23
   },
   {
    "id": "ca-sheet-tay-nghe-1",
    "name": "Sheet – Canada – Tay nghề (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-sheet-tay-nghe-2",
@@ -838,7 +838,7 @@
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "eu-sheet-khac-3",
@@ -862,7 +862,7 @@
    "id": "nz-investor",
    "name": "Google News – New Zealand – Active Investor Plus · Đầu tư",
    "ok": true,
-   "count": 32
+   "count": 31
   },
   {
    "id": "nz-business",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 16
+   "count": 15
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -4121,6 +4121,33 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "55f9bd55ed3ba1f0",
+   "src_group": "chung",
+   "src_country": "EU",
+   "title": "Argentina Raises Investment Citizenship Threshold to $500,000, Adds Legal Residency Requirement - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yd0k2eTgwYlNvNDhEOHNKYUtES3dFM25VY0ltS0E3eDB4TjBBNkJDX0VWaUs5eDlGcWFUNmI3Mk1pNFZHOHBsYlV4dmRjejFoek1lQUEwUGVDUms3a2Fzd0U4ZmhYTmQxaXlUeVYzaHVyclYxM3c?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "BigGo Finance",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-chung-2",
+   "published": "2026-12-30T12:25:00+00:00",
+   "fetched": "2027-01-01T03:17:08.777400+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "de0f92a996e01eb7",
