@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T06:28:36.593427+00:00",
+ "updated": "2027-01-01T07:00:31.445860+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 40
+   "count": 39
   },
   {
    "id": "nz-travel-vn",
@@ -453,8 +453,8 @@
   {
    "id": "nz-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch NZ",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "ae-du-lich-vi",
@@ -471,8 +471,8 @@
   {
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-skilled",
@@ -483,26 +483,26 @@
   {
    "id": "au-student",
    "name": "Google News – Úc – 500 · Du học",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-graduate",
    "name": "Google News – Úc – 485 · Tốt nghiệp ở lại làm việc",
    "ok": true,
-   "count": 11
+   "count": 12
   },
   {
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 14
+   "count": 13
   },
   {
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 13
   },
   {
    "id": "au-parent",
@@ -513,8 +513,8 @@
   {
    "id": "au-citizenship",
    "name": "Google News – Úc – Quốc tịch – Thường trú (PR)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-chung-1",
@@ -531,26 +531,26 @@
   {
    "id": "au-sheet-chung-3",
    "name": "Sheet – Úc – Chung các loại (3)",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-tay-nghe-1",
    "name": "Sheet – Úc – Tay nghề (1)",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-tay-nghe-2",
    "name": "Sheet – Úc – Tay nghề (2)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-tay-nghe-3",
    "name": "Sheet – Úc – Tay nghề (3)",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-sheet-tay-nghe-4",
@@ -579,8 +579,8 @@
   {
    "id": "us-eb-work",
    "name": "Google News – Mỹ – EB-1 / EB-2 / EB-3 · Định cư diện việc làm",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-h1b",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 26
+   "count": 25
   },
   {
    "id": "us-visa-bulletin",
@@ -615,14 +615,14 @@
   {
    "id": "us-green-card",
    "name": "Google News – Mỹ – Thẻ xanh – Điều chỉnh tình trạng",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-citizenship",
    "name": "Google News – Mỹ – Nhập tịch – Quốc tịch",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-visitor",
@@ -633,8 +633,8 @@
   {
    "id": "us-sheet-chung-1",
    "name": "Sheet – Mỹ – Chung các loại (1)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-sheet-tay-nghe-1",
@@ -681,14 +681,14 @@
   {
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
-   "ok": true,
-   "count": 15
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-student",
    "name": "Google News – Canada – Study Permit · Du học",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-work",
@@ -699,14 +699,14 @@
   {
    "id": "ca-family",
    "name": "Google News – Canada – Bảo lãnh gia đình",
-   "ok": true,
-   "count": 33
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-pr-citizenship",
    "name": "Google News – Canada – Thường trú (PR) – Quốc tịch",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-sheet-chung-1",
@@ -723,14 +723,14 @@
   {
    "id": "ca-sheet-tay-nghe-1",
    "name": "Sheet – Canada – Tay nghề (1)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
-   "ok": true,
-   "count": 17
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -748,13 +748,13 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "id": "eu-golden-visa",
    "name": "Google News – Châu Âu – Golden Visa · Đầu tư cư trú",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-citizenship-investment",
@@ -777,8 +777,8 @@
   {
    "id": "eu-student",
    "name": "Google News – Châu Âu – Du học châu Âu",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-digital-nomad",
@@ -795,8 +795,8 @@
   {
    "id": "eu-schengen",
    "name": "Google News – Châu Âu – Schengen · Du lịch, ETIAS/EES",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-uk",
@@ -825,8 +825,8 @@
   {
    "id": "eu-sheet-dau-tu-2",
    "name": "Sheet – Châu Âu – Đầu tư (2)",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "eu-sheet-khac-1",
@@ -843,8 +843,8 @@
   {
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
-   "ok": true,
-   "count": 36
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-smc",
@@ -862,7 +862,7 @@
    "id": "nz-investor",
    "name": "Google News – New Zealand – Active Investor Plus · Đầu tư",
    "ok": true,
-   "count": 32
+   "count": 31
   },
   {
    "id": "nz-business",
@@ -903,8 +903,8 @@
   {
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
-   "ok": true,
-   "count": 9
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -939,8 +939,8 @@
   {
    "id": "ae-sheet-khac-1",
    "name": "Sheet – Dubai (UAE) – Khác (1)",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-sheet-khac-2",
@@ -951,14 +951,14 @@
   {
    "id": "cb-grenada",
    "name": "Google News – Caribe – Grenada · CBI",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "cb-antigua",
@@ -336085,517 +336085,6 @@
    "score": 2.5,
    "groups": [],
    "tier": "press",
-   "programs": [],
-   "si": false
-  },
-  {
-   "id": "dc5720d2a9f40175",
-   "title": "US green-card crunch deepens for Indians: EB-1 may shut within weeks, EB-2 already unavailable - The Statesman",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZUpyOVl5ZEpEN2hES0Y5c09MRGRENERlRVFEQkNFRW1mRkNOLXg1QkRMOW9pU0ZOT1pYR0ZfbmFqdGtFbV9mcWcyQnZlMlVkaFlVbVlGazR1X0VmM0pIY3BXbFQtTnpsSWhiTzFYeGlJOEFFaHM4TzViTWNjQkQxTHp1dEJ6WE1GR0ZHZmJVWkV6WW5lSWpWZkU5U3l0eUlsc3hvMDVZZmcxT3c1bnZFWjBydk1HMXBHOUhkcGo1QkxReHlfczNRV2t3RklMQjI5QXplLXl1aTB6N0HSAeABQVVfeXFMTmhmRG92MkNkWFJJR2hiRnJzR2RuVUU4djk3VFdVVGFiTFlrV19vblZyMjBTOVY2c0ozQXJPWHZENW15QVA0bl9OeGM2RTFWbm5oQ3V1VHU0ZTlwYi1Fa09PbDdBLUNwaXlWazJGSE1VNXp3M2FuZFJpNnBzRk40aklCZnN2azdqS2RLSDE1bjJVUXRKZ3kzR2VfMHROZjFpdFUxSFhLS1BobzZDNnh0QkdyTVFGSGhUSXhxRTM3VHRnWmpqdEZpMjNEZnU2MXlDMUl1c29sV09rUE02YkJoYzA?oc=5",
-   "summary": "",
-   "publisher": "The Statesman",
-   "country": "US",
-   "type": "news",
-   "source": "us-eb-work",
-   "published": "2026-09-03T07:00:00+00:00",
-   "fetched": "2026-10-02T08:06:24.137785+00:00",
-   "visas": [
-    "eb-work"
-   ],
-   "lang": "en",
-   "policy": true,
-   "direction": "siet",
-   "prio": true,
-   "score": 4.0,
-   "groups": [
-    "tay-nghe"
-   ],
-   "tier": "press",
-   "programs": [],
-   "si": false
-  },
-  {
-   "id": "b40e13748db48150",
-   "title": "US warns Indian EB-1 green cards may become unavailable before September 30 amid high demand - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNaG5IMFdkNVMtVVI2MEMybUhrdElXVDhzMEg2LWFwX0lLY3pvQ09ZZmgxRXJWdzhDWktod2k0VnNXUDdkczI1MGRpbFJmVjhsZ2FKT0R2SGZFWm0xbEJqVUdqV2xjaTY1bTFXMmtWOFJETzJuSjFTR2Q3RTh1VmVKX1dLYk9US1M1OU5wYnR3SjN5QlM0aUtnako3ei1Cbk5rMFlHUGJYbkhlcmw1RDJVbkZTN3pwNFkxZ2ttTDZoaERwdzFHb1hRQmZidUFFS3dSM1RYMlF2dUl6TEljV004b2VSMDJSbU41VV9NN1pOZ9IB9AFBVV95cUxQOExpdEx0cUlCUkFGQzZ5czcxWlU5V19nQzhCZkxPWnowdmkwSnJVRF9sWnVEOGc0d2pzc2JVMEsyUExQdUxka2tUeW11TEhXRmNNbEE1eVo3bmdZQU9MbERVUlB6bEtkSDcxVWE5VTRYLXFHbGo1OUVtc2ZSOEs2OTBYQzNOeUZzWjJ1ZkMyRGEybzdocXhGbHk3Tm9BSkVWLXdzLXdJd1hrdjQzbndkRlk4QW9vS3hZQTBLRnFrcE1LTW1WLVNyWU9udVUweE1ma1lfVGhsNUNORDhOcUVyZ2xTU3dyUUFGQlVtX3l3cWZFekVK?oc=5",
-   "summary": "",
-   "publisher": "The Economic Times",
-   "country": "US",
-   "type": "news",
-   "source": "us-eb-work",
-   "published": "2026-09-03T07:00:00+00:00",
-   "fetched": "2026-10-02T08:06:24.137785+00:00",
-   "visas": [
-    "eb-work",
-    "green-card"
-   ],
-   "lang": "en",
-   "policy": false,
-   "direction": null,
-   "prio": true,
-   "score": 1.5,
-   "groups": [
-    "chung",
-    "tay-nghe"
-   ],
-   "tier": "press",
-   "programs": [],
-   "si": false
-  },
-  {
-   "id": "a7117a42d5070735",
-   "title": "EB-1 GREEN CARD CRISIS | America’s Fast Lane for Indian Talent is Running Out of Road - Open Magazine",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdHNDSmszYVB3WjgwZlVFdGlaMUdNX3VCN3JGRXhFR1lqQmE5aVRHOVAyTkt5NzAzal9aZERzODh4ODFMUHNpODdtUmxTcjlmcVEwTWM2NkQwcW9fRlYtTnhWMFZlWUxVTUFrUHJ4ZGRxV2hJZGxGY0V2Z0VlcUpYRWxtNWdzaUtMN0VYMlFiaTA0c1NxbzhydFdIQ000R1Y2M2tQM2x3Y2JYdk1xMGhMY1hydU1JcEU?oc=5",
-   "summary": "",
-   "publisher": "Open Magazine",
-   "country": "US",
-   "type": "news",
-   "source": "us-eb-work",
-   "published": "2026-09-03T07:00:00+00:00",
-   "fetched": "2026-10-02T08:06:24.137785+00:00",
-   "visas": [
-    "eb-work",
-    "green-card"
-   ],
-   "lang": "en",
-   "policy": false,
-   "direction": null,
-   "prio": true,
-   "score": 1.5,
-   "groups": [
-    "chung",
-    "tay-nghe"
-   ],
-   "tier": "press",
-   "programs": [],
-   "si": false
-  },
-  {
-   "id": "031c3a1bbefae244",
-   "title": "DHS Adds Immigration Rule To Agenda That Stops H-1B Spouses From Working - forbes.com",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZ3p5Q0VING9BRDV3WVlDdXdVazU4Z0ZhS0dTblliZTM3LVF5UVNPMktVQnJjcHg0MF9FNHV3TzAyWWpKc3JzNVFpSUxJeWpyeVdLNl84SDVKVlR6VktLU0dkR1p4QnNNQnZ2bDRidjA5N3E3TDhTT3h6dUU3akdvRGxiMUx2bWlmdi1YUEtHbUdIczdwN05QNzV3VmFCVDdkMVJ1XzNmUXB2dXRId0x0dW5qb2xuR0VvQlM0RkZxd3lQQjg4?oc=5",
-   "summary": "",
-   "publisher": "forbes.com",
-   "country": "US",
-   "type": "news",
-   "source": "us-h1b",
-   "published": "2026-09-03T07:00:00+00:00",
-   "fetched": "2026-10-02T08:06:24.137785+00:00",
-   "visas": [
-    "h1b"
-   ],
-   "lang": "en",
-   "policy": true,
-   "direction": null,
-   "prio": false,
-   "score": 2.5,
-   "groups": [
-    "khac"
-   ],
-   "tier": "press",
-   "programs": [],
-   "si": false
-  },
-  {
-   "id": "202699dbf8beb842",
-   "title": "Federal Judge Casts Doubt on Government’s National Security Case for Four-Year Student Visa Limit - The Harvard Crimson",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE45a0ZEeVZkZjBpckNoUkdqMWhNTFJ3NlNKdnRxZWxVUDdydjNLZW9WcWlMWWpoMlJKY21HWDZSLWtaQkZoSHBKaXd1bHp4WFpVbmdNWjNnSVVLaGU5R3FMQllVUDYwR1pzX2l1U2Nac1A3amtPMHFucw?oc=5",
-   "summary": "",
-   "publisher": "The Harvard Crimson",
-   "country": "US",
-   "type": "news",
-   "source": "us-student",
-   "published": "2026-09-03T07:00:00+00:00",
-   "fetched": "2026-10-02T08:06:24.137785+00:00",
-   "visas": [
-    "student"
-   ],
-   "lang": "en",
-   "policy": true,
-   "direction": "siet",
-   "prio": false,
-   "score": 2.5,
-   "groups": [
-    "khac"
-   ],
-   "tier": "press",
-   "programs": [],
-   "si": false
-  },
-  {
-   "id": "39dca16e117c3b89",
-   "title": "Immigration Attys Sue USCIS Over Sudden Form Change - Law360",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaGZTb0dyUm1HaVBUWmZoY3NBNExmREs4aklzYjdKWlV0UzJVb0JpRmJycnV6WEtnVHEwV1l4djZrWGlnenRBcWNvYndZbldQRU5BSXd1VGhUcXJVem5rTkxHZk93SjVyNXZ0S3JabGozRXFuV1FXNE93Mi13em9xOWNUNktjRDN4ZF85UjEzeWlOZ2x6OHfSAVZBVV95cUxPeWJMdUlSS0ZIaFRBMEI0UFJDT2liN1lLdzlFWEJ0cHQ4b3FKdVpaU3ZoY19CbHBmZ1I2QWxXaDB4VDdnSmZ0S1V1Z2hDRTlRRmdYbjg0QQ?oc=5",
-   "summary": "",
-   "publisher": "Law360",
-   "country": "US",
-   "type": "news",
-   "source": "us-family",
-   "published": "2026-09-03T07:00:00+00:00",
-   "fetched": "2026-10-02T08:06:24.137785+00:00",
-   "visas": [],
-   "lang": "en",
-   "policy": false,
-   "direction": null,
-   "prio": false,
-   "score": 0.0,
-   "groups": [],
-   "tier": "press",
-   "programs": [],
-   "si": false
-  },
-  {
-   "id": "69f23a9be321a500",
-   "title": "US warns EB-1 green cards may shut for India - ANI News",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMmRTSjF0VWNxbnpCTXlkYnB2b0VsTTNWWTFrUHZ0OFY3OUZZMEtEaEN1UWlVdGg3aG5XbnZxSE81cWdfRXFxTFJuZjY2cTBycmdZZXNBWlhTekU4dXhXdHNzT0FpNDhraV82UGptYW5WNGYxdXhBMHpaNlRIdktFX0RRSDZZc0tJM2wzQUtQR2hLZUpwSURVTkJFcw?oc=5",
-   "summary": "",
-   "publisher": "ANI News",
-   "country": "US",
-   "type": "news",
-   "source": "us-visa-bulletin",
-   "published": "2026-09-03T07:00:00+00:00",
-   "fetched": "2026-10-02T08:06:24.137785+00:00",
-   "visas": [
-    "eb-work",
-    "green-card"
-   ],
-   "lang": "en",
-   "policy": true,
-   "direction": "siet",
-   "prio": true,
-   "score": 4.0,
-   "groups": [
-    "chung",
-    "tay-nghe"
-   ],
-   "tier": "press",
-   "programs": [],
-   "si": false
-  },
-  {
-   "id": "88f0f3b9968963bd",
-   "title": "Green Card Update: Major Change Announced for Sponsors - Newsweek",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNX2lldU8tSnBuN2k4UTVpamc4QkRSbExkQktZRno3ZWFLWlNaNnJqajlhSmUyVEk4VEpXRVZoa3VfT3I0X3FETDFIdUtpbFVjZjI4SzNmdDJnYWh6aElLUXBCTmdYX0tqN2JwX21zZHV0bFhmZktfSVJEVXJYcHFCVE1nRDR4aXVwdWdNa1VNM2U?oc=5",
-   "summary": "",
-   "publisher": "Newsweek",
-   "country": "US",
-   "type": "news",
-   "source": "us-green-card",
-   "published": "2026-09-03T07:00:00+00:00",
-   "fetched": "2026-10-02T08:06:24.137785+00:00",
-   "visas": [
-    "green-card"
-   ],
-   "lang": "en",
-   "policy": true,
-   "direction": null,
-   "prio": true,
-   "score": 4.0,
-   "groups": [
-    "chung"
-   ],
-   "tier": "press",
-   "programs": [],
-   "si": false
-  },
-  {
-   "id": "bac8583041485049",
-   "title": "US Green Card: USCIS can now check sponsor’s credit information; what changes for applicants - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQ3lMeDlDRzYtSDhjalFYckZfU2tjY3lkendDODBIZzg5aDNodzE4NUdzSjFnOGctRXNadXZuVUF0Z2hYSVNFNDF4TGZBMW9mTWdxVEZVcTg2Z29jRlNhdUJIN2JRUUtfM29SMVhBODZfRUtJUWN1TUFZNzVWYXM5d2Y4dzF6b09TSHloLXliV2ZEM1ByNlJ0amlDNmxjR1phQ0YzclMweC1CY0dOR1hYZ04ybGZnZE81ckVUei1WV0xPODVfS1AxUDR5dU90aGxfaHlEOHg1YzQ3SjBNWUQ3eklpRDRtOFIyZ2FB0gHwAUFVX3lxTE0yMU8tQkxHdUVvUXZzbGhMNWx4UXRYY0kyc0NoVWVrdFdmVHdRTmlrRnJUUzlTUGtIajV0Mkc0VGdfZ0hNRVJrWktZNUhlWkF0RXhqbmp2Y2dwV0JrZHFXVFJLcjF4bHBpSDZhcWp6SUdXOFNUTENvYXlYOHRENXRpODFwMnVpTmMxUlViZWVhaVFRSW9WTEE5MEpLaFhKaFZENzdfaTl2anI4MFZnQ1VwcmRPSm9VdWN3ZU1NY01SaTZQUHBxdVlqNnhLODc5aVIxX04tT29Hd0NtY0VHZ21DYkV1aWpQcXo5aGZ0V1Fmcg?oc=5",
-   "summary": "",
-   "publisher": "The Economic Times",
-   "country": "US",
-   "type": "news",
-   "source": "us-green-card",
-   "published": "2026-09-03T07:00:00+00:00",
-   "fetched": "2026-10-02T08:06:24.137785+00:00",
-   "visas": [
-    "green-card"
-   ],
-   "lang": "en",
-   "policy": false,
-   "direction": null,
-   "prio": true,
-   "score": 1.5,
-   "groups": [
-    "chung"
-   ],
-   "tier": "press",
-   "programs": [],
-   "si": false
-  },
-  {
-   "id": "88fb850d62b01e3f",
-   "title": "US: Visa restrictions take center stage at White House as tourism declines - VisasNews",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLTZnbW1nci02YXBscjlsdXJuTnNhR3Zhdk1hRWtoSkdTRmR5ajlHM3ZYYUZhenpjWWlKUFhxbDBKc0gxVG1HTDdEWlpqWmFoMTY1UG5QbVlRQkNVc2l5MzR4YmlZSGo0c2ZYTDF4eFF1MHpOMFZfeGJ5SlV1SDdFeHRaM3lseHhCbU1EYVBONmhob3BrM2NKbVZYZFhqS0Fm?oc=5",
-   "summary": "",
-   "publisher": "VisasNews",
-   "country": "US",
-   "type": "news",
-   "source": "us-visitor",
-   "published": "2026-09-03T07:00:00+00:00",
-   "fetched": "2026-10-02T08:06:24.137785+00:00",
-   "visas": [],
-   "lang": "en",
-   "policy": true,
-   "direction": "siet",
-   "prio": false,
-   "score": 1.0,
-   "groups": [],
-   "tier": "agency",
-   "programs": [],
-   "si": false
-  },
-  {
-   "id": "bc9b2bfa1e49ef3d",
-   "title": "Canada invites 229 physicians to apply for permanent residence - CIC News",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWHFxeWVPUnp6dEVLa2pWcDJWWnlwUlhMN1ZtWFRoeWs1V0RKRjhYV3FJaFZ1elN2clpEN01OVnY5LXRSOHNRWUxQSEd3V3JuWEJhVUpuOGtabW1fRWxqUGNRVUlSUmplaEdQNlM2dm1xc251WHNnV195cTF1YmtpeDROQjRQS19wbVJyRU5ubVJEUVZpM1VKUTRkUTh3djhJeWoxX0xVQkRtM2PSAbABQVVfeXFMUDZRS2VXamRNeUF5MzhPeGpWYnVSN3BoN1JoeUlfanJuSDk4UGcyTjJtSlVNZDl4V1FVUl9PSjJGS3dsbnBSMmliNnE0YVl0Wm5WSmJDc3plQ0poWUQ2VlM4MFluc0FmeDdTSEMxQUp3bF9LOVdPWF9zLV9QX0J5U2UyeHcxaEo2Q2RQZWM5WW1GU1ZlUFhZNDJWejVtQ0lrQkVYN2prSUpSTTdJMk5UMVI?oc=5",
-   "summary": "",
-   "publisher": "CIC News",
-   "country": "CA",
-   "type": "news",
-   "source": "ca-express-entry",
-   "published": "2026-09-03T07:00:00+00:00",
-   "fetched": "2026-10-02T08:06:24.137785+00:00",
-   "visas": [
-    "pr-citizenship"
-   ],
-   "lang": "en",
-   "policy": false,
-   "direction": null,
-   "prio": false,
-   "score": -1.5,
-   "groups": [
-    "chung"
-   ],
-   "tier": "agency",
-   "programs": [],
-   "si": false
-  },
-  {
-   "id": "c96d87d8cb8e9426",
-   "title": "2,000 invited to apply for permanent Canadian residency: Know who qualifies - Business Standard",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOG5SN2w5WG1GTEExSUswNDhobUJCazFjU1d4bFczNFRrWDlvVUhRaGpwbXphb3ZTcWM0a01FTExlMDNtMDhQYTF4SlRiMDRFaTFfTnhMWnhfZmdVYTZLeVZwZ3FXRHNvVHo5d00tb1JwLWMxeHVXUjAyaFUwdUh0Q1JybnVBR05Hei1iMHBMNm1Bb2s2eE5rWk5aZUpCNG5LWEFEbjZ5NXBQeHZCaEpEdjJxQ0xUVVgxNkUxYjlUOS1YdVcwY1BwQzRfMXo3ZVR4M1h6Z0w0UdIB3AFBVV95cUxQSXRjYnZJd0J6R3gtZ19ZWTJjLUxpSXMyaGNRQkJodlJKRHdfTGg2Z0JWWHJaR182Z3phTHFtQUszZS1BT1BzYk1pU1d1dld2LV93YXJRX05wbkV3NmhPUVdTMHpHdXFwS2UwZ1lnWURzenpqTW9vREkwTnM4WHcxVFUyUkNmalpFTDd4NHpva3VaUGdMd1lySWhFZHk3dVhpYjlDbVh4M1RzbXJ3QWtTMVZDWGpUbGsxRERKNlJHYVNfbDR3Rk1kV011d01aaWxuSmxvXzFwUDlNeGFx?oc=5",
-   "summary": "",
-   "publisher": "Business Standard",
-   "country": "CA",
-   "type": "news",
-   "source": "ca-express-entry",
-   "published": "2026-09-03T07:00:00+00:00",
-   "fetched": "2026-10-02T08:06:24.137785+00:00",
-   "visas": [],
-   "lang": "en",
-   "policy": false,
-   "direction": null,
-   "prio": false,
-   "score": 0.0,
-   "groups": [],
-   "tier": "press",
-   "programs": [],
-   "si": false
-  },
-  {
-   "id": "4f60b0f27772fc15",
-   "title": "'Deeply, deeply concerning': More than 250 organizations stand behind Calgary international students facing deportation - Calgary Herald",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMEdWamZJeGN0YkRkLU9aN21xWlNSUVo5SG1pYVFqSHB6QjNXQTVNbzdFLTNEUnB3M2F5aml1QXA3X095eHFCaFRuR0cweHN3V09uOGVCd0V5UU05d1ZMWFRyTzhORF9NLVJkNS1LUW5SVFR2clRESWxzZUpaODZMM0VvaDM2Wm9HMEdweVFEOTE2UQ?oc=5",
-   "summary": "",
-   "publisher": "Calgary Herald",
-   "country": "CA",
-   "type": "news",
-   "source": "ca-student",
-   "published": "2026-09-03T07:00:00+00:00",
-   "fetched": "2026-10-02T08:06:24.137785+00:00",
-   "visas": [
-    "student"
-   ],
-   "lang": "en",
-   "policy": true,
-   "direction": "siet",
-   "prio": false,
-   "score": 2.5,
-   "groups": [
-    "khac"
-   ],
-   "tier": "press",
-   "programs": [],
-   "si": false
-  },
-  {
-   "id": "a5f50d4fc12021e1",
-   "title": "Canada lists foreign worker categories exempt from work permits - Punch Newspapers",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNLVhWUDRoblZWTVRqZWZFcjVZZG5HRUk1aEN1dFlpMXh5NDFacHlNNmk4cmxxbHdKR3NVYldZbGp3bmQ2N2R1MGpwV0xPV1ltRVhxYkdPZnNFY1ZJUXBFZXhJb2lGNzdlRlRDRFc2bE5MMDFBREo1UmpwX0llRy1yb1I4OVRocWdnaDhEaw?oc=5",
-   "summary": "",
-   "publisher": "Punch Newspapers",
-   "country": "CA",
-   "type": "news",
-   "source": "ca-work",
-   "published": "2026-09-03T07:00:00+00:00",
-   "fetched": "2026-10-02T08:06:24.137785+00:00",
-   "visas": [
-    "work"
-   ],
-   "lang": "en",
-   "policy": false,
-   "direction": null,
-   "prio": true,
-   "score": 1.5,
-   "groups": [
-    "tay-nghe"
-   ],
-   "tier": "press",
-   "programs": [],
-   "si": false
-  },
-  {
-   "id": "174cf7761d43bdd4",
-   "title": "Canada publishes 6 reasons your work permit application could be rejected - yen.com.gh",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPR1U0bTg4YjRhLWY0aktwdzR2T3RFZXdHaFpvcW9FWlVqNlFiYmJGZF9leFZCbFFENFByZ212bHcwY3FhcHNwVkNhU0R1d0ZtWjZxSXVIYWwyODJ4WGlSOHJEbUl4c25rZUJUcFlWbENVNTRzaXBkal9uLXJzYWQ1TjhVdlJuQXUzX3l6MWpObWMzM3MzZ1E?oc=5",
-   "summary": "",
-   "publisher": "yen.com.gh",
-   "country": "CA",
-   "type": "news",
-   "source": "ca-work",
-   "published": "2026-09-03T07:00:00+00:00",
-   "fetched": "2026-10-02T08:06:24.137785+00:00",
-   "visas": [
-    "work"
-   ],
-   "lang": "en",
-   "policy": false,
-   "direction": null,
-   "prio": true,
-   "score": 1.5,
-   "groups": [
-    "tay-nghe"
-   ],
-   "tier": "press",
-   "programs": [],
-   "si": false
-  },
-  {
-   "id": "f818cf284f2045bf",
-   "title": "Canada lists 6 categories of foreigners who cannot get work permit at the border - yen.com.gh",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMi14OHpJOWlhQVAxQjBCTG9YOF9UWmx4SW8yanJWV0M2WFJBS3FQaUxVV3NxMnJlcU15UnF4bzJURmxDUldodVBwckZzcjJCdG5YMFhTSWFuRldMVDRaSnYxMnN6ZUhSVlMyR25UUzloNDJnMFZ1ai1LSHR2TlctaEhOWVBWQVBfSnQyR0lFVjNUSlU5bjU4X0NB?oc=5",
-   "summary": "",
-   "publisher": "yen.com.gh",
-   "country": "CA",
-   "type": "news",
-   "source": "ca-work",
-   "published": "2026-09-03T07:00:00+00:00",
-   "fetched": "2026-10-02T08:06:24.137785+00:00",
-   "visas": [
-    "work"
-   ],
-   "lang": "en",
-   "policy": false,
-   "direction": null,
-   "prio": true,
-   "score": 1.5,
-   "groups": [
-    "tay-nghe"
-   ],
-   "tier": "press",
-   "programs": [],
-   "si": false
-  },
-  {
-   "id": "7b3ad89e301836c7",
-   "title": "At least 29 Canadian citizens, permanent residents still missing in Nepal - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVFFoNzR3eFhJQjlnMmlOYVk4WWhiX2c0S2pJNzZXVHBtQmlEMUN4YkRwZ0lGVWRFY0pnbnF6Z1RTWk1XNW84X1U2TFVMbEtsbm5ldnN1bG1GelVpM2p5QTF3TnRQbTJIUHk5Vi16dXJFdjFaVlFRQ0VhMEFOWFBkcVpYUFR5MEFlM3ZxeGF3RkJ3T25CbWUyTWhWRHQtek9IOHNNTjJEV1U?oc=5",
-   "summary": "",
-   "publisher": "The Globe and Mail",
-   "country": "CA",
-   "type": "news",
-   "source": "ca-pr-citizenship",
-   "published": "2026-09-03T07:00:00+00:00",
-   "fetched": "2026-10-02T08:06:24.137785+00:00",
-   "visas": [
-    "pr-citizenship"
-   ],
-   "lang": "en",
-   "policy": false,
-   "direction": null,
-   "prio": false,
-   "score": 0.0,
-   "groups": [
-    "chung"
-   ],
-   "tier": "press",
-   "programs": [],
-   "si": false
-  },
-  {
-   "id": "3ab697bc404ee105",
-   "title": "USA: fees planned for OPT and H-1B visas, warnings on CPT - StudyTravel Network",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObm16d0lLaEU3dzkyVmJUdVBiOFVveXpCbXo2eGFUQ0FiMXRCLUxCNjZmUUk1NVNqbGF3azVzODk0WHloQ3Y1eUUtMVlZd2Nwb19JSkVlaEQ4RWNCZUt3d0I1d0llWTBwRXdSa2N4Q3libzlsMEFRZ3M4Q2s3RTVfZzF1MU1wZkhkUF9KSnY3Q25mdW93bUVQX1d2MEMtdmZTUHU2NFAtQW53dw?oc=5",
-   "summary": "",
-   "publisher": "StudyTravel Network",
-   "country": "US",
-   "type": "news",
-   "source": "us-student",
-   "published": "2026-09-03T07:00:00+00:00",
-   "fetched": "2026-10-02T08:31:38.597334+00:00",
-   "visas": [
-    "h1b",
-    "student"
-   ],
-   "lang": "en",
-   "policy": true,
-   "direction": null,
-   "prio": false,
-   "score": 2.5,
-   "groups": [
-    "khac"
-   ],
-   "tier": "press",
-   "programs": [],
-   "si": false
-  },
-  {
-   "id": "d02b75d66599e61f",
-   "title": "Green Card wait for most Indian immigrants is now 179 years after Trump imposed tough limits - New York Post",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOamhHSlo1RGVnVEFqTV93c19JemZFdUdwZ1A1Yko5Y1Ywckp0a3d4T05qWlVKWTBCbVRyYU83eDVwbXo4Rm1SbVNYSWxFX21hX2NzdnFVbXBMbHZ6NF9LRVRHd3dkN01HWVJPNWs3blNXVEYxcGZ6cEp4WEJEaWlCZER0Z21wa01fQXFhbDBMakJYLVRFZlZZeW52ejlKaXVqVEZPaWQxWHNuNWJndWhyYTdrNDJvMzBFSDEtYW5NaEMtSFY0clpsSDRlTQ?oc=5",
-   "summary": "",
-   "publisher": "New York Post",
-   "country": "US",
-   "type": "news",
-   "source": "us-eb-work",
-   "published": "2026-09-03T07:00:00+00:00",
-   "fetched": "2026-10-03T02:20:06.267887+00:00",
-   "visas": [
-    "green-card"
-   ],
-   "lang": "en",
-   "policy": true,
-   "direction": "siet",
-   "prio": true,
-   "score": 4.0,
-   "groups": [
-    "chung"
-   ],
-   "tier": "press",
-   "programs": [],
-   "si": false
-  },
-  {
-   "id": "6b58bd713080d014",
-   "title": "New Trafficking in Persons National Action Plan agreed - Immigration New Zealand",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVkNJYWExQW9EU2w1aEdESzZra3BCVFp0S3FoZEtZSklfb2pQdUw0cXFsY3BzY2EyVEZsS2ZvVE5NclRRRUNFamhseXBkMXF5N0VtNGhwN3VDUUF3dWNiUW9wZldTLUl3RkhmcTUyR0h0QUZKOHRUQ2tiRWJGR2d4M1hhS2RGcGR2NnRaMnBWbERKSnBsZG5yZVpQWkQwT3dTTWVkR2hxUHg3Nko0?oc=5",
-   "summary": "New Trafficking in Persons National Action Plan agreed Immigration New Zealand",
-   "publisher": "Immigration New Zealand",
-   "country": "NZ",
-   "type": "official",
-   "source": "nz-gov",
-   "published": "2026-09-03T07:00:00+00:00",
-   "fetched": "2026-10-08T17:15:46.946556+00:00",
-   "visas": [],
-   "lang": "en",
-   "policy": true,
-   "direction": null,
-   "prio": false,
-   "score": 5.5,
-   "groups": [],
-   "tier": "gov",
    "programs": [],
    "si": false
   }
