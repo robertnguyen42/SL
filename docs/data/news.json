@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T19:51:12.459399+00:00",
+ "updated": "2027-01-01T20:23:00.950341+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -327,8 +327,8 @@
   {
    "id": "nz-gov",
    "name": "Immigration New Zealand",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "nz-en",
@@ -345,14 +345,14 @@
   {
    "id": "au-gov-minister",
    "name": "Bộ trưởng Nội vụ / Di trú Úc",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 17
   },
   {
    "id": "us-gov-uscis",
    "name": "USCIS – Newsroom",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 18
   },
   {
    "id": "us-gov-state",
@@ -472,7 +472,7 @@
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-skilled",
@@ -495,8 +495,8 @@
   {
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 14
   },
   {
    "id": "au-partner",
@@ -556,7 +556,7 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 11
+   "count": 14
   },
   {
    "id": "au-sheet-dau-tu-1",
@@ -718,7 +718,7 @@
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
    "ok": true,
-   "count": 22
+   "count": 23
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -766,13 +766,13 @@
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
    "ok": true,
-   "count": 31
+   "count": 32
   },
   {
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 27
+   "count": 26
   },
   {
    "id": "eu-student",
@@ -820,7 +820,7 @@
    "id": "eu-sheet-dau-tu-1",
    "name": "Sheet – Châu Âu – Đầu tư (1)",
    "ok": true,
-   "count": 38
+   "count": 39
   },
   {
    "id": "eu-sheet-dau-tu-2",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "id": "cb-grenada",
@@ -6057,6 +6057,37 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "8e2965c665aa58f9",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Express Entry Draws: 2015–2024 - Immigration.ca",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5hU0s5MHZSTzl3ZHRKYjNUOVlBTDhfTzN3bF91RWctNkV4R3hBdmN0YmJhR2h4WDFaQXFiT0FaWkQ5V1hTU2hTdTg5Y0NUTzJ3cUthMC1nVzVIVWlaWFUyNWMtdw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Immigration.ca",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-express-entry",
+   "published": "2026-12-30T08:00:00+00:00",
+   "fetched": "2027-01-01T20:23:00.950341+00:00",
+   "visas": [
+    "express-entry"
+   ],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": true,
+   "tier": "agency",
+   "programs": [
+    "ca-express-entry"
+   ],
+   "si": true,
+   "score": 2.0
   },
   {
    "id": "de6f5583d92850df",
