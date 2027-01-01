@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:04:19.549930+00:00",
+ "updated": "2027-01-01T09:50:17.575870+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -376,7 +376,7 @@
    "id": "ae-wam",
    "name": "WAM – Hãng thông tấn UAE",
    "ok": true,
-   "count": 19
+   "count": 20
   },
   {
    "id": "cb-gov",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 36
+   "count": 33
   },
   {
    "id": "au-travel-vn",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 10
+   "count": 14
   },
   {
    "id": "au-partner",
@@ -526,7 +526,7 @@
    "id": "au-sheet-chung-2",
    "name": "Sheet – Úc – Chung các loại (2)",
    "ok": true,
-   "count": 36
+   "count": 40
   },
   {
    "id": "au-sheet-chung-3",
@@ -627,8 +627,8 @@
   {
    "id": "us-visitor",
    "name": "Google News – Mỹ – B1/B2 · Du lịch – Công tác",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-sheet-chung-1",
@@ -640,7 +640,7 @@
    "id": "us-sheet-tay-nghe-1",
    "name": "Sheet – Mỹ – Tay nghề (1)",
    "ok": true,
-   "count": 39
+   "count": 40
   },
   {
    "id": "us-sheet-dau-tu-1",
@@ -658,7 +658,7 @@
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "us-sheet-khac-2",
@@ -705,8 +705,8 @@
   {
    "id": "ca-pr-citizenship",
    "name": "Google News – Canada – Thường trú (PR) – Quốc tịch",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-sheet-chung-1",
@@ -729,8 +729,8 @@
   {
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
-   "ok": true,
-   "count": 15
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "eu-golden-visa",
@@ -766,7 +766,7 @@
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "id": "eu-work",
@@ -832,7 +832,7 @@
    "id": "eu-sheet-khac-1",
    "name": "Sheet – Châu Âu – Khác (1)",
    "ok": true,
-   "count": 38
+   "count": 39
   },
   {
    "id": "eu-sheet-khac-2",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 34
+   "count": 35
   },
   {
    "id": "nz-smc",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 24
+   "count": 22
   },
   {
    "id": "nz-family",
@@ -916,7 +916,7 @@
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 40
+   "count": 38
   },
   {
    "id": "ae-sheet-chung-2",
@@ -986,6 +986,91 @@
   }
  ],
  "items": [
+  {
+   "id": "d31bfcc590a50a7c",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Extension of Ukraine Designation for Temporary Protected Status",
+   "link": "https://www.federalregister.gov/documents/2027/01/04/2026-26671/extension-of-ukraine-designation-for-temporary-protected-status",
+   "summary": "The designation of Ukraine for Temporary Protected Status (TPS), which was set to expire on October 19, 2026, is automatically extended to April 19, 2027. Under the TPS statute, if the Secretary of Homeland Security does not determine wheth…",
+   "src_summary": true,
+   "publisher": "Federal Register – USCIS",
+   "country": "US",
+   "type": "official",
+   "source": "us-gov",
+   "published": "2027-01-04T05:00:00+00:00",
+   "fetched": "2027-01-01T09:50:17.575870+00:00",
+   "visas": [
+    "asylum"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "gov",
+   "programs": [],
+   "si": false,
+   "score": 5.5
+  },
+  {
+   "id": "659a425b7fca97ca",
+   "src_group": "khac",
+   "src_country": "EU",
+   "title": "What the Common Reporting Standard Is, and Why Pakistan's Tax Data Sharing Now Covers Crypto and E-Money - UrduPoint",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcFkyZlIzSURkRnNHOXd0YTNudlNLQ3kwenJERnFkeDNBUTV3blhJRkFEMEdvREV0VVJYZXdtbU4zSjRoVzVFbUpBN2lpTUF5TjJPRi1YRExsSWpLQVVjV1U0Nm1uVzl3d2V6Q04teTBJR0tqWTFYTHFzWlRrZURkNkRCcG1FdWxudHFMSHE5RUhyR29WeDhpVVdEc0JrY1VnQW8xSjdDQmFtZzRIQ2VHZU9mR29EcGVjX2FobERYVVNueVIzUEM0?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "UrduPoint",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-khac-3",
+   "published": "2027-01-01T08:28:57+00:00",
+   "fetched": "2027-01-01T09:50:17.575870+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "54214adf1bd0c4b6",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Do Brits need ETIAS to travel to Europe in 2027? Not yet: the €20 permit is now planned for spring - Nacionale",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYWYxMGRiSG1yN3FXWEdiYlU0cjg4WFdGZDhsS3UxaGVCd054aFgySzBlOTNJM2FmNU9oOGdjT3FnREhuVzBGejMyWkJIb0k1emhrckVMTU9SVlBjTnRXT2hqXzRDWE5tc0JYV0xiaHJ4Y0Q3TVo2U1BoTDFNV2llSU0zeFN1NlV5OGFQdmFNRjVXMDZFOHkwdUFtM1h5WE9sdkZ2MjZxTzVpOWZwM1RLd0E1OA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Nacionale",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-schengen",
+   "published": "2027-01-01T08:25:29+00:00",
+   "fetched": "2027-01-01T09:50:17.575870+00:00",
+   "visas": [
+    "schengen"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
   {
    "id": "afa09e59afba209f",
    "src_group": null,
@@ -9149,6 +9234,33 @@
    "score": 0.0
   },
   {
+   "id": "fb8d580f76f29ea3",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "BP Takes Step Further Toward Deepwater Exploration Offshore Gabon - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRWRKcUh4X1drSlIzN3NrWS1HYUxJT0ZjSWdVOXkteEQwQllmS2o3c0VBVjBzOUpHSEVQZWpwdDhSbU11bVVFM0lRX1F5SXp2V0ZJd0Fsa0N4cDZ6bzFkNF9NSTRLbVF6NnlTbHdZVDlOWnlXT3BOa1h5ZGNCQWhwRFlGRnNhY0p4eHRqLTlfVDFoYWlGNzRYZDJRSjAyZw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Nasdaq",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-1",
+   "published": "2026-12-28T15:50:00+00:00",
+   "fetched": "2027-01-01T09:50:17.575870+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "b6bb636f16d9bf0c",
    "src_group": null,
    "src_country": "CA",
@@ -9285,6 +9397,37 @@
    "lang": "en",
    "policy": true,
    "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "us-visa-bulletin"
+   ],
+   "si": true,
+   "score": 6.0
+  },
+  {
+   "id": "8afb634d9eb175ec",
+   "src_group": null,
+   "src_country": "US",
+   "title": "US January 2027 Visa Bulletin Opens Doors for Kenyans While Neighbours Face Freeze - Khusoko",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaTNqVi1UbnRFdjNtLWxGUHpQNjdHX0hram53OG1jUFAwaF90cjFUQkxFZ2R3YzZJbDNOekRYV2l6OHRROWd4Yk5KWFdTaGNBS1JSYUk0cEhpa1picGxYb1ZUSlZpWldwcTBCSjEwd2l0eGNxQW8wU1BvVExMSFFqdnJXUmVfUQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Khusoko",
+   "country": "US",
+   "type": "news",
+   "source": "us-visa-bulletin",
+   "published": "2026-12-28T14:13:08+00:00",
+   "fetched": "2027-01-01T09:50:17.575870+00:00",
+   "visas": [
+    "visa-bulletin"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
    "prio": true,
    "tier": "press",
    "programs": [
@@ -9432,6 +9575,31 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "e4314e49bbc9e203",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Residency by Land Purchase: 6 Countries That Accept Plots - IMI Daily",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkZ1dXTWFKWWtKLXhfNU9TTk94UGtCeGZOYVF0OGV4MkVrNDhBaUtBM2Y0NllYb2psc1dIQVJWMFBfbjZWR3VDcjltV2dLQXZUYUdyVnRPX0p3cGJIMy1ZVUdZRVBvVTJ2M3dfamh3?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "IMI Daily",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-golden-visa",
+   "published": "2026-12-28T11:15:00+00:00",
+   "fetched": "2027-01-01T09:50:17.575870+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": -1.5
   },
   {
    "id": "a8c8c7b10e8bd388",
@@ -10353,6 +10521,35 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "4393e7784dd1a564",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australia skilled visa rules to change from July 2027, new points test announced - Island.lk",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUGU3T242YjZmNmZ3U2V6UHlpVTBwXzJMVjlKYWVxWlpyMUttS1c1YW1PUGtPQTFxMThlWXFyaHVCMENaaElSd2dXOFZTQlJubzZnMWZIMlZ3OWxlTG04RkExdTYtTEptMFBjWS1ILTBGa1FqQ0VZTVQ0WXV1NTVtQWVka0hHSkVMOF91XzYyWjRWcE4xLVNGSGFLUmxFVU0?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Island.lk",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-28T00:03:09+00:00",
+   "fetched": "2027-01-01T09:50:17.575870+00:00",
+   "visas": [],
+   "groups": [
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "au-migration-program"
+   ],
+   "si": true,
+   "score": 6.0
   },
   {
    "id": "a8308c30cd655ebd",
@@ -22442,6 +22639,37 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "861ec46b32e84b6d",
+   "src_group": "chung",
+   "src_country": "US",
+   "title": "Congressman Shri Thanedar Defends H-1B Program, Calls for Green Card Reform - INDIA New England News",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVEpQUGY5RlhHbEtaOHZoSlp3R3lOOVAwWHlKQUdfemtIRW1vRTk0MGtvd2p2RFotVXZIUHNRSzdVYS1BUEMzQ0pMOGgwQ1ZyS2ZrZFdUR3YzZUNHSUJpbFpPV0NzLVJEd2NJMzVfenY1bzU3cnZPeS15Tlo0ZVlLZGlqcVdzdDNCSEI4ZnA0NUd5a2llMVhib25BMndyOEFZdTY5WjlR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "INDIA New England News",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-chung-1",
+   "published": "2026-12-22T17:48:44+00:00",
+   "fetched": "2027-01-01T09:50:17.575870+00:00",
+   "visas": [
+    "h1b",
+    "green-card"
+   ],
+   "groups": [
+    "chung",
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
   },
   {
    "id": "cf470a724cdea35c",
