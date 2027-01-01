@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T05:56:40.599975+00:00",
+ "updated": "2027-01-01T06:28:36.593427+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 37
+   "count": 36
   },
   {
    "id": "au-travel-vn",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 39
+   "count": 40
   },
   {
    "id": "nz-travel-vn",
@@ -424,7 +424,7 @@
    "id": "ae-travel-vn",
    "name": "Google News – Du lịch AE cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "id": "us-du-lich-vi",
@@ -453,8 +453,8 @@
   {
    "id": "nz-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch NZ",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ae-du-lich-vi",
@@ -490,7 +490,7 @@
    "id": "au-graduate",
    "name": "Google News – Úc – 485 · Tốt nghiệp ở lại làm việc",
    "ok": true,
-   "count": 12
+   "count": 11
   },
   {
    "id": "au-investor",
@@ -501,8 +501,8 @@
   {
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
-   "ok": true,
-   "count": 13
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "au-parent",
@@ -568,7 +568,7 @@
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 24
+   "count": 25
   },
   {
    "id": "us-eb5",
@@ -658,7 +658,7 @@
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "us-sheet-khac-2",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 35
+   "count": 36
   },
   {
    "id": "nz-smc",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "id": "cb-grenada",
@@ -1068,6 +1068,37 @@
    ],
    "si": true,
    "score": 2.0
+  },
+  {
+   "id": "0abf6942f06b26b3",
+   "src_group": "dau-tu",
+   "src_country": "EU",
+   "title": "Cost of Moving to Greece in 2027: Golden Visa Tiers, State Fees and Transfer Tax - stupidDOPE",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeTl1cTFfTDVoSzBYRkY1WkhPR0QzVDN3Y1pBd3hjcDd0LWpYdzZsRjZnWnF2Tkx6a2tVaHR5OFU4V1JlT0dWMFRFWTlUOG1vbEg0OWVtSFFyRWtvQUZOTl9tT19KTmdKanBMX2VIeXJtcWY0Qlh6c0kwMjFLMGVfRUV0NjFpcWw2QWp6RzN0THRwMXpxUkZRMW5QNE5DaWJHV1BkRlkyOS0?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "stupidDOPE",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-dau-tu-1",
+   "published": "2027-01-01T02:26:15+00:00",
+   "fetched": "2027-01-01T06:28:36.593427+00:00",
+   "visas": [
+    "golden-visa"
+   ],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "eu-golden-visa"
+   ],
+   "si": true,
+   "score": 6.0
   },
   {
    "id": "85216d088a555bdd",
@@ -2819,6 +2850,35 @@
    "score": 1.5
   },
   {
+   "id": "da708308c4d2bf50",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Under USCIS rules, immigrants can be barred from reentering the United States even if they have Advance Parole if they accrued unlawful presence - El Cronista",
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNaW1qTVdObHV5MFROY21Dc3ptZUlGamNwRHlmXzJ0WmlyMzUxR212eDRzb3hvWERBeWoxNnJBVVlxWWo4YUV6OGFjUVN5ZldjeVdzUm5wQWlKdUxaS05FelBOWGI3QmVLWjZWSnRVTmN4OGRJc3JXZnJFQ0xocEo1X0tnX1lwakFlbEduRXpVdnFXRkkzY0JnZmpsaXBaYm1RV01HWTAtRDdkOEp2RkZzTUFEOFNOWDZuaWJiU0xPRmlNQ184cEMxNHhKeW4yNGlTT0NXSnRZOUZOMzRwV0Fpd2FYczlJZTY0bXFGZW8tdDZOd0J3eUdLN2JucnZDc2RwMmphd3c0MTh2bW5QbnlwWm5n?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "El Cronista",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2026-12-31T02:31:20+00:00",
+   "fetched": "2027-01-01T06:28:36.593427+00:00",
+   "visas": [
+    "asylum"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
    "id": "e2af32183459aea0",
    "src_group": null,
    "src_country": "AU",
@@ -3977,6 +4037,33 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "c260210edd32ff99",
+   "src_group": "dau-tu",
+   "src_country": "EU",
+   "title": "Oman Golden Residency: One Threshold, Seven Routes, and a 10-Year Permit - stupidDOPE",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oVVhUNjFtaHAxdVV5TEplaGJXV21Fc3g2R3NWUTdMV04yUnpYYW9ybXlkTE5OSXBQR1Q1OXN5QWRsRXdmdFBSdkQxbzQwQ0V3eGFPN1dnVVhhaXFtcXZ0UDVVbw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "stupidDOPE",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-dau-tu-1",
+   "published": "2026-12-30T15:49:52+00:00",
+   "fetched": "2027-01-01T06:28:36.593427+00:00",
+   "visas": [],
+   "groups": [
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
   },
   {
    "id": "c5b365798f9695c6",
