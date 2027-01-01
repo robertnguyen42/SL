@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:43:16.438796+00:00",
+ "updated": "2027-01-01T02:45:12.438908+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -615,8 +615,8 @@
   {
    "id": "us-green-card",
    "name": "Google News – Mỹ – Thẻ xanh – Điều chỉnh tình trạng",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-citizenship",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "us-sheet-khac-1",
@@ -682,7 +682,7 @@
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
    "ok": true,
-   "count": 15
+   "count": 14
   },
   {
    "id": "ca-student",
@@ -718,13 +718,13 @@
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
    "ok": true,
-   "count": 23
+   "count": 22
   },
   {
    "id": "ca-sheet-tay-nghe-1",
    "name": "Sheet – Canada – Tay nghề (1)",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-sheet-tay-nghe-2",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 30
+   "count": 29
   },
   {
    "id": "eu-golden-visa",
@@ -766,7 +766,7 @@
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
    "ok": true,
-   "count": 36
+   "count": 35
   },
   {
    "id": "eu-work",
@@ -904,7 +904,7 @@
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -2471,7 +2471,7 @@
    "type": "news",
    "source": "au-skilled",
    "published": "2026-12-31T05:13:26+00:00",
-   "fetched": "2027-01-01T02:11:27.067740+00:00",
+   "fetched": "2027-01-01T02:45:12.438908+00:00",
    "visas": [
     "citizenship"
    ],
