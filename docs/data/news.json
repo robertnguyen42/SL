@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:11:27.067740+00:00",
+ "updated": "2027-01-01T02:43:16.438796+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -394,13 +394,13 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 36
+   "count": 37
   },
   {
    "id": "au-travel-vn",
    "name": "Google News – Du lịch AU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 2
+   "count": 3
   },
   {
    "id": "ca-travel-vn",
@@ -472,7 +472,7 @@
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "au-skilled",
@@ -556,7 +556,7 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-sheet-dau-tu-1",
@@ -568,7 +568,7 @@
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 24
+   "count": 25
   },
   {
    "id": "us-eb5",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 25
+   "count": 26
   },
   {
    "id": "us-visa-bulletin",
@@ -718,7 +718,7 @@
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
    "ok": true,
-   "count": 22
+   "count": 23
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -766,7 +766,7 @@
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
    "ok": true,
-   "count": 38
+   "count": 36
   },
   {
    "id": "eu-work",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 36
+   "count": 35
   },
   {
    "id": "nz-smc",
@@ -862,7 +862,7 @@
    "id": "nz-investor",
    "name": "Google News – New Zealand – Active Investor Plus · Đầu tư",
    "ok": true,
-   "count": 31
+   "count": 32
   },
   {
    "id": "nz-business",
@@ -904,7 +904,7 @@
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -11939,6 +11939,35 @@
    ],
    "groups": [
     "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "ab6b145546dc4bcc",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Trump’s IRS Tax Credit Crackdown Affecting H-1B Workers Sparks Lawsuits - Newsweek",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ2FOMWhqcTVzNDZ5QUhkdk5rWkdmdlV5SjVTWmxuam9SbVlsSG1OUTZuYnAwZWRiVnV6N0Z5Y3I4MXQ0YWhMUXBUbkltQTNGU3RPQlc3RGNudjN3bW13YkZrdWZtRzVCNmZDdnNpenYtUkVyMkpzUkI5ZzZrNHh0UmdiUmhMaGx4U0djVm5qLUtfVVRzMzh2Zl94Y3k5SDdBcnNpNVFwSQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Newsweek",
+   "country": "US",
+   "type": "news",
+   "source": "us-h1b",
+   "published": "2026-12-26T14:01:00+00:00",
+   "fetched": "2027-01-01T02:43:16.438796+00:00",
+   "visas": [
+    "h1b"
+   ],
+   "groups": [
+    "khac"
    ],
    "lang": "en",
    "policy": true,
