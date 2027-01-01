@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:33:54.391915+00:00",
+ "updated": "2027-01-01T23:51:20.809122+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -303,8 +303,8 @@
   {
    "id": "us-en",
    "name": "Google News – US Immigration",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "ca-gov",
@@ -472,7 +472,7 @@
    "id": "au-employer",
    "name": "Google News – Úc – 186 / 494 · Doanh nghiệp bảo lãnh",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "au-skilled",
@@ -496,7 +496,7 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 14
+   "count": 13
   },
   {
    "id": "au-partner",
@@ -556,7 +556,7 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 13
+   "count": 11
   },
   {
    "id": "au-sheet-dau-tu-1",
@@ -640,7 +640,7 @@
    "id": "us-sheet-tay-nghe-1",
    "name": "Sheet – Mỹ – Tay nghề (1)",
    "ok": true,
-   "count": 39
+   "count": 38
   },
   {
    "id": "us-sheet-dau-tu-1",
@@ -730,7 +730,7 @@
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 16
+   "count": 15
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 32
+   "count": 33
   },
   {
    "id": "eu-golden-visa",
@@ -820,7 +820,7 @@
    "id": "eu-sheet-dau-tu-1",
    "name": "Sheet – Châu Âu – Đầu tư (1)",
    "ok": true,
-   "count": 34
+   "count": 37
   },
   {
    "id": "eu-sheet-dau-tu-2",
@@ -832,19 +832,19 @@
    "id": "eu-sheet-khac-1",
    "name": "Sheet – Châu Âu – Khác (1)",
    "ok": true,
-   "count": 36
+   "count": 37
   },
   {
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
    "ok": true,
-   "count": 6
+   "count": 5
   },
   {
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 40
+   "count": 39
   },
   {
    "id": "nz-smc",
@@ -1449,6 +1449,33 @@
    "programs": [],
    "si": false,
    "score": 1.0
+  },
+  {
+   "id": "4dc89fc3aadb377f",
+   "src_group": "chung",
+   "src_country": "AE",
+   "title": "How Residents Can Get Health Insurance in the UAE - UrduPoint",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1zWE5ZRUZ4Wk01OVlLRmpKa2JuRnZRYVZxLTdGaFppNHhRcXJKdFB3cGtJOW5BRzhRdzBCUFlvZ2I2amt3LVFTaEtzQk05blVXWGF3MlMyNWRjSjdvdDZ1ajdPal9DVXdlTWZiYU51ZzMydW1wT094MGRxSQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "UrduPoint",
+   "country": "AE",
+   "type": "news",
+   "source": "ae-sheet-chung-1",
+   "published": "2027-01-01T11:02:01+00:00",
+   "fetched": "2027-01-01T23:51:20.809122+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "016cfd8354457be2",
@@ -11517,6 +11544,33 @@
    "fetched": "2026-12-28T04:43:31.796424+00:00",
    "visas": [],
    "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "c69cf8ba234c8428",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "Diamond World owner faces travel ban - New Age BD",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBvWmZpYWhCLWY1TTlrWHlobVREcWRYZmxCQXE2Ty1KRkZWRXNyNkJQN3dyMHQtVTBjRldvMlBHdnJ2VThiblFkYkp0NjRaTF9zcDRraVRtQnl4YTduM1hfTjNpbko4Rlh4RmxxUE9FbTRpejAt?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "New Age BD",
+   "country": "US",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2026-12-28T00:27:15+00:00",
+   "fetched": "2027-01-01T23:51:20.809122+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
    "lang": "en",
    "policy": true,
    "direction": "siet",
