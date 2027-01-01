@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:25:34.656909+00:00",
+ "updated": "2027-01-01T11:57:21.063434+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -412,7 +412,7 @@
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 39
+   "count": 37
   },
   {
    "id": "nz-travel-vn",
@@ -490,7 +490,7 @@
    "id": "au-graduate",
    "name": "Google News – Úc – 485 · Tốt nghiệp ở lại làm việc",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "id": "au-investor",
@@ -502,7 +502,7 @@
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
    "ok": true,
-   "count": 12
+   "count": 13
   },
   {
    "id": "au-parent",
@@ -537,8 +537,8 @@
   {
    "id": "au-sheet-tay-nghe-1",
    "name": "Sheet – Úc – Tay nghề (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 10
   },
   {
    "id": "au-sheet-tay-nghe-2",
@@ -568,7 +568,7 @@
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 22
+   "count": 23
   },
   {
    "id": "us-eb5",
@@ -832,7 +832,7 @@
    "id": "eu-sheet-khac-1",
    "name": "Sheet – Châu Âu – Khác (1)",
    "ok": true,
-   "count": 40
+   "count": 38
   },
   {
    "id": "eu-sheet-khac-2",
@@ -844,7 +844,7 @@
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 36
+   "count": 37
   },
   {
    "id": "nz-smc",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 25
+   "count": 24
   },
   {
    "id": "nz-family",
@@ -904,7 +904,7 @@
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "id": "cb-grenada",
@@ -1041,6 +1041,31 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "71fd2714e8d860de",
+   "src_group": null,
+   "src_country": "CA",
+   "title": "Canada opens permanent rural immigration program - CIC News",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaTdLQWtOYl8tbHBYYkVCR3ExSUNuVWczZTdSamhkcXNpUXBSOHBMcm1YcWp2NUlJWnpkUmpGUnl4S0pnZFhoOEdzdndHRm5KSnJwaUNnLTNseDV6cElRV3JLTmp6MHFTcTU3UVhZdkNlMnZESWVKQUkyVlh1OC1UaXRZTzZ5c0U4eWRiX3dpY3JMYmNHdUROddIBngFBVV95cUxONnE3dWR4dGdqd0tSTnNjdzFTSEtDemVWYVdRTXdQLVFqR3F1QXFHOGVETDBZVlR0a3FqaVFNOHN1eXdySVlFWGhpRlhncndXeHhCRjBRa2hzeTJKSUd4OTMySk45ZFR1bVNoVkNTaEJxVFhHRl9HVWcwZzFVYWxvX2o4Q2pPWXgwWW82NWcwSXRITXpDZ3B5akNpM1NqZw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "CIC News",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-work",
+   "published": "2027-01-01T11:08:40+00:00",
+   "fetched": "2027-01-01T11:57:21.063434+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "agency",
+   "programs": [],
+   "si": false,
+   "score": 1.0
   },
   {
    "id": "016cfd8354457be2",
