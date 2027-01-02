@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T11:15:58.218171+00:00",
+ "updated": "2027-01-02T11:47:51.311661+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -327,8 +327,8 @@
   {
    "id": "nz-gov",
    "name": "Immigration New Zealand",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 39
   },
   {
    "id": "nz-en",
@@ -346,7 +346,7 @@
    "id": "au-gov-minister",
    "name": "Bộ trưởng Nội vụ / Di trú Úc",
    "ok": true,
-   "count": 17
+   "count": 16
   },
   {
    "id": "us-gov-uscis",
@@ -357,8 +357,8 @@
   {
    "id": "us-gov-state",
    "name": "Bộ Ngoại giao Mỹ – Visa Bulletin & thị thực",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "us-gov-dol",
@@ -405,14 +405,14 @@
   {
    "id": "ca-travel-vn",
    "name": "Google News – Du lịch CA cho công dân Việt Nam / ĐNA",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 2
   },
   {
    "id": "eu-travel-vn",
    "name": "Google News – Du lịch EU cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 39
+   "count": 38
   },
   {
    "id": "nz-travel-vn",
@@ -423,8 +423,8 @@
   {
    "id": "ae-travel-vn",
    "name": "Google News – Du lịch AE cho công dân Việt Nam / ĐNA",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 8
   },
   {
    "id": "us-du-lich-vi",
@@ -477,20 +477,20 @@
   {
    "id": "au-skilled",
    "name": "Google News – Úc – 189 / 190 / 491 · Tay nghề độc lập & đề cử",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "au-student",
    "name": "Google News – Úc – 500 · Du học",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "au-graduate",
    "name": "Google News – Úc – 485 · Tốt nghiệp ở lại làm việc",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-investor",
@@ -507,8 +507,8 @@
   {
    "id": "au-parent",
    "name": "Google News – Úc – 103 / 143 · Bảo lãnh cha mẹ",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 13
   },
   {
    "id": "au-citizenship",
@@ -568,7 +568,7 @@
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 20
+   "count": 21
   },
   {
    "id": "us-eb5",
@@ -604,7 +604,7 @@
    "id": "us-family",
    "name": "Google News – Mỹ – Bảo lãnh gia đình (F1–F4, IR)",
    "ok": true,
-   "count": 25
+   "count": 21
   },
   {
    "id": "us-visa-bulletin",
@@ -640,7 +640,7 @@
    "id": "us-sheet-tay-nghe-1",
    "name": "Sheet – Mỹ – Tay nghề (1)",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "id": "us-sheet-dau-tu-1",
@@ -718,7 +718,7 @@
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
    "ok": true,
-   "count": 23
+   "count": 26
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 34
+   "count": 35
   },
   {
    "id": "eu-golden-visa",
@@ -766,7 +766,7 @@
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "id": "eu-work",
@@ -784,7 +784,7 @@
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 20
+   "count": 19
   },
   {
    "id": "eu-family",
@@ -801,8 +801,8 @@
   {
    "id": "eu-uk",
    "name": "Google News – Châu Âu – Anh (UK) · Skilled Worker, Du học, ILR",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "eu-sheet-chung-1",
@@ -820,7 +820,7 @@
    "id": "eu-sheet-dau-tu-1",
    "name": "Sheet – Châu Âu – Đầu tư (1)",
    "ok": true,
-   "count": 27
+   "count": 28
   },
   {
    "id": "eu-sheet-dau-tu-2",
@@ -856,7 +856,7 @@
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "nz-investor",
@@ -1014,6 +1014,62 @@
    "programs": [],
    "si": false,
    "score": 5.5
+  },
+  {
+   "id": "c1c9136a8463b1fb",
+   "src_group": "khac",
+   "src_country": "CA",
+   "title": "The Changing Cost of Crossing Borders: What Canadians Need to Know in 2027 - TravelPulse Canada",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUm53YlJhVk1OUTFPb1BkRXVLYlFIcktGaGpVNDJOVDExU2g4a1dQalMxaVdtZVpSNldSRHAxT2c5TGctNm5zaWgxaUtoMW9HSm9UZDBJbEt6QW84Y1ptRzFNVGx4NDFhbWdiSWdWbFk1R1U1ZTFMaHM0THBfZ05iWi1Fd3B3MGpLRU5SSlVlX1BhcDRfcEdGQzNuQWpUZUFCenMyaHh1bkNtWGVBOUxGMWx4akZDeUI4TURKVEpLZw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "TravelPulse Canada",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-khac-1",
+   "published": "2027-01-02T11:31:00+00:00",
+   "fetched": "2027-01-02T11:47:51.311661+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "98e83a7927d57fce",
+   "src_group": "chung",
+   "src_country": "CA",
+   "title": "Why Americans are applying for Canadian citizenship — and why it’s taking so long - National Post",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQU15MW9tOUEyZzhaUHNOUVoxeDhWd1o2NDZGTFNkN3JaSURsYWM4allveUVVb2pHN1FOVDVLMW51U2ZoSnAyZ29QamRFZXVNMFVHenl0Y3REUmY3Ty02bVZRei1mZmxQRVU2Wk5mNDBvMzFJRVRLMGszZjJZTHZ6S1l4eWlJZFJETDVfNlJQS1BXUXFLSGlnNXhWSWZrTmI2OWV0V1BkMzB6S1k4NzFoVzRuNk9jUkk?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "National Post",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-chung-2",
+   "published": "2027-01-02T11:00:00+00:00",
+   "fetched": "2027-01-02T11:47:51.311661+00:00",
+   "visas": [
+    "pr-citizenship"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "07e23f8b523c85e3",
