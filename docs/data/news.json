@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T08:04:45.138236+00:00",
+ "updated": "2027-01-02T08:36:34.160415+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -346,7 +346,7 @@
    "id": "au-gov-minister",
    "name": "Bộ trưởng Nội vụ / Di trú Úc",
    "ok": true,
-   "count": 16
+   "count": 17
   },
   {
    "id": "us-gov-uscis",
@@ -496,13 +496,13 @@
    "id": "au-investor",
    "name": "Google News – Úc – 188 / 888 / NIV · Đầu tư – Doanh nhân",
    "ok": true,
-   "count": 12
+   "count": 13
   },
   {
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
    "ok": true,
-   "count": 25
+   "count": 22
   },
   {
    "id": "au-parent",
@@ -567,8 +567,8 @@
   {
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 21
   },
   {
    "id": "us-eb5",
@@ -658,7 +658,7 @@
    "id": "us-sheet-khac-1",
    "name": "Sheet – Mỹ – Khác (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "us-sheet-khac-2",
@@ -730,7 +730,7 @@
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 13
+   "count": 15
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -832,7 +832,7 @@
    "id": "eu-sheet-khac-1",
    "name": "Sheet – Châu Âu – Khác (1)",
    "ok": true,
-   "count": 38
+   "count": 37
   },
   {
    "id": "eu-sheet-khac-2",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 24
+   "count": 21
   },
   {
    "id": "nz-family",
@@ -903,8 +903,8 @@
   {
    "id": "nz-sheet-tay-nghe-1",
    "name": "Sheet – New Zealand – Tay nghề (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 9
   },
   {
    "id": "nz-sheet-dau-tu-1",
@@ -934,7 +934,7 @@
    "id": "ae-sheet-dau-tu-2",
    "name": "Sheet – Dubai (UAE) – Đầu tư (2)",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "id": "ae-sheet-khac-1",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "cb-grenada",
@@ -957,20 +957,20 @@
   {
    "id": "cb-st-kitts",
    "name": "Google News – Caribe – St Kitts & Nevis · CBI",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 38
   },
   {
    "id": "cb-antigua",
    "name": "Google News – Caribe – Antigua & Barbuda · CBI",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "cb-st-lucia",
    "name": "Google News – Caribe – Saint Lucia · CBI",
    "ok": true,
-   "count": 37
+   "count": 32
   },
   {
    "id": "cb-dominica",
@@ -981,8 +981,8 @@
   {
    "id": "cb-regional",
    "name": "Google News – Caribe – Quy định chung CBI Caribe (ECCB, OECS, EU/Mỹ)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   }
  ],
  "items": [
@@ -2051,6 +2051,33 @@
    "visas": [
     "schengen"
    ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "6127bf7cd0fce5c8",
+   "src_group": "chung",
+   "src_country": "AU",
+   "title": "Chinese court declares Evergrande onshore unit bankrupt - Financial Times",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTkc5WVdVNE1aSFI2ZVJkR3JtRW1yLXMyanJqZk9DcUVsSXk0WWFUS3JEalBCd3ZSS3N6QnFVMHhtb2ttWGc2VVQxWFZTWmRIMmk5ZkdZaTFqb3BUNlBVbG1vV2JjSTNJNV9Yd1RRaUtEcHZJdEktUU1Cb2Vwd3NleHlocDU?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Financial Times",
+   "country": "AU",
+   "type": "news",
+   "source": "au-sheet-chung-1",
+   "published": "2027-01-01T08:16:17+00:00",
+   "fetched": "2027-01-02T08:36:34.160415+00:00",
+   "visas": [],
    "groups": [
     "chung"
    ],
@@ -4009,6 +4036,31 @@
    "score": 6.0
   },
   {
+   "id": "3206350f59cf4de7",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Permanent European Residency in 2026: How Can You Get One? - The Good Men Project",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQWM0Q05uQVBXR0hMWU9pNlJEX0NpZDF4QVN0cWFxakx5RGpMMUpKcWdyRkFGd0JwTkxwdE9RXzlHbEl5VHdCdzBBcFFnTDFUTHprd0pYNzlqT21zN2pSMWVMQzEyYWtpek56T2hGWEZrckllVWVacGpNcHV5d29pT0lYdVdZRnBYcTFIcEVMMkNpcFZORUp6b3hXb29XVFZJdWc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The Good Men Project",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-golden-visa",
+   "published": "2026-12-31T05:52:13+00:00",
+   "fetched": "2027-01-02T08:36:34.160415+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "0e20a35a78dd0d9c",
    "src_group": null,
    "src_country": "NZ",
@@ -5551,6 +5603,31 @@
    "lang": "en",
    "policy": true,
    "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "ae0783cfb95f6423",
+   "src_group": null,
+   "src_country": "CB",
+   "title": "Milei administration raises investment threshold for citizenship to US$500,000 - Buenos Aires Times",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPM29vTWxJSXp0TTlXOG5uS1JFcnRfMzI5bkVHQVZseW1WZzEyeVBVNXQyeHdoN3VnNktXaTh4VXZ1RVc4VlhJYm52dGNXeUxpektTY1lpcFR6WFJKZTRmZnBOQWFxVmo3aTdoQTYycnpKRWhMc0VCejlhZ2hTSUNoN0R6bTFUcmVSTXlSSlVPaDJKWXB4c3Zsay1hakJqb2pnYU9PQzJVeElMeGJVZkJmV3JoZHRvM2hQdzlIZ3BWY2lsX3JfUHRYdTVjemPSAdIBQVVfeXFMTVdBT3JlaHN1cV9NbDZtLUg2RGZNeTFmSEdqeFdEYWdzMzhzNEpoUXY4LWIxa25EX1hqWTZRaGlMcG9PQkdfaWZmWklfM2dwSG1LWnlBTUJMSXdDd05vbHFMOHlEZEJyYkRIdWFSeWxfekR3WmdFSXFMOGtYbHItNllZX2lYUW01U2JoMlNJN0g0b1BVUW01NjQ5ai1ZMVRfT3NZMlBFOGIwX2N2cVJSdnRsd09HYnlJOHlLVXlkdWtIV1pNRk5DaWRNNHNnX05UUkZB?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Buenos Aires Times",
+   "country": "US",
+   "type": "news",
+   "source": "cb-regional",
+   "published": "2026-12-30T16:01:23+00:00",
+   "fetched": "2027-01-02T08:36:34.160415+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
    "prio": false,
    "tier": "press",
    "programs": [],
@@ -21575,6 +21652,33 @@
    "lang": "en",
    "policy": true,
    "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
+  {
+   "id": "f52872ab3692ce2e",
+   "src_group": null,
+   "src_country": "CB",
+   "title": "US Congress Representative Salazar asked to add Antigua and Barbuda to countries for which she Seeks Lifting U.S. Visa Restrictions - Antigua News Room",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPajcyaURQV3NfNldLVHFKbDllSV9ENkhPTEk4WmNFWGpXdHI5TllkV3ZMaF9DeVFEUlV0cXZhT2hrVzZORTR0NU9ncFB0LWx1UHNEeW8yNmptVzNDQzEyV1lsa0c5eEVVc2U3eVB1SWZtLTVnTmhWT1lLQVVQblBRT0pZZ1E4UXFwRHRTVFFtcjFTY3hrcTVoZEx4a2NIWG03Y3F2TzVFY1p1eE1wU3pndnJqN0loV1U4bl9VYWZQOHBEWGdsa2JWamlLRm5DVWZraDlSX3Jyb2tMdkdjU012TEVFUTBJVDE1SDlqLXEydkQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Antigua News Room",
+   "country": "CB",
+   "type": "news",
+   "source": "cb-en",
+   "published": "2026-12-23T13:12:33+00:00",
+   "fetched": "2027-01-02T08:36:34.160415+00:00",
+   "visas": [
+    "antigua"
+   ],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
    "prio": true,
    "tier": "press",
    "programs": [],
