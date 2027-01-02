@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T14:05:36.552872+00:00",
+ "updated": "2027-01-02T14:37:29.017672+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -459,8 +459,8 @@
   {
    "id": "ae-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch AE",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "au-skills-in-demand",
@@ -477,8 +477,8 @@
   {
    "id": "au-skilled",
    "name": "Google News – Úc – 189 / 190 / 491 · Tay nghề độc lập & đề cử",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "au-student",
@@ -489,8 +489,8 @@
   {
    "id": "au-graduate",
    "name": "Google News – Úc – 485 · Tốt nghiệp ở lại làm việc",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 9
   },
   {
    "id": "au-investor",
@@ -555,8 +555,8 @@
   {
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 10
   },
   {
    "id": "au-sheet-dau-tu-1",
@@ -652,7 +652,7 @@
    "id": "us-sheet-dau-tu-2",
    "name": "Sheet – Mỹ – Đầu tư (2)",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "id": "us-sheet-khac-1",
@@ -682,7 +682,7 @@
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
    "ok": true,
-   "count": 14
+   "count": 12
   },
   {
    "id": "ca-student",
@@ -730,7 +730,7 @@
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -880,7 +880,7 @@
    "id": "nz-post-study",
    "name": "Google News – New Zealand – Post-study Work · Ở lại làm việc",
    "ok": true,
-   "count": 24
+   "count": 23
   },
   {
    "id": "nz-family",
@@ -897,8 +897,8 @@
   {
    "id": "nz-sheet-chung-1",
    "name": "Sheet – New Zealand – Chung các loại (1)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "nz-sheet-tay-nghe-1",
@@ -1440,6 +1440,31 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "61b58ee52896bc63",
+   "src_group": null,
+   "src_country": "US",
+   "title": "USCIS Increases TN Period Of Stay To 3 Years - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcVhLYURJQS1KS1NCUkxVWmViOHBfRDZFLUFqbTU0eDk3QnlNRlRUQkNYOFJkdmw3UV9mc0VYbnJkOTEwYWFzVVU1OWVsdk5VV0NOS1hLb0ZvMEhiMHFBWFlTdXNXdDdMbDdJNGpqT1YyQTNOcjl6VmZkUDYtOG9PY0tHUFJzcDdJR1RhWW43WV8xRk91S3VBUkFleDBXM1NwRW5ucmVBSl96NlJO?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Legal 500",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2027-01-02T03:43:35+00:00",
+   "fetched": "2027-01-02T14:37:29.017672+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "769dc798f5e705fc",
@@ -338929,28 +338954,6 @@
     "ca-express-entry"
    ],
    "si": true
-  },
-  {
-   "id": "9bd2a1d3842c2726",
-   "title": "What’s Actually Changed in U.S. Immigration Law In The Past Weeks, and What Comes Next - we are mitú",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBoRjNkd0lieFNYYU1iYkdKTllacVVmamZVNkFZOE4wYzA3MkJNWmdGLUVzZkVPVmw1ZlVFNTJwUnhsMWhqUUpmd0pUTWNycjlIczBSSEZ6RHR4eEh2UDdUdzV5aEdmb0JEZEZVd1ZiRVhGOW1i?oc=5",
-   "summary": "",
-   "publisher": "we are mitú",
-   "country": "US",
-   "type": "news",
-   "source": "us-green-card",
-   "published": "2026-09-04T14:12:49+00:00",
-   "fetched": "2026-10-04T02:30:00.766762+00:00",
-   "visas": [],
-   "lang": "en",
-   "policy": true,
-   "direction": null,
-   "prio": false,
-   "score": 2.5,
-   "groups": [],
-   "tier": "press",
-   "programs": [],
-   "si": false
   }
  ]
 }
