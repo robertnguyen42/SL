@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:51:20.809122+00:00",
+ "updated": "2027-01-02T06:29:05.526374+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -303,8 +303,8 @@
   {
    "id": "us-en",
    "name": "Google News – US Immigration",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "id": "ca-gov",
@@ -394,7 +394,7 @@
    "id": "us-travel-vn",
    "name": "Google News – Du lịch US cho công dân Việt Nam / ĐNA",
    "ok": true,
-   "count": 40
+   "count": 39
   },
   {
    "id": "au-travel-vn",
@@ -448,7 +448,7 @@
    "id": "eu-du-lich-vi",
    "name": "Google News tiếng Việt – Visa du lịch EU",
    "ok": true,
-   "count": 3
+   "count": 4
   },
   {
    "id": "nz-du-lich-vi",
@@ -502,7 +502,7 @@
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
    "ok": true,
-   "count": 12
+   "count": 40
   },
   {
    "id": "au-parent",
@@ -556,19 +556,19 @@
    "id": "au-sheet-tay-nghe-4",
    "name": "Sheet – Úc – Tay nghề (4)",
    "ok": true,
-   "count": 11
+   "count": 14
   },
   {
    "id": "au-sheet-dau-tu-1",
    "name": "Sheet – Úc – Đầu tư (1)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "au-sheet-khac-1",
    "name": "Sheet – Úc – Khác (1)",
    "ok": true,
-   "count": 22
+   "count": 21
   },
   {
    "id": "us-eb5",
@@ -592,7 +592,7 @@
    "id": "us-l1-e2",
    "name": "Google News – Mỹ – L-1 / E-2 · Doanh nhân – Chuyển công tác",
    "ok": true,
-   "count": 6
+   "count": 7
   },
   {
    "id": "us-student",
@@ -640,13 +640,13 @@
    "id": "us-sheet-tay-nghe-1",
    "name": "Sheet – Mỹ – Tay nghề (1)",
    "ok": true,
-   "count": 38
+   "count": 35
   },
   {
    "id": "us-sheet-dau-tu-1",
    "name": "Sheet – Mỹ – Đầu tư (1)",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "id": "us-sheet-dau-tu-2",
@@ -682,7 +682,7 @@
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "id": "ca-student",
@@ -718,7 +718,7 @@
    "id": "ca-sheet-chung-2",
    "name": "Sheet – Canada – Chung các loại (2)",
    "ok": true,
-   "count": 22
+   "count": 23
   },
   {
    "id": "ca-sheet-tay-nghe-1",
@@ -748,7 +748,7 @@
    "id": "ca-sheet-khac-1",
    "name": "Sheet – Canada – Khác (1)",
    "ok": true,
-   "count": 33
+   "count": 36
   },
   {
    "id": "eu-golden-visa",
@@ -772,7 +772,7 @@
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 26
+   "count": 24
   },
   {
    "id": "eu-student",
@@ -784,7 +784,7 @@
    "id": "eu-digital-nomad",
    "name": "Google News – Châu Âu – Digital Nomad · Người làm việc từ xa",
    "ok": true,
-   "count": 20
+   "count": 21
   },
   {
    "id": "eu-family",
@@ -820,7 +820,7 @@
    "id": "eu-sheet-dau-tu-1",
    "name": "Sheet – Châu Âu – Đầu tư (1)",
    "ok": true,
-   "count": 37
+   "count": 34
   },
   {
    "id": "eu-sheet-dau-tu-2",
@@ -832,19 +832,19 @@
    "id": "eu-sheet-khac-1",
    "name": "Sheet – Châu Âu – Khác (1)",
    "ok": true,
-   "count": 37
+   "count": 38
   },
   {
    "id": "eu-sheet-khac-2",
    "name": "Sheet – Châu Âu – Khác (2)",
    "ok": true,
-   "count": 5
+   "count": 6
   },
   {
    "id": "eu-sheet-khac-3",
    "name": "Sheet – Châu Âu – Khác (3)",
    "ok": true,
-   "count": 39
+   "count": 40
   },
   {
    "id": "nz-smc",
@@ -862,7 +862,7 @@
    "id": "nz-investor",
    "name": "Google News – New Zealand – Active Investor Plus · Đầu tư",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "nz-business",
@@ -886,7 +886,7 @@
    "id": "nz-family",
    "name": "Google News – New Zealand – Bảo lãnh gia đình · Parent Boost",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "id": "nz-residence",
@@ -916,7 +916,7 @@
    "id": "ae-sheet-chung-1",
    "name": "Sheet – Dubai (UAE) – Chung các loại (1)",
    "ok": true,
-   "count": 35
+   "count": 33
   },
   {
    "id": "ae-sheet-chung-2",
@@ -928,7 +928,7 @@
    "id": "ae-sheet-dau-tu-1",
    "name": "Sheet – Dubai (UAE) – Đầu tư (1)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "ae-sheet-dau-tu-2",
@@ -946,7 +946,7 @@
    "id": "ae-sheet-khac-2",
    "name": "Sheet – Dubai (UAE) – Khác (2)",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "cb-grenada",
@@ -1014,6 +1014,368 @@
    "programs": [],
    "si": false,
    "score": 5.5
+  },
+  {
+   "id": "e98c499624165cb1",
+   "src_group": "chung",
+   "src_country": "EU",
+   "title": "The EU Entry/Exit System in 2027: No More Passport Stamps, and a 90-Day Clock That Counts Itself - stupidDOPE",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdnE2d2VGVXY2NjA5UGw2Y0dLaEtxckVSN09lUEhsS2xEd2FnMm40Zjc4OUFCSGVYWXNJby1PLWRnMkNRQkJPYnpsZS1QMFQ3YTBLZm9VTGg3ZU9TOGNTX1lQbWxETjBkUUgyVThrVmJTZENEcmJKYU03OGNNa2RGdEk4TGpxazNDS0l4S1haZ1BfVk5yOFNKZExLOXF6ZVFONERGR2dhbERDX2VaZFdhMHNhR1U0QVBsSTRIZHJ6dkwxbTdq?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "stupidDOPE",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-chung-1",
+   "published": "2027-01-02T06:01:18+00:00",
+   "fetched": "2027-01-02T06:29:05.526374+00:00",
+   "visas": [
+    "schengen"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "7acc919e499f9159",
+   "src_group": "chung",
+   "src_country": "EU",
+   "title": "São Tomé and Príncipe Citizenship by Investment: Cost, Timeline and Rules for 2027 - stupidDOPE",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUUhwUHBCYTNzVVlwTjFOOWt5VFBHT2doajB1WTlHQVlzdzk1dDVlMXJPMFhBV294UkRXS3VLeWZpVjZlaWdKZGhWaWliczZrMnFkemdxbjZoNHhyTXdkdDluZEc2VEwwSXZFYjZPM2k4b0UwWGZlZ0ZMU3BUVzkxMExHWFJLMEdDenVSSmxCeEZhZ2tMdjZuaWpVNy0zazhtNVhHbFZ2OHNDWGh1LXdFLVkxVUZRNzhBU0xWOGVVcXJSa3k5UlhTdzBzQXh2UQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "stupidDOPE",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-chung-2",
+   "published": "2027-01-02T04:37:47+00:00",
+   "fetched": "2027-01-02T06:29:05.526374+00:00",
+   "visas": [
+    "citizenship-investment"
+   ],
+   "groups": [
+    "chung",
+    "dau-tu"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [
+    "eu-cbi"
+   ],
+   "si": true,
+   "score": 6.0
+  },
+  {
+   "id": "0c2abe5e329e3bd5",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Australian Partner Visa Cost in 2027: Onshore, Offshore and Prospective Marriage Charges, Fee by Fee - stupidDOPE",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNVDFucW9aOFNlekQtZnBLMFJjOVN5d1M4WTlZUUFfQmR2U2tZZlp3R01GbzBZZ2wxeEJ6RDFFdi0zRnAzdXBYUEFLb1VOeGcyc081RlRyNzBlWXlheXhrVG1temtFOWY0SmxuR3lCVVhJUnNMMmFFSkRKS2hVanpBSHdvSUNNWW1zc05SX2MweHpvVnd6Z3hrYXRCM0VRNTljUXIxZnZWNTJoMDFDSDYwQzd6N2k4ZGtaRUZtVzJMcFJrcjZvdndmVXVmLXNlNnpqbi00M3l1RmRmSTQ5a1VESEtPLWJZTC04QkN5Q25LanJHR21NUTZzZmpoeHo?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "stupidDOPE",
+   "country": "AU",
+   "type": "news",
+   "source": "au-partner",
+   "published": "2027-01-02T04:18:45+00:00",
+   "fetched": "2027-01-02T06:29:05.526374+00:00",
+   "visas": [
+    "partner"
+   ],
+   "groups": [
+    "chung",
+    "tay-nghe"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
+  {
+   "id": "d7c82e4a99be4dc9",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Employers Urged to Review H-1B and L-1 Visa Compliance Ahead of 2027 Wage Increases - NepYork",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZDVfVFVWLU1JQVR6akgyVjFsckRPdkpMNmQ4YjFvcjUxOTh5eFN3V0RXUGQwYmZFdFdBQjhpWVdTNFV5RS1NYlAxUmY3NnViRWUzRkJ1V2FHbENZNFNCNm54b3FrTTExX2VpV0FadFRweEtFbXNIcXJpNEV6Mi02bmozd2dLbVY5TDBCQ0hxOW5ZSXRzZEZBWXJyZlBmY2UtZGlPQ0p0RXZxbWZRdE1EejVEMjJFUQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "NepYork",
+   "country": "US",
+   "type": "news",
+   "source": "us-l1-e2",
+   "published": "2027-01-02T04:14:57+00:00",
+   "fetched": "2027-01-02T06:29:05.526374+00:00",
+   "visas": [
+    "h1b",
+    "l1-e2"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [
+    "us-l1"
+   ],
+   "si": true,
+   "score": 2.0
+  },
+  {
+   "id": "4aab26d5e9858c5d",
+   "src_group": "khac",
+   "src_country": "EU",
+   "title": "Romania Digital Nomad Visa 2027: Income Requirement, Fees and How to Apply - stupidDOPE",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUURJUDRjYXpDNWVmTERwZ1lxTXRKQ3JDN1AzeUthMUhreTAxa0ExQnpnaEppTV9LbUg1MlZIdVRqa3B4T2ZLbzUxTXNxbm9VVWtCVTFuclFnWktuT08zcU9PSGRTaEVEMDlfcWVZR1Bvb2JjRXBRVTRSU1dxUl9sX2s3cmFCN1hnYm5kUlZMTTFVeG9MXzlLUklCelBWcjgtSk9UZFVKLXRhMFlKVFQxdG1pN2RpTTBHMmc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "stupidDOPE",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-khac-3",
+   "published": "2027-01-02T03:46:30+00:00",
+   "fetched": "2027-01-02T06:29:05.526374+00:00",
+   "visas": [
+    "digital-nomad"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "769dc798f5e705fc",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Know the Law: Timing is key for green cards - New Hampshire Union Leader",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNc0ViTmVtampGMzl0TFF6QkJFRFBDWl9Ed255bVdtd1BDNl9HUUN4R0FaeFl2QWxqRmM1Q2wtdm9MM0VRVkFUVmhrSVFQN2RxTThuN1cxVmZlYldHTXRaaUVPd2pZWjlZeVFEVVlnMnVpSXhDckRuUGpCRkNIbnBPcU5rcFJWT1gtajhibGdZaHc?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "New Hampshire Union Leader",
+   "country": "US",
+   "type": "news",
+   "source": "us-visa-bulletin",
+   "published": "2027-01-02T02:02:26+00:00",
+   "fetched": "2027-01-02T06:29:05.526374+00:00",
+   "visas": [
+    "green-card"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
+  },
+  {
+   "id": "af0d7d020a4b3ec7",
+   "src_group": null,
+   "src_country": "US",
+   "title": "By USCIS order, starting Jan. 19, foreign nationals will have to report their social media usernames from the past five years when applying for U.S. citizenship - El Cronista",
+   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQb0x4NG0zSE5IRFVUeW5tMWNLaE11bElpcURTSmZJSEZ5V1FLZi1SMmdmZ0tGRXVPTlRham55dXgxcUtBejNDb1pUeVVsZXZDMzRFVUt3LWtZMElZZWtYM2x5WU9XWER5WEYydEpJNVp2T2dBcWtGQkFRMXZkenFJX0w0TGZVNGszMU4xOEc1OUV0eFNseG1qR1FSd3ozZHViaktaVzkyXy1MVm1SU2lDSjFiUlo3U2E3RkxaZzJicjVvWmNRNnBjbzI0SEJlVlBYTmFybmNwOHVueTAxbVVWWVlHdHpYNFpGNTYzay1ET1hzQUZJbHdTdnpGdldiSlVveE9NZmdKaVJndlN4em9hWGZVOU9ZV2c5Y2c?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "El Cronista",
+   "country": "US",
+   "type": "news",
+   "source": "us-en",
+   "published": "2027-01-02T01:44:22+00:00",
+   "fetched": "2027-01-02T06:29:05.526374+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "6181e83fbf2b5cf8",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Under USCIS policy, older editions of these immigration forms will no longer be accepted starting in 2027 - El Cronista",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOU19KR3VWQmlmVVF5NUtFVHMwUEF4VEc4czdsR2ZNS3pVS0pva0ZEajBIcVNneGtyZGl4Z1dDbEZ4cnY5QnN4SE5UR3k5WEJXMEV0amZpeFZ5YVY4OUEwV1E5VXBpMXI5ZFFoNnBBNWdmV1ZDUncwU2FLSlRCTjNwX2MzaDlDNXRVLXBoUjZacG9wZ2FuSFZqOXVrRlplVXE3Q2t0WnYxcTlZRHB0aDc1UElMS3I1bWlDRTQ2SXBPZ3NEclpBWXp5bnQyNm9xOG1UXzlPOS1Wbm8zNldyWkE?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "El Cronista",
+   "country": "US",
+   "type": "news",
+   "source": "us-citizenship",
+   "published": "2027-01-02T01:12:41+00:00",
+   "fetched": "2027-01-02T06:29:05.526374+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "677744793b30831d",
+   "src_group": "khac",
+   "src_country": "CA",
+   "title": "South Korea extends K-ETA exemption, plans new visa programme to attract foreign workers - Business Today",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNem5LMXJRZ3VLZGtzcWF5VnJSRXBCdXkxWGlXd0pOeTdWV3I4S0lmVjJ0bVc5cERFNGlHRm82RGRESnRoRTNSTko3NVZtRzJJeXZWMkF0aDdzMWpGS3hUTy1HeDlmTHBKUmp4WVJRbm5kd3BxNDh2ZmxNQWtwZXRSMXNhQkhBRklXNHZyLVdnUEZzdGVQdHBfNm1UWHVTUmxUWEtFUDhNVVVsYUk4M3R4bUFNbDFJWXUyX1ZkUVk5WXdWZmIzOG11V0hKZ1BpRmtYV0t6cG5WOEs1RFFTMmtXUFlhMNIB6AFBVV95cUxOYkZXWjlreThpZDhtLTFQWHRKOGIzWnhwd2tSbW5RV3RUTHJvdVFCdklTOFlMb2E1bGlUQXREX2dKUUtIWVU3bzJGUS1IMkxhNk5udzh6NkRBZmltX2RDdTg5empUU0ZhTjdrRE9YdTY5T3JTbi1hWDVsQ1J2RDNYSjhhWk9vR3VodTdtOG5COF9TTGU3MWRxXzZKdFlMblRmeGNvckRGNXNxTVpsT2JaV3pyN3U4NHlvclRYVjEzSXJya1pxTEc0Tk03ZVJOU2FxVDU2OEVmZHEyM2ZEWktxeUZFN0VGSHk2?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Business Today",
+   "country": "CA",
+   "type": "news",
+   "source": "ca-sheet-khac-1",
+   "published": "2027-01-02T00:00:15+00:00",
+   "fetched": "2027-01-02T06:29:05.526374+00:00",
+   "visas": [
+    "visitor"
+   ],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
+   "id": "b217f85cbf7da4ff",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "ESTA Jan 2027 62.500 call (ESTA270115C00062500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE82WE91ZmtsSlZUaDJNNENQeG8wbVRQYklJMDAzQmFtdUY1Y3dEV1BSaE1vdjluT09ZNHk0OU5wcDJ6MVlsR2tEQ0I3SFdYRzFYNE1sbWwwLVgtTy1YTUIzWmF6ZURldw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yahoo! Finance Canada",
+   "country": "CA",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2027-01-01T23:25:58+00:00",
+   "fetched": "2027-01-02T06:29:05.526374+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "26e719c7bd13e3b9",
+   "src_group": "khac",
+   "src_country": "US",
+   "title": "ESTA Jun 2027 90.000 call (ESTA270617C00090000) stock price, news, quote and history - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFByOGc1VjR2MnNubEZzOEN0VVdLM2w5ZURaUjU0LXFWekhwa0k0VW9KcC02enQzQnkxdVNtSVlXWE1sVkNwdXAwSDBIZ2ZfZmhyUWtRNXpYbWZYNEdTY1FlSkdfeFdzdw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Yahoo Finance UK",
+   "country": "EU",
+   "type": "news",
+   "source": "us-sheet-khac-2",
+   "published": "2027-01-01T21:12:13+00:00",
+   "fetched": "2027-01-02T06:29:05.526374+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "d08f95697d17f899",
+   "src_group": "khac",
+   "src_country": "EU",
+   "title": "Transitional arrangements: KTBA seeks FBR clarification on amendments to Common Reporting Standard - The News Pakistan",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQUdjUDYwZmpnZWh1OEQ4UGsxWmJOUlowYkthcHp0Zk51RGMwTlR4SGxjbWVub09CTGs0ZXJ3U2VMU3RrVTJEQmptcm55VW5EMEh3S0UyQlZ4RHZ2NW1CS3VEZ0NJanlBZGc2N1JIRTY1VUNCak1IY2pEY1ktQWs4UEZJdmF2bmhFVEFsNWRfR2prVEJLd25ma3l6b3hCalBFSVJTT0Q5cXRIU25rNmtoMFNKbDVxaFJZa0tVV21LU1NfVnVPSlRPd1U3TlNRcjA?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "The News Pakistan",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-khac-3",
+   "published": "2027-01-01T19:00:00+00:00",
+   "fetched": "2027-01-02T06:29:05.526374+00:00",
+   "visas": [],
+   "groups": [
+    "khac"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "17993d0a49b8cfc7",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Home Affairs, Coolmore Lead Early Australia Coverings - BloodHorse",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNEJXZUppWFd5eGFsMTlzek8tQV9vUE9ZOHBYVFEtNXJPUDFoSzBrWURkbGFOcExDVDZ2UThRdlNnUTctcXk0RkdtbEQxU09uQVh0TlczX0ZXcklnanZuR0xnTVdOWk9BWHllZHZEQ1lkVjVkMGxBU3h1RXRDdFlra2N0QlBZVDN4ZjlHX1RoazFwYXh2NkZDNHdBQUVGT2hPZ2RFd0JsU1l0UUcz?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "BloodHorse",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2027-01-01T18:58:00+00:00",
+   "fetched": "2027-01-02T06:29:05.526374+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "91180fb52223aa90",
@@ -1644,6 +2006,31 @@
    "score": 0.0
   },
   {
+   "id": "a62204bc9b2eef2b",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "Frances 2027 presidential election has the country and Europe on edge - Big News Network.com",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPS1JBMXNrMlNtSGdWWENSNE5wa0M2UmxHLUdyZmt4anRfbzBWZWs1UGx6X2xaRXJxRnVkTEhsVHpKZmwwRmtTS3pibjE0aWw1cWNoWndjN0hFWk1yd1drV0FTNW1DcDFDTHNMaUlzbU9vbkU2Z0hrejdlczR5RHIzak80QjMteWxJOXJSczJLelYzTzQ3TTBtSGZwdGxPUUliRGdGT21vNHplNWpFSGpJM3QyaTVTdw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Big News Network.com",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-family",
+   "published": "2027-01-01T06:29:00+00:00",
+   "fetched": "2027-01-02T06:29:05.526374+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "38b22e4ae86c0317",
    "src_group": null,
    "src_country": "US",
@@ -2235,6 +2622,31 @@
    "programs": [],
    "si": false,
    "score": 2.5
+  },
+  {
+   "id": "959605e7d5fd2474",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "GreensKeeper Flags Visa Stablecoin Push as Stock Gains 23.5% - JournalArta",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYjZ4QkRoZGxxajluZHZWa0FRdERPQXBJWFVvNDV0NUFzVkptWXRXbkUtMFdqeHh1MXlpakJlMXNnYTRsdkdfTEV5c3locUExSmZwRFpBc0VaSUpiZ1p6dWY5TTh3emsxLWZqdTdrT1hLRGtOTkRSaWY5TFh5ODB4eFFWU1h5RXJOM0NmSnl0eWhIWkxlRzRKUGN6OFFUUmFOQXVCcjhValNBcHItY0x1bEQ2T01UWTd2V193dE9VRHctdnN5WlRvS2RzU1I3TkpJRmliTg?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "JournalArta",
+   "country": "AU",
+   "type": "news",
+   "source": "au-partner",
+   "published": "2026-12-31T18:43:49+00:00",
+   "fetched": "2027-01-02T06:29:05.526374+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "712ace4b43529c1c",
@@ -5820,6 +6232,33 @@
    "score": 4.0
   },
   {
+   "id": "42dfca21e6cb40a6",
+   "src_group": "chung",
+   "src_country": "EU",
+   "title": "$500,000 for Argentine citizenship: Benefits, eligibility and rules decoded - Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUXNQV244eVE4WWl0NjA5STVnbHBNTFNxX1FlUU9UUV9WaXhXLW94UDNHclh3Nm5FS2FzMFZ5QUgySXplUmdSbnNObm5id2N6VGlTT1V1c3FfcHRmeTZncUJITW1VZWpXTnc2bnRhOFotZV9Qa2p0SEdyRkx0S05YdE03bzFWNjNPaTh0NWd0RXIyZ2dnYU9mY3FMNHQtTFRISGt6V2szZmJxbjZMYmNjQU9NT3FJRWg1a2EyeTlselB4d1pLNGFtV016dFhIQ0FQaFRXSNIB2gFBVV95cUxPcS1Ld2xmLXpXaU0zS1NyVTB6c0J4XzJ2dWlWYlNnNjNNU2dmSmROVERqNjZxbklHWmtrbDYyeHkyc2pEWEdFYnpMSUZXTHVqeHVldGVIcURrWDJYSU5EMnY1UWl6YVdWUDlJSzdxcHRBOThMclloenRjcFBzczdTdlJLcDZxekpONklDbVVETDhxcTF0OGZUTFNReG9HVk52UDZfMTBOV05EYnRlaFNIZFRsbUZFMEJkWV9zMmI4NDhELTZ0M0t2ZHpITWpTcFR5TktubGxNNUJodw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Business Standard",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-chung-2",
+   "published": "2026-12-30T09:39:31+00:00",
+   "fetched": "2027-01-02T06:29:05.526374+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
    "id": "2670f400f0746282",
    "src_group": "tay-nghe",
    "src_country": "AU",
@@ -7378,6 +7817,33 @@
    ],
    "si": true,
    "score": 4.5
+  },
+  {
+   "id": "515e5fa43176f1ed",
+   "src_group": "chung",
+   "src_country": "EU",
+   "title": "Argentina rejects crypto for citizenship payments days as El Salvador also exits - Cryptopolitan",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVm5UNW5rWGFoUTVTMTQzUlhXc3BRUEl6NE03SldPSnMtQjdKRkhLN2FGdUQ4bE9BeTV6bHA5WmVnb3RYVE1GRjl5bDFGdlFrZlFRYmNYRGZBQWNuMk45OXM1YkZWSWJMXzBtX2k0LWRXWGt6d3hramp6TWc2YkxqVl9MWEpZcGxWZFRSLV9WWlFTYWdrZGJIMkFPdkh6Xy1aQ2o2T2hXaVdYVmotcXAycw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Cryptopolitan",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-sheet-chung-2",
+   "published": "2026-12-29T20:10:11+00:00",
+   "fetched": "2027-01-02T06:29:05.526374+00:00",
+   "visas": [],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "30b83dc54c916fba",
@@ -28344,6 +28810,31 @@
    "score": 0.0
   },
   {
+   "id": "678fb39256f38a62",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Visa refused in Australia, what to do in the first week - wordlehintstoday.co.uk",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CaDJvNk5TME83WUU3ZVYzYUlNZjlTbXFuSHg1R2dMMjVzd1pCMy1CdF8xRzFZUVZWZHltYUR1aUZzNGFtSFpDNHF2TmtieldhcUNMRmVlalNwbFZCajNiRzk2RWpwVHJCdWtCTDRaR0psSGdlWXJn?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "wordlehintstoday.co.uk",
+   "country": "AU",
+   "type": "news",
+   "source": "au-partner",
+   "published": "2026-12-21T12:02:57+00:00",
+   "fetched": "2027-01-02T06:29:05.526374+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
    "id": "ec2b807c836d5092",
    "src_group": "chung",
    "src_country": "EU",
@@ -33370,6 +33861,34 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "e352b8f18da4ba28",
+   "src_group": null,
+   "src_country": "CB",
+   "title": "US visa restrictions on Antigua and Barbuda and Dominica remain in effect - Antigua News Room",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcjZ1U0ZVcHRtZVcwU3FKS1g2NndTVUdjNVI2aTlkaVUzS1dzS1J5MGZTajVvV0JDNGdMZG1Pdmp3amdVSmV0SlZjbHpPOEJOcjA0M25uZnRTRHItR0FEQVF0RlhlbEUwdHRJQ1RaUGctdE95ZnZUQ2lBY1NoWno4cUhZYlBEN1c0a0pueXV5TFdaa3N5d3NtMWlOVFVBUDdLLWdvYw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Antigua News Room",
+   "country": "CB",
+   "type": "news",
+   "source": "cb-en",
+   "published": "2026-12-19T08:00:00+00:00",
+   "fetched": "2027-01-02T06:29:05.526374+00:00",
+   "visas": [
+    "antigua",
+    "dominica"
+   ],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": true,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 4.0
   },
   {
    "id": "8c3918955c8d8e60",
@@ -42672,6 +43191,31 @@
    ],
    "si": true,
    "score": 6.0
+  },
+  {
+   "id": "34571a81ce6f3bd8",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "UK Family Visa rules 2027: What spouses, partners and children must know - Tuko News",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYkRIRG1WRjl6SFZoa2NJX2dmVjNzNUZYRkExVEJhWHloUGc3c2FaVVBxNmtlRlREYXZFcXRmZFM1Z3BOVXNSTGhHSjZzRlpzc3dqLVNHZW50VjZzMXJoTWRIYlRZUFE1QXYwcEJDSXFyUWdhaTVoWElIMl9lZmNEa3ZxN2F5Y25QTlJGdjYtZWxad21nOVhwOXpoUmVNOHhTQjd5VzJn?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Tuko News",
+   "country": "EU",
+   "type": "news",
+   "source": "au-partner",
+   "published": "2026-12-17T08:00:00+00:00",
+   "fetched": "2027-01-02T06:29:05.526374+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "7590165ac6438981",
@@ -54719,6 +55263,31 @@
    "score": 2.5
   },
   {
+   "id": "749a8433842d2895",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Income must be genuine: UK tightens family visa checks from January 2027 - Tuko News",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOU3dnVUNfUUFBbGtoczgwMml5TDlFa0RiMEFjZUpPT29aVHdidTl2N0tnM050UDd6YUZRUlB6cTNGU0NEbnlDU2xVS1N1aFJyYnpLTVAxQ19hWmJtS2R0MXRtdVZyb0luLUtraktWdnR1Qm1BVlVUY2VWdUFCQ0YyNTNNa2Zab25wRnNYTGJIdllEdGcxLXFobkVxeWVSRGdR?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Tuko News",
+   "country": "EU",
+   "type": "news",
+   "source": "au-partner",
+   "published": "2026-12-14T08:00:00+00:00",
+   "fetched": "2027-01-02T06:29:05.526374+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
+  },
+  {
    "id": "9eab82f285a6cb09",
    "src_group": "tay-nghe",
    "src_country": "CA",
@@ -56010,6 +56579,31 @@
    "programs": [],
    "si": false,
    "score": -1.5
+  },
+  {
+   "id": "f19efb9f7fc893ab",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "From January 4: UK introduces new financial checks for family visas - Tuko News",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMHU3Y3RHZE4xRGZkd05jWDBaMmJ2N1JhMDZiTV9OeWROXy1hSzJtQ1E4bVA0SFdJWkpXcndkTks2NWFobVJRME9ERXF2NlJkTlp3Y1lienJMR2FaZGE5SVJtd0RzTlp6RGxaZzJpOTUyYVNfMTE0Nmk0REoyRTlLRUpiMWJJZGNjRzRaMVJpMHJXRWlhcERKd1pJT2RXZlZmRXcxeHRocjFSMGx4Qi0zSFh2dw?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Tuko News",
+   "country": "EU",
+   "type": "news",
+   "source": "au-partner",
+   "published": "2026-12-13T08:00:00+00:00",
+   "fetched": "2027-01-02T06:29:05.526374+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
   },
   {
    "id": "e1a762dad5856d80",
@@ -61062,6 +61656,35 @@
    "programs": [],
    "si": false,
    "score": 0.0
+  },
+  {
+   "id": "93406d538b38596c",
+   "src_group": null,
+   "src_country": "US",
+   "title": "Russian Tourist Visa Ban Is Floated by EU’s New Sanctions Chief - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQUlhUGVuX2dKZEpMa1I5UW94VkNucWF5MWFwRFNqTGNJSHJTeVI1WER5Yl8zTjVpMlRlMjZUU0ZSM3NUZjkyUWw0eDMwd1VpMHl6Wjk1TVBPNzhXOUc0MjN0VHRoSWtaa1pnUW1BaklhSnFMN2NlVG5pOGxMUjJ4Z2hMWEcwdkpjT25LVUI1NDlvbU9fV2JtNmZqY1VoMXB2SnlzZHB1Sl8zQzQ1NW9xTFhBdmM?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Bloomberg.com",
+   "country": "EU",
+   "type": "news",
+   "source": "us-visitor",
+   "published": "2026-12-11T08:00:00+00:00",
+   "fetched": "2027-01-02T06:29:05.526374+00:00",
+   "visas": [
+    "schengen"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": "siet",
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "eeb8ee42c4961fc1",
@@ -337905,28 +338528,6 @@
    "score": 5.5,
    "groups": [],
    "tier": "gov",
-   "programs": [],
-   "si": false
-  },
-  {
-   "id": "c9763869c427af8a",
-   "title": "‘We need skilled migrants’: Westpac CEO Anthony Miller defends migration amid Federal push to reduce rate - The Nightly",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQU0h0UGJiODM1OXV4aURqbUo3ODNQQTgzTUpwSWVqcnVHQkttRnBHcHlQN0xncFgwMDhseHZtVTg1MUNXQWowQWR6LUlvczdibjdzWFF5VzBUNXRXNVhiQldLeV85V3RXbzFQNkhEM2l3Ukx1b09wV0Q4eFNxUDc1UEVET0xlWEVFS2huZU5KbEtuUXFESG1LWkU2Y3ZJRGtaT1R1bWdsS3NMVUs4Mk4tUWZOM2I1VklaTDVBZEVzOFpZandPTkpWaktqUnFManhVU2YxLW02X19qakU0SGpTbTFB?oc=5",
-   "summary": "",
-   "publisher": "The Nightly",
-   "country": "AU",
-   "type": "news",
-   "source": "au-skilled",
-   "published": "2026-09-04T02:18:23+00:00",
-   "fetched": "2026-10-02T08:06:24.137785+00:00",
-   "visas": [],
-   "lang": "en",
-   "policy": true,
-   "direction": "siet",
-   "prio": false,
-   "score": 2.5,
-   "groups": [],
-   "tier": "press",
    "programs": [],
    "si": false
   }
