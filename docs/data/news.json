@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T14:37:29.017672+00:00",
+ "updated": "2027-01-02T15:09:17.391273+00:00",
  "taxonomy": {
   "AU": {
    "name": "Úc",
@@ -502,7 +502,7 @@
    "id": "au-partner",
    "name": "Google News – Úc – 820 / 309 · Vợ chồng – Hôn phu",
    "ok": true,
-   "count": 15
+   "count": 14
   },
   {
    "id": "au-parent",
@@ -615,8 +615,8 @@
   {
    "id": "us-green-card",
    "name": "Google News – Mỹ – Thẻ xanh – Điều chỉnh tình trạng",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "us-citizenship",
@@ -640,7 +640,7 @@
    "id": "us-sheet-tay-nghe-1",
    "name": "Sheet – Mỹ – Tay nghề (1)",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "id": "us-sheet-dau-tu-1",
@@ -682,7 +682,7 @@
    "id": "ca-startup",
    "name": "Google News – Canada – Start-up Visa · Doanh nhân",
    "ok": true,
-   "count": 12
+   "count": 14
   },
   {
    "id": "ca-student",
@@ -730,7 +730,7 @@
    "id": "ca-sheet-tay-nghe-2",
    "name": "Sheet – Canada – Tay nghề (2)",
    "ok": true,
-   "count": 15
+   "count": 14
   },
   {
    "id": "ca-sheet-dau-tu-1",
@@ -766,13 +766,13 @@
    "id": "eu-blue-card",
    "name": "Google News – Châu Âu – EU Blue Card · Lao động tay nghề cao",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "eu-work",
    "name": "Google News – Châu Âu – Giấy phép lao động · Thời vụ",
    "ok": true,
-   "count": 24
+   "count": 23
   },
   {
    "id": "eu-student",
@@ -856,7 +856,7 @@
    "id": "nz-aewv",
    "name": "Google News – New Zealand – AEWV · Doanh nghiệp bảo lãnh lao động",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "nz-investor",
@@ -1014,6 +1014,35 @@
    "programs": [],
    "si": false,
    "score": 5.5
+  },
+  {
+   "id": "1828d7767e8ae887",
+   "src_group": null,
+   "src_country": "EU",
+   "title": "ETIAS 2027: Planned Start, Fee, Who Needs It and the Transitional Period Explained - stupidDOPE",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPR0xJN2pERlJOUmhOYU52WkVrSEJrLVRPa0M1ZmtnUUJXUGV6RDVJUmRuTVBMRlZ6ZWI0ckdQbHFyTzVCM3ZxY3Jwbl9iMm9XWFVlcEpvMTZzZUx3UVhJZWlZRERIWU4xc05iM1hFOU41dUV6YWwyWnYtZG9uNVFlLUZCX3BlNGRRV3plM3VIeUx4enRqZ2FpaGJuWTZGdm4tVUluaVA4UQ?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "stupidDOPE",
+   "country": "EU",
+   "type": "news",
+   "source": "eu-schengen",
+   "published": "2027-01-02T15:08:23+00:00",
+   "fetched": "2027-01-02T15:09:17.391273+00:00",
+   "visas": [
+    "schengen"
+   ],
+   "groups": [
+    "chung"
+   ],
+   "lang": "en",
+   "policy": true,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 2.5
   },
   {
    "id": "25a9aca32a01af29",
@@ -4259,6 +4288,31 @@
    "source": "au-en",
    "published": "2026-12-31T08:01:03+00:00",
    "fetched": "2026-12-31T09:09:19.175188+00:00",
+   "visas": [],
+   "groups": [],
+   "lang": "en",
+   "policy": false,
+   "direction": null,
+   "prio": false,
+   "tier": "press",
+   "programs": [],
+   "si": false,
+   "score": 0.0
+  },
+  {
+   "id": "084de6e297f09aeb",
+   "src_group": null,
+   "src_country": "AU",
+   "title": "Cyber Attack Hits Australia's Home Affairs Department - Cambodianess",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMEhXbm4weFNyZWVpRnhiRWFJNVNWWTdxMjlDVFF4M29fOGRTNjR6akhHa1paN1QwOWN0NkdhWHBhcjhVZS1lV1lXMkIwdjY1dmtKQ1J4QWYtblRwNkR5UVFybEpxY0lhLXlWQW1GNkpjaHlLTzZ4Ul9VTXh1clhheUVDdEVpOGNmLWkwVF9n?oc=5",
+   "summary": "",
+   "src_summary": false,
+   "publisher": "Cambodianess",
+   "country": "AU",
+   "type": "news",
+   "source": "au-en",
+   "published": "2026-12-31T08:00:00+00:00",
+   "fetched": "2027-01-02T15:09:17.391273+00:00",
    "visas": [],
    "groups": [],
    "lang": "en",
